@@ -274,3 +274,11 @@ def test_falta_clave_se_reporta(monkeypatch):
     monkeypatch.setenv("GROQ_API_KEY", "")
     with pytest.raises(RuntimeError, match="falta GEMINI_API_KEY.*falta GROQ_API_KEY"):
         llm.completion(messages=[])
+
+
+def test_extractor_rescata_json_truncado_y_filtra():
+    truncado = ('{"promos":[{"titulo":"Hasta 18 cuotas sin interés en COTO","comercio":"COTO","rubro":"supermercados"},'
+                '{"titulo":"Tarjeta de crédito 100% gratis","comercio":"Banco","porcentaje":100},'
+                '{"titulo":"20% en Café","comercio":"Café","porcen')
+    promos, _ = extraer("x", fuente="galicia", url="u", completion=lambda p: truncado)
+    assert [(p.comercio, p.cuotas_sin_interes) for p in promos] == [("COTO", 18)]

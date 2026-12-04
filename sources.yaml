@@ -84,7 +84,7 @@ fuentes:
   - id: santander
     nombre: Santander
     tipo: banco
-    prioridad: P0
+    prioridad: P1   # timeout desde GitHub Actions; revisar
     metodo: render_llm
     url: https://www.santander.com.ar/
     url_verificada: false
@@ -96,7 +96,7 @@ fuentes:
     tipo: banco
     prioridad: P0
     metodo: render_llm
-    url: https://www.bbva.com.ar/
+    url: https://go.bbva.com.ar/
     url_verificada: false
     frecuencia: diaria
     defaults: {emisores: [bbva]}

@@ -18,9 +18,9 @@ import re
 from pydantic import ValidationError
 
 from ..schema import DIAS, Promo, Rubro
-from .normalize import slugify
+from .normalize import parse_beneficio, slugify
 
-MAX_CHARS = 24_000
+MAX_CHARS = 14_000   # chunks chicos: la salida JSON no se trunca
 
 PROMPT = """Sos un extractor de promociones bancarias y de clubes de beneficios de Argentina.
 Del TEXTO de la fuente "{fuente}" ({url}), devolvé SOLO un JSON: {{"promos": [ ... ]}}.
@@ -34,6 +34,11 @@ redes (visa|mastercard|amex|cabal), tipos_tarjeta (credito|debito|prepaga), bill
 membresias (clarin365|clublanacion|sportclub|...), segmentos, canales (presencial|online), zonas,
 acumulable (true/false/null), condiciones (resumen de letra chica en <= 200 caracteres).
 Días de la semana en texto: {dias}.
+IMPORTANTE:
+- Solo promociones concretas de ahorro/financiación en un comercio o rubro (descuento, reintegro, cuotas sin interés, 2x1).
+  NO incluyas productos del banco (tarjetas gratis, préstamos, inversiones, bonificación de comisiones), sorteos ni canje de puntos.
+- Si dice "Hasta N cuotas sin interés", poné cuotas_sin_interes=N. Si dice "Hasta X%", porcentaje=X.
+- Devolvé JSON compacto (sin espacios ni saltos de línea extra). Si hay más de 40 promos, devolvé las 40 más relevantes.
 
 TEXTO:
 {texto}
@@ -48,10 +53,35 @@ def _completion(prompt: str) -> str:
 
 
 def _json_de(respuesta: str) -> dict:
-    m = re.search(r"\{.*\}", respuesta, re.S)
+    """Parsea la respuesta; si vino truncada, rescata los objetos completos."""
+    m = re.search(r"\{.*", respuesta, re.S)
     if not m:
         return {"promos": []}
-    return json.loads(m.group(0))
+    txt = m.group(0)
+    try:
+        return json.loads(txt[: txt.rfind("}") + 1])
+    except json.JSONDecodeError:
+        pass
+    promos, dec, i = [], json.JSONDecoder(), txt.find("[")
+    while i != -1 and i < len(txt):
+        j = txt.find("{", i)
+        if j == -1:
+            break
+        try:
+            obj, fin = dec.raw_decode(txt, j)
+            promos.append(obj)
+            i = fin
+        except json.JSONDecodeError:
+            break
+    return {"promos": promos}
+
+
+def _es_promo_util(p: Promo) -> bool:
+    if p.porcentaje is None and not p.cuotas_sin_interes and p.tipo.value != "2x1":
+        return False
+    if p.porcentaje is not None and p.porcentaje >= 100 and p.tipo.value != "reintegro":
+        return False  # "tarjeta 100% gratis" y similares
+    return True
 
 
 def extraer(texto: str, *, fuente: str, url: str, defaults: dict | None = None,
@@ -81,9 +111,16 @@ def extraer(texto: str, *, fuente: str, url: str, defaults: dict | None = None,
             raw["fuente"] = fuente
             raw.setdefault("url", url)
             try:
-                promos.append(Promo.model_validate(raw))
+                p = Promo.model_validate(raw)
             except ValidationError as e:
                 errores.append(f"{raw.get('titulo')}: {e.errors()[0]['msg']}")
+                continue
+            if not p.cuotas_sin_interes or p.porcentaje is None:  # completar desde el título
+                _, pct, cuotas = parse_beneficio(p.titulo)
+                p = p.model_copy(update={"cuotas_sin_interes": p.cuotas_sin_interes or cuotas,
+                                         "porcentaje": p.porcentaje if p.porcentaje is not None else pct})
+            if _es_promo_util(p):
+                promos.append(p)
     # dedupe por id
     unicas = {p.id: p for p in promos}
     return list(unicas.values()), errores

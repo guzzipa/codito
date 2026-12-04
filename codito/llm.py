@@ -29,6 +29,7 @@ def falta_clave(modelo: str) -> str | None:
 def completion(var: str = "CODITO_MODEL", **kwargs):
     import litellm
     litellm.suppress_debug_info = True
+    litellm.drop_params = True  # p.ej. algunos Gemini no aceptan temperature
     errores = []
     for m in modelos(var):
         if (clave := falta_clave(m)):

@@ -39,7 +39,7 @@ def fuentes() -> list[dict]:
 
 
 def correr_fuente(f: dict, offline: bool = False) -> list[Promo]:
-    from .fetch import fetch_render, fetch_simple
+    from .fetch import fetch_descubrir, fetch_render, fetch_simple
     if f["metodo"] == "llms_txt" and f["id"] == "modo":
         if offline:
             snap = sorted(SNAPSHOTS.glob("modo_llms_*.md"))[-1]
@@ -54,7 +54,12 @@ def correr_fuente(f: dict, offline: bool = False) -> list[Promo]:
     if offline:
         raise RuntimeError("no hay snapshot offline")
     from .extract import extraer
-    texto = fetch_render(f["id"], f["url"]) if f["metodo"] == "render_llm" else fetch_simple(f["id"], f["url"])
+    if f["metodo"] != "render_llm":
+        texto = fetch_simple(f["id"], f["url"])
+    elif f.get("url_verificada"):
+        texto = fetch_render(f["id"], f["url"])
+    else:  # todavía no sabemos la URL exacta: seguir links de promos desde la home
+        texto = fetch_descubrir(f["id"], f["url"], max_paginas=f.get("max_paginas", 4))
     promos, errores = extraer(texto, fuente=f["id"], url=f["url"], defaults=f.get("defaults"))
     for e in errores[:10]:
         print(f"  ! {e}", file=sys.stderr)

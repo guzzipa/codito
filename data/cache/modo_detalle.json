@@ -984,4 +984,366 @@
   },
   "hash": "93ad9ad1b18bd828"
  }
+}-11-12",
+   "vigencia_hasta": "2026-12-31",
+   "zonas": []
+  },
+  "hash": "cd20b0f3b22d5dca"
+ },
+ "modo:josimar-noviembre-2611": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "compra_minima": null,
+   "condiciones": "20% de reintegro pagando a través de MODO. Tope $6.000 por banco por semana.",
+   "dias": [],
+   "emisores": [],
+   "redes": [],
+   "segmentos": [],
+   "tipos_tarjeta": [
+    "credito",
+    "debito",
+    "prepaga"
+   ],
+   "tope_monto": 6000,
+   "tope_periodo": "semana",
+   "vigencia_desde": "2026-11-01",
+   "vigencia_hasta": "2026-12-31",
+   "zonas": []
+  },
+  "hash": "444fa9cc227829a5"
+ },
+ "modo:laanonima-noviembre26": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial"
+   ],
+   "compra_minima": 50000,
+   "condiciones": "Realizando una compra con tus tarjetas de crédito, débito y prepaga a través de MODO.",
+   "dias": [],
+   "emisores": [],
+   "redes": [],
+   "segmentos": [],
+   "tipos_tarjeta": [
+    "credito",
+    "debito",
+    "prepaga"
+   ],
+   "tope_monto": 15000,
+   "tope_periodo": "mes",
+   "vigencia_desde": "2026-11-01",
+   "vigencia_hasta": "2026-12-31",
+   "zonas": []
+  },
+  "hash": "df2fc60d3c4f7253"
+ },
+ "modo:masgo-nov26": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial"
+   ],
+   "compra_minima": 30000,
+   "condiciones": "20% de reintegro en MasGo a través de MODO. Tope de $20000 por banco por mes. Compra mínima $30000.",
+   "dias": [],
+   "emisores": [],
+   "redes": null,
+   "segmentos": [],
+   "tipos_tarjeta": [
+    "credito",
+    "debito",
+    "prepaga"
+   ],
+   "tope_monto": 20000,
+   "tope_periodo": "mes",
+   "vigencia_desde": "2026-11-01",
+   "vigencia_hasta": "2026-12-31",
+   "zonas": []
+  },
+  "hash": "79444d0bd9ff5fc1"
+ },
+ "modo:mayoristanini-nov26": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial"
+   ],
+   "compra_minima": null,
+   "condiciones": null,
+   "dias": [],
+   "emisores": [],
+   "redes": [],
+   "segmentos": [],
+   "tipos_tarjeta": [
+    "credito",
+    "debito",
+    "prepaga"
+   ],
+   "tope_monto": 20000,
+   "tope_periodo": "mes",
+   "vigencia_desde": "2026-11-05",
+   "vigencia_hasta": "2026-12-31",
+   "zonas": []
+  },
+  "hash": "d2c0df3e06cd83d1"
+ },
+ "modo:mizuno-dic26": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "online"
+   ],
+   "compra_minima": null,
+   "condiciones": "20% de reintegro pagando a través de MODO. Tope $30.000 por banco por promo.",
+   "dias": [],
+   "emisores": [],
+   "redes": [],
+   "segmentos": [],
+   "tipos_tarjeta": [
+    "credito",
+    "debito",
+    "prepaga"
+   ],
+   "tope_monto": 30000,
+   "tope_periodo": "vigencia",
+   "vigencia_desde": "2026-12-01",
+   "vigencia_hasta": "2026-12-31",
+   "zonas": []
+  },
+  "hash": "416cc421d5e54394"
+ },
+ "modo:openfarma-dic26": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "online"
+   ],
+   "compra_minima": 85000,
+   "condiciones": "Reintegro del 15% con tope $13.000 por banco por mes, compra mínima $85.000, válido los 7 días de la semana, online, tarjetas crédito, débito y prepaga.",
+   "dias": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "emisores": [],
+   "redes": [],
+   "segmentos": [],
+   "tipos_tarjeta": [
+    "credito",
+    "debito",
+    "prepaga"
+   ],
+   "tope_monto": 13000,
+   "tope_periodo": "mes",
+   "vigencia_desde": "2026-12-01",
+   "vigencia_hasta": "2026-12-29",
+   "zonas": []
+  },
+  "hash": "175a92b120d2d624"
+ },
+ "modo:plataforma10-dic26": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "online"
+   ],
+   "compra_minima": null,
+   "condiciones": "10% de reintegro ingresando cupón MODI10. Válida para pasajes de transporte nacional en Argentina pagando con MODO.",
+   "dias": [],
+   "emisores": [],
+   "redes": [],
+   "segmentos": [],
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "tope_monto": 5000,
+   "tope_periodo": "compra",
+   "vigencia_desde": "2026-12-01",
+   "vigencia_hasta": "2026-12-31",
+   "zonas": []
+  },
+  "hash": "cb7b498af0eee8ea"
+ },
+ "modo:showsport-nov26": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial"
+   ],
+   "compra_minima": 80000,
+   "condiciones": "20% de reintegro pagando a través de MODO. Tope de $20000 por banco por mes. Compra mínima $80000.",
+   "dias": [],
+   "emisores": [],
+   "redes": [],
+   "segmentos": [],
+   "tipos_tarjeta": [
+    "credito",
+    "debito",
+    "prepaga"
+   ],
+   "tope_monto": 20000,
+   "tope_periodo": "mes",
+   "vigencia_desde": "2026-11-06",
+   "vigencia_hasta": "2027-01-29",
+   "zonas": []
+  },
+  "hash": "2b4d003476df800e"
+ },
+ "modo:superdia-noviembre26": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "compra_minima": 35000,
+   "condiciones": "Aplica pagando a través de MODO con tarjetas de crédito, débito y prepagas.",
+   "dias": [],
+   "emisores": [],
+   "redes": [],
+   "segmentos": [],
+   "tipos_tarjeta": [
+    "credito",
+    "debito",
+    "prepaga"
+   ],
+   "tope_monto": 20000,
+   "tope_periodo": "mes",
+   "vigencia_desde": "2026-11-01",
+   "vigencia_hasta": "2026-12-31",
+   "zonas": []
+  },
+  "hash": "95d6c798b6912290"
+ },
+ "modo:telepase-sep26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "compra_minima": null,
+   "condiciones": "Aplica pagando a través de MODO. El tope de reintegro es por cada autopista (AUSA, AUSOL, GCO, AUBASA).",
+   "dias": [],
+   "emisores": [],
+   "redes": [],
+   "segmentos": [],
+   "tipos_tarjeta": [
+    "credito",
+    "debito",
+    "prepaga"
+   ],
+   "tope_monto": 10000,
+   "tope_periodo": "vigencia",
+   "vigencia_desde": "2026-09-01",
+   "vigencia_hasta": "2027-02-28",
+   "zonas": []
+  },
+  "hash": "e78846d1b8bb6e40"
+ },
+ "modo:transportevqrinterior-nov26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "compra_minima": 1200,
+   "condiciones": "Válido con dinero en cuenta en colectivos adheridos de las provincias especificadas.",
+   "dias": [],
+   "emisores": [],
+   "redes": [],
+   "segmentos": [],
+   "tipos_tarjeta": [],
+   "tope_monto": 10000,
+   "tope_periodo": "mes",
+   "vigencia_desde": "2026-11-01",
+   "vigencia_hasta": "2026-12-31",
+   "zonas": [
+    "Santa Fe",
+    "Córdoba",
+    "Mendoza",
+    "San Luis",
+    "Jujuy",
+    "Neuquén",
+    "Río Negro",
+    "Catamarca",
+    "San Juan",
+    "Chaco",
+    "Formosa",
+    "Santiago del Estero",
+    "Corrientes",
+    "Entre Ríos",
+    "Chubut",
+    "La Pampa"
+   ]
+  },
+  "hash": "192feb324606c329"
+ },
+ "modo:underarmour-dic26": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "online"
+   ],
+   "compra_minima": null,
+   "condiciones": null,
+   "dias": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "emisores": [],
+   "redes": [],
+   "segmentos": [],
+   "tipos_tarjeta": [
+    "credito",
+    "debito",
+    "prepaga"
+   ],
+   "tope_monto": 30000,
+   "tope_periodo": "vigencia",
+   "vigencia_desde": "2026-12-01",
+   "vigencia_hasta": "2026-12-31",
+   "zonas": []
+  },
+  "hash": "cac0f37bf15ea2d4"
+ },
+ "modo:vea-noviembre26": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "compra_minima": 100000,
+   "condiciones": "20% de reintegro. Tope $25.000 por banco por mes. Mínimo de compra $100.000. Válido pagando a través de MODO.",
+   "dias": [],
+   "emisores": [],
+   "redes": [],
+   "segmentos": [],
+   "tipos_tarjeta": [
+    "credito",
+    "debito",
+    "prepaga"
+   ],
+   "tope_monto": 25000,
+   "tope_periodo": "mes",
+   "vigencia_desde": "2026-11-01",
+   "vigencia_hasta": "2026-12-31",
+   "zonas": []
+  },
+  "hash": "93ad9ad1b18bd828"
+ }
 }

@@ -421,3 +421,67 @@ def test_detalle_completa_esqueletos_del_sitemap(tmp_path, monkeypatch):
     (p,), st = detalle.enriquecer([esq], "modo", completion=llm, fetcher=lambda urls: {u: "x" * 300 for u in urls},
                                   completar_base=True)
     assert p.comercio == "Jumbo" and p.porcentaje == 25 and p.dias == [1] and p.emisores == ["bbva"] and p.verificada
+
+
+# ------------------------------------------------------------ resumen de tarjeta
+RESUMEN = """BANCO GALICIA - RESUMEN VISA
+SALDO ANTERIOR                                   150.000,00
+SU PAGO EN PESOS                                -150.000,00
+02/12/26 004512 COTO SUC 045                      80.000,00
+02/12/26 004513 MERPAGO*FARMACITY                 12.500,50
+03-Dic-26 KIOSCO EL TANO                            2.300,00
+03/12/26 FRAVEGA C.01/06                          50.000,00
+IMPUESTO DE SELLOS                                 1.200,00
+TOTAL A PAGAR                                    145.000,00
+"""
+
+
+def test_parsear_resumen():
+    from codito.resumen import parsear_consumos
+    cs = parsear_consumos(RESUMEN, hoy=date(2026, 12, 4))
+    assert [(c.comercio, c.monto) for c in cs] == [("COTO", 80000.0), ("FARMACITY", 12500.5),
+                                                    ("KIOSCO EL TANO", 2300.0), ("FRAVEGA", 50000.0)]
+    assert cs[3].cuotas == "01/06" and cs[0].fecha == date(2026, 12, 2)
+
+
+def test_analizar_resumen_con_topes(demo):
+    from codito.resumen import Consumo, analizar
+    p = perfil(("galicia", "visa", "credito"), ("santander", "visa", "debito"), billeteras=["modo"])
+    mie = date(2026, 12, 2)  # miércoles
+    cs = [Consumo(mie, "COTO", "Coto", 50_000), Consumo(mie, "COTO", "Coto", 50_000), Consumo(mie, "KIOSCO", "Kiosco", 2_000)]
+    out = analizar(cs, demo, p, tarjeta=p.instrumentos[1], hoy=date(2026, 12, 4))
+    # 1ra compra: Santander+MODO apilan 10.000+7.500; 2da: quedan topes -> el tope mensual no se cuenta dos veces
+    assert out["consumos"] == 3 and out["total_gastado"] == 102_000
+    assert out["oportunidades"][0]["mejor"]["ahorro"] == 17_500
+    assert out["ahorro_posible"] < 35_000
+    assert out["detalle"][2]["mejor"] is None
+
+
+def test_match_comercio_con_sucursal():
+    assert engine.match_comercio(_p(comercio="Jumbo", porcentaje=20), "JUMBO UNICENTER")[0]
+    assert engine.match_comercio(_p(comercio="Dia", porcentaje=20), "DIA TIENDA 456")[0]
+    assert not engine.match_comercio(_p(comercio="Coto", porcentaje=20), "DIA TIENDA 456")[0]
+
+
+# ------------------------------------------------------------ cerca tuyo / sugerencias
+def test_cerca_con_overpass_simulado(demo):
+    from codito import cerca
+    cerca._cache.clear()
+    osm = {"elements": [
+        {"type": "node", "lat": -34.5500, "lon": -58.4900, "tags": {"name": "Coto", "shop": "supermarket", "brand": "Coto"}},
+        {"type": "way", "center": {"lat": -34.5520, "lon": -58.4920}, "tags": {"name": "Farmacity", "amenity": "pharmacy"}},
+        {"type": "node", "lat": -34.5510, "lon": -58.4910, "tags": {"name": "Almacén Don Pepe", "shop": "convenience"}},
+    ]}
+    p = perfil(("galicia", "visa", "credito"))
+    res = cerca.cerca(demo, p, -34.5505, -58.4905, fecha=MIE, fetch=lambda q: osm)
+    assert [r["lugar"] for r in res] == ["Coto"]          # Farmacity es jueves; el almacén no tiene promo
+    assert res[0]["distancia_m"] < 100 and res[0]["promo"].id == "demo:galicia-coto-mie"
+
+
+def test_sugerencias_de_que_sumar(demo):
+    from codito.resumen import Consumo, analizar
+    p = perfil(("santander", "visa", "debito"))
+    out = analizar([Consumo(date(2026, 12, 2), "COTO", "Coto", 80_000)], demo, p, hoy=date(2026, 12, 4))
+    ids = [s["id"] for s in out["sumar"]]
+    assert ids[0] == "galicia" and "modo" in ids
+    assert next(s for s in out["sumar"] if s["id"] == "modo")["costo"] == "gratis"

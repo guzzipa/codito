@@ -1,0 +1,90 @@
+"""'Cerca tuyo': comercios a pocas cuadras con promo hoy para tu billetera.
+
+Los lugares salen de OpenStreetMap (Overpass API, gratis). Las coordenadas del usuario solo se
+usan para esa consulta: no se guardan ni se loguean. Se cachea en memoria por zona (~100 m) 15 min.
+"""
+from __future__ import annotations
+
+import math
+import time
+from datetime import date
+from typing import Optional
+
+from . import engine
+from .schema import Perfil, Promo
+
+OVERPASS = "https://overpass-api.de/api/interpreter"
+UA = "Codito/0.1 (+https://github.com/guzzipa/codito)"
+_cache: dict[tuple, tuple[float, list[dict]]] = {}
+
+QUERY = """[out:json][timeout:20];
+(
+  nwr(around:{r},{lat},{lon})["shop"~"^(supermarket|convenience|chemist|clothes|shoes|electronics|sports|department_store|mall|cosmetics|books|toys|pet|hardware|optician)$"]["name"];
+  nwr(around:{r},{lat},{lon})["amenity"~"^(fuel|pharmacy|restaurant|fast_food|cafe|cinema|ice_cream|bar)$"]["name"];
+);
+out center 250;"""
+
+
+def distancia_m(lat1: float, lon1: float, lat2: float, lon2: float) -> float:
+    r = 6_371_000
+    p1, p2 = math.radians(lat1), math.radians(lat2)
+    dp, dl = p2 - p1, math.radians(lon2 - lon1)
+    a = math.sin(dp / 2) ** 2 + math.cos(p1) * math.cos(p2) * math.sin(dl / 2) ** 2
+    return 2 * r * math.asin(math.sqrt(a))
+
+
+def lugares_osm(lat: float, lon: float, radio: int = 1500, fetch=None) -> list[dict]:
+    clave = (round(lat, 3), round(lon, 3), radio)
+    if clave in _cache and time.time() - _cache[clave][0] < 900:
+        return _cache[clave][1]
+    if fetch is None:
+        import httpx
+
+        def fetch(q):
+            r = httpx.post(OVERPASS, data={"data": q}, headers={"User-Agent": UA}, timeout=25)
+            r.raise_for_status()
+            return r.json()
+    data = fetch(QUERY.format(r=radio, lat=lat, lon=lon))
+    out = []
+    for e in data.get("elements", []):
+        tags = e.get("tags", {})
+        la = e.get("lat") or (e.get("center") or {}).get("lat")
+        lo = e.get("lon") or (e.get("center") or {}).get("lon")
+        if la is None or lo is None or not tags.get("name"):
+            continue
+        out.append({"nombre": tags["name"], "marca": tags.get("brand") or "", "lat": la, "lon": lo,
+                    "tipo": tags.get("shop") or tags.get("amenity"),
+                    "direccion": " ".join(x for x in [tags.get("addr:street"), tags.get("addr:housenumber")] if x)})
+    _cache[clave] = (time.time(), out)
+    return out
+
+
+def cerca(promos: list[Promo], perfil: Perfil, lat: float, lon: float, radio: int = 1500,
+          fecha: Optional[date] = None, fetch=None, limite: int = 25) -> list[dict]:
+    fecha = fecha or date.today()
+    tiene_algo = bool(perfil.instrumentos or perfil.billeteras or perfil.membresias)
+    res = []
+    vistos = set()
+    for l in lugares_osm(lat, lon, radio, fetch):
+        mejor = None
+        for nombre in filter(None, [l["marca"], l["nombre"]]):
+            candidatas = engine.buscar(promos, comercio=nombre, fecha=fecha, perfil=perfil,
+                                       solo_mias=tiene_algo, limite=3)
+            # solo matches por nombre (no "supermercados adheridos" genérico): queremos certeza en el mapa
+            candidatas = [p for p in candidatas if not engine.match_comercio(p, nombre)[1]]
+            if candidatas:
+                mejor = candidatas[0]
+                break
+        if not mejor:
+            continue
+        d = distancia_m(lat, lon, l["lat"], l["lon"])
+        clave = (engine.compacto(l["nombre"]), round(d, -1))
+        if clave in vistos:
+            continue
+        vistos.add(clave)
+        res.append({"lugar": l["nombre"], "direccion": l["direccion"], "distancia_m": round(d),
+                    "lat": l["lat"], "lon": l["lon"], "promo": mejor,
+                    "como_pagar": (engine.Recomendacion(ops[0], 0, [engine.Ahorro(mejor, 0, False)]).etiqueta()
+                                   if (ops := engine.opciones_para(mejor, perfil)) else None)})
+    res.sort(key=lambda r: (r["distancia_m"] // 300, -(r["promo"].porcentaje or 0)))
+    return res[:limite]

@@ -1,7 +1,7 @@
 # Web (Render / Cloud Run). No incluye Playwright: el crawl corre aparte.
 FROM python:3.12-slim
 WORKDIR /app
-RUN pip install --no-cache-dir fastapi uvicorn pydantic pyyaml httpx litellm
+RUN pip install --no-cache-dir fastapi uvicorn pydantic pyyaml httpx litellm pypdf
 COPY . .
 # La base se arma en el build desde data/promos.json (lo actualiza el crawler).
 # CODITO_DEMO=1 suma los datos sintéticos para mostrar el producto completo.

@@ -87,6 +87,62 @@ def explorar(req: ExplorarReq):
     return {"fecha": str(fecha), "dia": chat.DIAS[fecha.weekday()], "promos": salida}
 
 
+class CercaReq(BaseModel):
+    perfil: Perfil = Perfil()
+    lat: float
+    lon: float
+    radio: int = 1500
+
+
+@app.post("/api/cerca")
+def promos_cerca(req: CercaReq):
+    """Las coordenadas se usan solo para consultar OpenStreetMap; no se guardan."""
+    from . import cerca
+    if not (-56 < req.lat < -21 and -74 < req.lon < -53):
+        raise HTTPException(400, "Por ahora solo funciona en Argentina")
+    try:
+        res = cerca.cerca(promos(), req.perfil, req.lat, req.lon, min(max(req.radio, 300), 3000))
+    except Exception:
+        raise HTTPException(503, "No pude consultar el mapa ahora. Probá en un rato.")
+    return {"lugares": [{**{k: v for k, v in r.items() if k != "promo"}, "promo": chat.promo_a_dict(r["promo"])}
+                        for r in res]}
+
+
+class ResumenReq(BaseModel):
+    perfil: Perfil
+    texto: Optional[str] = None            # texto pegado
+    archivo_b64: Optional[str] = None      # PDF/CSV/TXT en base64 (data URL o crudo)
+    nombre: str = "resumen.pdf"
+    tarjeta: Optional[int] = None          # índice en perfil.instrumentos de la tarjeta del resumen
+
+
+@app.post("/api/resumen")
+def analizar_resumen(req: ResumenReq):
+    """Procesa en memoria: no se guarda el documento ni los consumos."""
+    from . import resumen
+    if not (req.texto or req.archivo_b64):
+        raise HTTPException(400, "Mandá el archivo o pegá el texto del resumen")
+    if req.archivo_b64 and len(req.archivo_b64) > 14_000_000:
+        raise HTTPException(413, "El archivo es muy grande (máx. ~10 MB)")
+    try:
+        texto = req.texto or resumen.desde_base64(req.nombre, req.archivo_b64)
+    except Exception:
+        raise HTTPException(422, "No pude leer el archivo. Probá con el PDF original del banco o pegá el texto.")
+    completion = None
+    if chat.hay_llm():
+        from .llm import completion as llm
+        completion = lambda prompt: llm(messages=[{"role": "user", "content": prompt}], temperature=0,
+                                        max_tokens=6000).choices[0].message.content or ""
+    consumos, metodo = resumen.extraer_consumos(texto, completion)
+    if not consumos:
+        raise HTTPException(422, "No encontré consumos en el resumen. Si es un PDF escaneado (foto), pegá el texto.")
+    tarjeta = req.perfil.instrumentos[req.tarjeta] if req.tarjeta is not None and \
+        0 <= req.tarjeta < len(req.perfil.instrumentos) else None
+    out = resumen.analizar(consumos, promos(), req.perfil, tarjeta)
+    out["metodo"] = metodo
+    return out
+
+
 class MejorReq(BaseModel):
     comercio: str
     monto: Optional[float] = None

@@ -26,7 +26,11 @@ COMERCIO_RUBRO: dict[str, Rubro] = {
     **{k: Rubro.electro for k in ["fravega", "musimundo", "megatone", "cetrogar", "on city", "naldo"]},
     **{k: Rubro.deportes for k in ["sportclub", "showsport", "dexter", "moov", "stock center", "megatlon"]},
 }
-NOMBRES = {"clarin365": "Clarín 365", "clublanacion": "Club LA NACION", "sportclub": "SportClub",
+NOMBRES = {"galicia": "Galicia", "santander": "Santander", "bbva": "BBVA", "macro": "Macro", "nacion": "Banco Nación",
+           "provincia": "Banco Provincia", "icbc": "ICBC", "supervielle": "Supervielle", "patagonia": "Patagonia",
+           "credicoop": "Credicoop", "ciudad": "Banco Ciudad", "comafi": "Comafi", "hipotecario": "Hipotecario",
+           "brubank": "Brubank", "uala": "Ualá", "naranjax": "Naranja X", "columbia": "Columbia",
+           "clarin365": "Clarín 365", "clublanacion": "Club LA NACION", "sportclub": "SportClub",
            "clubpersonal": "Club Personal", "movistarclub": "Movistar Club", "serviclub": "YPF Serviclub",
            "osde": "MÁS OSDE", "swissmedical": "Swiss Medical", "galeno": "Galeno", "medife": "Medifé",
            "omint": "OMINT", "aca": "ACA", "claroclub": "Claro Club"}
@@ -71,6 +75,9 @@ def match_comercio(p: Promo, comercio: str) -> tuple[bool, bool]:
         return True, False
     cc, pcc = compacto(comercio), compacto(p.comercio)
     if pcc == cc or (len(c) >= 3 and (c in pc.split() or pcc.startswith(cc) or (len(pcc) >= 4 and cc.startswith(pcc)))):
+        return True, False
+    # el comercio del ticket trae sucursal: "JUMBO UNICENTER", "DIA TIENDA 456", "CINEMARK PALERMO"
+    if len(pc) >= 3 and pc not in GENERICOS and re.search(rf"(^| ){re.escape(pc)}( |$)", c):
         return True, False
     if len(cc) >= 5 and SequenceMatcher(None, cc, pcc).ratio() >= 0.88:  # typos: "changomas"/"chango mas"
         return True, False

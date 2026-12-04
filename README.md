@@ -5,6 +5,15 @@ y clubes (Clarín 365, Club LA NACION, SportClub...) con tus tarjetas.
 
 > "Coto el miércoles 100 mil" → *Galicia Visa crédito: ahorrás $20.000 (tope $20.000/mes)*
 
+## Qué hace
+
+- **Preguntar**: "¿qué hay hoy en Jumbo?" → con qué tarjeta/billetera/club pagar, %, tope y hasta qué compra rinde.
+- **Explorar**: todas las promos por día y rubro, solo las tuyas o todas.
+- **Mi resumen**: subís el PDF/CSV del resumen de tu tarjeta y te dice compra por compra cuánto te podrías haber
+  ahorrado, con qué te conviene pagar cada rubro y qué tarjeta/billetera/club te convendría sumar. Se procesa en memoria.
+- **Cerca tuyo**: con permiso de ubicación, comercios a ~1,5 km (OpenStreetMap) con promo hoy para tu billetera.
+- **Mi billetera**: buscador de bancos, billeteras y clubes; se guarda en el navegador y se lleva a otro dispositivo con un link.
+
 ## Arrancar
 
 ```bash

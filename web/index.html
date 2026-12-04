@@ -87,6 +87,43 @@
   .switch i{width:36px;height:20px;border-radius:999px;background:#d6d3cc;position:relative;transition:.2s}
   .switch i::after{content:"";position:absolute;top:2px;left:2px;width:16px;height:16px;border-radius:50%;background:#fff;transition:.2s}
   .switch.on i{background:var(--green)}.switch.on i::after{left:18px}
+  .caja-subir{display:flex;flex-direction:column;gap:12px;margin:16px 0}
+  .subir{border:1.5px dashed #d6d3cc;border-radius:var(--r);padding:22px;display:flex;flex-direction:column;align-items:center;gap:4px;cursor:pointer;background:var(--card);text-align:center}
+  .subir:hover{background:var(--hover)}.subir .ico{font-size:28px}
+  .pegar summary{cursor:pointer;color:var(--muted);font-size:14px}
+  .pegar textarea{width:100%;margin-top:8px;border:1px solid var(--line);border-radius:12px;padding:10px;font:13px ui-monospace,monospace;background:var(--card)}
+  .selr{border:1px solid var(--line);border-radius:10px;padding:8px;font:inherit;background:var(--card);max-width:60%}
+  .grande{padding:12px;font-size:16px;font-weight:600}
+  .kpi{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:18px;margin:8px 0;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .kpi .big{grid-column:1/-1;font-size:34px;font-weight:700;letter-spacing:-.8px;color:#1e7a3a;line-height:1}
+  .kpi .big small{display:block;font-size:14px;font-weight:500;color:var(--muted);letter-spacing:0;margin-top:6px}
+  .kpi div b{display:block;font-size:18px}.kpi div span{font-size:13px;color:var(--muted)}
+  .opo{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;display:flex;gap:12px;align-items:center;margin-bottom:8px}
+  .opo .q{flex:1;min-width:0}.opo .q b{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .opo .v{font-weight:700;color:#1e7a3a;white-space:nowrap}
+  table.cons{width:100%;border-collapse:collapse;font-size:13px}
+  table.cons td{padding:7px 4px;border-bottom:1px solid var(--line);vertical-align:top}
+  table.cons td.n{text-align:right;white-space:nowrap}
+  .cerca{display:flex;flex-direction:column;gap:8px}
+  .lug{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:11px 14px;display:flex;gap:12px;align-items:center}
+  .lug .q{flex:1;min-width:0}.lug .q b{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .lug .d{font-size:12px;color:var(--soft);white-space:nowrap;text-align:right}
+  .lug .v{font-weight:700;font-size:18px}
+  .sumar{background:var(--green-soft);border:1px solid #cfe8d6;border-radius:14px;padding:12px 14px;display:flex;gap:10px;align-items:center;margin-bottom:8px}
+  .sumar .q{flex:1}.sumar .v{font-weight:700;color:#1e7a3a;white-space:nowrap}
+  .sync{display:flex;gap:8px;flex-wrap:wrap;margin-top:6px}
+  .mono{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;color:#fff;font-weight:700;font-size:13px;flex:none;letter-spacing:-.3px}
+  .grid-cat{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:8px}
+  .tile{border:1px solid var(--line);border-radius:14px;background:var(--card);padding:10px 6px;display:flex;flex-direction:column;align-items:center;gap:6px;cursor:pointer;font-size:12.5px;text-align:center;position:relative;line-height:1.2}
+  .tile:hover{background:var(--hover)}
+  .tile.on{border-color:var(--blue);background:var(--blue-soft)}
+  .tile.on::after{content:"✓";position:absolute;top:6px;right:8px;color:#1a56c4;font-weight:700;font-size:12px}
+  .mt{display:flex;flex-direction:column;gap:8px;margin:4px 0 6px}
+  .mtc{display:flex;align-items:center;gap:10px;border:1px solid var(--line);border-radius:14px;padding:8px 10px;background:var(--card)}
+  .mtc .q{flex:1;min-width:0}.mtc .q b{display:block;font-size:14px}
+  .seg{display:inline-flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;margin-top:4px}
+  .seg button{border:none;background:none;padding:3px 9px;font-size:12px;cursor:pointer;color:var(--muted)}
+  .seg button.on{background:var(--ink);color:#fff}
   footer.meta-pie{font-size:12px;color:var(--soft);text-align:center;padding:14px 0 4px}
   dialog{max-height:88vh;overflow-y:auto;border:none;border-radius:24px;padding:0;max-width:560px;width:calc(100% - 24px);background:var(--card)}
   dialog::backdrop{background:rgba(32,33,36,.35)}
@@ -107,7 +144,7 @@
     <div class="logo">codito <span class="dots4"><i style="background:var(--blue)"></i><i style="background:var(--red)"></i><i style="background:var(--yellow)"></i><i style="background:var(--green)"></i></span></div>
     <button class="pill perfil-btn" id="abrirPerfil">Mi billetera <b id="nPerfil">0</b></button>
   </header>
-  <nav class="tabs"><button class="on" data-v="preguntar">Preguntar</button><button data-v="explorar">Explorar</button></nav>
+  <nav class="tabs"><button class="on" data-v="preguntar">Preguntar</button><button data-v="explorar">Explorar</button><button data-v="resumen">Mi resumen</button></nav>
 
   <main id="main">
     <section class="vista on" id="v-preguntar">
@@ -116,6 +153,9 @@
         <div class="sub" id="holaSub">Te digo con qué pagar y cuánto te ahorrás.</div>
         <h2 class="sec" id="hoyTit">Hoy para vos</h2>
         <div class="carrusel" id="hoy"></div>
+        <h2 class="sec">Cerca tuyo</h2>
+        <div id="cerca"><button class="pill" id="cercaBtn">📍 Ver promos a pocas cuadras</button>
+          <div class="pie">Usamos tu ubicación solo para buscar comercios cercanos (OpenStreetMap). No la guardamos.</div></div>
         <h2 class="sec">¿Qué tenés que comprar?</h2>
         <div class="chips scroll" id="rubros"></div>
         <h2 class="sec">Preguntas frecuentes</h2>
@@ -135,6 +175,19 @@
       <div class="lista" id="exLista"></div>
       <footer class="meta-pie" id="metaPie"></footer>
     </section>
+    <section class="vista" id="v-resumen">
+      <div class="hola" style="font-size:21px">¿Cuánto te dejaste en la mesa?</div>
+      <div class="sub">Subí el resumen de tu tarjeta y te digo, compra por compra, qué promo había y con qué tenías que pagar.</div>
+      <div class="caja-subir">
+        <label class="subir" id="subirLbl"><input type="file" id="resArchivo" accept=".pdf,.csv,.txt" hidden>
+          <span class="ico">📄</span><b id="resNombre">Elegí el PDF del resumen</b><span class="sub" style="font-size:13px">PDF del banco, CSV o TXT · máx. 10 MB</span></label>
+        <details class="pegar"><summary>…o pegá el texto del resumen</summary><textarea id="resTexto" rows="6" placeholder="02/12/26 COTO SUC 045   80.000,00&#10;03/12/26 MERPAGO*FARMACITY   12.500,00"></textarea></details>
+        <div class="fila-f"><span class="sub" style="font-size:14px">¿De qué tarjeta es?</span><select id="resTarjeta" class="selr"></select></div>
+        <button class="pill on grande" id="resIr">Analizar resumen</button>
+        <div class="pie" style="text-align:center">🔒 Se procesa en el momento y no se guarda. Usamos tu billetera para comparar.</div>
+      </div>
+      <div id="resOut"></div>
+    </section>
   </main>
 
   <form id="f"><input id="q" autocomplete="off" placeholder="Preguntá algo… ej: ¿qué hay hoy en Jumbo?"><button id="enviar" aria-label="Enviar">↑</button></form>
@@ -143,12 +196,12 @@
 <dialog id="perfil"><div class="dlg">
   <h2>Tu billetera</h2>
   <div class="sub" style="font-size:14px">Solo para filtrar promos. Nunca pedimos números de tarjeta.</div>
-  <h3>Tarjetas</h3>
-  <div class="tarjetas" id="tarjetas"></div>
-  <button class="pill" id="addT" style="margin-top:8px">+ Agregar tarjeta</button>
-  <h3>Billeteras</h3><div class="chips" id="billeteras"></div>
-  <h3>Clubes, prepagas y membresías</h3><div class="chips" id="membresias"></div>
-  <h3>Soy… (promos exclusivas)</h3><div class="chips" id="segmentos"></div>
+  <input class="buscar" id="catQ" placeholder="Buscá tu banco, billetera o club…" autocomplete="off" style="margin-top:14px">
+  <div id="misTarjetas"></div>
+  <div id="catalogo"></div>
+  <h3>Usarla en otro dispositivo</h3>
+  <div class="sub" style="font-size:13px">Tu billetera se guarda en este navegador. Copiá el link y abrilo en el celu o la compu.</div>
+  <div class="sync"><button class="pill" id="syncCopiar">🔗 Copiar link de mi billetera</button><span class="pie" id="syncOk"></span></div>
   <div class="acciones"><span class="sub" style="font-size:13px" id="resumen"></span><button class="pill on" id="cerrar">Listo</button></div>
 </div></dialog>
 
@@ -347,27 +400,175 @@ document.querySelectorAll("nav.tabs button").forEach(b=>b.onclick=()=>irA(b.data
 
 function sel(opts,val,on){const s=document.createElement("select");opts.forEach(o=>{const e=document.createElement("option");e.value=o;e.textContent=lindo(o);if(o===val)e.selected=true;s.append(e)});s.onchange=()=>on(s.value);return s}
 function chips(sel_,dict,key){const c=$(sel_);c.innerHTML="";Object.entries(dict).forEach(([k,v])=>{const e=el("span","chip"+(perfil[key].includes(k)?" on":""),esc(v));e.onclick=()=>{perfil[key]=perfil[key].includes(k)?perfil[key].filter(x=>x!==k):[...perfil[key],k];save();pintarPerfil()};c.append(e)})}
+const MARCAS = {
+  galicia:["#f39200","G"], santander:["#ec0000","S"], bbva:["#004481","BB"], macro:["#0033a0","M"], nacion:["#00799a","BN"],
+  provincia:["#00843d","BP"], icbc:["#c4161c","IC"], supervielle:["#d6001c","SV"], patagonia:["#0067b1","PA"], credicoop:["#3a9b45","CR"],
+  ciudad:["#0099d8","BC"], comafi:["#003da5","CO"], hipotecario:["#e94e1b","H"], brubank:["#6c2bd9","B"], uala:["#3d5afe","U"],
+  naranjax:["#ff5000","NX"], modo:["#00a650","MO"], mercadopago:["#009ee3","MP"], cuentadni:["#00843d","DNI"], personalpay:["#00b2e3","PP"],
+  clarin365:["#d71920","365"], clublanacion:["#003c71","LN"], sportclub:["#111111","SC"], osde:["#0064b0","OS"], swissmedical:["#c8102e","SM"],
+  galeno:["#00a9e0","GA"], medife:["#7b2a8c","MF"], omint:["#1f3c88","OM"], aca:["#003399","ACA"], clubpersonal:["#00b0e3","PE"],
+  movistarclub:["#019df4","MV"], claroclub:["#da291c","CL"], serviclub:["#0066b3","YPF"],
+};
+const mono = (id, size) => { const [c,t]=MARCAS[id]||["#9aa0a6",(lindo(id)||"?").slice(0,2).toUpperCase()];
+  return `<span class="mono" style="background:${c}${size?`;width:${size}px;height:${size}px`:""}">${esc(t)}</span>`; };
+const norm = t => (t||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
+function catalogo(){
+  return [
+    ...BANCOS.map(id=>({grupo:"Bancos y tarjetas",tipo:"banco",id,nombre:lindo(id)==="Nación"?"Banco Nación":lindo(id)})),
+    ...Object.entries(BILLETERAS).map(([id,n])=>({grupo:"Billeteras",tipo:"billeteras",id,nombre:n})),
+    ...Object.entries(CLUBES).map(([id,n])=>({grupo:"Clubes, prepagas y membresías",tipo:"membresias",id,nombre:n})),
+    ...Object.entries(SEGMENTOS).map(([id,n])=>({grupo:"Soy… (promos exclusivas)",tipo:"segmentos",id,nombre:n})),
+  ];
+}
 function pintarPerfil(){
-  const t=$("#tarjetas"); t.innerHTML="";
-  if(!perfil.instrumentos.length) t.append(el("div","sub","Todavía no agregaste tarjetas."));
-  perfil.instrumentos.forEach((ins,i)=>{ const f=el("div","fila");
-    f.append(sel(BANCOS,ins.emisor,v=>{ins.emisor=v;save()}),sel(REDES,ins.red,v=>{ins.red=v;save()}),sel(TIPOS,ins.tipo,v=>{ins.tipo=v;save()}));
-    const x=el("button","x","×"); x.onclick=()=>{perfil.instrumentos.splice(i,1);save();pintarPerfil()}; f.append(x); t.append(f); });
-  chips("#billeteras",BILLETERAS,"billeteras"); chips("#membresias",CLUBES,"membresias"); chips("#segmentos",SEGMENTOS,"segmentos");
+  // mis tarjetas
+  const mt=$("#misTarjetas"); mt.innerHTML="";
+  if(perfil.instrumentos.length){
+    mt.append(el("h3","","Mis tarjetas"));
+    const box=el("div","mt");
+    perfil.instrumentos.forEach((ins,i)=>{
+      const c=el("div","mtc"); c.innerHTML=`${mono(ins.emisor)}<div class="q"><b>${esc(lindo(ins.emisor))}</b></div>`;
+      const q=c.querySelector(".q");
+      const segRed=el("div","seg"); REDES.forEach(r=>{ const b=el("button",ins.red===r?"on":"",lindo(r)); b.onclick=()=>{ins.red=r;pintarPerfil()}; segRed.append(b); });
+      const segTipo=el("div","seg"); segTipo.style.marginLeft="6px"; TIPOS.forEach(t=>{ const b=el("button",ins.tipo===t?"on":"",lindo(t)); b.onclick=()=>{ins.tipo=t;pintarPerfil()}; segTipo.append(b); });
+      q.append(segRed,segTipo);
+      const x=el("button","x","×"); x.title="Quitar"; x.onclick=()=>{perfil.instrumentos.splice(i,1);pintarPerfil()}; c.append(x);
+      box.append(c);
+    });
+    mt.append(box);
+  }
+  // catálogo con buscador
+  const q=norm($("#catQ").value.trim());
+  const cat=$("#catalogo"); cat.innerHTML="";
+  const items=catalogo().filter(it=>!q || norm(it.nombre).includes(q) || it.id.includes(q));
+  const grupos=[...new Set(items.map(i=>i.grupo))];
+  if(!items.length) cat.append(el("div","vacio","No lo encontré. ¿Falta alguno? Avisanos y lo sumamos."));
+  grupos.forEach(g=>{
+    cat.append(el("h3","",g==="Bancos y tarjetas"?"Agregá tus tarjetas":g));
+    const grid=el("div","grid-cat");
+    items.filter(i=>i.grupo===g).forEach(it=>{
+      const activo = it.tipo==="banco" ? perfil.instrumentos.some(x=>x.emisor===it.id) : perfil[it.tipo].includes(it.id);
+      const t=el("div","tile"+(activo&&it.tipo!=="banco"?" on":""), `${it.tipo==="segmentos"?'<span class="mono" style="background:#e8eaed;color:#5f6368">★</span>':mono(it.id)}<span>${esc(it.nombre)}</span>${it.tipo==="banco"&&activo?'<span class="pie" style="margin:0">+ otra</span>':""}`);
+      t.onclick=()=>{
+        if(it.tipo==="banco"){ perfil.instrumentos.push({emisor:it.id,red:"visa",tipo:"credito"}); }
+        else { perfil[it.tipo]=perfil[it.tipo].includes(it.id)?perfil[it.tipo].filter(x=>x!==it.id):[...perfil[it.tipo],it.id]; }
+        pintarPerfil();
+      };
+      grid.append(t);
+    });
+    cat.append(grid);
+  });
   save();
 }
+$("#catQ").oninput=()=>pintarPerfil();
 function save(){
   guardar("codito.perfil",perfil);
   const n=perfil.instrumentos.length+perfil.billeteras.length+perfil.membresias.length;
   $("#nPerfil").textContent=n;
   $("#resumen").textContent=`${perfil.instrumentos.length} tarjetas · ${perfil.billeteras.length} billeteras · ${perfil.membresias.length} clubes`;
 }
-function abrirPerfil(){ pintarPerfil(); $("#perfil").showModal(); }
+function abrirPerfil(){ $("#catQ").value=""; pintarPerfil(); $("#perfil").showModal(); }
 $("#abrirPerfil").onclick=abrirPerfil;
-$("#cerrar").onclick=()=>{ $("#perfil").close(); cargarHoy(); if($("#exLista").children.length) cargarExplorar(); };
-$("#addT").onclick=()=>{perfil.instrumentos.push({emisor:"galicia",red:"visa",tipo:"credito"});pintarPerfil()};
+$("#cerrar").onclick=()=>{ $("#perfil").close(); cargarHoy(); pintarResumen(); if($("#exLista").children.length) cargarExplorar(); };
 
-save(); pintarHome();
+
+
+/* ---------------- mi resumen ---------------- */
+let resArchivo=null;
+function pintarResumen(){
+  const s=$("#resTarjeta"); s.innerHTML="";
+  const o0=el("option","", "No sé / varias"); o0.value=""; s.append(o0);
+  perfil.instrumentos.forEach((t,i)=>{ const o=el("option","",esc(`${lindo(t.emisor)} ${lindo(t.red)} ${lindo(t.tipo)}`)); o.value=i; s.append(o); });
+}
+$("#resArchivo").onchange=e=>{ const f=e.target.files[0]; if(!f) return;
+  if(f.size>10e6){ $("#resNombre").textContent="El archivo pesa más de 10 MB"; return; }
+  const r=new FileReader(); r.onload=()=>{ resArchivo={nombre:f.name,b64:r.result}; $("#resNombre").textContent="📎 "+f.name; }; r.readAsDataURL(f); };
+$("#resIr").onclick=async()=>{
+  const texto=$("#resTexto").value.trim(); const out=$("#resOut");
+  if(!resArchivo && !texto){ out.innerHTML='<div class="vacio">Elegí el PDF o pegá el texto del resumen.</div>'; return; }
+  if(!perfil.instrumentos.length && !perfil.billeteras.length && !perfil.membresias.length){
+    out.innerHTML='<div class="vacio">Primero cargá tu billetera (arriba a la derecha) así comparo con lo que tenés.</div>'; return; }
+  out.innerHTML='<div class="vacio"><span class="typing"><i style="background:var(--blue)"></i><i style="background:var(--red)"></i><i style="background:var(--yellow)"></i><i style="background:var(--green)"></i></span><br>Leyendo tu resumen…</div>';
+  const t=$("#resTarjeta").value;
+  try{
+    const j=await api("/api/resumen",{perfil,texto:texto||null,archivo_b64:resArchivo?.b64||null,nombre:resArchivo?.nombre||"resumen.txt",tarjeta:t===""?null:+t});
+    mostrarResumen(j); out.scrollIntoView({behavior:"smooth"});
+  }catch(e){ out.innerHTML=`<div class="vacio">No pude leer el resumen. Si es un PDF escaneado, pegá el texto. (${esc(e.message)})</div>`; }
+};
+function mostrarResumen(j){
+  const out=$("#resOut"); out.innerHTML="";
+  const k=el("div","kpi");
+  k.innerHTML=`<div class="big">${pesos(j.ahorro_posible)}<small>podrías haber ahorrado en ${j.consumos} compras (${j.porcentaje_posible}% de lo que gastaste)</small></div>
+    <div><b>${pesos(j.total_gastado)}</b><span>gastado</span></div>
+    <div><b>${j.ahorro_con_tu_tarjeta!=null?pesos(j.ahorro_con_tu_tarjeta):"—"}</b><span>${j.ahorro_con_tu_tarjeta!=null?"con esta misma tarjeta, bien usada":"elegí la tarjeta para comparar"}</span></div>`;
+  out.append(k);
+  if(j.oportunidades.length){
+    out.append(el("h2","sec","Dónde se te escapó más"));
+    j.oportunidades.forEach(o=>{ const m=o.mejor; const c=el("div","opo");
+      c.innerHTML=`<div class="rub">${ICONO[o.rubro]||"🏷️"}</div><div class="q"><b>${esc(nombreCom(o.comercio))} · ${pesos(o.monto)}</b>
+        <div class="pie">${esc(o.dia)} ${esc(o.fecha.slice(8,10)+"/"+o.fecha.slice(5,7))} · pagando con <b style="display:inline">${esc(m.pagar_con)}</b>${m.porcentaje?` (${Math.round(m.porcentaje)}%)`:""}${m.url?` · <a href="${esc(m.url)}" target="_blank" rel="noopener">promo ↗</a>`:""}</div></div>
+        <div class="v">-${pesos(m.ahorro)}</div>`; out.append(c); });
+  }
+  const rub=j.rubros.filter(r=>r.conviene);
+  if(rub.length){
+    out.append(el("h2","sec","Con qué te conviene pagar"));
+    const box=el("div","preg"); rub.forEach(r=>box.append(el("div","opo",`<div class="rub">${ICONO[r.rubro]||"🏷️"}</div><div class="q"><b>${esc((RUBROS.find(x=>x[0]===r.rubro)||[0,0,r.rubro])[2])}</b><div class="pie">${esc(r.conviene)}</div></div><div class="v">-${pesos(r.ahorro_posible)}</div>`)));
+    out.append(box);
+  }
+  if(j.sumar?.length){
+    out.append(el("h2","sec","Te conviene sumar"));
+    j.sumar.forEach(x=>out.append(el("div","sumar",`<div class="q"><b>${esc(x.nombre)}</b><div class="pie">${x.tipo==="tarjeta"?"Tarjeta":x.tipo==="billetera"?"Billetera":"Club"} · ${esc(x.costo||"")}</div></div><div class="v">+${pesos(x.ahorro_extra)}</div>`)));
+    out.append(el("div","pie","Ahorro extra que hubieras tenido con estos mismos gastos."));
+  }
+  const det=el("details","pegar"); det.innerHTML=`<summary>Ver las ${j.consumos} compras</summary>`;
+  const tb=el("table","cons"); j.detalle.forEach(f=>tb.append(el("tr","",`<td>${esc(f.fecha.slice(8,10)+"/"+f.fecha.slice(5,7))}</td><td>${esc(nombreCom(f.comercio))}${f.cuotas?` <span class="pie">(${esc(f.cuotas)})</span>`:""}</td><td class="n">${pesos(f.monto)}</td><td class="n" style="color:#1e7a3a">${f.mejor?"-"+pesos(f.mejor.ahorro):""}</td>`)));
+  det.append(tb); out.append(det);
+  out.append(el("div","pie",esc(j.aclaracion)));
+}
+
+/* ---------------- cerca tuyo ---------------- */
+$("#cercaBtn").onclick=()=>{
+  const box=$("#cerca");
+  if(!navigator.geolocation){ box.innerHTML='<div class="vacio">Tu navegador no comparte ubicación.</div>'; return; }
+  box.innerHTML='<div class="vacio">Buscando comercios cerca…</div>';
+  navigator.geolocation.getCurrentPosition(async pos=>{
+    try{
+      const j=await api("/api/cerca",{perfil,lat:pos.coords.latitude,lon:pos.coords.longitude,radio:1500});
+      box.innerHTML="";
+      if(!j.lugares.length){ box.innerHTML='<div class="vacio">No encontré comercios con promo para tu billetera a menos de 1,5 km. Probá en Explorar.</div>'; return; }
+      const lista=el("div","cerca");
+      j.lugares.slice(0,8).forEach(l=>{ const p=l.promo;
+        const c=el("a","lug"); c.href=`https://www.google.com/maps/search/?api=1&query=${l.lat},${l.lon}`; c.target="_blank"; c.rel="noopener"; c.style.textDecoration="none"; c.style.color="inherit";
+        c.innerHTML=`<div class="rub">${ICONO[p.rubro]||"📍"}</div><div class="q"><b>${esc(l.lugar)}</b><div class="pie">${esc(l.como_pagar||"")}${p.dias&&p.dias!=="días a confirmar"?" · "+esc(p.dias):""}</div></div>
+          <div><div class="v">${p.porcentaje?Math.round(p.porcentaje)+"%":p.cuotas?p.cuotas+" c.":"2x1"}</div><div class="d">${l.distancia_m<1000?l.distancia_m+" m":(l.distancia_m/1000).toFixed(1)+" km"}</div></div>`;
+        lista.append(c); });
+      box.append(lista);
+    }catch(e){ box.innerHTML='<div class="vacio">No pude buscar ahora. Probá en un rato.</div>'; }
+  }, ()=>{ box.innerHTML='<div class="vacio">Sin permiso de ubicación no puedo buscar cerca. Lo podés activar en el candado de la barra de direcciones.</div>'; },
+  {enableHighAccuracy:false,timeout:10000,maximumAge:300000});
+};
+
+/* ---------------- billetera en otro dispositivo ---------------- */
+const b64u = s => btoa(unescape(encodeURIComponent(s))).replace(/\+/g,"-").replace(/\//g,"_").replace(/=+$/,"");
+const deb64u = s => decodeURIComponent(escape(atob(s.replace(/-/g,"+").replace(/_/g,"/"))));
+$("#syncCopiar").onclick=async()=>{
+  const url=`${location.origin}/#b=${b64u(JSON.stringify(perfil))}`;
+  try{ await navigator.clipboard.writeText(url); $("#syncOk").textContent="¡Copiado! Pegalo en el otro dispositivo."; }
+  catch(e){ prompt("Copiá este link:", url); }
+};
+function importarDesdeLink(){
+  const m=location.hash.match(/#b=([\w-]+)/); if(!m) return;
+  try{ const p=JSON.parse(deb64u(m[1]));
+    if(p && Array.isArray(p.instrumentos) && confirm("¿Cargar la billetera que viene en este link? Reemplaza la de este dispositivo.")){
+      perfil=Object.assign({},DEFAULT,p); save(); }
+  }catch(e){}
+  history.replaceState(null,"",location.pathname);
+  if(typeof pintarHome==="function"){ cargarHoy(); pintarResumen(); }
+}
+importarDesdeLink();
+window.addEventListener("hashchange", importarDesdeLink);
+
+save(); pintarHome(); pintarResumen();
 </script>
 </body>
 </html>

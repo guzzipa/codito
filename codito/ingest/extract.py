@@ -101,6 +101,8 @@ def extraer(texto: str, *, fuente: str, url: str, defaults: dict | None = None,
             continue
         for raw in data.get("promos", []):
             raw = {k: v for k, v in raw.items() if v is not None}
+            raw.setdefault("comercio", "Comercios adheridos")  # p.ej. Cuenta DNI: "Ahorro en comercios de barrio"
+            raw.setdefault("titulo", raw["comercio"])
             for k, v in defaults.items():
                 if isinstance(v, list):
                     raw[k] = sorted(set(raw.get(k, [])) | set(v))

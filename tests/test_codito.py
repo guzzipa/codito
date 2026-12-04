@@ -175,6 +175,7 @@ def test_loop_llm_con_herramientas(demo, monkeypatch):
         return types.SimpleNamespace(choices=[types.SimpleNamespace(message=msg)])
 
     monkeypatch.setenv("ANTHROPIC_API_KEY", "x")
+    monkeypatch.setenv("CODITO_MODEL", "anthropic/claude-sonnet-5-5")
     monkeypatch.setattr(litellm, "completion", fake_completion)
     r = chat.responder([{"role": "user", "content": "Coto el miércoles 100 mil"}], demo,
                        perfil(("galicia", "visa", "credito")), date(2026, 12, 4))

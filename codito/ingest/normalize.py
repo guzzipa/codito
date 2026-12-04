@@ -42,8 +42,13 @@ def inferir_rubro(*textos: str) -> Rubro:
     return Rubro.otros
 
 
+def _bajo(texto: str) -> str:
+    import unicodedata
+    return unicodedata.normalize("NFKD", texto or "").encode("ascii", "ignore").decode().lower()
+
+
 def parse_beneficio(texto: str) -> tuple[TipoBeneficio, Optional[float], Optional[int]]:
-    t = norm(texto)
+    t = _bajo(texto)  # no usar norm(): necesitamos conservar el "%"
     pct = re.search(r"(\d{1,3})\s*%", t)
     csi = re.search(r"(\d{1,2})\s*(cuotas sin interes|csi)", t)
     porcentaje = float(pct.group(1)) if pct else None

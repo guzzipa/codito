@@ -289,3 +289,43 @@ def test_dos_por_uno_cuenta_como_ahorro():
     recs = engine.mejor_forma_de_pago([p], comercio="cinemark", monto=30_000, fecha=MIE,
                                       perfil=perfil(("naranjax", "visa", "credito")))
     assert recs and recs[0].ahorro_total == 15_000 and "2x1" in recs[0].detalle[0].nota
+
+
+# ------------------------------------------------------------ regresiones de la batería de preguntas reales
+def _p(**kw):
+    base = dict(id="x:" + kw.get("comercio", "c").lower().replace(" ", ""), fuente="x", titulo=kw.get("comercio", "c"))
+    return Promo(**{**base, **kw})
+
+
+def test_match_comercio_tolerante():
+    p = _p(comercio="Mc Donald's", porcentaje=20)
+    for q in ("mc donalds", "McDonalds", "mcdonald's", "Mc Donald’s"):
+        assert engine.match_comercio(p, q)[0], q
+    assert engine.match_comercio(_p(comercio="ChangoMás", porcentaje=20), "chango mas")[0]
+    assert not engine.match_comercio(_p(comercio="Dia", porcentaje=20), "diarco")[0]
+
+
+def test_interpretar_clubes_y_365():
+    ps = [_p(comercio="SportClub", porcentaje=10), _p(comercio="Garmin", porcentaje=35, membresias=["sportclub"])]
+    q = interpretar("con clarin 365 donde tengo descuento", ps, date(2026, 12, 4))
+    assert q["monto"] is None and q["membresia"] == "clarin365"
+    q = interpretar("tengo sportclub que descuentos tengo", ps, date(2026, 12, 4))
+    assert q["membresia"] == "sportclub" and q["comercio"] == ""
+    q = interpretar("cine el sabado", ps, date(2026, 12, 4))
+    assert q["rubro"] == "entretenimiento"
+
+
+def test_listado_por_club_y_cuotas_sin_pesos_cero():
+    ps = [_p(comercio="Garmin", porcentaje=35, membresias=["sportclub"]),
+          _p(comercio="Megatone", tipo="cuotas", cuotas_sin_interes=18, emisores=["naranjax"])]
+    r = responder_offline("tengo sportclub que descuentos tengo", ps, perfil(), date(2026, 12, 4))
+    assert "Garmin" in r["respuesta"]
+    r = responder_offline("Megatone 500000", ps, perfil(("naranjax", "visa", "credito")), date(2026, 12, 4))
+    assert "18 cuotas" in r["respuesta"] and "$0" not in r["respuesta"]
+
+
+def test_segmento_a_nivel_perfil():
+    p = _p(comercio="Vea", porcentaje=25, emisores=["supervielle"], segmentos=["plan sueldo"])
+    base = Perfil(instrumentos=[Instrumento(emisor="supervielle", red="visa", tipo="debito")])
+    assert not engine.opciones_para(p, base)
+    assert engine.opciones_para(p, base.model_copy(update={"segmentos": ["plan sueldo"]}))

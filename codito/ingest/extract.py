@@ -33,7 +33,8 @@ compra_minima, emisores (bancos en minúscula: galicia, santander, bbva, macro, 
 supervielle, patagonia, credicoop, ciudad, comafi, hipotecario, brubank, uala, naranjax...),
 redes (visa|mastercard|amex|cabal), tipos_tarjeta (credito|debito|prepaga), billeteras (modo|mercadopago|cuentadni|...),
 membresias (clarin365|clublanacion|sportclub|...), segmentos, canales (presencial|online), zonas,
-acumulable (true/false/null), condiciones (resumen de letra chica en <= 200 caracteres).
+acumulable (true/false/null), condiciones (resumen de letra chica en <= 200 caracteres),
+url (si el texto tiene encabezados "### https://...", la URL de la sección donde aparece la promo).
 Días de la semana en texto: {dias}.
 IMPORTANTE:
 - Solo promociones concretas de ahorro/financiación en un comercio o rubro (descuento, reintegro, cuotas sin interés, 2x1).
@@ -112,7 +113,8 @@ def extraer(texto: str, *, fuente: str, url: str, defaults: dict | None = None,
             base = f"{raw.get('comercio','')}-{raw.get('titulo','')}-{raw.get('dias','')}"
             raw["id"] = f"{fuente}:{slugify(base)[:80]}"
             raw["fuente"] = fuente
-            raw.setdefault("url", url)
+            if not str(raw.get("url", "")).startswith("http"):
+                raw["url"] = url
             try:
                 p = Promo.model_validate(raw)
             except ValidationError as e:
@@ -127,6 +129,12 @@ def extraer(texto: str, *, fuente: str, url: str, defaults: dict | None = None,
                 continue
             if _es_promo_util(p):
                 promos.append(p)
-    # dedupe por id
-    unicas = {p.id: p for p in promos}
+    # dedupe por id y por contenido (mismo comercio + beneficio + días)
+    unicas, vistos = {}, set()
+    for p in promos:
+        clave = (p.comercio.lower(), p.porcentaje, p.cuotas_sin_interes, tuple(p.dias), tuple(p.emisores))
+        if clave in vistos:
+            continue
+        vistos.add(clave)
+        unicas[p.id] = p
     return list(unicas.values()), errores

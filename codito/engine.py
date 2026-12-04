@@ -5,7 +5,9 @@ estas funciones. Así las respuestas son auditables y testeables.
 """
 from __future__ import annotations
 
+import re
 import unicodedata
+from difflib import SequenceMatcher
 from dataclasses import dataclass, field
 from datetime import date
 from typing import Iterable, Optional
@@ -25,7 +27,9 @@ COMERCIO_RUBRO: dict[str, Rubro] = {
     **{k: Rubro.deportes for k in ["sportclub", "showsport", "dexter", "moov", "stock center", "megatlon"]},
 }
 NOMBRES = {"clarin365": "Clarín 365", "clublanacion": "Club LA NACION", "sportclub": "SportClub",
-           "clubpersonal": "Club Personal", "movistarclub": "Movistar Club", "serviclub": "YPF Serviclub"}
+           "clubpersonal": "Club Personal", "movistarclub": "Movistar Club", "serviclub": "YPF Serviclub",
+           "osde": "MÁS OSDE", "swissmedical": "Swiss Medical", "galeno": "Galeno", "medife": "Medifé",
+           "omint": "OMINT", "aca": "ACA", "claroclub": "Claro Club"}
 BILLETERA_NOMBRE = {"modo": "MODO", "mercadopago": "Mercado Pago", "cuentadni": "Cuenta DNI",
                     "personalpay": "Personal Pay", "naranjax": "Naranja X", "googlepay": "Google Pay"}
 GENERICOS = {"comercios adheridos", "supermercados", "combustibles", "farmacias", "transporte",
@@ -35,8 +39,13 @@ GENERICOS = {"comercios adheridos", "supermercados", "combustibles", "farmacias"
 def norm(s: Optional[str]) -> str:
     if not s:
         return ""
-    s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode()
-    return " ".join(s.lower().replace("-", " ").split())
+    s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode().lower()
+    s = re.sub(r"[^a-z0-9& ]+", " ", s.replace("'", ""))  # "Mc Donald's" -> "mc donalds"
+    return " ".join(s.split())
+
+
+def compacto(s: Optional[str]) -> str:
+    return norm(s).replace(" ", "")  # "mc donalds" == "mcdonalds"
 
 
 def pesos(x: float) -> str:
@@ -60,7 +69,10 @@ def match_comercio(p: Promo, comercio: str) -> tuple[bool, bool]:
     c, pc = norm(comercio), norm(p.comercio)
     if not c:
         return True, False
-    if pc == c or (len(c) >= 3 and (c in pc.split() or pc.startswith(c) or c.startswith(pc))):
+    cc, pcc = compacto(comercio), compacto(p.comercio)
+    if pcc == cc or (len(c) >= 3 and (c in pc.split() or pcc.startswith(cc) or (len(pcc) >= 4 and cc.startswith(pcc)))):
+        return True, False
+    if len(cc) >= 5 and SequenceMatcher(None, cc, pcc).ratio() >= 0.88:  # typos: "changomas"/"chango mas"
         return True, False
     rub = rubro_de_comercio(comercio)
     if pc in GENERICOS and rub is not None and p.rubro == rub:
@@ -84,9 +96,26 @@ def buscar(promos: Iterable[Promo], *, comercio: str = "", rubro: Optional[str] 
             continue
         if solo_mias and perfil is not None and not opciones_para(p, perfil):
             continue
-        out.append((p.porcentaje or 0, p))
+        out.append((relevancia(p), p))
     out.sort(key=lambda t: (-t[0], t[1].comercio))
     return [p for _, p in out[:limite]]
+
+
+RUBROS_COTIDIANOS = {"supermercados", "combustible", "farmacias", "gastronomia", "transporte"}
+
+
+def relevancia(p: Promo) -> float:
+    """Orden para listados: primero lo cotidiano y con datos completos; lo raro al final."""
+    r = (p.porcentaje or 0) + (p.cuotas_sin_interes or 0) * 1.5 + (25 if p.tipo.value == "2x1" else 0)
+    if p.porcentaje and p.porcentaje >= 80:
+        r -= 60  # "85% en Open English" no es lo que la gente busca primero
+    if p.rubro.value in RUBROS_COTIDIANOS:
+        r += 15
+    if p.rubro.value in ("otros", "educacion"):
+        r -= 15
+    if p.dias:
+        r += 5
+    return r
 
 
 # ------------------------------------------------- elegibilidad por medio de pago
@@ -133,8 +162,10 @@ def aplica(p: Promo, op: OpcionPago, perfil: Perfil) -> bool:
         return False
     if p.tipos_tarjeta and (ins is None or (ins.tipo or "") not in p.tipos_tarjeta):
         return False
-    if p.segmentos and (ins is None or not set(p.segmentos) & set(ins.segmentos)):
-        return False
+    if p.segmentos:
+        tiene = set(perfil.segmentos) | (set(ins.segmentos) if ins else set())
+        if not set(p.segmentos) & tiene:
+            return False
     if p.zonas and norm(perfil.zona or "caba") not in {norm(z) for z in p.zonas}:
         return False
     return True

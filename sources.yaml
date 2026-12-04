@@ -237,7 +237,7 @@ fuentes:
   - id: clubpersonal
     nombre: Club Personal
     tipo: club
-    prioridad: P1
+    prioridad: P0
     metodo: render_llm
     url: https://www.personal.com.ar/
     url_verificada: false
@@ -247,7 +247,7 @@ fuentes:
   - id: movistarclub
     nombre: Movistar Club
     tipo: club
-    prioridad: P1
+    prioridad: P0
     metodo: render_llm
     url: https://www.movistar.com.ar/
     url_verificada: false
@@ -263,6 +263,79 @@ fuentes:
     url_verificada: false
     frecuencia: semanal
     defaults: {membresias: [serviclub]}
+
+  # ------------------------------------------------------------ prepagas (clubes de beneficios de salud)
+  - id: osde
+    nombre: MÁS OSDE
+    tipo: club
+    prioridad: P0
+    metodo: render_llm
+    url: https://www.osde.com.ar/masosde
+    url_verificada: false   # URL citada por OSDE; la lista puede requerir JS/app
+    frecuencia: semanal
+    defaults: {membresias: [osde]}
+
+  - id: swissmedical
+    nombre: Swiss Medical (beneficios afiliados)
+    tipo: club
+    prioridad: P0
+    metodo: render_llm
+    url: https://www.swissmedical.com.ar/
+    url_verificada: false
+    frecuencia: semanal
+    defaults: {membresias: [swissmedical]}
+
+  - id: galeno
+    nombre: Galeno (beneficios afiliados)
+    tipo: club
+    prioridad: P1
+    metodo: render_llm
+    url: https://www.galeno.com.ar/
+    url_verificada: false
+    frecuencia: semanal
+    defaults: {membresias: [galeno]}
+
+  - id: medife
+    nombre: Medifé (red de descuentos)
+    tipo: club
+    prioridad: P1
+    metodo: render_llm
+    url: https://www.medife.com.ar/
+    url_verificada: false
+    frecuencia: semanal
+    defaults: {membresias: [medife]}
+
+  - id: omint
+    nombre: OMINT (Club Génesis)
+    tipo: club
+    prioridad: P2
+    metodo: render_llm
+    url: https://www.omint.com.ar/
+    url_verificada: false
+    frecuencia: semanal
+    defaults: {membresias: [omint]}
+
+  # ------------------------------------------------------------ otros clubes
+  - id: aca
+    nombre: ACA (Automóvil Club Argentino)
+    tipo: club
+    prioridad: P0
+    metodo: render_llm
+    url: https://www.aca.org.ar/
+    url_verificada: false
+    frecuencia: semanal
+    defaults: {membresias: [aca]}
+    notas: ~7.000 comercios adheridos según la prensa; 5% en combustible YPF/ACA.
+
+  - id: claroclub
+    nombre: Claro Club
+    tipo: club
+    prioridad: P1
+    metodo: render_llm
+    url: https://www.claro.com.ar/
+    url_verificada: false
+    frecuencia: semanal
+    defaults: {membresias: [claroclub]}
 
   # ------------------------------------------------------------ programas públicos
   - id: anses

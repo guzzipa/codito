@@ -49,7 +49,9 @@ TOOLS = [
             "comercio": {"type": "string"},
             "rubro": {"type": "string", "description": "supermercados, combustible, farmacias, gastronomia, ..."},
             "fecha": {"type": "string", "description": "YYYY-MM-DD"},
-            "solo_mias": {"type": "boolean", "description": "Solo las que el usuario puede usar con su perfil"}}}}},
+            "solo_mias": {"type": "boolean", "description": "Solo las que el usuario puede usar con su perfil"},
+            "membresia": {"type": "string", "description": "Filtrar por club: clarin365, clublanacion, sportclub, osde, swissmedical, aca, ..."},
+            "emisor": {"type": "string", "description": "Filtrar por banco/billetera: galicia, naranjax, modo, mercadopago, ..."}}}}},
 ]
 
 
@@ -88,7 +90,11 @@ def tool_mejor_forma_de_pago(promos, perfil: Perfil, comercio: str, monto: float
 
 
 def tool_buscar_promos(promos, perfil: Perfil, comercio: str = "", rubro: Optional[str] = None,
-                       fecha: Optional[str] = None, solo_mias: bool = False) -> dict:
+                       fecha: Optional[str] = None, solo_mias: bool = False,
+                       membresia: Optional[str] = None, emisor: Optional[str] = None) -> dict:
+    if membresia or emisor:
+        m, e = norm(membresia or "").replace(" ", ""), norm(emisor or "").replace(" ", "")
+        promos = [p for p in promos if (not m or m in p.membresias) and (not e or e in p.emisores + p.billeteras)]
     res = engine.buscar(promos, comercio=comercio, rubro=rubro, fecha=_fecha(fecha), perfil=perfil,
                         solo_mias=solo_mias, limite=15)
     return {"fecha": str(_fecha(fecha)), "promos": [promo_a_dict(p) for p in res]}
@@ -134,9 +140,21 @@ def responder(mensajes: list[dict], promos: list[Promo], perfil: Perfil, hoy: Op
 
 # ---------------------------------------------------------------- modo offline
 DIA_ALIAS = {"lunes": 0, "martes": 1, "miercoles": 2, "jueves": 3, "viernes": 4, "sabado": 5, "domingo": 6}
-RUBRO_ALIAS = {"super": "supermercados", "supermercado": "supermercados", "nafta": "combustible",
-               "combustible": "combustible", "farmacia": "farmacias", "resto": "gastronomia",
-               "restaurante": "gastronomia", "comer": "gastronomia"}
+RUBRO_ALIAS = {"super": "supermercados", "supermercado": "supermercados", "mayorista": "supermercados",
+               "nafta": "combustible", "combustible": "combustible", "cargar": "combustible", "gasoil": "combustible",
+               "farmacia": "farmacias", "perfumeria": "farmacias", "resto": "gastronomia", "restaurante": "gastronomia",
+               "restaurant": "gastronomia", "comer": "gastronomia", "cafe": "gastronomia", "helado": "gastronomia",
+               "delivery": "gastronomia", "cine": "entretenimiento", "teatro": "entretenimiento", "recital": "entretenimiento",
+               "entradas": "entretenimiento", "zapatillas": "deportes", "gimnasio": "deportes", "gym": "deportes",
+               "ropa": "indumentaria", "remera": "indumentaria", "jean": "indumentaria", "viaje": "turismo",
+               "hotel": "turismo", "vuelo": "turismo", "pasaje": "turismo", "electro": "electro", "celular": "electro",
+               "heladera": "electro", "tele": "electro", "juguete": "jugueterias_librerias", "libro": "jugueterias_librerias",
+               "libreria": "jugueterias_librerias", "mascota": "mascotas", "veterinaria": "mascotas",
+               "colectivo": "transporte", "subte": "transporte", "peaje": "transporte"}
+MEMBRESIA_ALIAS = {"clarin": "clarin365", "365": "clarin365", "la nacion": "clublanacion", "club lanacion": "clublanacion",
+                   "sportclub": "sportclub", "sport club": "sportclub", "osde": "osde", "swiss medical": "swissmedical",
+                   "swiss": "swissmedical", "galeno": "galeno", "medife": "medife", "omint": "omint", "aca": "aca",
+                   "automovil club": "aca", "personal": "clubpersonal", "movistar": "movistarclub", "claro": "claroclub"}
 
 
 def interpretar(texto: str, promos: list[Promo], hoy: date) -> dict:
@@ -148,17 +166,24 @@ def interpretar(texto: str, promos: list[Promo], hoy: date) -> dict:
         if re.search(rf"\b{nombre}\b", t):
             fecha = hoy + timedelta(days=(wd - hoy.weekday()) % 7)
     monto = None
-    m = re.search(r"\$?\s*(\d{1,3}(?:[.\s]\d{3})+|\d+)\s*(k|mil|lucas)?\b", t)
+    t_monto = re.sub(r"\b(clarin\s*)?365\b", " ", t)  # "Clarín 365" no es un monto
+    m = re.search(r"\$?\s*(\d{1,3}(?:[.\s]\d{3})+|\d+)\s*(k|mil|lucas)?\b", t_monto)
     if m:
         monto = float(re.sub(r"[.\s]", "", m.group(1))) * (1000 if m.group(2) else 1)
         if monto < 100:  # "en 3 cuotas", etc.
             monto = None
+    membresia = next((v for k, v in MEMBRESIA_ALIAS.items() if re.search(rf"\b{k}\b", t)), None)
     conocidos = {norm(p.comercio) for p in promos} | set(engine.COMERCIO_RUBRO)
     conocidos -= engine.GENERICOS
+    if membresia:  # "tengo sportclub, ¿qué descuentos?" -> el club no es el comercio
+        conocidos = {c for c in conocidos if c.replace(" ", "") not in (membresia, "sportclub", "clarin365")}
+    tc = " " + t + " "
     comercio = next((c for c in sorted(conocidos, key=len, reverse=True)
-                     if len(c) >= 3 and re.search(rf"\b{re.escape(c)}\b", t)), "")
-    rubro = next((v for k, v in RUBRO_ALIAS.items() if re.search(rf"\b{k}s?\b", t)), None)
-    return {"fecha": fecha, "monto": monto, "comercio": comercio, "rubro": None if comercio else rubro}
+                     if len(c) >= 3 and (re.search(rf"\b{re.escape(c)}\b", t)
+                                         or (len(c) >= 6 and c.replace(" ", "") in tc.replace(" ", "")))), "")
+    rubro = next((v for k, v in RUBRO_ALIAS.items() if re.search(rf"\b{k}(s|es)?\b", t)), None)
+    return {"fecha": fecha, "monto": monto, "comercio": comercio, "rubro": None if comercio else rubro,
+            "membresia": membresia}
 
 
 def _pesos(x: float) -> str:
@@ -173,7 +198,8 @@ def responder_offline(texto: str, promos: list[Promo], perfil: Perfil, hoy: date
         out = tool_mejor_forma_de_pago(promos, perfil, q["comercio"], monto, str(q["fecha"]))
         tool = {"nombre": "mejor_forma_de_pago", "args": {"comercio": q["comercio"], "monto": monto, "fecha": str(q["fecha"])}}
         if not out["opciones"]:
-            otras = engine.buscar(promos, comercio=q["comercio"], fecha=q["fecha"], limite=3)
+            otras = [p for p in engine.buscar(promos, comercio=q["comercio"], fecha=q["fecha"], limite=10)
+                     if not p.zonas or "caba" in p.zonas or "buenos aires" in p.zonas][:3]
             txt = f"No encontré promos en {q['comercio'].title()} para tus medios de pago el {dia}."
             if otras:
                 txt += " Hay promos con otros medios: " + "; ".join(
@@ -194,16 +220,26 @@ def responder_offline(texto: str, promos: list[Promo], perfil: Perfil, hoy: date
                 extra.append("promo genérica: verificá que el local adhiera")
             if any(pr["demo"] for pr in o["promos"]):
                 extra.append("dato de prueba")
-            lineas.append(f"{i}. {o['pagar_con']}: ahorrás {_pesos(o['ahorro'])} ({o['porcentaje_efectivo']}%)"
-                          + (f" — {'; '.join(extra)}" if extra else ""))
+            if o["ahorro"] > 0:
+                cab = f"ahorrás {_pesos(o['ahorro'])} ({o['porcentaje_efectivo']:g}%)"
+            else:
+                cab = extra.pop(0) if extra else "beneficio sin descuento directo"
+            lineas.append(f"{i}. {o['pagar_con']}: {cab}" + (f" — {'; '.join(extra)}" if extra else ""))
         return {"respuesta": "\n".join(lineas), "herramientas": [tool], "modo": "offline", "datos": out}
-    out = tool_buscar_promos(promos, perfil, rubro=q["rubro"], fecha=str(q["fecha"]), solo_mias=True)
-    tool = {"nombre": "buscar_promos", "args": {"rubro": q["rubro"], "fecha": str(q["fecha"]), "solo_mias": True}}
+    args = {"rubro": q["rubro"], "fecha": str(q["fecha"]), "solo_mias": not q.get("membresia"),
+            "membresia": q.get("membresia")}
+    out = tool_buscar_promos(promos, perfil, **args)
+    tool = {"nombre": "buscar_promos", "args": args}
     if not out["promos"]:
+        if q.get("membresia"):
+            return {"respuesta": f"Todavía no tengo cargadas promos de {engine.NOMBRES.get(q['membresia'], q['membresia'])}.",
+                    "herramientas": [tool], "modo": "offline", "datos": out}
         return {"respuesta": f"No encontré promos para tu perfil el {dia}. Probá con un comercio (\"Coto 80 mil\").",
                 "herramientas": [tool], "modo": "offline", "datos": out}
-    lineas = [f"Promos para vos el {dia}{' en ' + q['rubro'] if q['rubro'] else ''}:"]
+    club = engine.NOMBRES.get(q.get("membresia") or "", "")
+    lineas = [f"Promos {'con ' + club if club else 'para vos'} el {dia}{' en ' + q['rubro'] if q['rubro'] else ''}:"]
     for p in out["promos"][:8]:
-        ben = f"{p['porcentaje']:.0f}%" if p["porcentaje"] else f"{p['cuotas']} CSI"
+        ben = (f"{p['porcentaje']:.0f}%" if p["porcentaje"] else f"{p['cuotas']} cuotas sin interés" if p["cuotas"]
+               else p["tipo"])
         lineas.append(f"• {p['comercio']}: {ben} ({p['dias']})" + (" [prueba]" if p["demo"] else ""))
     return {"respuesta": "\n".join(lineas), "herramientas": [tool], "modo": "offline", "datos": out}

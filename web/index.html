@@ -32,7 +32,7 @@
   #q:focus{border-color:var(--blue)}
   #enviar{flex:none;background:var(--ink);color:#fff;border:none;border-radius:999px;padding:0 18px;font:inherit;cursor:pointer}
   /* perfil */
-  dialog{border:none;border-radius:24px;padding:0;max-width:560px;width:calc(100% - 24px);background:var(--card)}
+  dialog{max-height:88vh;overflow-y:auto;border:none;border-radius:24px;padding:0;max-width:560px;width:calc(100% - 24px);background:var(--card)}
   dialog::backdrop{background:rgba(32,33,36,.35)}
   .dlg{padding:22px}
   .dlg h2{margin:0 0 4px;font-size:20px}
@@ -66,7 +66,7 @@
         <button class="btn s">Coto el miércoles 100 mil</button>
         <button class="btn s">¿Qué promos tengo hoy en súper?</button>
         <button class="btn s">Cargo nafta en YPF el domingo 40000</button>
-        <button class="btn s">Farmacity el jueves 30 mil</button>
+        <button class="btn s">¿Qué descuentos tengo con SportClub?</button>
       </div>
     </div>
   </main>
@@ -80,7 +80,8 @@
   <div class="tarjetas" id="tarjetas"></div>
   <button class="btn" id="addT" style="margin-top:8px">+ Agregar tarjeta</button>
   <h3>Billeteras</h3><div class="chips" id="billeteras"></div>
-  <h3>Clubes de beneficios</h3><div class="chips" id="membresias"></div>
+  <h3>Clubes, prepagas y membresías</h3><div class="chips" id="membresias"></div>
+  <h3>Soy… (segmentos con promos exclusivas)</h3><div class="chips" id="segmentos"></div>
   <div class="acciones"><span class="meta" id="resumen"></span><button class="btn" id="cerrar">Listo</button></div>
 </div></dialog>
 
@@ -89,14 +90,15 @@ const BANCOS = ["galicia","santander","bbva","macro","nacion","provincia","icbc"
 const REDES = ["visa","mastercard","amex","cabal"];
 const TIPOS = ["credito","debito","prepaga"];
 const BILLETERAS = {modo:"MODO",mercadopago:"Mercado Pago",cuentadni:"Cuenta DNI",personalpay:"Personal Pay"};
-const CLUBES = {clarin365:"Clarín 365",clublanacion:"Club LA NACION",sportclub:"SportClub",clubpersonal:"Club Personal",movistarclub:"Movistar Club",serviclub:"YPF Serviclub"};
-const DEFAULT = {instrumentos:[{emisor:"galicia",red:"visa",tipo:"credito"}],billeteras:["modo"],membresias:[]};
+const CLUBES = {clarin365:"Clarín 365",clublanacion:"Club LA NACION",sportclub:"SportClub",osde:"OSDE",swissmedical:"Swiss Medical",galeno:"Galeno",medife:"Medifé",omint:"OMINT",aca:"ACA",clubpersonal:"Club Personal",movistarclub:"Movistar Club",claroclub:"Claro Club",serviclub:"YPF Serviclub"};
+const SEGMENTOS = {jubilados:"Jubilado/a","plan sueldo":"Plan sueldo",black:"Black / Signature",selecta:"Macro Selecta",eminent:"Galicia Éminent","identité":"Supervielle Identité",superfamilia:"Superfamilia",unico:"Comafi Único"};
+const DEFAULT = {instrumentos:[{emisor:"galicia",red:"visa",tipo:"credito"}],billeteras:["modo"],membresias:[],segmentos:[]};
 
 const mem = {}; // fallback si localStorage no está disponible
 function leer(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return k in mem?mem[k]:d}}
 function guardar(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){mem[k]=v}}
 
-let perfil = leer("codito.perfil", DEFAULT);
+let perfil = Object.assign({}, DEFAULT, leer("codito.perfil", DEFAULT));
 let historial = [];
 const $ = s => document.querySelector(s);
 
@@ -109,7 +111,7 @@ function pintarPerfil(){
     const f=document.createElement("div");f.className="fila";
     f.append(sel(BANCOS,ins.emisor,v=>{ins.emisor=v;save()}),sel(REDES,ins.red,v=>{ins.red=v;save()}),sel(TIPOS,ins.tipo,v=>{ins.tipo=v;save()}));
     const x=document.createElement("button");x.className="x";x.textContent="×";x.onclick=()=>{perfil.instrumentos.splice(i,1);save();pintarPerfil()};f.append(x);t.append(f)});
-  chips("#billeteras",BILLETERAS,"billeteras");chips("#membresias",CLUBES,"membresias");
+  chips("#billeteras",BILLETERAS,"billeteras");chips("#membresias",CLUBES,"membresias");chips("#segmentos",SEGMENTOS,"segmentos");
   $("#resumen").textContent=`${perfil.instrumentos.length} tarjetas · ${perfil.billeteras.length} billeteras · ${perfil.membresias.length} clubes`;
 }
 function chips(sel_,dict,key){const c=$(sel_);c.innerHTML="";Object.entries(dict).forEach(([k,v])=>{const e=document.createElement("span");e.className="chip"+(perfil[key].includes(k)?" on":"");e.textContent=v;e.onclick=()=>{perfil[key]=perfil[key].includes(k)?perfil[key].filter(x=>x!==k):[...perfil[key],k];save();pintarPerfil()};c.append(e)})}

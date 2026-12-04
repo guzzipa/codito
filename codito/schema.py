@@ -133,4 +133,5 @@ class Perfil(BaseModel):
     instrumentos: list[Instrumento] = Field(default_factory=list)
     billeteras: list[str] = Field(default_factory=list)
     membresias: list[str] = Field(default_factory=list)
+    segmentos: list[str] = Field(default_factory=list, description="jubilados, plan sueldo, black, eminent, selecta...")
     zona: Optional[str] = None  # provincia; None se asume CABA/AMBA

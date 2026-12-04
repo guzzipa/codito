@@ -15,13 +15,27 @@ def modelos(var: str = "CODITO_MODEL") -> list[str]:
     return [m.strip() for m in raw.split(",") if m.strip()]
 
 
+CLAVES = {"gemini/": "GEMINI_API_KEY", "groq/": "GROQ_API_KEY", "anthropic/": "ANTHROPIC_API_KEY",
+          "openrouter/": "OPENROUTER_API_KEY"}
+
+
+def falta_clave(modelo: str) -> str | None:
+    for prefijo, var in CLAVES.items():
+        if modelo.startswith(prefijo) and not os.environ.get(var, "").strip():
+            return var
+    return None
+
+
 def completion(var: str = "CODITO_MODEL", **kwargs):
     import litellm
     litellm.suppress_debug_info = True
-    ultimo_error = None
+    errores = []
     for m in modelos(var):
+        if (clave := falta_clave(m)):
+            errores.append(f"{m}: falta {clave}")
+            continue
         try:
             return litellm.completion(model=m, **kwargs)  # el reintento es la cadena de fallback
         except Exception as e:  # cuota, red, modelo inexistente: probar el siguiente
-            ultimo_error = e
-    raise RuntimeError(f"Todos los modelos fallaron ({', '.join(modelos(var))}): {ultimo_error}")
+            errores.append(f"{m}: {str(e)[:200]}")
+    raise RuntimeError("Todos los modelos fallaron. " + " | ".join(errores))

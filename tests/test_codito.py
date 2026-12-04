@@ -233,6 +233,8 @@ def test_fallback_entre_proveedores(monkeypatch):
         return "ok"
 
     monkeypatch.setenv("CODITO_MODEL", "gemini/flash, groq/openai/gpt-oss-120b")
+    monkeypatch.setenv("GEMINI_API_KEY", "x")
+    monkeypatch.setenv("GROQ_API_KEY", "x")
     monkeypatch.setattr(litellm, "completion", fake)
     assert llm.completion(messages=[]) == "ok" and probados == ["gemini/flash", "groq/openai/gpt-oss-120b"]
 
@@ -262,3 +264,12 @@ def test_modo_jsonld_y_bullets():
            "- [25% en COTO](https://www.modo.com.ar/promos/coto-noviembre26): 25% reintegro · COTO · vigente hasta 2027-02-28\n")
     (p,) = parse_llms_txt(txt)
     assert p.comercio == "COTO" and p.porcentaje == 25 and str(p.vigencia_hasta) == "2027-02-28"
+
+
+def test_falta_clave_se_reporta(monkeypatch):
+    from codito import llm
+    monkeypatch.setenv("CODITO_MODEL", "gemini/flash,groq/x")
+    monkeypatch.delenv("GEMINI_API_KEY", raising=False)
+    monkeypatch.setenv("GROQ_API_KEY", "")
+    with pytest.raises(RuntimeError, match="falta GEMINI_API_KEY.*falta GROQ_API_KEY"):
+        llm.completion(messages=[])

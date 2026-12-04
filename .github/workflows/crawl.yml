@@ -7,7 +7,7 @@ on:
     - cron: "17 9 * * *"     # 06:17 ART todos los días (antes de que la gente salga a comprar)
   push:                      # también corre cuando cambian las fuentes o el código de ingesta
     branches: [main]
-    paths: ["sources.yaml", "codito/ingest/**", ".github/workflows/crawl.yml"]
+    paths: ["sources.yaml", "codito/**", "requirements.txt", ".github/workflows/crawl.yml"]
   workflow_dispatch:
     inputs:
       prioridad:

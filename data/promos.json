@@ -1,6 +1,228 @@
 {
- "generado": "2026-12-04T19:57:20+00:00",
+ "generado": "2026-12-04T21:44:58+00:00",
  "promos": [
+  {
+   "id": "galicia:bridgestone-hasta-12-cuotas-sin-interes-en-bridgestone",
+   "fuente": "galicia",
+   "titulo": "Hasta 12 cuotas sin interés en BRIDGESTONE",
+   "comercio": "BRIDGESTONE",
+   "rubro": "transporte",
+   "tipo": "cuotas",
+   "cuotas_sin_interes": 12,
+   "emisores": [
+    "galicia"
+   ],
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "url": "https://www.galicia.ar/personas/promociones",
+   "condiciones": "12 cuotas sin interés al pagar con tarjeta Galicia en Bridgestone."
+  },
+  {
+   "id": "galicia:cckonex-hasta-20-de-ahorro-en-cckonex",
+   "fuente": "galicia",
+   "titulo": "Hasta 20% de ahorro en CCKONEX",
+   "comercio": "CCKONEX",
+   "rubro": "entretenimiento",
+   "porcentaje": 20.0,
+   "emisores": [
+    "galicia"
+   ],
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "url": "https://www.galicia.ar/personas/promociones",
+   "condiciones": "Ahorro del 20% al pagar con tarjeta Galicia en CCKONEX."
+  },
+  {
+   "id": "galicia:coto-hasta-18-cuotas-sin-interes-en-coto",
+   "fuente": "galicia",
+   "titulo": "Hasta 18 cuotas sin interés en COTO",
+   "comercio": "COTO",
+   "rubro": "supermercados",
+   "tipo": "cuotas",
+   "cuotas_sin_interes": 18,
+   "emisores": [
+    "galicia"
+   ],
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "url": "https://www.galicia.ar/personas/promociones",
+   "condiciones": "18 cuotas sin interés al pagar con tarjeta Galicia en COTO."
+  },
+  {
+   "id": "galicia:mimo-co-hasta-25-de-ahorro-y-3-cuotas-sin-interes-en-mimo-co-4",
+   "fuente": "galicia",
+   "titulo": "Hasta 25% de ahorro y 3 cuotas sin interés en MIMO & CO.",
+   "comercio": "MIMO & CO.",
+   "rubro": "indumentaria",
+   "tipo": "otro",
+   "porcentaje": 25.0,
+   "cuotas_sin_interes": 3,
+   "dias": [
+    4
+   ],
+   "emisores": [
+    "galicia"
+   ],
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "url": "https://www.galicia.ar/personas/promociones",
+   "condiciones": "Ahorro del 25% y 3 cuotas sin interés al pagar con tarjeta Galicia en MIMO & CO. Válido los viernes."
+  },
+  {
+   "id": "galicia:rex-hasta-18-cuotas-sin-interes-en-rex",
+   "fuente": "galicia",
+   "titulo": "Hasta 18 cuotas sin interés en REX",
+   "comercio": "REX",
+   "rubro": "hogar",
+   "tipo": "cuotas",
+   "cuotas_sin_interes": 18,
+   "emisores": [
+    "galicia"
+   ],
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "url": "https://www.galicia.ar/personas/promociones",
+   "condiciones": "18 cuotas sin interés al pagar con tarjeta Galicia en REX."
+  },
+  {
+   "id": "galicia:starbucks-hasta-25-de-ahorro-en-starbucks",
+   "fuente": "galicia",
+   "titulo": "Hasta 25% de ahorro en Starbucks",
+   "comercio": "STARBUCKS",
+   "rubro": "gastronomia",
+   "porcentaje": 25.0,
+   "emisores": [
+    "galicia"
+   ],
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "url": "https://www.galicia.ar/personas/promociones",
+   "condiciones": "Ahorro del 25% al pagar con tarjeta Galicia en Starbucks."
+  },
+  {
+   "id": "galicia:ypf-puma-shell-axion-hasta-15-de-ahorro-en-combustible",
+   "fuente": "galicia",
+   "titulo": "Hasta 15% de ahorro en combustible",
+   "comercio": "YPF, Puma, Shell, Axion",
+   "rubro": "combustible",
+   "porcentaje": 15.0,
+   "emisores": [
+    "galicia"
+   ],
+   "redes": [
+    "mastercard"
+   ],
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "billeteras": [
+    "modo"
+   ],
+   "url": "https://www.galicia.ar/personas/promociones",
+   "condiciones": "15% de ahorro pagando con tarjeta Mastercard Galicia a través de la app MODO en YPF, Puma, Shell y Axion los días 10 de cada mes."
+  },
+  {
+   "id": "icbc:icbc-mall-50-de-ahorro-en-tu-primera-compra-en-icbc-mall",
+   "fuente": "icbc",
+   "titulo": "50% de ahorro en tu primera compra en ICBC Mall",
+   "comercio": "ICBC Mall",
+   "porcentaje": 50.0,
+   "emisores": [
+    "icbc"
+   ],
+   "url": "https://www.icbc.com.ar/",
+   "condiciones": "50% de ahorro en tu primera compra en ICBC Mall, válido todo el año."
+  },
+  {
+   "id": "icbc:malba-20-de-ahorro-en-entradas-al-museo-malba",
+   "fuente": "icbc",
+   "titulo": "20% de ahorro en entradas al museo Malba",
+   "comercio": "Malba",
+   "rubro": "entretenimiento",
+   "porcentaje": 20.0,
+   "emisores": [
+    "icbc"
+   ],
+   "url": "https://www.icbc.com.ar/",
+   "condiciones": "20% de ahorro en entradas al museo Malba, válido todos los días."
+  },
+  {
+   "id": "icbc:tienda-malba-10-de-ahorro-en-tienda-malba",
+   "fuente": "icbc",
+   "titulo": "10% de ahorro en Tienda Malba",
+   "comercio": "Tienda Malba",
+   "porcentaje": 10.0,
+   "emisores": [
+    "icbc"
+   ],
+   "url": "https://www.icbc.com.ar/",
+   "condiciones": "10% de ahorro en Tienda Malba, válido todos los días."
+  },
+  {
+   "id": "mercadopago:mercado-pago-3-cuotas-sin-interes-con-qr",
+   "fuente": "mercadopago",
+   "titulo": "3 cuotas sin interés con QR*",
+   "comercio": "Mercado Pago",
+   "tipo": "cuotas",
+   "cuotas_sin_interes": 3,
+   "compra_minima": 150000.0,
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "billeteras": [
+    "mercadopago"
+   ],
+   "canales": [
+    "online"
+   ],
+   "url": "https://www.mercadopago.com.ar/",
+   "condiciones": "3 cuotas sin interés al pagar con código QR de Mercado Pago, válido para compras desde $150.000."
+  },
+  {
+   "id": "mercadopago:mercado-pago-3-cuotas-sin-interes-en-mercado-libre",
+   "fuente": "mercadopago",
+   "titulo": "3 cuotas sin interés en Mercado Libre*",
+   "comercio": "Mercado Pago",
+   "tipo": "cuotas",
+   "cuotas_sin_interes": 3,
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "billeteras": [
+    "mercadopago"
+   ],
+   "canales": [
+    "online"
+   ],
+   "url": "https://www.mercadopago.com.ar/",
+   "condiciones": "Financiación en 3 cuotas sin interés para compras en Mercado Libre."
+  },
+  {
+   "id": "mercadopago:mercado-pago-tarjeta-de-credito-100-gratis",
+   "fuente": "mercadopago",
+   "titulo": "Tarjeta de crédito 100 % gratis",
+   "comercio": "Mercado Pago",
+   "porcentaje": 100.0,
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "billeteras": [
+    "mercadopago"
+   ],
+   "canales": [
+    "online"
+   ],
+   "url": "https://www.mercadopago.com.ar/",
+   "condiciones": "Tarjeta de crédito sin costos fijos ni gastos de mantención."
+  },
   {
    "id": "modo:10off-farmacity-macro-nov26",
    "fuente": "modo",
@@ -986,6 +1208,54 @@
    ],
    "url": "https://www.modo.com.ar/promos/vea-noviembre26",
    "condiciones": "Días y tope: ver detalle en MODO."
+  },
+  {
+   "id": "naranjax:cinemark-2x1-en-cinemark-todos-los-dias",
+   "fuente": "naranjax",
+   "titulo": "2x1 en Cinemark todos los días",
+   "comercio": "Cinemark",
+   "rubro": "entretenimiento",
+   "tipo": "2x1",
+   "emisores": [
+    "naranjax"
+   ],
+   "url": "https://www.naranjax.com/"
+  },
+  {
+   "id": "naranjax:mcdonald-s-hasta-30-off-en-combos-de-mcdonald-s",
+   "fuente": "naranjax",
+   "titulo": "Hasta 30% OFF en combos de McDonald's",
+   "comercio": "McDonald's",
+   "rubro": "gastronomia",
+   "porcentaje": 30.0,
+   "emisores": [
+    "naranjax"
+   ],
+   "url": "https://www.naranjax.com/"
+  },
+  {
+   "id": "sportclub:comercios-adheridos-descuentos-en-comercios-adheridos",
+   "fuente": "sportclub",
+   "titulo": "Descuentos en comercios adheridos",
+   "comercio": "Comercios adheridos",
+   "porcentaje": 50.0,
+   "membresias": [
+    "sportclub"
+   ],
+   "url": "https://www.sportclub.com.ar/",
+   "condiciones": "Hasta 50% de descuento en locales adheridos al programa de beneficios SportClub."
+  },
+  {
+   "id": "supervielle:mercado-libre-hasta-12-cuotas-en-tienda-supervielle-de-mercado-libre",
+   "fuente": "supervielle",
+   "titulo": "Hasta 12 Cuotas en Tienda Supervielle de Mercado Libre",
+   "comercio": "Mercado Libre",
+   "tipo": "cuotas",
+   "emisores": [
+    "supervielle"
+   ],
+   "url": "https://www.supervielle.com.ar/",
+   "condiciones": "Financiación de compras en la Tienda Supervielle de Mercado Libre en hasta 12 cuotas."
   }
  ]
 }

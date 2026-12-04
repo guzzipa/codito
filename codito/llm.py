@@ -10,7 +10,8 @@ import os
 
 
 def modelos(var: str = "CODITO_MODEL") -> list[str]:
-    raw = os.environ.get(var) or os.environ.get("CODITO_MODEL") or "anthropic/claude-sonnet-5-5"
+    raw = (os.environ.get(var) or os.environ.get("CODITO_MODEL")
+           or "gemini/gemini-3.5-flash-lite,groq/openai/gpt-oss-120b")  # free tiers por defecto
     return [m.strip() for m in raw.split(",") if m.strip()]
 
 

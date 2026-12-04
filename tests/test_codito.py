@@ -282,3 +282,10 @@ def test_extractor_rescata_json_truncado_y_filtra():
                 '{"titulo":"20% en Café","comercio":"Café","porcen')
     promos, _ = extraer("x", fuente="galicia", url="u", completion=lambda p: truncado)
     assert [(p.comercio, p.cuotas_sin_interes) for p in promos] == [("COTO", 18)]
+
+
+def test_dos_por_uno_cuenta_como_ahorro():
+    p = Promo(id="x:cine", fuente="x", titulo="2x1 en Cinemark", comercio="Cinemark", tipo="2x1", emisores=["naranjax"])
+    recs = engine.mejor_forma_de_pago([p], comercio="cinemark", monto=30_000, fecha=MIE,
+                                      perfil=perfil(("naranjax", "visa", "credito")))
+    assert recs and recs[0].ahorro_total == 15_000 and "2x1" in recs[0].detalle[0].nota

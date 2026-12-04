@@ -29,7 +29,7 @@ NOMBRES = {"clarin365": "Clarín 365", "clublanacion": "Club LA NACION", "sportc
 BILLETERA_NOMBRE = {"modo": "MODO", "mercadopago": "Mercado Pago", "cuentadni": "Cuenta DNI",
                     "personalpay": "Personal Pay", "naranjax": "Naranja X", "googlepay": "Google Pay"}
 GENERICOS = {"comercios adheridos", "supermercados", "combustibles", "farmacias", "transporte",
-             "estaciones de servicio", "gastronomia", "mercado municipal"}
+             "estaciones de servicio", "gastronomia"}
 
 
 def norm(s: Optional[str]) -> str:
@@ -156,6 +156,8 @@ class Ahorro:
 def ahorro_de(p: Promo, monto: float, tope_usado: float = 0.0) -> Ahorro:
     if p.compra_minima and monto < p.compra_minima:
         return Ahorro(p, 0.0, False, f"compra mínima {pesos(p.compra_minima)}")
+    if p.tipo == TipoBeneficio.dos_por_uno and not p.porcentaje:
+        return Ahorro(p, monto / 2, False, "2x1: el ahorro es la mitad si llevás 2 unidades")
     if p.tipo in (TipoBeneficio.cuotas,) or not p.porcentaje:
         return Ahorro(p, 0.0, False, f"{p.cuotas_sin_interes} cuotas sin interés" if p.cuotas_sin_interes else "")
     bruto = monto * p.porcentaje / 100

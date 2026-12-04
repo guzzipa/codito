@@ -14,6 +14,7 @@ from __future__ import annotations
 import json
 import os
 import re
+from datetime import date
 
 from pydantic import ValidationError
 
@@ -121,6 +122,9 @@ def extraer(texto: str, *, fuente: str, url: str, defaults: dict | None = None,
                 _, pct, cuotas = parse_beneficio(p.titulo)
                 p = p.model_copy(update={"cuotas_sin_interes": p.cuotas_sin_interes or cuotas,
                                          "porcentaje": p.porcentaje if p.porcentaje is not None else pct})
+            if p.vigencia_hasta and p.vigencia_hasta < date.today():
+                errores.append(f"vencida ({p.vigencia_hasta}): {p.titulo[:60]}")
+                continue
             if _es_promo_util(p):
                 promos.append(p)
     # dedupe por id

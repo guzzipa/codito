@@ -1,6 +1,34 @@
 {
- "generado": "2026-12-04T22:45:25+00:00",
+ "generado": "2026-12-04T23:07:49+00:00",
  "promos": [
+  {
+   "id": "aca:automovil-club-argentino-5pcdescuento-d0123456",
+   "fuente": "aca",
+   "titulo": "5% de Descuento en Combustibles",
+   "comercio": "Automóvil Club Argentino",
+   "rubro": "combustible",
+   "porcentaje": 5.0,
+   "dias": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "membresias": [
+    "aca"
+   ],
+   "segmentos": [
+    "socios"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "url": "https://www.aca.org.ar/descuento-combustibles/",
+   "condiciones": "5% de descuento en combustibles líquidos presentando carnet de socio o QR desde la app. Con cualquier modalidad de pago."
+  },
   {
    "id": "aca:automovil-club-argentino-aca-10pcdescuento-d",
    "fuente": "aca",
@@ -17,7 +45,51 @@
     "presencial"
    ],
    "url": "https://www.aca.org.ar/descuento-tiendas/",
-   "condiciones": "Presentando carnet de socio. Todos los días del año. Con cualquier modalidad de pago. Sin tope mensual. En tiendas adheridas."
+   "condiciones": "Presentando carnet de socio. Todos los días del año. Con cualquier modalidad de pago. Sin tope mensual. En tiendas adheridas.",
+   "_faltas": 1
+  },
+  {
+   "id": "aca:automovil-club-argentino-aca-10pcdescuento-d0123456",
+   "fuente": "aca",
+   "titulo": "10% de Descuento en Tiendas ACA",
+   "comercio": "Automóvil Club Argentino (ACA)",
+   "porcentaje": 10.0,
+   "dias": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "membresias": [
+    "aca"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "url": "https://www.aca.org.ar/descuento-tiendas/",
+   "condiciones": "Presentando carnet de socio. Todos los días del año. Sin tope mensual. Cualquier modalidad de pago."
+  },
+  {
+   "id": "aca:pardo-producciones-25pcdescuento-d",
+   "fuente": "aca",
+   "titulo": "25% OFF en obras de Pardo Producciones",
+   "comercio": "Pardo Producciones",
+   "rubro": "entretenimiento",
+   "porcentaje": 25.0,
+   "membresias": [
+    "aca"
+   ],
+   "segmentos": [
+    "socios"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "url": "https://www.aca.org.ar/",
+   "condiciones": "25% OFF en entradas para las obras de Pardo Producciones para socios del ACA."
   },
   {
    "id": "aca:sportclub-25pcdescuento-d",
@@ -38,7 +110,34 @@
     "online"
    ],
    "url": "https://www.aca.org.ar/aca-te-cuida/",
-   "condiciones": "Acceso a más de 800 sedes. Beneficio válido todo el año."
+   "condiciones": "Acceso a más de 800 sedes. Beneficio válido todo el año.",
+   "_faltas": 1
+  },
+  {
+   "id": "aca:sportclub-25pcdescuento-d0123456",
+   "fuente": "aca",
+   "titulo": "25% OFF en Planes Flex, Plus y Total SportClub",
+   "comercio": "SportClub",
+   "rubro": "deportes",
+   "porcentaje": 25.0,
+   "dias": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "membresias": [
+    "aca",
+    "sportclub"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "url": "https://www.aca.org.ar/aca-te-cuida/",
+   "condiciones": "Válido para planes Flex, Plus y Total en la red de sedes. Exclusivo socios del ACA. Todo el año."
   },
   {
    "id": "aca:sportclub-50pcdescuento-d",
@@ -64,7 +163,59 @@
     "provincia de buenos aires"
    ],
    "url": "https://www.aca.org.ar/aca-te-cuida/",
-   "condiciones": "Válido en sedes Flores (CABA), Luro (Mar del Plata), San Luis (Ciudad de San Luis) y Quilmes (PBA). Beneficio válido todo el año."
+   "condiciones": "Válido en sedes Flores (CABA), Luro (Mar del Plata), San Luis (Ciudad de San Luis) y Quilmes (PBA). Beneficio válido todo el año.",
+   "_faltas": 1
+  },
+  {
+   "id": "aca:sportclub-50pcdescuento-d0123456",
+   "fuente": "aca",
+   "titulo": "50% OFF en Plan Local SportClub",
+   "comercio": "SportClub",
+   "rubro": "deportes",
+   "porcentaje": 50.0,
+   "dias": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "membresias": [
+    "aca",
+    "sportclub"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "zonas": [
+    "caba",
+    "mar del plata",
+    "ciudad de san luis",
+    "quilmes"
+   ],
+   "url": "https://www.aca.org.ar/aca-te-cuida/",
+   "condiciones": "Válido en sedes Flores (CABA), Luro (Mar del Plata), San Luis y Quilmes. Exclusivo socios del ACA. Todo el año."
+  },
+  {
+   "id": "aca:teatro-el-tronador-50pcdescuento-d",
+   "fuente": "aca",
+   "titulo": "50% OFF en entradas para OTHELO",
+   "comercio": "Teatro El Tronador",
+   "rubro": "entretenimiento",
+   "porcentaje": 50.0,
+   "membresias": [
+    "aca"
+   ],
+   "segmentos": [
+    "socios"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "url": "https://www.aca.org.ar/",
+   "condiciones": "5% OFF en entradas para OTHELO, válido para socio y un acompañante."
   },
   {
    "id": "clarin365:avon-10pcdescuento-d",
@@ -80,12 +231,47 @@
     "presencial"
    ],
    "url": "https://365.clarin.com/",
-   "condiciones": ""
+   "condiciones": "",
+   "_faltas": 1
+  },
+  {
+   "id": "clarin365:avon-15pcdescuento-d",
+   "fuente": "clarin365",
+   "titulo": "Avon",
+   "comercio": "Avon",
+   "rubro": "salud_belleza",
+   "porcentaje": 15.0,
+   "membresias": [
+    "clarin365"
+   ],
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "url": "https://365.clarin.com/",
+   "condiciones": "Hasta 15% de descuento con 365"
+  },
+  {
+   "id": "clarin365:azzaro-25pcdescuento-d",
+   "fuente": "clarin365",
+   "titulo": "Azzaro",
+   "comercio": "Azzaro",
+   "rubro": "salud_belleza",
+   "porcentaje": 25.0,
+   "membresias": [
+    "clarin365"
+   ],
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "url": "https://365.clarin.com/",
+   "condiciones": "25% de descuento con 365"
   },
   {
    "id": "clarin365:buquebus-15pcdescuento-d",
    "fuente": "clarin365",
-   "titulo": "Descuento en Buquebus",
+   "titulo": "Buquebus",
    "comercio": "Buquebus",
    "rubro": "turismo",
    "porcentaje": 15.0,
@@ -97,7 +283,7 @@
     "online"
    ],
    "url": "https://365.clarin.com/",
-   "condiciones": ""
+   "condiciones": "15% de descuento con 365"
   },
   {
    "id": "clarin365:catycan-15pcdescuento-d",
@@ -113,7 +299,26 @@
     "presencial"
    ],
    "url": "https://365.clarin.com/",
-   "condiciones": ""
+   "condiciones": "",
+   "_faltas": 1
+  },
+  {
+   "id": "clarin365:chelatto-30pc2x1-d",
+   "fuente": "clarin365",
+   "titulo": "Chelatto",
+   "comercio": "Chelatto",
+   "rubro": "gastronomia",
+   "tipo": "2x1",
+   "porcentaje": 30.0,
+   "membresias": [
+    "clarin365"
+   ],
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "url": "https://365.clarin.com/",
+   "condiciones": "2x1 y hasta 30% de descuento con 365"
   },
   {
    "id": "clarin365:chelatto-pc2x1-d",
@@ -129,12 +334,13 @@
     "presencial"
    ],
    "url": "https://365.clarin.com/",
-   "condiciones": ""
+   "condiciones": "",
+   "_faltas": 1
   },
   {
    "id": "clarin365:chungo-20pcdescuento-d",
    "fuente": "clarin365",
-   "titulo": "Descuento en Chungo",
+   "titulo": "Chungo",
    "comercio": "Chungo",
    "rubro": "gastronomia",
    "porcentaje": 20.0,
@@ -142,15 +348,16 @@
     "clarin365"
    ],
    "canales": [
-    "presencial"
+    "presencial",
+    "online"
    ],
    "url": "https://365.clarin.com/",
-   "condiciones": ""
+   "condiciones": "Hasta 20% de descuento con 365"
   },
   {
    "id": "clarin365:civitatis-10pcdescuento-d",
    "fuente": "clarin365",
-   "titulo": "Descuento en Civitatis",
+   "titulo": "Civitatis",
    "comercio": "Civitatis",
    "rubro": "turismo",
    "porcentaje": 10.0,
@@ -158,15 +365,16 @@
     "clarin365"
    ],
    "canales": [
+    "presencial",
     "online"
    ],
    "url": "https://365.clarin.com/",
-   "condiciones": ""
+   "condiciones": "10% de descuento con 365"
   },
   {
    "id": "clarin365:colonia-express-25pcdescuento-d",
    "fuente": "clarin365",
-   "titulo": "Descuento en Colonia Express",
+   "titulo": "Colonia Express",
    "comercio": "Colonia Express",
    "rubro": "turismo",
    "porcentaje": 25.0,
@@ -178,7 +386,24 @@
     "online"
    ],
    "url": "https://365.clarin.com/",
-   "condiciones": ""
+   "condiciones": "Hasta 25% de descuento con 365"
+  },
+  {
+   "id": "clarin365:comic-con-argentina-pc2x1-d",
+   "fuente": "clarin365",
+   "titulo": "Comic Con Argentina 2026",
+   "comercio": "Comic Con Argentina",
+   "rubro": "entretenimiento",
+   "tipo": "2x1",
+   "membresias": [
+    "clarin365"
+   ],
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "url": "https://365.clarin.com/",
+   "condiciones": "2x1 con 365"
   },
   {
    "id": "clarin365:days-inn-15pcdescuento-d",
@@ -194,12 +419,30 @@
     "presencial"
    ],
    "url": "https://365.clarin.com/",
-   "condiciones": ""
+   "condiciones": "",
+   "_faltas": 1
+  },
+  {
+   "id": "clarin365:estilo-pilar-25pcdescuento-d",
+   "fuente": "clarin365",
+   "titulo": "Estilo Pilar",
+   "comercio": "Estilo Pilar",
+   "rubro": "hogar",
+   "porcentaje": 25.0,
+   "membresias": [
+    "clarin365"
+   ],
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "url": "https://365.clarin.com/",
+   "condiciones": "25% de descuento con 365"
   },
   {
    "id": "clarin365:farmacia-selma-10pcdescuento-d",
    "fuente": "clarin365",
-   "titulo": "Descuento en Farmacia Selma",
+   "titulo": "Farmacia Selma",
    "comercio": "Farmacia Selma",
    "rubro": "farmacias",
    "porcentaje": 10.0,
@@ -207,15 +450,16 @@
     "clarin365"
    ],
    "canales": [
-    "presencial"
+    "presencial",
+    "online"
    ],
    "url": "https://365.clarin.com/",
-   "condiciones": ""
+   "condiciones": "10% de descuento con 365"
   },
   {
    "id": "clarin365:farmacity-10pcdescuento-d26",
    "fuente": "clarin365",
-   "titulo": "Descuento en Farmacity",
+   "titulo": "Farmacity",
    "comercio": "Farmacity",
    "rubro": "farmacias",
    "porcentaje": 10.0,
@@ -231,7 +475,7 @@
     "online"
    ],
    "url": "https://365.clarin.com/",
-   "condiciones": "Válido en sucursales y tienda online. Pedí tu cupón. Miércoles y domingos."
+   "condiciones": "Miércoles y Domingos. 10% de descuento. Válido en sucursales y tienda online."
   },
   {
    "id": "clarin365:farmaonline-10pcdescuento-d",
@@ -248,12 +492,30 @@
     "online"
    ],
    "url": "https://365.clarin.com/",
-   "condiciones": ""
+   "condiciones": "",
+   "_faltas": 1
+  },
+  {
+   "id": "clarin365:farmaonline-15pcdescuento-d",
+   "fuente": "clarin365",
+   "titulo": "Farmaonline",
+   "comercio": "Farmaonline",
+   "rubro": "farmacias",
+   "porcentaje": 15.0,
+   "membresias": [
+    "clarin365"
+   ],
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "url": "https://365.clarin.com/",
+   "condiciones": "Hasta 15% de descuento con 365"
   },
   {
    "id": "clarin365:grido-helado-15pcdescuento-d",
    "fuente": "clarin365",
-   "titulo": "Descuento en Grido Helado",
+   "titulo": "Grido Helado",
    "comercio": "Grido Helado",
    "rubro": "gastronomia",
    "porcentaje": 15.0,
@@ -261,15 +523,16 @@
     "clarin365"
    ],
    "canales": [
-    "presencial"
+    "presencial",
+    "online"
    ],
    "url": "https://365.clarin.com/",
-   "condiciones": ""
+   "condiciones": "15% de descuento con 365"
   },
   {
    "id": "clarin365:heladeria-italia-15pcdescuento-d",
    "fuente": "clarin365",
-   "titulo": "Descuento en Heladería Italia",
+   "titulo": "Heladería Italia",
    "comercio": "Heladería Italia",
    "rubro": "gastronomia",
    "porcentaje": 15.0,
@@ -277,10 +540,11 @@
     "clarin365"
    ],
    "canales": [
-    "presencial"
+    "presencial",
+    "online"
    ],
    "url": "https://365.clarin.com/",
-   "condiciones": ""
+   "condiciones": "15% de descuento con 365"
   },
   {
    "id": "clarin365:howard-johnson-15pcdescuento-d",
@@ -296,12 +560,30 @@
     "presencial"
    ],
    "url": "https://365.clarin.com/",
-   "condiciones": ""
+   "condiciones": "",
+   "_faltas": 1
+  },
+  {
+   "id": "clarin365:howard-johnson-20pcdescuento-d",
+   "fuente": "clarin365",
+   "titulo": "Howard Johnson",
+   "comercio": "Howard Johnson",
+   "rubro": "turismo",
+   "porcentaje": 20.0,
+   "membresias": [
+    "clarin365"
+   ],
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "url": "https://365.clarin.com/",
+   "condiciones": "Hasta 20% de descuento con 365"
   },
   {
    "id": "clarin365:isadora-15pcdescuento-d",
    "fuente": "clarin365",
-   "titulo": "Descuento en Isadora",
+   "titulo": "Isadora",
    "comercio": "Isadora",
    "rubro": "indumentaria",
    "porcentaje": 15.0,
@@ -309,10 +591,11 @@
     "clarin365"
    ],
    "canales": [
-    "presencial"
+    "presencial",
+    "online"
    ],
    "url": "https://365.clarin.com/",
-   "condiciones": ""
+   "condiciones": "15% de descuento con 365"
   },
   {
    "id": "clarin365:jetsmart-20pcdescuento-d",
@@ -329,12 +612,30 @@
     "online"
    ],
    "url": "https://365.clarin.com/",
-   "condiciones": ""
+   "condiciones": "",
+   "_faltas": 1
+  },
+  {
+   "id": "clarin365:jetsmart-30pcdescuento-d",
+   "fuente": "clarin365",
+   "titulo": "JetSmart",
+   "comercio": "JetSmart",
+   "rubro": "turismo",
+   "porcentaje": 30.0,
+   "membresias": [
+    "clarin365"
+   ],
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "url": "https://365.clarin.com/",
+   "condiciones": "Hasta 30% de descuento con 365"
   },
   {
    "id": "clarin365:kainos-20pcdescuento-d",
    "fuente": "clarin365",
-   "titulo": "Descuento en Kainos",
+   "titulo": "Kainos",
    "comercio": "Kainos",
    "rubro": "gastronomia",
    "porcentaje": 20.0,
@@ -342,15 +643,16 @@
     "clarin365"
    ],
    "canales": [
-    "presencial"
+    "presencial",
+    "online"
    ],
    "url": "https://365.clarin.com/",
-   "condiciones": ""
+   "condiciones": "20% de descuento con 365"
   },
   {
    "id": "clarin365:lacoste-15pcdescuento-d",
    "fuente": "clarin365",
-   "titulo": "Descuento en Lacoste",
+   "titulo": "Lacoste",
    "comercio": "Lacoste",
    "rubro": "indumentaria",
    "porcentaje": 15.0,
@@ -358,15 +660,16 @@
     "clarin365"
    ],
    "canales": [
-    "presencial"
+    "presencial",
+    "online"
    ],
    "url": "https://365.clarin.com/",
-   "condiciones": ""
+   "condiciones": "15% de descuento con 365"
   },
   {
    "id": "clarin365:lidherma-10pcdescuento-d",
    "fuente": "clarin365",
-   "titulo": "Descuento en Lidherma",
+   "titulo": "Lidherma",
    "comercio": "Lidherma",
    "rubro": "salud_belleza",
    "porcentaje": 10.0,
@@ -374,10 +677,45 @@
     "clarin365"
    ],
    "canales": [
-    "presencial"
+    "presencial",
+    "online"
    ],
    "url": "https://365.clarin.com/",
-   "condiciones": ""
+   "condiciones": "10% de descuento con 365"
+  },
+  {
+   "id": "clarin365:mafalda-inmersiva-pc2x1-d",
+   "fuente": "clarin365",
+   "titulo": "Mafalda Inmersiva",
+   "comercio": "Mafalda Inmersiva",
+   "rubro": "entretenimiento",
+   "tipo": "2x1",
+   "membresias": [
+    "clarin365"
+   ],
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "url": "https://365.clarin.com/",
+   "condiciones": "2x1 con 365"
+  },
+  {
+   "id": "clarin365:margarita-20pcdescuento-d",
+   "fuente": "clarin365",
+   "titulo": "Margarita",
+   "comercio": "Margarita",
+   "rubro": "indumentaria",
+   "porcentaje": 20.0,
+   "membresias": [
+    "clarin365"
+   ],
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "url": "https://365.clarin.com/",
+   "condiciones": "20% de descuento con 365"
   },
   {
    "id": "clarin365:mi-vet-shop-40pcdescuento-d",
@@ -393,7 +731,8 @@
     "presencial"
    ],
    "url": "https://365.clarin.com/",
-   "condiciones": ""
+   "condiciones": "",
+   "_faltas": 1
   },
   {
    "id": "clarin365:munchi-s-20pcdescuento-d",
@@ -409,7 +748,25 @@
     "presencial"
    ],
    "url": "https://365.clarin.com/",
-   "condiciones": ""
+   "condiciones": "",
+   "_faltas": 1
+  },
+  {
+   "id": "clarin365:munchi-s-25pcdescuento-d",
+   "fuente": "clarin365",
+   "titulo": "Munchi´s",
+   "comercio": "Munchi´s",
+   "rubro": "gastronomia",
+   "porcentaje": 25.0,
+   "membresias": [
+    "clarin365"
+   ],
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "url": "https://365.clarin.com/",
+   "condiciones": "Hasta 25% de descuento con 365"
   },
   {
    "id": "clarin365:natura-20pcdescuento-d",
@@ -425,7 +782,25 @@
     "presencial"
    ],
    "url": "https://365.clarin.com/",
-   "condiciones": ""
+   "condiciones": "",
+   "_faltas": 1
+  },
+  {
+   "id": "clarin365:natura-25pcdescuento-d",
+   "fuente": "clarin365",
+   "titulo": "Natura",
+   "comercio": "Natura",
+   "rubro": "salud_belleza",
+   "porcentaje": 25.0,
+   "membresias": [
+    "clarin365"
+   ],
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "url": "https://365.clarin.com/",
+   "condiciones": "Hasta 25% de descuento con 365"
   },
   {
    "id": "clarin365:natural-life-10pcdescuento-d",
@@ -441,7 +816,8 @@
     "presencial"
    ],
    "url": "https://365.clarin.com/",
-   "condiciones": ""
+   "condiciones": "",
+   "_faltas": 1
   },
   {
    "id": "clarin365:nescafe-dolce-gusto-10pcdescuento-d",
@@ -457,7 +833,25 @@
     "presencial"
    ],
    "url": "https://365.clarin.com/",
-   "condiciones": ""
+   "condiciones": "",
+   "_faltas": 1
+  },
+  {
+   "id": "clarin365:nescafe-dolce-gusto-15pcdescuento-d",
+   "fuente": "clarin365",
+   "titulo": "Nescafé Dolce Gusto",
+   "comercio": "Nescafé Dolce Gusto",
+   "rubro": "gastronomia",
+   "porcentaje": 15.0,
+   "membresias": [
+    "clarin365"
+   ],
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "url": "https://365.clarin.com/",
+   "condiciones": "Hasta 15% de descuento con 365"
   },
   {
    "id": "clarin365:nutrican-10pcdescuento-d",
@@ -473,12 +867,31 @@
     "presencial"
    ],
    "url": "https://365.clarin.com/",
-   "condiciones": ""
+   "condiciones": "",
+   "_faltas": 1
+  },
+  {
+   "id": "clarin365:open-english-85pc2x1-d",
+   "fuente": "clarin365",
+   "titulo": "Open English",
+   "comercio": "Open English",
+   "rubro": "educacion",
+   "tipo": "2x1",
+   "porcentaje": 85.0,
+   "membresias": [
+    "clarin365"
+   ],
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "url": "https://365.clarin.com/",
+   "condiciones": "85% y 2x1 con 365"
   },
   {
    "id": "clarin365:openfarma-15pcdescuento-d",
    "fuente": "clarin365",
-   "titulo": "Descuento en OpenFarma",
+   "titulo": "OpenFarma",
    "comercio": "OpenFarma",
    "rubro": "farmacias",
    "porcentaje": 15.0,
@@ -486,10 +899,11 @@
     "clarin365"
    ],
    "canales": [
-    "presencial"
+    "presencial",
+    "online"
    ],
    "url": "https://365.clarin.com/",
-   "condiciones": ""
+   "condiciones": "15% de descuento con 365"
   },
   {
    "id": "clarin365:petba-10pcdescuento-d",
@@ -505,7 +919,8 @@
     "presencial"
    ],
    "url": "https://365.clarin.com/",
-   "condiciones": ""
+   "condiciones": "",
+   "_faltas": 1
   },
   {
    "id": "clarin365:petscenter-5pcdescuento-d",
@@ -521,7 +936,8 @@
     "presencial"
    ],
    "url": "https://365.clarin.com/",
-   "condiciones": ""
+   "condiciones": "",
+   "_faltas": 1
   },
   {
    "id": "clarin365:pigmento-10pcdescuento-d",
@@ -537,12 +953,13 @@
     "presencial"
    ],
    "url": "https://365.clarin.com/",
-   "condiciones": ""
+   "condiciones": "",
+   "_faltas": 1
   },
   {
    "id": "clarin365:podio-helado-genuino-20pcdescuento-d",
    "fuente": "clarin365",
-   "titulo": "Descuento en Podio. Helado Genuino",
+   "titulo": "Podio. Helado Genuino",
    "comercio": "Podio. Helado Genuino",
    "rubro": "gastronomia",
    "porcentaje": 20.0,
@@ -550,15 +967,16 @@
     "clarin365"
    ],
    "canales": [
-    "presencial"
+    "presencial",
+    "online"
    ],
    "url": "https://365.clarin.com/",
-   "condiciones": ""
+   "condiciones": "20% de descuento con 365"
   },
   {
    "id": "clarin365:samsung-10pcdescuento-d",
    "fuente": "clarin365",
-   "titulo": "Descuento en Samsung",
+   "titulo": "Samsung",
    "comercio": "Samsung",
    "rubro": "electro",
    "porcentaje": 10.0,
@@ -566,15 +984,16 @@
     "clarin365"
    ],
    "canales": [
-    "presencial"
+    "presencial",
+    "online"
    ],
    "url": "https://365.clarin.com/",
-   "condiciones": ""
+   "condiciones": "10% de descuento con 365"
   },
   {
    "id": "clarin365:sensu-sushi-20pcdescuento-d",
    "fuente": "clarin365",
-   "titulo": "Descuento en Sensu Sushi",
+   "titulo": "Sensu Sushi",
    "comercio": "Sensu Sushi",
    "rubro": "gastronomia",
    "porcentaje": 20.0,
@@ -582,15 +1001,32 @@
     "clarin365"
    ],
    "canales": [
-    "presencial"
+    "presencial",
+    "online"
    ],
    "url": "https://365.clarin.com/",
-   "condiciones": "¡Todos los días!"
+   "condiciones": "¡Todos los días! 20% de descuento con 365"
+  },
+  {
+   "id": "clarin365:shopee-60pcdescuento-d",
+   "fuente": "clarin365",
+   "titulo": "Shopee",
+   "comercio": "Shopee",
+   "porcentaje": 60.0,
+   "membresias": [
+    "clarin365"
+   ],
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "url": "https://365.clarin.com/",
+   "condiciones": "60% de descuento con 365"
   },
   {
    "id": "clarin365:simplicity-10pcdescuento-d",
    "fuente": "clarin365",
-   "titulo": "Descuento en Simplicity",
+   "titulo": "Simplicity",
    "comercio": "Simplicity",
    "rubro": "farmacias",
    "porcentaje": 10.0,
@@ -598,15 +1034,16 @@
     "clarin365"
    ],
    "canales": [
-    "presencial"
+    "presencial",
+    "online"
    ],
    "url": "https://365.clarin.com/",
-   "condiciones": ""
+   "condiciones": "10% de descuento con 365"
   },
   {
    "id": "clarin365:sony-store-10pcdescuento-d",
    "fuente": "clarin365",
-   "titulo": "Descuento en Sony Store",
+   "titulo": "Sony Store",
    "comercio": "Sony Store",
    "rubro": "electro",
    "porcentaje": 10.0,
@@ -614,15 +1051,16 @@
     "clarin365"
    ],
    "canales": [
-    "presencial"
+    "presencial",
+    "online"
    ],
    "url": "https://365.clarin.com/",
-   "condiciones": ""
+   "condiciones": "Hasta 10% de descuento con 365"
   },
   {
    "id": "clarin365:termas-cacheuta-10pcdescuento-d",
    "fuente": "clarin365",
-   "titulo": "Descuento en Termas Cacheuta",
+   "titulo": "Termas Cacheuta",
    "comercio": "Termas Cacheuta",
    "rubro": "turismo",
    "porcentaje": 10.0,
@@ -630,10 +1068,11 @@
     "clarin365"
    ],
    "canales": [
-    "presencial"
+    "presencial",
+    "online"
    ],
    "url": "https://365.clarin.com/",
-   "condiciones": ""
+   "condiciones": "10% de descuento con 365"
   },
   {
    "id": "clarin365:unipet-15pcdescuento-d",
@@ -649,12 +1088,13 @@
     "presencial"
    ],
    "url": "https://365.clarin.com/",
-   "condiciones": ""
+   "condiciones": "",
+   "_faltas": 1
   },
   {
    "id": "clarin365:yenny-el-ateneo-10pcdescuento-d",
    "fuente": "clarin365",
-   "titulo": "Descuento en Yenny - El Ateneo",
+   "titulo": "Yenny - El Ateneo",
    "comercio": "Yenny - El Ateneo",
    "rubro": "jugueterias_librerias",
    "porcentaje": 10.0,
@@ -662,15 +1102,16 @@
     "clarin365"
    ],
    "canales": [
-    "presencial"
+    "presencial",
+    "online"
    ],
    "url": "https://365.clarin.com/",
-   "condiciones": ""
+   "condiciones": "10% de descuento con 365"
   },
   {
    "id": "clublanacion:aldos-wine-bar-20pcdescuento-d",
    "fuente": "clublanacion",
-   "titulo": "20% de descuento en Aldo's Wine Bar",
+   "titulo": "20% en Aldo's Wine Bar",
    "comercio": "Aldo's Wine Bar",
    "rubro": "gastronomia",
    "porcentaje": 20.0,
@@ -686,9 +1127,9 @@
   {
    "id": "clublanacion:always-rent-a-car-10pcdescuento-d",
    "fuente": "clublanacion",
-   "titulo": "10% de descuento en Always Rent a Car",
-   "comercio": "Always Rent a Car",
-   "rubro": "transporte",
+   "titulo": "10% en Always Rent A Car",
+   "comercio": "Always Rent A Car",
+   "rubro": "turismo",
    "porcentaje": 10.0,
    "membresias": [
     "clublanacion"
@@ -702,7 +1143,7 @@
   {
    "id": "clublanacion:andreani-30pcdescuento-d",
    "fuente": "clublanacion",
-   "titulo": "30% de descuento en Andreani",
+   "titulo": "30% en Andreani",
    "comercio": "Andreani",
    "rubro": "transporte",
    "porcentaje": 30.0,
@@ -718,7 +1159,7 @@
   {
    "id": "clublanacion:arcor-en-casa-15pcdescuento-d",
    "fuente": "clublanacion",
-   "titulo": "15% de descuento en Arcor en Casa",
+   "titulo": "15% en Arcor en Casa",
    "comercio": "Arcor en Casa",
    "rubro": "supermercados",
    "porcentaje": 15.0,
@@ -734,22 +1175,24 @@
   {
    "id": "clublanacion:army-30pcdescuento-d",
    "fuente": "clublanacion",
-   "titulo": "Hasta 30% de descuento en Army",
+   "titulo": "Hasta 30% en Army",
    "comercio": "Army",
+   "rubro": "indumentaria",
    "porcentaje": 30.0,
    "membresias": [
     "clublanacion"
    ],
    "canales": [
-    "presencial"
+    "presencial",
+    "online"
    ],
    "url": "https://club.lanacion.com.ar/",
-   "condiciones": "Hasta 30% de descuento en Army."
+   "condiciones": "Hasta 30% de descuento en Army"
   },
   {
    "id": "clublanacion:beauty-web-20pcdescuento-d",
    "fuente": "clublanacion",
-   "titulo": "20% de descuento en Beauty Web",
+   "titulo": "20% en Beauty Web",
    "comercio": "Beauty Web",
    "rubro": "salud_belleza",
    "porcentaje": 20.0,
@@ -757,30 +1200,32 @@
     "clublanacion"
    ],
    "canales": [
-    "presencial"
+    "presencial",
+    "online"
    ],
    "url": "https://club.lanacion.com.ar/",
-   "condiciones": "20% de descuento en Beauty Web."
+   "condiciones": "20% de descuento en Beauty Web"
   },
   {
    "id": "clublanacion:bon-marche-15pcdescuento-d",
    "fuente": "clublanacion",
-   "titulo": "15% de descuento en Bon Marché",
+   "titulo": "15% en Bon Marché",
    "comercio": "Bon Marché",
    "porcentaje": 15.0,
    "membresias": [
     "clublanacion"
    ],
    "canales": [
-    "presencial"
+    "presencial",
+    "online"
    ],
    "url": "https://club.lanacion.com.ar/",
-   "condiciones": "15% de descuento en Bon Marché."
+   "condiciones": "15% de descuento en Bon Marché"
   },
   {
    "id": "clublanacion:bonvivir-20pcdescuento-d",
    "fuente": "clublanacion",
-   "titulo": "Hasta 20% de descuento en Bonvivir",
+   "titulo": "Hasta 20% en Bonvivir",
    "comercio": "Bonvivir",
    "rubro": "gastronomia",
    "porcentaje": 20.0,
@@ -788,31 +1233,32 @@
     "clublanacion"
    ],
    "canales": [
-    "presencial"
+    "presencial",
+    "online"
    ],
    "url": "https://club.lanacion.com.ar/",
-   "condiciones": "Hasta 20% de descuento en Bonvivir."
+   "condiciones": "Hasta 20% de descuento en Bonvivir"
   },
   {
    "id": "clublanacion:bukito-20pcdescuento-d",
    "fuente": "clublanacion",
-   "titulo": "20% de descuento en Bukito",
+   "titulo": "20% en Bukito",
    "comercio": "Bukito",
-   "rubro": "jugueterias_librerias",
    "porcentaje": 20.0,
    "membresias": [
     "clublanacion"
    ],
    "canales": [
-    "presencial"
+    "presencial",
+    "online"
    ],
    "url": "https://club.lanacion.com.ar/",
-   "condiciones": "20% de descuento en Bukito."
+   "condiciones": "20% de descuento en Bukito"
   },
   {
    "id": "clublanacion:cabana-las-lilas-20pcdescuento-d",
    "fuente": "clublanacion",
-   "titulo": "20% de descuento en Cabaña Las Lilas",
+   "titulo": "20% en Cabaña Las Lilas",
    "comercio": "Cabaña Las Lilas",
    "rubro": "gastronomia",
    "porcentaje": 20.0,
@@ -820,46 +1266,50 @@
     "clublanacion"
    ],
    "canales": [
-    "presencial"
+    "presencial",
+    "online"
    ],
    "url": "https://club.lanacion.com.ar/",
-   "condiciones": "20% de descuento en Cabaña Las Lilas."
+   "condiciones": "20% de descuento en Cabaña Las Lilas"
   },
   {
    "id": "clublanacion:casa-pina-20pcdescuento-d",
    "fuente": "clublanacion",
-   "titulo": "20% de descuento en Casa Pina",
+   "titulo": "20% en Casa Pina",
    "comercio": "Casa Pina",
+   "rubro": "hogar",
    "porcentaje": 20.0,
    "membresias": [
     "clublanacion"
    ],
    "canales": [
-    "presencial"
+    "presencial",
+    "online"
    ],
    "url": "https://club.lanacion.com.ar/",
-   "condiciones": "20% de descuento en Casa Pina."
+   "condiciones": "20% de descuento en Casa Pina"
   },
   {
    "id": "clublanacion:cyan-hotel-de-las-americas-20pcdescuento-d",
    "fuente": "clublanacion",
-   "titulo": "Hasta 20% de descuento en Cyan Hotel de las Américas",
-   "comercio": "Cyan Hotel de las Américas",
+   "titulo": "Hasta 20% en Cyan Hotel De Las Américas",
+   "comercio": "Cyan Hotel De Las Américas",
    "rubro": "turismo",
    "porcentaje": 20.0,
    "membresias": [
     "clublanacion"
    ],
    "canales": [
-    "presencial"
+    "presencial",
+    "online"
    ],
    "url": "https://club.lanacion.com.ar/",
-   "condiciones": "Hasta 20% de descuento en Cyan Hotel de las Américas."
+   "condiciones": "Hasta 20% de descuento en Cyan Hotel De Las Américas"
   },
   {
    "id": "clublanacion:cyan-soho-neuquen-20pcdescuento-d",
    "fuente": "clublanacion",
-   "titulo": "Hasta 20% de descuento en Cyan Soho Neuquén",
+   "titulo": "Hasta 20% en Cyan Soho Neuquén",
    "comercio": "Cyan Soho Neuquén",
    "rubro": "turismo",
    "porcentaje": 20.0,
@@ -867,15 +1317,16 @@
     "clublanacion"
    ],
    "canales": [
-    "presencial"
+    "presencial",
+    "online"
    ],
    "url": "https://club.lanacion.com.ar/",
-   "condiciones": "Hasta 20% de descuento en Cyan Soho Neuquén."
+   "condiciones": "Hasta 20% de descuento en Cyan Soho Neuquén"
   },
   {
    "id": "clublanacion:de-vera-grill-20pcdescuento-d",
    "fuente": "clublanacion",
-   "titulo": "20% de descuento en De Vera Grill",
+   "titulo": "20% en De Vera Grill",
    "comercio": "De Vera Grill",
    "rubro": "gastronomia",
    "porcentaje": 20.0,
@@ -883,15 +1334,16 @@
     "clublanacion"
    ],
    "canales": [
-    "presencial"
+    "presencial",
+    "online"
    ],
    "url": "https://club.lanacion.com.ar/",
-   "condiciones": "20% de descuento en De Vera Grill."
+   "condiciones": "20% de descuento en De Vera Grill"
   },
   {
    "id": "clublanacion:edding-lamy-20pcdescuento-d",
    "fuente": "clublanacion",
-   "titulo": "Hasta 20% de descuento en Edding - Lamy",
+   "titulo": "Hasta 20% en Edding - Lamy",
    "comercio": "Edding - Lamy",
    "rubro": "jugueterias_librerias",
    "porcentaje": 20.0,
@@ -899,15 +1351,16 @@
     "clublanacion"
    ],
    "canales": [
-    "presencial"
+    "presencial",
+    "online"
    ],
    "url": "https://club.lanacion.com.ar/",
-   "condiciones": "Hasta 20% de descuento en Edding - Lamy."
+   "condiciones": "Hasta 20% de descuento en Edding - Lamy"
   },
   {
    "id": "clublanacion:el-gato-negro-20pcdescuento-d",
    "fuente": "clublanacion",
-   "titulo": "20% de descuento en El Gato Negro",
+   "titulo": "20% en El Gato Negro",
    "comercio": "El Gato Negro",
    "rubro": "gastronomia",
    "porcentaje": 20.0,
@@ -915,15 +1368,16 @@
     "clublanacion"
    ],
    "canales": [
-    "presencial"
+    "presencial",
+    "online"
    ],
    "url": "https://club.lanacion.com.ar/",
-   "condiciones": "20% de descuento en El Gato Negro."
+   "condiciones": "20% de descuento en El Gato Negro"
   },
   {
    "id": "clublanacion:el-mundo-del-juguete-20pcdescuento-d",
    "fuente": "clublanacion",
-   "titulo": "20% de descuento en El Mundo del Juguete",
+   "titulo": "20% en El Mundo del Juguete",
    "comercio": "El Mundo del Juguete",
    "rubro": "jugueterias_librerias",
    "porcentaje": 20.0,
@@ -931,15 +1385,16 @@
     "clublanacion"
    ],
    "canales": [
-    "presencial"
+    "presencial",
+    "online"
    ],
    "url": "https://club.lanacion.com.ar/",
-   "condiciones": "20% de descuento en El Mundo del Juguete."
+   "condiciones": "20% de descuento en El Mundo del Juguete"
   },
   {
    "id": "clublanacion:frappe-30pcdescuento-d",
    "fuente": "clublanacion",
-   "titulo": "Hasta 30% de descuento en Frappé",
+   "titulo": "Hasta 30% en Frappé",
    "comercio": "Frappé",
    "rubro": "gastronomia",
    "porcentaje": 30.0,
@@ -947,15 +1402,16 @@
     "clublanacion"
    ],
    "canales": [
-    "presencial"
+    "presencial",
+    "online"
    ],
    "url": "https://club.lanacion.com.ar/",
-   "condiciones": "Hasta 30% de descuento en Frappé."
+   "condiciones": "Hasta 30% de descuento en Frappé"
   },
   {
    "id": "clublanacion:generacion-20pcdescuento-d",
    "fuente": "clublanacion",
-   "titulo": "20% de descuento en Generación",
+   "titulo": "20% en Generación",
    "comercio": "Generación",
    "rubro": "entretenimiento",
    "porcentaje": 20.0,
@@ -963,15 +1419,16 @@
     "clublanacion"
    ],
    "canales": [
-    "presencial"
+    "presencial",
+    "online"
    ],
    "url": "https://club.lanacion.com.ar/",
-   "condiciones": "20% de descuento en la compra de entradas para GENERACIÓN!"
+   "condiciones": "20% de descuento en entradas para Generación"
   },
   {
    "id": "clublanacion:hausbrot-15pcdescuento-d",
    "fuente": "clublanacion",
-   "titulo": "15% de descuento en Hausbrot",
+   "titulo": "15% en Hausbrot",
    "comercio": "Hausbrot",
    "rubro": "gastronomia",
    "porcentaje": 15.0,
@@ -979,15 +1436,16 @@
     "clublanacion"
    ],
    "canales": [
-    "presencial"
+    "presencial",
+    "online"
    ],
    "url": "https://club.lanacion.com.ar/",
-   "condiciones": "15% de descuento en Hausbrot."
+   "condiciones": "15% de descuento en Hausbrot"
   },
   {
    "id": "clublanacion:home-collection-25pcdescuento-d",
    "fuente": "clublanacion",
-   "titulo": "Hasta 25% de descuento en Home Collection",
+   "titulo": "Hasta 25% en Home Collection",
    "comercio": "Home Collection",
    "rubro": "hogar",
    "porcentaje": 25.0,
@@ -995,15 +1453,16 @@
     "clublanacion"
    ],
    "canales": [
-    "presencial"
+    "presencial",
+    "online"
    ],
    "url": "https://club.lanacion.com.ar/",
-   "condiciones": "Hasta 25% de descuento en Home Collection."
+   "condiciones": "Hasta 25% de descuento en Home Collection"
   },
   {
    "id": "clublanacion:hoteles-de-gatos-mishmosos-15pcdescuento-d",
    "fuente": "clublanacion",
-   "titulo": "15% de descuento en Hoteles de Gatos - Mishmosos",
+   "titulo": "15% en Hoteles de Gatos - Mishmosos",
    "comercio": "Hoteles de Gatos - Mishmosos",
    "rubro": "mascotas",
    "porcentaje": 15.0,
@@ -1011,15 +1470,16 @@
     "clublanacion"
    ],
    "canales": [
-    "presencial"
+    "presencial",
+    "online"
    ],
    "url": "https://club.lanacion.com.ar/",
-   "condiciones": "15% de descuento en Hoteles de Gatos - Mishmosos."
+   "condiciones": "15% de descuento en Hoteles de Gatos - Mishmosos"
   },
   {
    "id": "clublanacion:la-cabrera-mendoza-15pcdescuento-d",
    "fuente": "clublanacion",
-   "titulo": "Hasta 15% de descuento en La Cabrera Mendoza",
+   "titulo": "Hasta 15% en La Cabrera Mendoza",
    "comercio": "La Cabrera Mendoza",
    "rubro": "gastronomia",
    "porcentaje": 15.0,
@@ -1027,10 +1487,11 @@
     "clublanacion"
    ],
    "canales": [
-    "presencial"
+    "presencial",
+    "online"
    ],
    "url": "https://club.lanacion.com.ar/",
-   "condiciones": "Hasta 15% de descuento en La Cabrera Mendoza."
+   "condiciones": "Hasta 15% de descuento en La Cabrera Mendoza"
   },
   {
    "id": "clublanacion:la-portena-pc2x1-d",
@@ -1043,15 +1504,16 @@
     "clublanacion"
    ],
    "canales": [
-    "presencial"
+    "presencial",
+    "online"
    ],
    "url": "https://club.lanacion.com.ar/",
-   "condiciones": "2x1 en La Porteña."
+   "condiciones": "2x1 en La Porteña"
   },
   {
    "id": "clublanacion:librerias-levalle-15pcdescuento-d",
    "fuente": "clublanacion",
-   "titulo": "15% de descuento en Librerías Levalle",
+   "titulo": "15% en Librerías Levalle",
    "comercio": "Librerías Levalle",
    "rubro": "jugueterias_librerias",
    "porcentaje": 15.0,
@@ -1059,15 +1521,16 @@
     "clublanacion"
    ],
    "canales": [
-    "presencial"
+    "presencial",
+    "online"
    ],
    "url": "https://club.lanacion.com.ar/",
-   "condiciones": "15% de descuento en Librerías Levalle."
+   "condiciones": "15% de descuento en Librerías Levalle"
   },
   {
    "id": "clublanacion:marchand-d-aromes-20pcdescuento-d",
    "fuente": "clublanacion",
-   "titulo": "20% de descuento en Marchand D’ Arômes",
+   "titulo": "20% en Marchand D’ Arômes",
    "comercio": "Marchand D’ Arômes",
    "rubro": "salud_belleza",
    "porcentaje": 20.0,
@@ -1075,15 +1538,16 @@
     "clublanacion"
    ],
    "canales": [
-    "presencial"
+    "presencial",
+    "online"
    ],
    "url": "https://club.lanacion.com.ar/",
-   "condiciones": "20% de descuento en Marchand D’ Arômes."
+   "condiciones": "20% de descuento en Marchand D’ Arômes"
   },
   {
    "id": "clublanacion:monti-pastas-20pcdescuento-d",
    "fuente": "clublanacion",
-   "titulo": "Hasta 20% de descuento en Monti Pastas",
+   "titulo": "Hasta 20% en Monti Pastas",
    "comercio": "Monti Pastas",
    "rubro": "gastronomia",
    "porcentaje": 20.0,
@@ -1091,31 +1555,33 @@
     "clublanacion"
    ],
    "canales": [
-    "presencial"
+    "presencial",
+    "online"
    ],
    "url": "https://club.lanacion.com.ar/",
-   "condiciones": "Hasta 20% de descuento en Monti Pastas."
+   "condiciones": "Hasta 20% de descuento en Monti Pastas"
   },
   {
    "id": "clublanacion:nh-collection-20pcdescuento-d",
    "fuente": "clublanacion",
-   "titulo": "Hasta 20% de descuento en NH Collection",
-   "comercio": "NH Collection",
+   "titulo": "Hasta 20% en Nh Collection",
+   "comercio": "Nh Collection",
    "rubro": "turismo",
    "porcentaje": 20.0,
    "membresias": [
     "clublanacion"
    ],
    "canales": [
-    "presencial"
+    "presencial",
+    "online"
    ],
    "url": "https://club.lanacion.com.ar/",
-   "condiciones": "Hasta 20% de descuento en NH Collection."
+   "condiciones": "Hasta 20% de descuento en Nh Collection"
   },
   {
    "id": "clublanacion:on-fit-25pcdescuento-d",
    "fuente": "clublanacion",
-   "titulo": "25% de descuento en On Fit",
+   "titulo": "25% en On Fit",
    "comercio": "On Fit",
    "rubro": "deportes",
    "porcentaje": 25.0,
@@ -1123,15 +1589,16 @@
     "clublanacion"
    ],
    "canales": [
-    "presencial"
+    "presencial",
+    "online"
    ],
    "url": "https://club.lanacion.com.ar/",
-   "condiciones": "25% de descuento en On Fit."
+   "condiciones": "25% de descuento en On Fit"
   },
   {
    "id": "clublanacion:osaka-20pcdescuento-d",
    "fuente": "clublanacion",
-   "titulo": "Hasta 20% de descuento en Osaka",
+   "titulo": "Hasta 20% en Osaka",
    "comercio": "Osaka",
    "rubro": "gastronomia",
    "porcentaje": 20.0,
@@ -1139,46 +1606,50 @@
     "clublanacion"
    ],
    "canales": [
-    "presencial"
+    "presencial",
+    "online"
    ],
    "url": "https://club.lanacion.com.ar/",
-   "condiciones": "Hasta 20% de descuento en Osaka."
+   "condiciones": "Hasta 20% de descuento en Osaka"
   },
   {
    "id": "clublanacion:parador-maria-del-mar-10pcdescuento-d",
    "fuente": "clublanacion",
-   "titulo": "10% de descuento en Parador María del Mar",
-   "comercio": "Parador María del Mar",
-   "rubro": "gastronomia",
+   "titulo": "10% en Parador María Del Mar",
+   "comercio": "Parador María Del Mar",
+   "rubro": "turismo",
    "porcentaje": 10.0,
    "membresias": [
     "clublanacion"
    ],
    "canales": [
-    "presencial"
+    "presencial",
+    "online"
    ],
    "url": "https://club.lanacion.com.ar/",
-   "condiciones": "10% de descuento en Parador María del Mar."
+   "condiciones": "10% de descuento en Parador María Del Mar"
   },
   {
    "id": "clublanacion:pinata-15pcdescuento-d",
    "fuente": "clublanacion",
-   "titulo": "15% de descuento en Piñata",
+   "titulo": "15% en Piñata",
    "comercio": "Piñata",
+   "rubro": "jugueterias_librerias",
    "porcentaje": 15.0,
    "membresias": [
     "clublanacion"
    ],
    "canales": [
-    "presencial"
+    "presencial",
+    "online"
    ],
    "url": "https://club.lanacion.com.ar/",
-   "condiciones": "15% de descuento en Piñata."
+   "condiciones": "15% de descuento en Piñata"
   },
   {
    "id": "clublanacion:pollo-trak-25pcdescuento-d",
    "fuente": "clublanacion",
-   "titulo": "Hasta 25% de descuento en Pollo Trak",
+   "titulo": "Hasta 25% en Pollo Trak",
    "comercio": "Pollo Trak",
    "rubro": "gastronomia",
    "porcentaje": 25.0,
@@ -1186,15 +1657,16 @@
     "clublanacion"
    ],
    "canales": [
-    "presencial"
+    "presencial",
+    "online"
    ],
    "url": "https://club.lanacion.com.ar/",
-   "condiciones": "Hasta 25% de descuento en Pollo Trak."
+   "condiciones": "Hasta 25% de descuento en Pollo Trak"
   },
   {
    "id": "clublanacion:robokids-15pcdescuento-d",
    "fuente": "clublanacion",
-   "titulo": "15% de descuento en Robokids",
+   "titulo": "15% en Robokids",
    "comercio": "Robokids",
    "rubro": "educacion",
    "porcentaje": 15.0,
@@ -1202,22 +1674,24 @@
     "clublanacion"
    ],
    "canales": [
-    "presencial"
+    "presencial",
+    "online"
    ],
    "url": "https://club.lanacion.com.ar/",
-   "condiciones": "15% de descuento en Robokids."
+   "condiciones": "15% de descuento en Robokids"
   },
   {
    "id": "clublanacion:silvina-c-5pcdescuento-d",
    "fuente": "clublanacion",
-   "titulo": "5% de descuento en Silvina C.",
+   "titulo": "5% en Silvina C.",
    "comercio": "Silvina C.",
    "porcentaje": 5.0,
    "membresias": [
     "clublanacion"
    ],
    "canales": [
-    "presencial"
+    "presencial",
+    "online"
    ],
    "url": "https://club.lanacion.com.ar/",
    "condiciones": "5% de descuento en Silvina C."
@@ -1225,7 +1699,7 @@
   {
    "id": "clublanacion:sprint-colonia-15pcdescuento-d",
    "fuente": "clublanacion",
-   "titulo": "15% de descuento en Sprint Colonia",
+   "titulo": "15% en Sprint Colonia",
    "comercio": "Sprint Colonia",
    "rubro": "turismo",
    "porcentaje": 15.0,
@@ -1233,15 +1707,16 @@
     "clublanacion"
    ],
    "canales": [
-    "presencial"
+    "presencial",
+    "online"
    ],
    "url": "https://club.lanacion.com.ar/",
-   "condiciones": "15% de descuento en Sprint Colonia."
+   "condiciones": "15% de descuento en Sprint Colonia"
   },
   {
    "id": "clublanacion:susana-balbo-25pcdescuento-d",
    "fuente": "clublanacion",
-   "titulo": "Hasta 25% de descuento en Susana Balbo",
+   "titulo": "Hasta 25% en Susana Balbo",
    "comercio": "Susana Balbo",
    "rubro": "gastronomia",
    "porcentaje": 25.0,
@@ -1249,15 +1724,16 @@
     "clublanacion"
    ],
    "canales": [
-    "presencial"
+    "presencial",
+    "online"
    ],
    "url": "https://club.lanacion.com.ar/",
-   "condiciones": "Hasta 25% de descuento en Susana Balbo."
+   "condiciones": "Hasta 25% de descuento en Susana Balbo"
   },
   {
    "id": "clublanacion:vr-parque-15pcdescuento-d",
    "fuente": "clublanacion",
-   "titulo": "15% de descuento en VR Parque",
+   "titulo": "15% en VR Parque",
    "comercio": "VR Parque",
    "rubro": "entretenimiento",
    "porcentaje": 15.0,
@@ -1265,15 +1741,16 @@
     "clublanacion"
    ],
    "canales": [
-    "presencial"
+    "presencial",
+    "online"
    ],
    "url": "https://club.lanacion.com.ar/",
-   "condiciones": "15% de descuento en VR Parque."
+   "condiciones": "15% de descuento en VR Parque"
   },
   {
    "id": "clublanacion:wanama-kids-20pcdescuento-d",
    "fuente": "clublanacion",
-   "titulo": "Hasta 20% de descuento en Wanama Kids",
+   "titulo": "Hasta 20% en Wanama Kids",
    "comercio": "Wanama Kids",
    "rubro": "indumentaria",
    "porcentaje": 20.0,
@@ -1281,15 +1758,16 @@
     "clublanacion"
    ],
    "canales": [
-    "presencial"
+    "presencial",
+    "online"
    ],
    "url": "https://club.lanacion.com.ar/",
-   "condiciones": "Hasta 20% de descuento en Wanama Kids."
+   "condiciones": "Hasta 20% de descuento en Wanama Kids"
   },
   {
    "id": "clublanacion:wogg-15pcdescuento-d",
    "fuente": "clublanacion",
-   "titulo": "15% de descuento en Wogg",
+   "titulo": "15% en Wogg",
    "comercio": "Wogg",
    "rubro": "indumentaria",
    "porcentaje": 15.0,
@@ -1297,19 +1775,63 @@
     "clublanacion"
    ],
    "canales": [
-    "presencial"
+    "presencial",
+    "online"
    ],
    "url": "https://club.lanacion.com.ar/",
-   "condiciones": "15% de descuento en Wogg."
+   "condiciones": "15% de descuento en Wogg"
+  },
+  {
+   "id": "clubpersonal:personal-14p12cdescuento-d",
+   "fuente": "clubpersonal",
+   "titulo": "Samsung Galaxy A37 5G 256 GB - 14% OFF",
+   "comercio": "Personal",
+   "rubro": "electro",
+   "porcentaje": 14.0,
+   "cuotas_sin_interes": 12,
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "membresias": [
+    "clubpersonal"
+   ],
+   "canales": [
+    "online"
+   ],
+   "url": "https://www.personal.com.ar/tienda/promocion-personal/e?icn=tienda&ici=homeperso_herocarrousel_4",
+   "condiciones": "14% de descuento y hasta 12 cuotas sin interés con tarjeta. Envío gratis."
+  },
+  {
+   "id": "clubpersonal:personal-15p12cdescuento-d",
+   "fuente": "clubpersonal",
+   "titulo": "Samsung Galaxy A57 5G 256 GB - 15% OFF y cuotas",
+   "comercio": "Personal",
+   "rubro": "electro",
+   "porcentaje": 15.0,
+   "cuotas_sin_interes": 12,
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "membresias": [
+    "clubpersonal"
+   ],
+   "canales": [
+    "online"
+   ],
+   "url": "https://www.personal.com.ar/",
+   "condiciones": "15% de descuento y hasta 12 cuotas sin interés con tarjeta."
   },
   {
    "id": "clubpersonal:personal-15pcreintegro-d-personalpay",
    "fuente": "clubpersonal",
-   "titulo": "Celulares y tecnología - Reintegro Personal Pay",
+   "titulo": "Promoción Fin de Año - Reintegro Personal Pay",
    "comercio": "Personal",
    "rubro": "electro",
    "tipo": "reintegro",
    "porcentaje": 15.0,
+   "tipos_tarjeta": [
+    "prepaga"
+   ],
    "billeteras": [
     "personalpay"
    ],
@@ -1317,11 +1839,210 @@
     "clubpersonal"
    ],
    "canales": [
-    "online",
-    "presencial"
+    "online"
    ],
    "url": "https://www.personal.com.ar/tienda/promocion-personal/e?icn=tienda&ici=homeperso_herocarrousel_4",
-   "condiciones": "15% de reintegro si pagás con Personal Pay."
+   "condiciones": "15% de reintegro pagando con Personal Pay en productos en promoción de Fin de Año."
+  },
+  {
+   "id": "clubpersonal:personal-16p18cdescuento-d",
+   "fuente": "clubpersonal",
+   "titulo": "Motorola Signature 27 512 GB - Lanzamiento con descuento",
+   "comercio": "Personal",
+   "rubro": "electro",
+   "porcentaje": 16.0,
+   "cuotas_sin_interes": 18,
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "membresias": [
+    "clubpersonal"
+   ],
+   "canales": [
+    "online"
+   ],
+   "url": "https://www.personal.com.ar/tienda/promocion-personal/e?icn=tienda&ici=homeperso_herocarrousel_4",
+   "condiciones": "16% de descuento + 8% extra y hasta 18 cuotas sin interés con tarjeta. Envío gratis."
+  },
+  {
+   "id": "clubpersonal:personal-19p12cdescuento-d",
+   "fuente": "clubpersonal",
+   "titulo": "Nubia Neo 5 GT 512 GB - 19% OFF y cuotas",
+   "comercio": "Personal",
+   "rubro": "electro",
+   "porcentaje": 19.0,
+   "cuotas_sin_interes": 12,
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "membresias": [
+    "clubpersonal"
+   ],
+   "canales": [
+    "online"
+   ],
+   "url": "https://www.personal.com.ar/",
+   "condiciones": "19% de descuento y hasta 12 cuotas sin interés con tarjeta."
+  },
+  {
+   "id": "clubpersonal:personal-21p12cdescuento-d",
+   "fuente": "clubpersonal",
+   "titulo": "Motorola Moto G17 128 GB - 21% OFF",
+   "comercio": "Personal",
+   "rubro": "electro",
+   "porcentaje": 21.0,
+   "cuotas_sin_interes": 12,
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "membresias": [
+    "clubpersonal"
+   ],
+   "canales": [
+    "online"
+   ],
+   "url": "https://www.personal.com.ar/tienda/promocion-personal/e?icn=tienda&ici=homeperso_herocarrousel_4",
+   "condiciones": "21% de descuento y hasta 12 cuotas sin interés con tarjeta. Envío gratis."
+  },
+  {
+   "id": "clubpersonal:personal-22p12cdescuento-d",
+   "fuente": "clubpersonal",
+   "titulo": "Motorola Moto G06 64 GB NFC - 22% OFF",
+   "comercio": "Personal",
+   "rubro": "electro",
+   "porcentaje": 22.0,
+   "cuotas_sin_interes": 12,
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "membresias": [
+    "clubpersonal"
+   ],
+   "canales": [
+    "online"
+   ],
+   "url": "https://www.personal.com.ar/tienda/promocion-personal/e?icn=tienda&ici=homeperso_herocarrousel_4",
+   "condiciones": "22% de descuento y hasta 12 cuotas sin interés con tarjeta. Envío gratis."
+  },
+  {
+   "id": "clubpersonal:personal-25p12cdescuento-d",
+   "fuente": "clubpersonal",
+   "titulo": "Motorola Edge 70 Fusion 256 GB - 25% OFF",
+   "comercio": "Personal",
+   "rubro": "electro",
+   "porcentaje": 25.0,
+   "cuotas_sin_interes": 12,
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "membresias": [
+    "clubpersonal"
+   ],
+   "canales": [
+    "online"
+   ],
+   "url": "https://www.personal.com.ar/",
+   "condiciones": "25% de descuento y hasta 12 cuotas sin interés con tarjeta."
+  },
+  {
+   "id": "clubpersonal:personal-25p9cdescuento-d",
+   "fuente": "clubpersonal",
+   "titulo": "Kit x2 Cámaras WiFi 360 Personal Smarthome - 25% OFF",
+   "comercio": "Personal",
+   "rubro": "hogar",
+   "porcentaje": 25.0,
+   "cuotas_sin_interes": 9,
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "membresias": [
+    "clubpersonal"
+   ],
+   "canales": [
+    "online"
+   ],
+   "url": "https://www.personal.com.ar/",
+   "condiciones": "25% de descuento y hasta 9 cuotas sin interés con tarjeta."
+  },
+  {
+   "id": "clubpersonal:personal-26p12cdescuento-d",
+   "fuente": "clubpersonal",
+   "titulo": "ZTE Blade V80 Max 256 GB - 26% OFF y cuotas",
+   "comercio": "Personal",
+   "rubro": "electro",
+   "porcentaje": 26.0,
+   "cuotas_sin_interes": 12,
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "membresias": [
+    "clubpersonal"
+   ],
+   "canales": [
+    "online"
+   ],
+   "url": "https://www.personal.com.ar/",
+   "condiciones": "26% de descuento y hasta 12 cuotas sin interés con tarjeta."
+  },
+  {
+   "id": "clubpersonal:personal-30p12cdescuento-d",
+   "fuente": "clubpersonal",
+   "titulo": "Motorola Moto G06 128 GB NFC - 30% OFF",
+   "comercio": "Personal",
+   "rubro": "electro",
+   "porcentaje": 30.0,
+   "cuotas_sin_interes": 12,
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "membresias": [
+    "clubpersonal"
+   ],
+   "canales": [
+    "online"
+   ],
+   "url": "https://www.personal.com.ar/tienda/promocion-personal/e?icn=tienda&ici=homeperso_herocarrousel_4",
+   "condiciones": "30% de descuento y hasta 12 cuotas sin interés con tarjeta. Envío gratis."
+  },
+  {
+   "id": "clubpersonal:personal-31p12cdescuento-d",
+   "fuente": "clubpersonal",
+   "titulo": "Motorola Moto G37 5G 128 GB - 31% OFF y cuotas",
+   "comercio": "Personal",
+   "rubro": "electro",
+   "porcentaje": 31.0,
+   "cuotas_sin_interes": 12,
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "membresias": [
+    "clubpersonal"
+   ],
+   "canales": [
+    "online"
+   ],
+   "url": "https://www.personal.com.ar/",
+   "condiciones": "31% de descuento y hasta 12 cuotas sin interés con tarjeta."
+  },
+  {
+   "id": "clubpersonal:personal-32p12cdescuento-d",
+   "fuente": "clubpersonal",
+   "titulo": "Motorola Moto G67 5G 256 GB - 32% OFF y cuotas",
+   "comercio": "Personal",
+   "rubro": "electro",
+   "porcentaje": 32.0,
+   "cuotas_sin_interes": 12,
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "membresias": [
+    "clubpersonal"
+   ],
+   "canales": [
+    "online"
+   ],
+   "url": "https://www.personal.com.ar/",
+   "condiciones": "32% de descuento y hasta 12 cuotas sin interés con tarjeta o 6 cuotas en factura."
   },
   {
    "id": "clubpersonal:personal-32pcdescuento-d",
@@ -1337,7 +2058,107 @@
     "online"
    ],
    "url": "https://www.personal.com.ar/tienda/celulares/motorola/motorola-moto-g67-256-gb/f?icn=modulo_tienda&ici=homeperso_modulo_tienda/",
-   "condiciones": "32% de descuento en Motorola Moto G67 5G 256 GB"
+   "condiciones": "32% de descuento en Motorola Moto G67 5G 256 GB."
+  },
+  {
+   "id": "clubpersonal:personal-33p12cdescuento-d",
+   "fuente": "clubpersonal",
+   "titulo": "TCL K70 Power 256 GB - 33% OFF",
+   "comercio": "Personal",
+   "rubro": "electro",
+   "porcentaje": 33.0,
+   "cuotas_sin_interes": 12,
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "membresias": [
+    "clubpersonal"
+   ],
+   "canales": [
+    "online"
+   ],
+   "url": "https://www.personal.com.ar/tienda/promocion-personal/e?icn=tienda&ici=homeperso_herocarrousel_4",
+   "condiciones": "33% de descuento y hasta 12 cuotas sin interés con tarjeta. Envío gratis."
+  },
+  {
+   "id": "clubpersonal:personal-33p6cdescuento-d",
+   "fuente": "clubpersonal",
+   "titulo": "Parlante Bluetooth Dekkin Magnetic Pro - 33% OFF",
+   "comercio": "Personal",
+   "rubro": "electro",
+   "porcentaje": 33.0,
+   "cuotas_sin_interes": 6,
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "membresias": [
+    "clubpersonal"
+   ],
+   "canales": [
+    "online"
+   ],
+   "url": "https://www.personal.com.ar/",
+   "condiciones": "33% de descuento y hasta 6 cuotas sin interés con tarjetas de crédito."
+  },
+  {
+   "id": "clubpersonal:personal-36p12cdescuento-d",
+   "fuente": "clubpersonal",
+   "titulo": "Motorola Razr 70 256 GB - 36% OFF",
+   "comercio": "Personal",
+   "rubro": "electro",
+   "porcentaje": 36.0,
+   "cuotas_sin_interes": 12,
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "membresias": [
+    "clubpersonal"
+   ],
+   "canales": [
+    "online"
+   ],
+   "url": "https://www.personal.com.ar/tienda/promocion-personal/e?icn=tienda&ici=homeperso_herocarrousel_4",
+   "condiciones": "36% de descuento y hasta 12 cuotas sin interés con tarjeta. Envío gratis."
+  },
+  {
+   "id": "clubpersonal:personal-39p12cdescuento-d",
+   "fuente": "clubpersonal",
+   "titulo": "TCL K70 5G 128 GB - 39% OFF y cuotas",
+   "comercio": "Personal",
+   "rubro": "electro",
+   "porcentaje": 39.0,
+   "cuotas_sin_interes": 12,
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "membresias": [
+    "clubpersonal"
+   ],
+   "canales": [
+    "online"
+   ],
+   "url": "https://www.personal.com.ar/",
+   "condiciones": "39% de descuento y hasta 12 cuotas sin interés con tarjeta."
+  },
+  {
+   "id": "clubpersonal:personal-47p12cdescuento-d",
+   "fuente": "clubpersonal",
+   "titulo": "Smartwatch Samsung Galaxy Watch5 Pro 44mm - 47% OFF",
+   "comercio": "Personal",
+   "rubro": "electro",
+   "porcentaje": 47.0,
+   "cuotas_sin_interes": 12,
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "membresias": [
+    "clubpersonal"
+   ],
+   "canales": [
+    "online"
+   ],
+   "url": "https://www.personal.com.ar/",
+   "condiciones": "47% de descuento y hasta 12 cuotas sin interés con tarjetas de crédito."
   },
   {
    "id": "clubpersonal:personal-50pcdescuento-d",
@@ -1354,30 +2175,33 @@
     "presencial"
    ],
    "url": "https://www.personal.com.ar/tienda/promocion-personal/e?icn=tienda&ici=homeperso_herocarrousel_4",
-   "condiciones": "Hasta 50% off en celulares, tablets y accesorios seleccionados."
+   "condiciones": "Hasta 50% off en celulares, tablets y accesorios seleccionados.",
+   "_faltas": 1
   },
   {
    "id": "clubpersonal:personal-p12ccuotas-d",
    "fuente": "clubpersonal",
-   "titulo": "Celulares y tecnología - Cuotas contra factura",
+   "titulo": "Smart TV 50\" Samsung UHD U8000F - Cuotas sin interés",
    "comercio": "Personal",
    "rubro": "electro",
    "tipo": "cuotas",
    "cuotas_sin_interes": 12,
+   "tipos_tarjeta": [
+    "credito"
+   ],
    "membresias": [
     "clubpersonal"
    ],
    "canales": [
-    "online",
-    "presencial"
+    "online"
    ],
-   "url": "https://www.personal.com.ar/tienda/promocion-personal/e?icn=tienda&ici=homeperso_herocarrousel_4",
-   "condiciones": "Hasta 12 cuotas sin interés pagando a contra factura."
+   "url": "https://www.personal.com.ar/",
+   "condiciones": "Hasta 12 cuotas sin interés con tarjetas de crédito."
   },
   {
    "id": "clubpersonal:personal-p18ccuotas-d",
    "fuente": "clubpersonal",
-   "titulo": "Celulares y tecnología - Cuotas sin interés con bancos",
+   "titulo": "Cuotas con tarjeta de crédito (Hasta 18 sin interés)",
    "comercio": "Personal",
    "rubro": "electro",
    "tipo": "cuotas",
@@ -1389,16 +2213,15 @@
     "clubpersonal"
    ],
    "canales": [
-    "online",
-    "presencial"
+    "online"
    ],
-   "url": "https://www.personal.com.ar/tienda/promocion-personal/e?icn=tienda&ici=homeperso_herocarrousel_4",
-   "condiciones": "Hasta 18 cuotas sin interés con bancos seleccionados en productos en promoción."
+   "url": "https://www.personal.com.ar/tienda/celulares/motorola/motorola-moto-g67-256-gb/f?icn=modulo_tienda&ici=homeperso_modulo_tienda/",
+   "condiciones": "Hasta 18 cuotas sin interés con tarjeta de crédito."
   },
   {
    "id": "clubpersonal:personal-p6ccuotas-d",
    "fuente": "clubpersonal",
-   "titulo": "Cuotas sin interés en tu factura",
+   "titulo": "Cuotas en tu factura",
    "comercio": "Personal",
    "rubro": "electro",
    "tipo": "cuotas",
@@ -1410,7 +2233,27 @@
     "online"
    ],
    "url": "https://www.personal.com.ar/tienda/celulares/motorola/motorola-moto-g67-256-gb/f?icn=modulo_tienda&ici=homeperso_modulo_tienda/",
-   "condiciones": "Cuotas sin interés en tu factura"
+   "condiciones": "6 cuotas sin interés en tu factura."
+  },
+  {
+   "id": "clubpersonal:personal-p9ccuotas-d",
+   "fuente": "clubpersonal",
+   "titulo": "iPhone 18 Pro 256 GB - Cuotas sin interés",
+   "comercio": "Personal",
+   "rubro": "electro",
+   "tipo": "cuotas",
+   "cuotas_sin_interes": 9,
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "membresias": [
+    "clubpersonal"
+   ],
+   "canales": [
+    "online"
+   ],
+   "url": "https://www.personal.com.ar/",
+   "condiciones": "Hasta 9 cuotas sin interés con tarjetas de crédito."
   },
   {
    "id": "clubpersonal:tienda-personal-15p12cdescuento-d",
@@ -1444,7 +2287,42 @@
     "nacional (excepto tierra del fuego)"
    ],
    "url": "https://www.personal.com.ar/tienda/celulares/samsung/samsung-galaxy-a57-5g-256-gb/f?icn=modulo_tienda&ici=homeperso_modulo_tienda/",
-   "condiciones": "Válido del 01/12/2026 al 09-12-2026 o hasta agotar stock (50 unidades). 12 cuotas sin interés con Visa, Mastercard, American Express y Cabal."
+   "condiciones": "Válido del 01/12/2026 al 09-12-2026 o hasta agotar stock (50 unidades). 12 cuotas sin interés con Visa, Mastercard, American Express y Cabal.",
+   "_faltas": 1
+  },
+  {
+   "id": "clubpersonal:tienda-personal-15p12cdescuento-d-personal-pay",
+   "fuente": "clubpersonal",
+   "titulo": "Samsung Galaxy A57 5G 256 GB",
+   "comercio": "Tienda Personal",
+   "rubro": "electro",
+   "porcentaje": 15.0,
+   "cuotas_sin_interes": 12,
+   "vigencia_desde": "2026-12-01",
+   "vigencia_hasta": "2026-12-09",
+   "redes": [
+    "visa",
+    "mastercard",
+    "amex",
+    "cabal"
+   ],
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "billeteras": [
+    "personal pay"
+   ],
+   "membresias": [
+    "clubpersonal"
+   ],
+   "segmentos": [
+    "individuos"
+   ],
+   "canales": [
+    "online"
+   ],
+   "url": "https://www.personal.com.ar/tienda/celulares/samsung/samsung-galaxy-a57-5g-256-gb/f?icn=modulo_tienda&ici=homeperso_modulo_tienda/",
+   "condiciones": "15% reintegro con Personal Pay y hasta 12 cuotas sin interés con tarjetas Visa, Mastercard, AMEX y Cabal. Válido del 01/12/2026 al 09/12/2026 o hasta agotar stock (50 unidades). Excepto Tierra del Fuego."
   },
   {
    "id": "clubpersonal:tienda-personal-15pcreintegro-d-personalpay",
@@ -1464,7 +2342,8 @@
     "online"
    ],
    "url": "https://www.personal.com.ar/tienda/celulares/samsung/samsung-galaxy-a57-5g-256-gb/f?icn=modulo_tienda&ici=homeperso_modulo_tienda/",
-   "condiciones": "Obtené un 15% de reintegro en tu cuenta al pagar con Personal Pay."
+   "condiciones": "Obtené un 15% de reintegro en tu cuenta al pagar con Personal Pay.",
+   "_faltas": 1
   },
   {
    "id": "clubpersonal:tienda-personal-p12ccuotas-d-mercadopago",
@@ -1484,7 +2363,8 @@
     "online"
    ],
    "url": "https://www.personal.com.ar/tienda/celulares/samsung/samsung-galaxy-a57-5g-256-gb/f?icn=modulo_tienda&ici=homeperso_modulo_tienda/",
-   "condiciones": "Pagá en 3, 6, 9 o 12 cuotas sin interés con Mercado Pago."
+   "condiciones": "Pagá en 3, 6, 9 o 12 cuotas sin interés con Mercado Pago.",
+   "_faltas": 1
   },
   {
    "id": "clubpersonal:tienda-personal-p18ccuotas-d",
@@ -1511,12 +2391,107 @@
     "online"
    ],
    "url": "https://www.personal.com.ar/",
-   "condiciones": "Hasta 18 cuotas sin interés con tarjetas seleccionadas o hasta 12 con Visa, Mastercard, AMEX, Naranja X, Cabal o Tarjeta Sol."
+   "condiciones": "Hasta 18 cuotas sin interés con tarjetas seleccionadas o hasta 12 con Visa, Mastercard, AMEX, Naranja X, Cabal o Tarjeta Sol.",
+   "_faltas": 1
+  },
+  {
+   "id": "cuentadni:comercios-adheridos-10pcreintegro-d23-cuentadni-provincia",
+   "fuente": "cuentadni",
+   "titulo": "Descuento Especial Localidades Miércoles y Jueves",
+   "comercio": "Comercios adheridos",
+   "tipo": "reintegro",
+   "porcentaje": 10.0,
+   "dias": [
+    2,
+    3
+   ],
+   "vigencia_desde": "2026-09-01",
+   "vigencia_hasta": "2026-12-31",
+   "emisores": [
+    "provincia"
+   ],
+   "billeteras": [
+    "cuentadni"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "zonas": [
+    "buenos aires"
+   ],
+   "url": "https://www.bancoprovincia.com.ar/web/CDNI_especial_localidades",
+   "condiciones": "Válido miércoles y jueves del 01/09/2026 al 31/12/2026 con Cuenta DNI. Sin tope de reintegro."
+  },
+  {
+   "id": "cuentadni:comercios-adheridos-15pcreintegro-d01-cuentadni-provincia",
+   "fuente": "cuentadni",
+   "titulo": "Descuento Especial Localidades Lunes y Martes",
+   "comercio": "Comercios adheridos",
+   "tipo": "reintegro",
+   "porcentaje": 15.0,
+   "dias": [
+    0,
+    1
+   ],
+   "vigencia_desde": "2026-09-01",
+   "vigencia_hasta": "2026-12-29",
+   "tope_monto": 7000.0,
+   "tope_periodo": "semana",
+   "emisores": [
+    "provincia"
+   ],
+   "billeteras": [
+    "cuentadni"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "zonas": [
+    "buenos aires"
+   ],
+   "url": "https://www.bancoprovincia.com.ar/web/CDNI_especial_localidades",
+   "condiciones": "Válido lunes y martes del 01/09/2026 al 29/12/2026 con Cuenta DNI. Tope $7.000 por CUIT, semana y persona. No aplica con QR de Mercado Pago."
+  },
+  {
+   "id": "cuentadni:comercios-adheridos-30pcreintegro-d0123456-cuentadni-provincia",
+   "fuente": "cuentadni",
+   "titulo": "Especial de Temporada Marcas Destacadas",
+   "comercio": "Comercios adheridos",
+   "tipo": "reintegro",
+   "porcentaje": 30.0,
+   "dias": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "vigencia_desde": "2026-12-01",
+   "vigencia_hasta": "2026-12-31",
+   "tope_monto": 15000.0,
+   "tope_periodo": "mes",
+   "emisores": [
+    "provincia"
+   ],
+   "billeteras": [
+    "cuentadni"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "zonas": [
+    "buenos aires"
+   ],
+   "acumulable": false,
+   "url": "https://www.bancoprovincia.com.ar/web/especialdetemporada",
+   "condiciones": "Válido todos los días de diciembre de 2026 con Cuenta DNI. Tope unificado $15.000 por mes, CUIT y persona. No acumulable."
   },
   {
    "id": "galicia:bridgestone-p12ccuotas-d-galicia",
    "fuente": "galicia",
-   "titulo": "BRIDGESTONE",
+   "titulo": "Bridgestone - Hasta 12 cuotas sin interés",
    "comercio": "Bridgestone",
    "rubro": "transporte",
    "tipo": "cuotas",
@@ -1533,7 +2508,7 @@
   {
    "id": "galicia:cckonex-20pcdescuento-d-galicia",
    "fuente": "galicia",
-   "titulo": "CCKONEX",
+   "titulo": "CCKonex - Hasta 20% de ahorro",
    "comercio": "CCKonex",
    "rubro": "entretenimiento",
    "porcentaje": 20.0,
@@ -1549,7 +2524,7 @@
   {
    "id": "galicia:coto-p18ccuotas-d-galicia",
    "fuente": "galicia",
-   "titulo": "COTO",
+   "titulo": "Coto - Hasta 18 cuotas sin interés",
    "comercio": "Coto",
    "rubro": "supermercados",
    "tipo": "cuotas",
@@ -1566,7 +2541,7 @@
   {
    "id": "galicia:mimo-co-25p3cdescuento-d4-galicia",
    "fuente": "galicia",
-   "titulo": "MIMO & CO.",
+   "titulo": "Mimo & Co. - Hasta 25% de ahorro y 3 cuotas",
    "comercio": "Mimo & Co.",
    "rubro": "indumentaria",
    "porcentaje": 25.0,
@@ -1586,7 +2561,7 @@
   {
    "id": "galicia:rex-p18ccuotas-d-galicia",
    "fuente": "galicia",
-   "titulo": "REX",
+   "titulo": "Rex - Hasta 18 cuotas sin interés",
    "comercio": "Rex",
    "rubro": "hogar",
    "tipo": "cuotas",
@@ -1603,7 +2578,7 @@
   {
    "id": "galicia:starbucks-25pcdescuento-d-galicia",
    "fuente": "galicia",
-   "titulo": "STARBUCKS",
+   "titulo": "Starbucks - Hasta 25% de ahorro",
    "comercio": "Starbucks",
    "rubro": "gastronomia",
    "porcentaje": 25.0,
@@ -1629,7 +2604,7 @@
     "online"
    ],
    "url": "https://www.icbc.com.ar/",
-   "condiciones": "Válido para la primera compra en ICBC Mall."
+   "condiciones": "Aplica a la primera compra en ICBC Mall."
   },
   {
    "id": "icbc:malba-20pcdescuento-d0123456-icbc",
@@ -1654,13 +2629,14 @@
     "presencial"
    ],
    "url": "https://www.icbc.com.ar/",
-   "condiciones": "Todos los días, ahorro en entradas al museo con tarjetas ICBC."
+   "condiciones": "Todos los días, 20% de ahorro en entradas al museo con tarjetas ICBC."
   },
   {
    "id": "icbc:tienda-malba-10pcdescuento-d0123456-icbc",
    "fuente": "icbc",
    "titulo": "10% de ahorro en Tienda Malba",
    "comercio": "Tienda Malba",
+   "rubro": "jugueterias_librerias",
    "porcentaje": 10.0,
    "dias": [
     0,
@@ -1675,10 +2651,33 @@
     "icbc"
    ],
    "canales": [
-    "presencial"
+    "presencial",
+    "online"
    ],
    "url": "https://www.icbc.com.ar/",
-   "condiciones": "Todos los días, ahorro en Tienda Malba con tarjetas ICBC."
+   "condiciones": "Todos los días, 10% de ahorro en Tienda Malba con tarjetas ICBC."
+  },
+  {
+   "id": "macro:almundo-30pcreintegro-d-macro",
+   "fuente": "macro",
+   "titulo": "Almundo",
+   "comercio": "Almundo",
+   "rubro": "turismo",
+   "tipo": "reintegro",
+   "porcentaje": 30.0,
+   "emisores": [
+    "macro"
+   ],
+   "segmentos": [
+    "selecta"
+   ],
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "acumulable": false,
+   "url": "https://www.macro.com.ar/macrobeneficios",
+   "condiciones": "Nivel 4 Niveles y Recompensas. Con tope."
   },
   {
    "id": "macro:almundo-almundo-niveles-y-recompensas",
@@ -1696,7 +2695,29 @@
    ],
    "acumulable": false,
    "url": "https://www.macro.com.ar/",
-   "condiciones": "Nivel 4. Con tope. Selecta."
+   "condiciones": "Nivel 4. Con tope. Selecta.",
+   "_faltas": 1
+  },
+  {
+   "id": "macro:cecchini-30pcreintegro-d-macro",
+   "fuente": "macro",
+   "titulo": "Cecchini",
+   "comercio": "Cecchini",
+   "rubro": "gastronomia",
+   "tipo": "reintegro",
+   "porcentaje": 30.0,
+   "emisores": [
+    "macro"
+   ],
+   "segmentos": [
+    "selecta"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "acumulable": false,
+   "url": "https://www.macro.com.ar/macrobeneficios",
+   "condiciones": "Nivel 4 Niveles y Recompensas. Sin tope."
   },
   {
    "id": "macro:cecchini-cecchini-niveles-y-recompensas",
@@ -1717,7 +2738,29 @@
    ],
    "acumulable": false,
    "url": "https://www.macro.com.ar/",
-   "condiciones": "Nivel 4. Sin tope. Selecta."
+   "condiciones": "Nivel 4. Sin tope. Selecta.",
+   "_faltas": 1
+  },
+  {
+   "id": "macro:ceviche-30pcreintegro-d-macro",
+   "fuente": "macro",
+   "titulo": "Ceviche",
+   "comercio": "Ceviche",
+   "rubro": "gastronomia",
+   "tipo": "reintegro",
+   "porcentaje": 30.0,
+   "emisores": [
+    "macro"
+   ],
+   "segmentos": [
+    "selecta"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "acumulable": false,
+   "url": "https://www.macro.com.ar/macrobeneficios",
+   "condiciones": "Nivel 4 Niveles y Recompensas. Con tope."
   },
   {
    "id": "macro:ceviche-ceviche-niveles-y-recompensas",
@@ -1738,7 +2781,34 @@
    ],
    "acumulable": false,
    "url": "https://www.macro.com.ar/",
-   "condiciones": "Nivel 4. Con tope. Selecta."
+   "condiciones": "Nivel 4. Con tope. Selecta.",
+   "_faltas": 1
+  },
+  {
+   "id": "macro:comercios-adheridos-20pcdescuento-d-macro",
+   "fuente": "macro",
+   "titulo": "Ahorro en transporte",
+   "comercio": "Comercios adheridos",
+   "rubro": "transporte",
+   "porcentaje": 20.0,
+   "emisores": [
+    "macro"
+   ],
+   "redes": [
+    "visa"
+   ],
+   "tipos_tarjeta": [
+    "debito"
+   ],
+   "segmentos": [
+    "selecta"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "acumulable": false,
+   "url": "https://www.macro.com.ar/macrobeneficios",
+   "condiciones": "Viajá en colectivo y subte pagando con tu celular sin contacto con tus Tarjetas de Débito Visa Macro Selecta."
   },
   {
    "id": "macro:comercios-adheridos-ahorro-cuenta-adolescente-martes-1",
@@ -1757,7 +2827,8 @@
    ],
    "acumulable": false,
    "url": "https://www.macro.com.ar/personas/seguros/otros-productos/cuenta-para-menores",
-   "condiciones": "Tope: $10,000."
+   "condiciones": "Tope: $10,000.",
+   "_faltas": 1
   },
   {
    "id": "macro:comercios-adheridos-colectivo-y-subte-con-celular",
@@ -1783,7 +2854,8 @@
    ],
    "acumulable": false,
    "url": "https://www.macro.com.ar/",
-   "condiciones": "Pagando con tu celular sin contacto con tus Tarjetas de Débito Visa Macro Selecta."
+   "condiciones": "Pagando con tu celular sin contacto con tus Tarjetas de Débito Visa Macro Selecta.",
+   "_faltas": 1
   },
   {
    "id": "macro:comercios-adheridos-combustible-hasta-6-cuotas-sin-interes",
@@ -1797,7 +2869,8 @@
     "macro"
    ],
    "url": "https://www.macro.com.ar/",
-   "condiciones": "Hasta 6 cuotas sin interés en combustible con Banco Macro."
+   "condiciones": "Hasta 6 cuotas sin interés en combustible con Banco Macro.",
+   "_faltas": 1
   },
   {
    "id": "macro:comercios-adheridos-pases-mensuales",
@@ -1815,7 +2888,8 @@
    ],
    "acumulable": false,
    "url": "https://www.macro.com.ar/personas/seguros/otros-productos/cuenta-para-menores",
-   "condiciones": "En pases mensuales, desde App Macro."
+   "condiciones": "En pases mensuales, desde App Macro.",
+   "_faltas": 1
   },
   {
    "id": "macro:comercios-adheridos-supermercados-hasta-30-de-ahorro",
@@ -1828,7 +2902,29 @@
     "macro"
    ],
    "url": "https://www.macro.com.ar/",
-   "condiciones": "Hasta 30% de ahorro en supermercados con Banco Macro."
+   "condiciones": "Hasta 30% de ahorro en supermercados con Banco Macro.",
+   "_faltas": 1
+  },
+  {
+   "id": "macro:grupo-sport-78-30pcreintegro-d-macro",
+   "fuente": "macro",
+   "titulo": "Grupo Sport 78",
+   "comercio": "Grupo Sport 78",
+   "rubro": "deportes",
+   "tipo": "reintegro",
+   "porcentaje": 30.0,
+   "emisores": [
+    "macro"
+   ],
+   "segmentos": [
+    "selecta"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "acumulable": false,
+   "url": "https://www.macro.com.ar/macrobeneficios",
+   "condiciones": "Nivel 4 Niveles y Recompensas. Sin tope."
   },
   {
    "id": "macro:grupo-sport-78-grupo-sport-78-niveles-y-recompensas",
@@ -1849,7 +2945,8 @@
    ],
    "acumulable": false,
    "url": "https://www.macro.com.ar/",
-   "condiciones": "Nivel 4. Sin tope. Selecta."
+   "condiciones": "Nivel 4. Sin tope. Selecta.",
+   "_faltas": 1
   },
   {
    "id": "macro:tiendamacro-tiendamacro-niveles-y-recompensas",
@@ -1869,7 +2966,55 @@
    ],
    "acumulable": false,
    "url": "https://www.macro.com.ar/",
-   "condiciones": "Nivel 4. Con tope. Selecta."
+   "condiciones": "Nivel 4. Con tope. Selecta.",
+   "_faltas": 1
+  },
+  {
+   "id": "macro:ypf-30pcdescuento-d2-macro",
+   "fuente": "macro",
+   "titulo": "Ahorro en YPF",
+   "comercio": "YPF",
+   "rubro": "combustible",
+   "porcentaje": 30.0,
+   "dias": [
+    2
+   ],
+   "emisores": [
+    "macro"
+   ],
+   "redes": [
+    "visa"
+   ],
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "acumulable": false,
+   "url": "https://www.macro.com.ar/macrobeneficios",
+   "condiciones": "Cargá combustible los miércoles con tu Tarjeta de Crédito Visa Macro. No acumula con otra promoción."
+  },
+  {
+   "id": "macro:ypf-30pcreintegro-d-macro",
+   "fuente": "macro",
+   "titulo": "YPF",
+   "comercio": "YPF",
+   "rubro": "combustible",
+   "tipo": "reintegro",
+   "porcentaje": 30.0,
+   "emisores": [
+    "macro"
+   ],
+   "segmentos": [
+    "selecta"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "acumulable": false,
+   "url": "https://www.macro.com.ar/macrobeneficios",
+   "condiciones": "Nivel 4 Niveles y Recompensas. Con tope."
   },
   {
    "id": "macro:ypf-ahorro-en-ypf-2",
@@ -1895,7 +3040,8 @@
    ],
    "acumulable": false,
    "url": "https://www.macro.com.ar/",
-   "condiciones": "Cargá combustible los miércoles con tu Tarjeta de Crédito Visa Macro."
+   "condiciones": "Cargá combustible los miércoles con tu Tarjeta de Crédito Visa Macro.",
+   "_faltas": 1
   },
   {
    "id": "macro:ypf-ypf-niveles-y-recompensas",
@@ -1916,7 +3062,8 @@
    ],
    "acumulable": false,
    "url": "https://www.macro.com.ar/",
-   "condiciones": "Nivel 4. Con tope. Selecta."
+   "condiciones": "Nivel 4. Con tope. Selecta.",
+   "_faltas": 1
   },
   {
    "id": "mercadopago:comercios-adheridos-p24ccuotas-d-mercadopago",
@@ -1933,7 +3080,8 @@
     "online"
    ],
    "url": "https://www.mercadopago.com.ar/mercado-credito/comprar-cuotas-sin-tarjeta",
-   "condiciones": "Sujeto a revisión crediticia y condiciones de Mercado Crédito."
+   "condiciones": "Sujeto a revisión crediticia y condiciones de Mercado Crédito.",
+   "_faltas": 1
   },
   {
    "id": "mercadopago:comercios-adheridos-p3ccuotas-d-mercadopago",
@@ -1965,8 +3113,7 @@
    "canales": [
     "online"
    ],
-   "url": "https://www.mercadopago.com.ar/",
-   "condiciones": "Válido en Mercado Libre"
+   "url": "https://www.mercadopago.com.ar/"
   },
   {
    "id": "modo:10off-farmacity-macro-nov26",
@@ -1998,19 +3145,29 @@
    "rubro": "electro",
    "tipo": "cuotas",
    "cuotas_sin_interes": 18,
-   "vigencia_desde": "2026-11-01",
-   "vigencia_hasta": "2027-03-31",
+   "vigencia_desde": "2026-11-26",
+   "vigencia_hasta": "2026-12-08",
    "emisores": [
     "galicia"
+   ],
+   "redes": [
+    "amex",
+    "mastercard",
+    "visa"
+   ],
+   "tipos_tarjeta": [
+    "credito"
    ],
    "billeteras": [
     "modo"
    ],
    "canales": [
+    "online",
     "presencial"
    ],
    "url": "https://www.modo.com.ar/promos/18-blackfriday-electro-galicia-nov26",
-   "condiciones": "Bancos inferidos del link, a verificar. Días y tope: ver detalle en MODO."
+   "condiciones": "Hasta 18 cuotas sin interés",
+   "verificada": true
   },
   {
    "id": "modo:20-mercado-municipal-rm-supervielle-dic26",
@@ -2020,10 +3177,20 @@
    "rubro": "supermercados",
    "tipo": "reintegro",
    "porcentaje": 20.0,
-   "vigencia_desde": "2026-11-01",
-   "vigencia_hasta": "2027-05-31",
+   "vigencia_desde": "2026-12-01",
+   "vigencia_hasta": "2027-03-31",
+   "tope_monto": 15000.0,
+   "tope_periodo": "mes",
    "emisores": [
     "supervielle"
+   ],
+   "redes": [
+    "mastercard",
+    "visa"
+   ],
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
    ],
    "billeteras": [
     "modo"
@@ -2032,7 +3199,8 @@
     "presencial"
    ],
    "url": "https://www.modo.com.ar/promos/20-mercado-municipal-rm-supervielle-dic26",
-   "condiciones": "Bancos inferidos del link, a verificar. Días y tope: ver detalle en MODO."
+   "condiciones": "Pagando a través de MODO con tarjetas de crédito Visa y/o Mastercard o débito Visa del Supervielle. En tiendas físicas adheridas.",
+   "verificada": true
   },
   {
    "id": "modo:20-transportevqr-macro-jun26",
@@ -2042,8 +3210,11 @@
    "rubro": "transporte",
    "tipo": "reintegro",
    "porcentaje": 20.0,
-   "vigencia_desde": "2026-06-22",
-   "vigencia_hasta": "2027-03-31",
+   "vigencia_desde": "2026-07-01",
+   "vigencia_hasta": "2026-12-31",
+   "tope_monto": 10000.0,
+   "tope_periodo": "mes",
+   "compra_minima": 1200.0,
    "emisores": [
     "macro"
    ],
@@ -2054,7 +3225,8 @@
     "presencial"
    ],
    "url": "https://www.modo.com.ar/promos/20-transportevqr-macro-jun26",
-   "condiciones": "Bancos inferidos del link, a verificar. Días y tope: ver detalle en MODO."
+   "condiciones": "Tope de reintegro $10.000 por usuario por mes. Saldo mínimo $1.200 en cuenta. Aplicable todos los días en colectivos y subtes adheridos.",
+   "verificada": true
   },
   {
    "id": "modo:25-mercado-municipal-idt-supervielle-dic26",
@@ -2064,19 +3236,34 @@
    "rubro": "supermercados",
    "tipo": "reintegro",
    "porcentaje": 25.0,
-   "vigencia_desde": "2026-11-01",
-   "vigencia_hasta": "2027-05-31",
+   "vigencia_desde": "2026-12-01",
+   "vigencia_hasta": "2027-03-31",
+   "tope_monto": 25000.0,
+   "tope_periodo": "mes",
    "emisores": [
     "supervielle"
    ],
+   "redes": [
+    "mastercard",
+    "visa"
+   ],
+   "tipos_tarjeta": [
+    "credito",
+    "debito",
+    "prepaga"
+   ],
    "billeteras": [
     "modo"
+   ],
+   "segmentos": [
+    "identité"
    ],
    "canales": [
     "presencial"
    ],
    "url": "https://www.modo.com.ar/promos/25-mercado-municipal-idt-supervielle-dic26",
-   "condiciones": "Bancos inferidos del link, a verificar. Días y tope: ver detalle en MODO."
+   "condiciones": "Exclusivo clientes Identité. Pagando a través de MODO.",
+   "verificada": true
   },
   {
    "id": "modo:3-farmacity-bna-dic26",
@@ -2086,19 +3273,27 @@
    "rubro": "farmacias",
    "tipo": "cuotas",
    "cuotas_sin_interes": 3,
-   "vigencia_desde": "2026-11-01",
-   "vigencia_hasta": "2027-01-31",
+   "vigencia_desde": "2026-12-01",
+   "vigencia_hasta": "2026-12-31",
    "emisores": [
     "nacion"
+   ],
+   "redes": [
+    "mastercard"
+   ],
+   "tipos_tarjeta": [
+    "credito"
    ],
    "billeteras": [
     "modo"
    ],
    "canales": [
+    "online",
     "presencial"
    ],
    "url": "https://www.modo.com.ar/promos/3-farmacity-bna-dic26",
-   "condiciones": "Bancos inferidos del link, a verificar. Días y tope: ver detalle en MODO."
+   "condiciones": "3 cuotas sin interés pagando con tarjetas de crédito Mastercard del Banco Nación a través de MODO.",
+   "verificada": true
   },
   {
    "id": "modo:30-corrientes-supermercados-ene26",
@@ -2108,19 +3303,34 @@
    "rubro": "supermercados",
    "tipo": "reintegro",
    "porcentaje": 30.0,
-   "vigencia_desde": "2025-12-23",
-   "vigencia_hasta": "2027-03-31",
+   "vigencia_desde": "2026-01-01",
+   "vigencia_hasta": "2026-12-31",
+   "tope_monto": 20000.0,
+   "tope_periodo": "mes",
+   "emisores": [
+    "corrientes"
+   ],
+   "redes": [
+    "mastercard",
+    "visa"
+   ],
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
    "billeteras": [
     "modo"
    ],
    "canales": [
+    "online",
     "presencial"
    ],
    "zonas": [
     "corrientes"
    ],
    "url": "https://www.modo.com.ar/promos/30-corrientes-supermercados-ene26",
-   "condiciones": "Días y tope: ver detalle en MODO."
+   "condiciones": "30% de reintegro y hasta 3 cuotas sin interés en supermercados adheridos con Banco de Corrientes a través de MODO.",
+   "verificada": true
   },
   {
    "id": "modo:30off-tiendanova-comafi-nov26",
@@ -2244,16 +3454,29 @@
    "rubro": "indumentaria",
    "tipo": "reintegro",
    "porcentaje": 30.0,
-   "vigencia_desde": "2026-11-16",
-   "vigencia_hasta": "2027-07-31",
+   "vigencia_desde": "2026-11-26",
+   "vigencia_hasta": "2027-03-31",
+   "tope_monto": 15000.0,
+   "tope_periodo": "mes",
+   "redes": [
+    "cabal"
+   ],
+   "tipos_tarjeta": [
+    "credito",
+    "debito",
+    "prepaga"
+   ],
    "billeteras": [
     "modo"
    ],
    "canales": [
+    "online",
     "presencial"
    ],
+   "acumulable": true,
    "url": "https://www.modo.com.ar/promos/47street-nov26",
-   "condiciones": "Días y tope: ver detalle en MODO."
+   "condiciones": "30% de reintegro pagando a través de MODO. Tope de $15.000 por usuario por mes. Acumulable con otras promociones.",
+   "verificada": true
   },
   {
    "id": "modo:6-farmacity-bna-dic26",
@@ -2263,19 +3486,37 @@
    "rubro": "farmacias",
    "tipo": "cuotas",
    "cuotas_sin_interes": 6,
-   "vigencia_desde": "2026-11-01",
-   "vigencia_hasta": "2027-01-31",
+   "dias": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "vigencia_desde": "2026-12-01",
+   "vigencia_hasta": "2026-12-31",
+   "compra_minima": 60000.0,
    "emisores": [
     "nacion"
+   ],
+   "redes": [
+    "mastercard"
+   ],
+   "tipos_tarjeta": [
+    "credito"
    ],
    "billeteras": [
     "modo"
    ],
    "canales": [
+    "online",
     "presencial"
    ],
    "url": "https://www.modo.com.ar/promos/6-farmacity-bna-dic26",
-   "condiciones": "Bancos inferidos del link, a verificar. Días y tope: ver detalle en MODO."
+   "condiciones": "6 cuotas sin interés en Farmacity con BNA y Mastercard. Compra mínima $60.000. Aplica todos los días. Modalidad presencial y online. Vigencia 01/12/26 al 31/12/26.",
+   "verificada": true
   },
   {
    "id": "modo:6csi-vuelos-bna-viajes-jul26",
@@ -2307,19 +3548,28 @@
    "rubro": "turismo",
    "tipo": "cuotas",
    "cuotas_sin_interes": 6,
-   "vigencia_desde": "2026-06-25",
-   "vigencia_hasta": "2026-12-30",
+   "vigencia_desde": "2026-07-01",
+   "vigencia_hasta": "2026-12-31",
    "emisores": [
     "nacion"
+   ],
+   "redes": [
+    "mastercard",
+    "visa"
+   ],
+   "tipos_tarjeta": [
+    "credito"
    ],
    "billeteras": [
     "modo"
    ],
    "canales": [
+    "online",
     "presencial"
    ],
    "url": "https://www.modo.com.ar/promos/6csi-vuelos-viajes-bna-viajes-jul26",
-   "condiciones": "Bancos inferidos del link, a verificar. Días y tope: ver detalle en MODO."
+   "condiciones": "6 cuotas sin interés pagando con tarjetas de crédito Visa y/o Mastercard del Banco Nación a través de MODO en Tienda BNA+.",
+   "verificada": true
   },
   {
    "id": "modo:9-fravega-icbc-jul26",
@@ -2330,18 +3580,27 @@
    "tipo": "cuotas",
    "cuotas_sin_interes": 9,
    "vigencia_desde": "2026-07-03",
-   "vigencia_hasta": "2027-03-31",
+   "vigencia_hasta": "2027-01-31",
    "emisores": [
     "icbc"
+   ],
+   "redes": [
+    "mastercard",
+    "visa"
+   ],
+   "tipos_tarjeta": [
+    "credito"
    ],
    "billeteras": [
     "modo"
    ],
    "canales": [
+    "online",
     "presencial"
    ],
    "url": "https://www.modo.com.ar/promos/9-fravega-icbc-jul26",
-   "condiciones": "Bancos inferidos del link, a verificar. Días y tope: ver detalle en MODO."
+   "condiciones": "9 cuotas sin interés pagando con tarjetas de crédito Visa y/o Mastercard del Banco ICBC a través de MODO.",
+   "verificada": true
   },
   {
    "id": "modo:9csi-vuelos-bna-viajes-jul26",
@@ -2373,15 +3632,19 @@
    "rubro": "turismo",
    "tipo": "cuotas",
    "cuotas_sin_interes": 9,
-   "vigencia_desde": "2026-06-25",
-   "vigencia_hasta": "2026-12-30",
+   "vigencia_desde": "2026-07-01",
+   "vigencia_hasta": "2026-12-31",
    "emisores": [
     "nacion"
+   ],
+   "tipos_tarjeta": [
+    "credito"
    ],
    "billeteras": [
     "modo"
    ],
    "canales": [
+    "online",
     "presencial"
    ],
    "url": "https://www.modo.com.ar/promos/9csi-vuelos-viajes-bna-viajes-jul26",
@@ -2395,16 +3658,26 @@
    "rubro": "supermercados",
    "tipo": "reintegro",
    "porcentaje": 10.0,
-   "vigencia_desde": "2026-10-30",
-   "vigencia_hasta": "2027-02-28",
+   "vigencia_desde": "2026-11-03",
+   "vigencia_hasta": "2026-12-29",
+   "tope_monto": 10000.0,
+   "tope_periodo": "semana",
+   "compra_minima": 25000.0,
+   "tipos_tarjeta": [
+    "credito",
+    "debito",
+    "prepaga"
+   ],
    "billeteras": [
     "modo"
    ],
    "canales": [
     "presencial"
    ],
+   "acumulable": true,
    "url": "https://www.modo.com.ar/promos/almacor-nov26",
-   "condiciones": "Días y tope: ver detalle en MODO."
+   "condiciones": "10% de reintegro en Supermercados Almacor con MODO. Monto minimo de compra $25.000, tope $10.000 por banco por semana.",
+   "verificada": true
   },
   {
    "id": "modo:almundo-nov26",
@@ -2415,15 +3688,24 @@
    "tipo": "reintegro",
    "porcentaje": 10.0,
    "vigencia_desde": "2026-11-26",
-   "vigencia_hasta": "2026-12-31",
+   "vigencia_hasta": "2026-12-09",
+   "tope_monto": 300000.0,
+   "tope_periodo": "compra",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
    "billeteras": [
     "modo"
    ],
    "canales": [
+    "online",
     "presencial"
    ],
+   "acumulable": true,
    "url": "https://www.modo.com.ar/promos/almundo-nov26",
-   "condiciones": "Días y tope: ver detalle en MODO."
+   "condiciones": "Válida en paquetes y hoteles a Brasil, ingresando el cupón MODOBRASIL, hasta agotar stock de 50 cupones.",
+   "verificada": true
   },
   {
    "id": "modo:americars-jun26",
@@ -2434,16 +3716,26 @@
    "tipo": "reintegro",
    "porcentaje": 20.0,
    "cuotas_sin_interes": 6,
-   "vigencia_desde": "2026-03-04",
-   "vigencia_hasta": "2027-03-31",
+   "vigencia_desde": "2026-06-19",
+   "vigencia_hasta": "2026-12-31",
+   "tope_monto": 5000.0,
+   "tope_periodo": "semana",
+   "tipos_tarjeta": [
+    "credito",
+    "debito",
+    "prepaga"
+   ],
    "billeteras": [
     "modo"
    ],
    "canales": [
+    "online",
     "presencial"
    ],
+   "acumulable": true,
    "url": "https://www.modo.com.ar/promos/americars-jun26",
-   "condiciones": "Días y tope: ver detalle en MODO."
+   "condiciones": "20% de reintegro y 6 cuotas. Tope de reintegro $5.000 por banco por semana.",
+   "verificada": true
   },
   {
    "id": "modo:arredo-usuarios-buenosaires-dic26",
@@ -2452,16 +3744,31 @@
    "comercio": "Arredo",
    "tipo": "reintegro",
    "porcentaje": 20.0,
-   "vigencia_desde": "2026-12-01",
-   "vigencia_hasta": "2027-03-31",
+   "vigencia_desde": "2026-12-04",
+   "vigencia_hasta": "2026-12-31",
+   "tope_monto": 30000.0,
+   "tope_periodo": "vigencia",
+   "tipos_tarjeta": [
+    "credito",
+    "debito",
+    "prepaga"
+   ],
    "billeteras": [
     "modo"
+   ],
+   "segmentos": [
+    "usuarios nuevos"
    ],
    "canales": [
     "presencial"
    ],
+   "zonas": [
+    "buenos aires"
+   ],
+   "acumulable": true,
    "url": "https://www.modo.com.ar/promos/arredo-usuarios-buenosaires-dic26",
-   "condiciones": "Días y tope: ver detalle en MODO."
+   "condiciones": "Exclusivo para usuarios nuevos de Buenos Aires pagando a través de MODO.",
+   "verificada": true
   },
   {
    "id": "modo:arredo-usuariosinterior-dic26",
@@ -2470,16 +3777,31 @@
    "comercio": "Arredo",
    "tipo": "reintegro",
    "porcentaje": 20.0,
-   "vigencia_desde": "2026-12-01",
+   "vigencia_desde": "2026-12-04",
    "vigencia_hasta": "2026-12-31",
+   "tope_monto": 30000.0,
+   "tipos_tarjeta": [
+    "credito",
+    "debito",
+    "prepaga"
+   ],
    "billeteras": [
     "modo"
+   ],
+   "segmentos": [
+    "usuarios nuevos"
    ],
    "canales": [
     "presencial"
    ],
+   "zonas": [
+    "córdoba",
+    "santa fe"
+   ],
+   "acumulable": true,
    "url": "https://www.modo.com.ar/promos/arredo-usuariosinterior-dic26",
-   "condiciones": "Días y tope: ver detalle en MODO."
+   "condiciones": "Tope de reintegro $30.000 por usuario por promo. Aplica todos los días, modalidad presencial, para usuarios nuevos de Santa Fe y Córdoba.",
+   "verificada": true
   },
   {
    "id": "modo:bedtime-black-nov26",
@@ -2490,7 +3812,17 @@
    "tipo": "reintegro",
    "porcentaje": 20.0,
    "vigencia_desde": "2026-11-26",
-   "vigencia_hasta": "2027-03-24",
+   "vigencia_hasta": "2026-12-09",
+   "tope_monto": 200000.0,
+   "tope_periodo": "vigencia",
+   "redes": [
+    "mastercard",
+    "visa"
+   ],
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
    "billeteras": [
     "modo"
    ],
@@ -2498,10 +3830,13 @@
     "black"
    ],
    "canales": [
+    "online",
     "presencial"
    ],
+   "acumulable": true,
    "url": "https://www.modo.com.ar/promos/bedtime-black-nov26",
-   "condiciones": "Días y tope: ver detalle en MODO."
+   "condiciones": "20% de reintegro. Tope $200.000 por usuario por promo. Pagando con tarjetas de crédito y débito Visa y/o Mastercard a través de MODO.",
+   "verificada": true
   },
   {
    "id": "modo:changomas-noviembre26",
@@ -2511,16 +3846,27 @@
    "rubro": "supermercados",
    "tipo": "reintegro",
    "porcentaje": 20.0,
-   "vigencia_desde": "2026-10-21",
-   "vigencia_hasta": "2027-03-31",
+   "vigencia_desde": "2026-11-01",
+   "vigencia_hasta": "2026-12-31",
+   "tope_monto": 25000.0,
+   "tope_periodo": "mes",
+   "compra_minima": 75000.0,
+   "tipos_tarjeta": [
+    "credito",
+    "debito",
+    "prepaga"
+   ],
    "billeteras": [
     "modo"
    ],
    "canales": [
+    "online",
     "presencial"
    ],
+   "acumulable": true,
    "url": "https://www.modo.com.ar/promos/changomas-noviembre26",
-   "condiciones": "Días y tope: ver detalle en MODO."
+   "condiciones": "Recordá elegir MODO como billetera favorita para Contactless. El reintegro lo verás acreditado en la cuenta del banco con el que elegiste comprar.",
+   "verificada": true
   },
   {
    "id": "modo:combustibles-wico-nov26",
@@ -2530,14 +3876,20 @@
    "rubro": "combustible",
    "tipo": "reintegro",
    "porcentaje": 15.0,
-   "vigencia_desde": "2026-11-11",
-   "vigencia_hasta": "2027-07-31",
+   "vigencia_desde": "2026-11-19",
+   "vigencia_hasta": "2027-03-11",
+   "tipos_tarjeta": [
+    "credito",
+    "debito",
+    "prepaga"
+   ],
    "billeteras": [
     "modo"
    ],
    "canales": [
     "presencial"
    ],
+   "acumulable": true,
    "url": "https://www.modo.com.ar/promos/combustibles-wico-nov26",
    "condiciones": "Días y tope: ver detalle en MODO."
   },
@@ -2548,16 +3900,25 @@
    "comercio": "Cooperativa Obrera Villa Maria",
    "tipo": "reintegro",
    "porcentaje": 25.0,
-   "vigencia_desde": "2026-11-26",
-   "vigencia_hasta": "2027-03-31",
+   "vigencia_desde": "2026-12-04",
+   "vigencia_hasta": "2026-12-06",
+   "tope_monto": 30000.0,
+   "tope_periodo": "vigencia",
+   "tipos_tarjeta": [
+    "credito",
+    "debito",
+    "prepaga"
+   ],
    "billeteras": [
     "modo"
    ],
    "canales": [
     "presencial"
    ],
+   "acumulable": true,
    "url": "https://www.modo.com.ar/promos/cooperativaobrera-villamaria-dic26",
-   "condiciones": "Días y tope: ver detalle en MODO."
+   "condiciones": "No aplica para cortes de carnes rojas, pollos, pescado, artículos del Hogar, Tienda, Regalería y Bazar.",
+   "verificada": true
   },
   {
    "id": "modo:coto-noviembre26",
@@ -2567,8 +3928,13 @@
    "rubro": "supermercados",
    "tipo": "reintegro",
    "porcentaje": 25.0,
-   "vigencia_desde": "2026-10-30",
+   "vigencia_desde": "2026-11-01",
    "vigencia_hasta": "2027-02-28",
+   "tipos_tarjeta": [
+    "credito",
+    "debito",
+    "prepaga"
+   ],
    "billeteras": [
     "modo"
    ],
@@ -2576,7 +3942,7 @@
     "presencial"
    ],
    "url": "https://www.modo.com.ar/promos/coto-noviembre26",
-   "condiciones": "Días y tope: ver detalle en MODO."
+   "condiciones": "Solo en productos seleccionados. Aplica exclusiones."
   },
   {
    "id": "modo:diarcomayorista-pdv-nov26",
@@ -2586,8 +3952,13 @@
    "rubro": "supermercados",
    "tipo": "reintegro",
    "porcentaje": 15.0,
-   "vigencia_desde": "2026-11-05",
-   "vigencia_hasta": "2027-02-28",
+   "vigencia_desde": "2026-11-07",
+   "vigencia_hasta": "2026-12-27",
+   "tipos_tarjeta": [
+    "credito",
+    "debito",
+    "prepaga"
+   ],
    "billeteras": [
     "modo"
    ],
@@ -2624,16 +3995,27 @@
    "rubro": "supermercados",
    "tipo": "reintegro",
    "porcentaje": 20.0,
-   "vigencia_desde": "2026-10-23",
-   "vigencia_hasta": "2027-03-31",
+   "vigencia_desde": "2026-11-01",
+   "vigencia_hasta": "2026-12-31",
+   "tope_monto": 25000.0,
+   "tope_periodo": "mes",
+   "compra_minima": 100000.0,
+   "tipos_tarjeta": [
+    "credito",
+    "debito",
+    "prepaga"
+   ],
    "billeteras": [
     "modo"
    ],
    "canales": [
+    "online",
     "presencial"
    ],
+   "acumulable": true,
    "url": "https://www.modo.com.ar/promos/disco-noviembre26",
-   "condiciones": "Días y tope: ver detalle en MODO."
+   "condiciones": "20% de reintegro pagando con MODO. Tope $25000 por banco por mes. Monto mínimo $100000.",
+   "verificada": true
   },
   {
    "id": "modo:eltunel-sucursal-esperanza-1-nov26",
@@ -2679,16 +4061,27 @@
    "rubro": "farmacias",
    "tipo": "reintegro",
    "porcentaje": 20.0,
-   "vigencia_desde": "2026-09-28",
-   "vigencia_hasta": "2027-03-31",
+   "vigencia_desde": "2026-10-01",
+   "vigencia_hasta": "2026-12-31",
+   "tope_monto": 8000.0,
+   "tope_periodo": "mes",
+   "compra_minima": 40000.0,
+   "tipos_tarjeta": [
+    "credito",
+    "debito",
+    "prepaga"
+   ],
    "billeteras": [
     "modo"
    ],
    "canales": [
+    "online",
     "presencial"
    ],
+   "acumulable": true,
    "url": "https://www.modo.com.ar/promos/farmacia-vilela-oct26",
-   "condiciones": "Días y tope: ver detalle en MODO."
+   "condiciones": "20% de reintegro pagando a través de MODO. Tope $8.000 por banco por mes. Mínimo $40.000.",
+   "verificada": true
   },
   {
    "id": "modo:farmaciasparasur-black-nov26",
@@ -2710,7 +4103,8 @@
     "presencial"
    ],
    "url": "https://www.modo.com.ar/promos/farmaciasparasur-black-nov26",
-   "condiciones": "Días y tope: ver detalle en MODO."
+   "condiciones": "Días y tope: ver detalle en MODO.",
+   "_faltas": 1
   },
   {
    "id": "modo:granja-benedetti-nov26",
@@ -2739,16 +4133,26 @@
    "rubro": "supermercados",
    "tipo": "reintegro",
    "porcentaje": 20.0,
-   "vigencia_desde": "2026-10-21",
-   "vigencia_hasta": "2027-03-31",
+   "vigencia_desde": "2026-11-01",
+   "vigencia_hasta": "2026-12-31",
+   "tope_monto": 6000.0,
+   "tope_periodo": "semana",
+   "tipos_tarjeta": [
+    "credito",
+    "debito",
+    "prepaga"
+   ],
    "billeteras": [
     "modo"
    ],
    "canales": [
+    "online",
     "presencial"
    ],
+   "acumulable": true,
    "url": "https://www.modo.com.ar/promos/josimar-noviembre-2611",
-   "condiciones": "Días y tope: ver detalle en MODO."
+   "condiciones": "20% de reintegro pagando a través de MODO. Tope $6.000 por banco por semana.",
+   "verificada": true
   },
   {
    "id": "modo:laanonima-noviembre26",
@@ -2758,16 +4162,26 @@
    "rubro": "supermercados",
    "tipo": "reintegro",
    "porcentaje": 20.0,
-   "vigencia_desde": "2026-10-23",
-   "vigencia_hasta": "2027-04-30",
+   "vigencia_desde": "2026-11-01",
+   "vigencia_hasta": "2026-12-31",
+   "tope_monto": 15000.0,
+   "tope_periodo": "mes",
+   "compra_minima": 50000.0,
+   "tipos_tarjeta": [
+    "credito",
+    "debito",
+    "prepaga"
+   ],
    "billeteras": [
     "modo"
    ],
    "canales": [
     "presencial"
    ],
+   "acumulable": true,
    "url": "https://www.modo.com.ar/promos/laanonima-noviembre26",
-   "condiciones": "Días y tope: ver detalle en MODO."
+   "condiciones": "Realizando una compra con tus tarjetas de crédito, débito y prepaga a través de MODO.",
+   "verificada": true
   },
   {
    "id": "modo:masgo-nov26",
@@ -2776,16 +4190,26 @@
    "comercio": "MasGo",
    "tipo": "reintegro",
    "porcentaje": 20.0,
-   "vigencia_desde": "2026-10-21",
-   "vigencia_hasta": "2027-03-31",
+   "vigencia_desde": "2026-11-01",
+   "vigencia_hasta": "2026-12-31",
+   "tope_monto": 20000.0,
+   "tope_periodo": "mes",
+   "compra_minima": 30000.0,
+   "tipos_tarjeta": [
+    "credito",
+    "debito",
+    "prepaga"
+   ],
    "billeteras": [
     "modo"
    ],
    "canales": [
     "presencial"
    ],
+   "acumulable": true,
    "url": "https://www.modo.com.ar/promos/masgo-nov26",
-   "condiciones": "Días y tope: ver detalle en MODO."
+   "condiciones": "20% de reintegro en MasGo a través de MODO. Tope de $20000 por banco por mes. Compra mínima $30000.",
+   "verificada": true
   },
   {
    "id": "modo:mayoristanini-nov26",
@@ -2795,16 +4219,25 @@
    "rubro": "supermercados",
    "tipo": "reintegro",
    "porcentaje": 20.0,
-   "vigencia_desde": "2026-11-03",
-   "vigencia_hasta": "2027-03-31",
+   "vigencia_desde": "2026-11-05",
+   "vigencia_hasta": "2026-12-31",
+   "tope_monto": 20000.0,
+   "tope_periodo": "mes",
+   "tipos_tarjeta": [
+    "credito",
+    "debito",
+    "prepaga"
+   ],
    "billeteras": [
     "modo"
    ],
    "canales": [
     "presencial"
    ],
+   "acumulable": true,
    "url": "https://www.modo.com.ar/promos/mayoristanini-nov26",
-   "condiciones": "Días y tope: ver detalle en MODO."
+   "condiciones": "Datos del detalle oficial.",
+   "verificada": true
   },
   {
    "id": "modo:mizuno-dic26",
@@ -2814,16 +4247,26 @@
    "rubro": "deportes",
    "tipo": "reintegro",
    "porcentaje": 20.0,
-   "vigencia_desde": "2026-11-25",
-   "vigencia_hasta": "2027-03-31",
+   "vigencia_desde": "2026-12-01",
+   "vigencia_hasta": "2026-12-31",
+   "tope_monto": 30000.0,
+   "tope_periodo": "vigencia",
+   "tipos_tarjeta": [
+    "credito",
+    "debito",
+    "prepaga"
+   ],
    "billeteras": [
     "modo"
    ],
    "canales": [
+    "online",
     "presencial"
    ],
+   "acumulable": true,
    "url": "https://www.modo.com.ar/promos/mizuno-dic26",
-   "condiciones": "Días y tope: ver detalle en MODO."
+   "condiciones": "20% de reintegro pagando a través de MODO. Tope $30.000 por banco por promo.",
+   "verificada": true
   },
   {
    "id": "modo:openfarma-dic26",
@@ -2833,16 +4276,63 @@
    "rubro": "farmacias",
    "tipo": "reintegro",
    "porcentaje": 15.0,
+   "dias": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
    "vigencia_desde": "2026-12-01",
-   "vigencia_hasta": "2027-03-31",
+   "vigencia_hasta": "2026-12-29",
+   "tope_monto": 13000.0,
+   "tope_periodo": "mes",
+   "compra_minima": 85000.0,
+   "tipos_tarjeta": [
+    "credito",
+    "debito",
+    "prepaga"
+   ],
    "billeteras": [
     "modo"
    ],
    "canales": [
+    "online",
     "presencial"
    ],
+   "acumulable": true,
    "url": "https://www.modo.com.ar/promos/openfarma-dic26",
-   "condiciones": "Días y tope: ver detalle en MODO."
+   "condiciones": "Reintegro del 15% con tope $13.000 por banco por mes, compra mínima $85.000, válido los 7 días de la semana, online, tarjetas crédito, débito y prepaga.",
+   "verificada": true
+  },
+  {
+   "id": "modo:plataforma10-dic26",
+   "fuente": "modo",
+   "titulo": "10% en Plataforma10",
+   "comercio": "Plataforma10",
+   "tipo": "reintegro",
+   "porcentaje": 10.0,
+   "vigencia_desde": "2026-12-01",
+   "vigencia_hasta": "2026-12-31",
+   "tope_monto": 5000.0,
+   "tope_periodo": "compra",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "billeteras": [
+    "modo"
+   ],
+   "canales": [
+    "online",
+    "presencial"
+   ],
+   "acumulable": true,
+   "url": "https://www.modo.com.ar/promos/plataforma10-dic26",
+   "condiciones": "10% de reintegro ingresando cupón MODI10. Válida para pasajes de transporte nacional en Argentina pagando con MODO.",
+   "verificada": true
   },
   {
    "id": "modo:showsport-nov26",
@@ -2871,16 +4361,27 @@
    "rubro": "supermercados",
    "tipo": "reintegro",
    "porcentaje": 20.0,
-   "vigencia_desde": "2026-10-28",
-   "vigencia_hasta": "2027-03-28",
+   "vigencia_desde": "2026-11-01",
+   "vigencia_hasta": "2026-12-31",
+   "tope_monto": 20000.0,
+   "tope_periodo": "mes",
+   "compra_minima": 35000.0,
+   "tipos_tarjeta": [
+    "credito",
+    "debito",
+    "prepaga"
+   ],
    "billeteras": [
     "modo"
    ],
    "canales": [
+    "online",
     "presencial"
    ],
+   "acumulable": true,
    "url": "https://www.modo.com.ar/promos/superdia-noviembre26",
-   "condiciones": "Días y tope: ver detalle en MODO."
+   "condiciones": "Aplica pagando a través de MODO con tarjetas de crédito, débito y prepagas.",
+   "verificada": true
   },
   {
    "id": "modo:telepase-sep26",
@@ -2890,8 +4391,15 @@
    "rubro": "combustible",
    "tipo": "reintegro",
    "porcentaje": 50.0,
-   "vigencia_desde": "2026-08-27",
-   "vigencia_hasta": "2027-07-03",
+   "vigencia_desde": "2026-09-01",
+   "vigencia_hasta": "2027-02-28",
+   "tope_monto": 10000.0,
+   "tope_periodo": "vigencia",
+   "tipos_tarjeta": [
+    "credito",
+    "debito",
+    "prepaga"
+   ],
    "billeteras": [
     "modo"
    ],
@@ -2899,7 +4407,8 @@
     "presencial"
    ],
    "url": "https://www.modo.com.ar/promos/telepase-sep26",
-   "condiciones": "Días y tope: ver detalle en MODO."
+   "condiciones": "Aplica pagando a través de MODO. El tope de reintegro es por cada autopista (AUSA, AUSOL, GCO, AUBASA).",
+   "verificada": true
   },
   {
    "id": "modo:transportevqrinterior-nov26",
@@ -2909,16 +4418,38 @@
    "rubro": "transporte",
    "tipo": "reintegro",
    "porcentaje": 50.0,
-   "vigencia_desde": "2026-10-29",
-   "vigencia_hasta": "2027-01-31",
+   "vigencia_desde": "2026-11-01",
+   "vigencia_hasta": "2026-12-31",
+   "tope_monto": 10000.0,
+   "tope_periodo": "mes",
+   "compra_minima": 1200.0,
    "billeteras": [
     "modo"
    ],
    "canales": [
     "presencial"
    ],
+   "zonas": [
+    "catamarca",
+    "chaco",
+    "chubut",
+    "corrientes",
+    "córdoba",
+    "entre ríos",
+    "formosa",
+    "jujuy",
+    "la pampa",
+    "mendoza",
+    "neuquén",
+    "río negro",
+    "san juan",
+    "san luis",
+    "santa fe",
+    "santiago del estero"
+   ],
    "url": "https://www.modo.com.ar/promos/transportevqrinterior-nov26",
-   "condiciones": "Días y tope: ver detalle en MODO."
+   "condiciones": "Válido con dinero en cuenta en colectivos adheridos de las provincias especificadas.",
+   "verificada": true
   },
   {
    "id": "modo:underarmour-dic26",
@@ -2928,16 +4459,35 @@
    "rubro": "deportes",
    "tipo": "reintegro",
    "porcentaje": 20.0,
-   "vigencia_desde": "2026-11-25",
-   "vigencia_hasta": "2027-03-31",
+   "dias": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "vigencia_desde": "2026-12-01",
+   "vigencia_hasta": "2026-12-31",
+   "tope_monto": 30000.0,
+   "tope_periodo": "vigencia",
+   "tipos_tarjeta": [
+    "credito",
+    "debito",
+    "prepaga"
+   ],
    "billeteras": [
     "modo"
    ],
    "canales": [
+    "online",
     "presencial"
    ],
+   "acumulable": true,
    "url": "https://www.modo.com.ar/promos/underarmour-dic26",
-   "condiciones": "Días y tope: ver detalle en MODO."
+   "condiciones": "Datos del detalle oficial.",
+   "verificada": true
   },
   {
    "id": "modo:vea-noviembre26",
@@ -2947,16 +4497,27 @@
    "rubro": "supermercados",
    "tipo": "reintegro",
    "porcentaje": 20.0,
-   "vigencia_desde": "2026-10-23",
-   "vigencia_hasta": "2027-03-28",
+   "vigencia_desde": "2026-11-01",
+   "vigencia_hasta": "2026-12-31",
+   "tope_monto": 25000.0,
+   "tope_periodo": "mes",
+   "compra_minima": 100000.0,
+   "tipos_tarjeta": [
+    "credito",
+    "debito",
+    "prepaga"
+   ],
    "billeteras": [
     "modo"
    ],
    "canales": [
+    "online",
     "presencial"
    ],
+   "acumulable": true,
    "url": "https://www.modo.com.ar/promos/vea-noviembre26",
-   "condiciones": "Días y tope: ver detalle en MODO."
+   "condiciones": "20% de reintegro. Tope $25.000 por banco por mes. Mínimo de compra $100.000. Válido pagando a través de MODO.",
+   "verificada": true
   },
   {
    "id": "movistarclub:movistar-59pcdescuento-d",
@@ -3041,10 +4602,892 @@
    "condiciones": "Hasta 12 cuotas sin interés en celulares seleccionados."
   },
   {
+   "id": "nacion:alvear-25pcdescuento-d-nacion",
+   "fuente": "nacion",
+   "titulo": "25% de descuento en Alvear",
+   "comercio": "Alvear",
+   "rubro": "supermercados",
+   "porcentaje": 25.0,
+   "vigencia_desde": "2026-11-02",
+   "vigencia_hasta": "2026-12-28",
+   "emisores": [
+    "nacion"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "url": "https://semananacion.com.ar/semananacion/buscador-ia"
+  },
+  {
+   "id": "nacion:cafeterias-microcentro-25pcdescuento-d-nacion",
+   "fuente": "nacion",
+   "titulo": "25% de descuento en Cafeterías Microcentro",
+   "comercio": "Cafeterías Microcentro",
+   "rubro": "gastronomia",
+   "porcentaje": 25.0,
+   "vigencia_desde": "2026-10-30",
+   "vigencia_hasta": "2027-04-30",
+   "emisores": [
+    "nacion"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "url": "https://semananacion.com.ar/semananacion/buscador-ia"
+  },
+  {
+   "id": "nacion:carrefour-10pcdescuento-d-nacion",
+   "fuente": "nacion",
+   "titulo": "10% de descuento en Carrefour",
+   "comercio": "Carrefour",
+   "rubro": "supermercados",
+   "porcentaje": 10.0,
+   "vigencia_desde": "2025-09-01",
+   "vigencia_hasta": "2026-12-31",
+   "emisores": [
+    "nacion"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "url": "https://semananacion.com.ar/semananacion/buscador-ia"
+  },
+  {
+   "id": "nacion:comercios-adheridos-10p3cdescuento-d-nacion",
+   "fuente": "nacion",
+   "titulo": "Veterinarias -10% y hasta 3 CSI",
+   "comercio": "Comercios adheridos",
+   "rubro": "mascotas",
+   "porcentaje": 10.0,
+   "cuotas_sin_interes": 3,
+   "vigencia_desde": "2026-09-01",
+   "vigencia_hasta": "2027-01-31",
+   "emisores": [
+    "nacion"
+   ],
+   "membresias": [
+    "clublanacion"
+   ],
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "url": "https://www.semananacion.com.ar/"
+  },
+  {
+   "id": "nacion:comercios-adheridos-15p3cdescuento-d-nacion",
+   "fuente": "nacion",
+   "titulo": "Farmacias -15% y hasta 3 CSI",
+   "comercio": "Comercios adheridos",
+   "rubro": "farmacias",
+   "porcentaje": 15.0,
+   "cuotas_sin_interes": 3,
+   "vigencia_desde": "2026-09-01",
+   "vigencia_hasta": "2027-01-31",
+   "emisores": [
+    "nacion"
+   ],
+   "membresias": [
+    "clublanacion"
+   ],
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "url": "https://www.semananacion.com.ar/"
+  },
+  {
+   "id": "nacion:comercios-adheridos-5pcdescuento-d-nacion",
+   "fuente": "nacion",
+   "titulo": "5% de descuento para jubilados",
+   "comercio": "Comercios adheridos",
+   "porcentaje": 5.0,
+   "vigencia_desde": "2026-09-01",
+   "vigencia_hasta": "2027-01-31",
+   "emisores": [
+    "nacion"
+   ],
+   "segmentos": [
+    "jubilados"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "url": "https://semananacion.com.ar/semananacion/buscador-ia"
+  },
+  {
+   "id": "nacion:comercios-adheridos-p12ccuotas-d-nacion",
+   "fuente": "nacion",
+   "titulo": "Concesionarios 6, 9 o 12 CSI",
+   "comercio": "Comercios adheridos",
+   "rubro": "transporte",
+   "tipo": "cuotas",
+   "cuotas_sin_interes": 12,
+   "vigencia_desde": "2026-09-01",
+   "vigencia_hasta": "2027-01-31",
+   "emisores": [
+    "nacion"
+   ],
+   "membresias": [
+    "clublanacion"
+   ],
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "url": "https://www.semananacion.com.ar/"
+  },
+  {
+   "id": "nacion:cooperativa-obrea-20pcdescuento-d-nacion",
+   "fuente": "nacion",
+   "titulo": "20% de descuento en cooperativa obrea",
+   "comercio": "cooperativa obrea",
+   "porcentaje": 20.0,
+   "emisores": [
+    "nacion"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "url": "https://www.semananacion.com.ar/"
+  },
+  {
+   "id": "nacion:coto-25pcdescuento-d-nacion",
+   "fuente": "nacion",
+   "titulo": "25% de descuento en COTO",
+   "comercio": "COTO",
+   "rubro": "supermercados",
+   "porcentaje": 25.0,
+   "vigencia_desde": "2026-11-01",
+   "vigencia_hasta": "2027-02-28",
+   "emisores": [
+    "nacion"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "url": "https://semananacion.com.ar/semananacion/buscador-ia"
+  },
+  {
+   "id": "nacion:cuspide-10p3cdescuento-d-nacion",
+   "fuente": "nacion",
+   "titulo": "10% y hasta 3 cuotas sin interés en CUSPIDE",
+   "comercio": "CUSPIDE",
+   "rubro": "jugueterias_librerias",
+   "porcentaje": 10.0,
+   "cuotas_sin_interes": 3,
+   "vigencia_desde": "2025-11-08",
+   "vigencia_hasta": "2026-12-31",
+   "emisores": [
+    "nacion"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "url": "https://semananacion.com.ar/semananacion/buscador-ia"
+  },
+  {
+   "id": "nacion:ducati-p6ccuotas-d-nacion",
+   "fuente": "nacion",
+   "titulo": "Ducati 3 o 6 CSI",
+   "comercio": "Ducati",
+   "rubro": "transporte",
+   "tipo": "cuotas",
+   "cuotas_sin_interes": 6,
+   "vigencia_desde": "2026-09-01",
+   "vigencia_hasta": "2027-01-31",
+   "emisores": [
+    "nacion"
+   ],
+   "membresias": [
+    "clublanacion"
+   ],
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "url": "https://www.semananacion.com.ar/"
+  },
+  {
+   "id": "nacion:elektra-comics-10p3cdescuento-d-nacion",
+   "fuente": "nacion",
+   "titulo": "Elektra Comics -10% y hasta 3 CSI",
+   "comercio": "Elektra Comics",
+   "rubro": "jugueterias_librerias",
+   "porcentaje": 10.0,
+   "cuotas_sin_interes": 3,
+   "vigencia_desde": "2025-11-08",
+   "vigencia_hasta": "2026-12-31",
+   "emisores": [
+    "nacion"
+   ],
+   "membresias": [
+    "clublanacion"
+   ],
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "url": "https://www.semananacion.com.ar/"
+  },
+  {
+   "id": "nacion:farmacias-15p3cdescuento-d-nacion",
+   "fuente": "nacion",
+   "titulo": "15% y hasta 3 cuotas sin interés en Farmacias",
+   "comercio": "Farmacias",
+   "rubro": "farmacias",
+   "porcentaje": 15.0,
+   "cuotas_sin_interes": 3,
+   "vigencia_desde": "2026-09-01",
+   "vigencia_hasta": "2027-01-31",
+   "emisores": [
+    "nacion"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "url": "https://semananacion.com.ar/semananacion/buscador-ia"
+  },
+  {
+   "id": "nacion:farmacias-25p3cdescuento-d-nacion",
+   "fuente": "nacion",
+   "titulo": "25% y hasta 3 cuotas sin interés en Jubilados Farmacias",
+   "comercio": "Farmacias",
+   "rubro": "farmacias",
+   "porcentaje": 25.0,
+   "cuotas_sin_interes": 3,
+   "vigencia_desde": "2026-09-01",
+   "vigencia_hasta": "2027-01-31",
+   "emisores": [
+    "nacion"
+   ],
+   "segmentos": [
+    "jubilados"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "url": "https://semananacion.com.ar/semananacion/buscador-ia"
+  },
+  {
+   "id": "nacion:farmacias-especial-15pcdescuento-d-nacion",
+   "fuente": "nacion",
+   "titulo": "15% de descuento en Farmacias Especial",
+   "comercio": "Farmacias Especial",
+   "rubro": "farmacias",
+   "porcentaje": 15.0,
+   "emisores": [
+    "nacion"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "url": "https://www.semananacion.com.ar/"
+  },
+  {
+   "id": "nacion:fetiche-10p3cdescuento-d-nacion",
+   "fuente": "nacion",
+   "titulo": "Fetiche -10% y hasta 3 CSI",
+   "comercio": "Fetiche",
+   "rubro": "jugueterias_librerias",
+   "porcentaje": 10.0,
+   "cuotas_sin_interes": 3,
+   "vigencia_desde": "2025-11-08",
+   "vigencia_hasta": "2026-12-31",
+   "emisores": [
+    "nacion"
+   ],
+   "membresias": [
+    "clublanacion"
+   ],
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "url": "https://www.semananacion.com.ar/"
+  },
+  {
+   "id": "nacion:fray-mocho-10p3cdescuento-d-nacion",
+   "fuente": "nacion",
+   "titulo": "Fray Mocho -10% y hasta 3 CSI",
+   "comercio": "Fray Mocho",
+   "rubro": "jugueterias_librerias",
+   "porcentaje": 10.0,
+   "cuotas_sin_interes": 3,
+   "vigencia_desde": "2025-11-08",
+   "vigencia_hasta": "2026-12-31",
+   "emisores": [
+    "nacion"
+   ],
+   "membresias": [
+    "clublanacion"
+   ],
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "url": "https://www.semananacion.com.ar/"
+  },
+  {
+   "id": "nacion:garcia-santos-libros-10p3cdescuento-d-nacion",
+   "fuente": "nacion",
+   "titulo": "Garcia Santos Libros -10% y hasta 3 CSI",
+   "comercio": "Garcia Santos Libros",
+   "rubro": "jugueterias_librerias",
+   "porcentaje": 10.0,
+   "cuotas_sin_interes": 3,
+   "vigencia_desde": "2025-11-08",
+   "vigencia_hasta": "2026-12-31",
+   "emisores": [
+    "nacion"
+   ],
+   "membresias": [
+    "clublanacion"
+   ],
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "url": "https://www.semananacion.com.ar/"
+  },
+  {
+   "id": "nacion:granja-benedetti-30pcdescuento-d-nacion",
+   "fuente": "nacion",
+   "titulo": "30% de descuento en Granja Benedetti",
+   "comercio": "Granja Benedetti",
+   "rubro": "supermercados",
+   "porcentaje": 30.0,
+   "vigencia_desde": "2026-09-01",
+   "vigencia_hasta": "2027-01-31",
+   "emisores": [
+    "nacion"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "url": "https://semananacion.com.ar/semananacion/buscador-ia"
+  },
+  {
+   "id": "nacion:havanna-10pcdescuento-d-nacion",
+   "fuente": "nacion",
+   "titulo": "10% de descuento en Havanna",
+   "comercio": "Havanna",
+   "rubro": "gastronomia",
+   "porcentaje": 10.0,
+   "emisores": [
+    "nacion"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "acumulable": true,
+   "url": "https://www.semananacion.com.ar/",
+   "condiciones": "Acumulable con el 20% de descuento de Ruta Gourmet"
+  },
+  {
+   "id": "nacion:juleriaque-p12ccuotas-d45-nacion",
+   "fuente": "nacion",
+   "titulo": "Juleriaque 12 cuotas sin interés",
+   "comercio": "Juleriaque",
+   "rubro": "salud_belleza",
+   "tipo": "cuotas",
+   "cuotas_sin_interes": 12,
+   "dias": [
+    4,
+    5
+   ],
+   "vigencia_desde": "2026-01-01",
+   "vigencia_hasta": "2027-01-31",
+   "emisores": [
+    "nacion"
+   ],
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "membresias": [
+    "clublanacion"
+   ],
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "url": "https://semananacion.com.ar/semananacion/juleriaque",
+   "condiciones": "TNA FIJA: 0,00% - TEA FIJA: 0,00% - CFTEA: 0,00%"
+  },
+  {
+   "id": "nacion:juleriaque-p6ccuotas-d-nacion",
+   "fuente": "nacion",
+   "titulo": "Juleriaque 6 cuotas sin interés",
+   "comercio": "Juleriaque",
+   "rubro": "salud_belleza",
+   "tipo": "cuotas",
+   "cuotas_sin_interes": 6,
+   "vigencia_desde": "2026-01-01",
+   "vigencia_hasta": "2027-01-31",
+   "emisores": [
+    "nacion"
+   ],
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "membresias": [
+    "clublanacion"
+   ],
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "url": "https://semananacion.com.ar/semananacion/juleriaque",
+   "condiciones": "TNA FIJA: 0,00% - TEA FIJA: 0,00% - CFTEA: 0,00%"
+  },
+  {
+   "id": "nacion:jumbo-20pcdescuento-d-nacion",
+   "fuente": "nacion",
+   "titulo": "20% de descuento en Jumbo",
+   "comercio": "Jumbo",
+   "rubro": "supermercados",
+   "porcentaje": 20.0,
+   "vigencia_desde": "2026-11-01",
+   "vigencia_hasta": "2026-12-31",
+   "emisores": [
+    "nacion"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "url": "https://semananacion.com.ar/semananacion/buscador-ia"
+  },
+  {
+   "id": "nacion:la-central-10p3cdescuento-d-nacion",
+   "fuente": "nacion",
+   "titulo": "La Central -10% y hasta 3 CSI",
+   "comercio": "La Central",
+   "rubro": "jugueterias_librerias",
+   "porcentaje": 10.0,
+   "cuotas_sin_interes": 3,
+   "vigencia_desde": "2025-11-08",
+   "vigencia_hasta": "2026-12-31",
+   "emisores": [
+    "nacion"
+   ],
+   "membresias": [
+    "clublanacion"
+   ],
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "url": "https://www.semananacion.com.ar/"
+  },
+  {
+   "id": "nacion:lema-libros-srl-10p3cdescuento-d-nacion",
+   "fuente": "nacion",
+   "titulo": "Lema Libros SRL -10% y hasta 3 CSI",
+   "comercio": "Lema Libros SRL",
+   "rubro": "jugueterias_librerias",
+   "porcentaje": 10.0,
+   "cuotas_sin_interes": 3,
+   "vigencia_desde": "2025-11-08",
+   "vigencia_hasta": "2026-12-31",
+   "emisores": [
+    "nacion"
+   ],
+   "membresias": [
+    "clublanacion"
+   ],
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "url": "https://www.semananacion.com.ar/"
+  },
+  {
+   "id": "nacion:libreria-contexto-10p3cdescuento-d-nacion",
+   "fuente": "nacion",
+   "titulo": "Libreria Contexto -10% y hasta 3 CSI",
+   "comercio": "Libreria Contexto",
+   "rubro": "jugueterias_librerias",
+   "porcentaje": 10.0,
+   "cuotas_sin_interes": 3,
+   "vigencia_desde": "2025-11-08",
+   "vigencia_hasta": "2026-12-31",
+   "emisores": [
+    "nacion"
+   ],
+   "membresias": [
+    "clublanacion"
+   ],
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "url": "https://www.semananacion.com.ar/"
+  },
+  {
+   "id": "nacion:libreria-de-la-fe-10p3cdescuento-d-nacion",
+   "fuente": "nacion",
+   "titulo": "Librería de la Fe -10% y hasta 3 CSI",
+   "comercio": "Librería de la Fe",
+   "rubro": "jugueterias_librerias",
+   "porcentaje": 10.0,
+   "cuotas_sin_interes": 3,
+   "vigencia_desde": "2025-11-08",
+   "vigencia_hasta": "2026-12-31",
+   "emisores": [
+    "nacion"
+   ],
+   "membresias": [
+    "clublanacion"
+   ],
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "url": "https://www.semananacion.com.ar/"
+  },
+  {
+   "id": "nacion:makro-20pcdescuento-d-nacion",
+   "fuente": "nacion",
+   "titulo": "20% de descuento en Makro",
+   "comercio": "Makro",
+   "rubro": "supermercados",
+   "porcentaje": 20.0,
+   "vigencia_desde": "2026-11-01",
+   "vigencia_hasta": "2026-12-31",
+   "emisores": [
+    "nacion"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "url": "https://semananacion.com.ar/semananacion/buscador-ia"
+  },
+  {
+   "id": "nacion:ofistore-10p3cdescuento-d-nacion",
+   "fuente": "nacion",
+   "titulo": "Ofistore -10% y hasta 3 CSI",
+   "comercio": "Ofistore",
+   "rubro": "jugueterias_librerias",
+   "porcentaje": 10.0,
+   "cuotas_sin_interes": 3,
+   "vigencia_desde": "2025-11-08",
+   "vigencia_hasta": "2026-12-31",
+   "emisores": [
+    "nacion"
+   ],
+   "membresias": [
+    "clublanacion"
+   ],
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "url": "https://www.semananacion.com.ar/"
+  },
+  {
+   "id": "nacion:parense-de-manos-iv-20p6cdescuento-d-nacion",
+   "fuente": "nacion",
+   "titulo": "20% de descuento y 6 cuotas sin interés en Párense de Manos IV",
+   "comercio": "Párense de Manos IV",
+   "rubro": "entretenimiento",
+   "porcentaje": 20.0,
+   "cuotas_sin_interes": 6,
+   "emisores": [
+    "nacion"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "url": "https://www.semananacion.com.ar/"
+  },
+  {
+   "id": "nacion:parques-nacionales-10pcdescuento-d-nacion",
+   "fuente": "nacion",
+   "titulo": "10% de descuento en Parques Nacionales",
+   "comercio": "Parques Nacionales",
+   "rubro": "turismo",
+   "porcentaje": 10.0,
+   "vigencia_desde": "2026-10-01",
+   "vigencia_hasta": "2026-12-31",
+   "emisores": [
+    "nacion"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "url": "https://semananacion.com.ar/semananacion/buscador-ia"
+  },
+  {
+   "id": "nacion:red-farmar-20p3cdescuento-d-nacion",
+   "fuente": "nacion",
+   "titulo": "20% y hasta 3 cuotas sin interés en RED FARMAR",
+   "comercio": "RED FARMAR",
+   "rubro": "farmacias",
+   "porcentaje": 20.0,
+   "cuotas_sin_interes": 3,
+   "vigencia_desde": "2026-11-01",
+   "vigencia_hasta": "2026-12-31",
+   "emisores": [
+    "nacion"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "url": "https://semananacion.com.ar/semananacion/buscador-ia"
+  },
+  {
+   "id": "nacion:res-30pcdescuento-d-nacion",
+   "fuente": "nacion",
+   "titulo": "30% de descuento en Res",
+   "comercio": "Res",
+   "rubro": "supermercados",
+   "porcentaje": 30.0,
+   "vigencia_desde": "2026-09-01",
+   "vigencia_hasta": "2027-01-31",
+   "emisores": [
+    "nacion"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "url": "https://semananacion.com.ar/semananacion/buscador-ia"
+  },
+  {
+   "id": "nacion:ruta-gourmet-20pcdescuento-d-nacion",
+   "fuente": "nacion",
+   "titulo": "20% de descuento en Ruta Gourmet",
+   "comercio": "Ruta Gourmet",
+   "rubro": "gastronomia",
+   "porcentaje": 20.0,
+   "vigencia_desde": "2026-09-01",
+   "vigencia_hasta": "2027-01-31",
+   "emisores": [
+    "nacion"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "url": "https://semananacion.com.ar/semananacion/buscador-ia"
+  },
+  {
+   "id": "nacion:sabores-de-autor-25pcdescuento-d-nacion",
+   "fuente": "nacion",
+   "titulo": "25% de descuento en Sabores de autor",
+   "comercio": "Sabores de autor",
+   "rubro": "gastronomia",
+   "porcentaje": 25.0,
+   "vigencia_desde": "2026-07-24",
+   "vigencia_hasta": "2026-12-31",
+   "emisores": [
+    "nacion"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "url": "https://semananacion.com.ar/semananacion/buscador-ia"
+  },
+  {
+   "id": "nacion:shoppings-indumentaria-20p9cdescuento-d-nacion",
+   "fuente": "nacion",
+   "titulo": "20% y hasta 9 cuotas sin interés en Shoppings Indumentaria",
+   "comercio": "Shoppings Indumentaria",
+   "rubro": "indumentaria",
+   "porcentaje": 20.0,
+   "cuotas_sin_interes": 9,
+   "vigencia_desde": "2026-08-01",
+   "vigencia_hasta": "2026-12-31",
+   "emisores": [
+    "nacion"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "url": "https://semananacion.com.ar/semananacion/buscador-ia"
+  },
+  {
+   "id": "nacion:siglo-21-p6ccuotas-d-nacion",
+   "fuente": "nacion",
+   "titulo": "Siglo 21 6 CSI",
+   "comercio": "Siglo 21",
+   "rubro": "educacion",
+   "tipo": "cuotas",
+   "cuotas_sin_interes": 6,
+   "vigencia_desde": "2026-09-01",
+   "vigencia_hasta": "2027-01-31",
+   "emisores": [
+    "nacion"
+   ],
+   "membresias": [
+    "clublanacion"
+   ],
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "url": "https://www.semananacion.com.ar/"
+  },
+  {
+   "id": "nacion:somos-confirma-10p3cdescuento-d-nacion",
+   "fuente": "nacion",
+   "titulo": "Somos Confirma -10% y hasta 3 CSI",
+   "comercio": "Somos Confirma",
+   "rubro": "jugueterias_librerias",
+   "porcentaje": 10.0,
+   "cuotas_sin_interes": 3,
+   "vigencia_desde": "2025-11-08",
+   "vigencia_hasta": "2026-12-31",
+   "emisores": [
+    "nacion"
+   ],
+   "membresias": [
+    "clublanacion"
+   ],
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "url": "https://www.semananacion.com.ar/"
+  },
+  {
+   "id": "nacion:supermercados-josimar-20pcdescuento-d-nacion",
+   "fuente": "nacion",
+   "titulo": "20% de descuento en Supermercados Josimar",
+   "comercio": "Supermercados Josimar",
+   "rubro": "supermercados",
+   "porcentaje": 20.0,
+   "vigencia_desde": "2026-11-01",
+   "vigencia_hasta": "2026-12-31",
+   "emisores": [
+    "nacion"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "url": "https://semananacion.com.ar/semananacion/buscador-ia"
+  },
+  {
+   "id": "nacion:the-food-market-30pcdescuento-d-nacion",
+   "fuente": "nacion",
+   "titulo": "30% de descuento en The Food Market",
+   "comercio": "The Food Market",
+   "rubro": "supermercados",
+   "porcentaje": 30.0,
+   "vigencia_desde": "2026-09-01",
+   "vigencia_hasta": "2027-01-31",
+   "emisores": [
+    "nacion"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "url": "https://semananacion.com.ar/semananacion/buscador-ia"
+  },
+  {
+   "id": "nacion:tio-fenix-10p3cdescuento-d-nacion",
+   "fuente": "nacion",
+   "titulo": "Tío Fenix -10% y hasta 3 CSI",
+   "comercio": "Tío Fenix",
+   "rubro": "jugueterias_librerias",
+   "porcentaje": 10.0,
+   "cuotas_sin_interes": 3,
+   "vigencia_desde": "2025-11-08",
+   "vigencia_hasta": "2026-12-31",
+   "emisores": [
+    "nacion"
+   ],
+   "membresias": [
+    "clublanacion"
+   ],
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "url": "https://www.semananacion.com.ar/"
+  },
+  {
+   "id": "nacion:vacalin-30pcdescuento-d-nacion",
+   "fuente": "nacion",
+   "titulo": "30% de descuento en VACALIN",
+   "comercio": "VACALIN",
+   "rubro": "supermercados",
+   "porcentaje": 30.0,
+   "vigencia_desde": "2026-09-01",
+   "vigencia_hasta": "2027-01-31",
+   "emisores": [
+    "nacion"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "url": "https://semananacion.com.ar/semananacion/buscador-ia"
+  },
+  {
+   "id": "nacion:veterinarias-10p3cdescuento-d-nacion",
+   "fuente": "nacion",
+   "titulo": "10% y hasta 3 cuotas sin interés en Veterinarias",
+   "comercio": "Veterinarias",
+   "rubro": "mascotas",
+   "porcentaje": 10.0,
+   "cuotas_sin_interes": 3,
+   "vigencia_desde": "2026-09-01",
+   "vigencia_hasta": "2027-01-31",
+   "emisores": [
+    "nacion"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "url": "https://semananacion.com.ar/semananacion/buscador-ia"
+  },
+  {
+   "id": "nacion:yenny-y-el-ateneo-10p3cdescuento-d-nacion",
+   "fuente": "nacion",
+   "titulo": "10% y hasta 3 cuotas sin interés en YENNY Y EL ATENEO",
+   "comercio": "YENNY Y EL ATENEO",
+   "rubro": "jugueterias_librerias",
+   "porcentaje": 10.0,
+   "cuotas_sin_interes": 3,
+   "vigencia_desde": "2025-11-08",
+   "vigencia_hasta": "2026-12-31",
+   "emisores": [
+    "nacion"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "url": "https://semananacion.com.ar/semananacion/buscador-ia"
+  },
+  {
+   "id": "nacion:zara-p3ccuotas-d-nacion",
+   "fuente": "nacion",
+   "titulo": "Zara 3 cuotas sin interés",
+   "comercio": "Zara",
+   "rubro": "indumentaria",
+   "tipo": "cuotas",
+   "cuotas_sin_interes": 3,
+   "vigencia_desde": "2026-10-06",
+   "vigencia_hasta": "2026-12-31",
+   "emisores": [
+    "nacion"
+   ],
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "membresias": [
+    "clublanacion"
+   ],
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "url": "https://semananacion.com.ar/semananacion/zara",
+   "condiciones": "TNA FIJA: 0,00% - TEA FIJA: 0,00% - CFTEA: 0,00%"
+  },
+  {
    "id": "naranjax:aerolineas-argentinas-p6ccuotas-d0123456-naranjax",
    "fuente": "naranjax",
-   "titulo": "Hasta 6 cuotas cero interés en Aerolineas Argentinas",
-   "comercio": "Aerolineas Argentinas",
+   "titulo": "Hasta 6 cuotas cero interés en Aerolíneas Argentinas",
+   "comercio": "Aerolíneas Argentinas",
    "rubro": "turismo",
    "tipo": "cuotas",
    "cuotas_sin_interes": 6,
@@ -3060,7 +5503,15 @@
    "emisores": [
     "naranjax"
    ],
-   "url": "https://www.naranjax.com/promociones"
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "url": "https://www.naranjax.com/promociones",
+   "condiciones": "Todos los días en Aerolíneas Argentinas"
   },
   {
    "id": "naranjax:andesmar-10p6cdescuento-d0123456-naranjax",
@@ -3082,7 +5533,15 @@
    "emisores": [
     "naranjax"
    ],
-   "url": "https://www.naranjax.com/promociones"
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "url": "https://www.naranjax.com/promociones",
+   "condiciones": "Todos los días en Andesmar"
   },
   {
    "id": "naranjax:cabify-25pcreintegro-d45-naranjax",
@@ -3100,12 +5559,14 @@
    "emisores": [
     "naranjax"
    ],
+   "tipos_tarjeta": [
+    "credito"
+   ],
    "canales": [
-    "online",
-    "presencial"
+    "online"
    ],
    "url": "https://www.naranjax.com/promociones",
-   "condiciones": "Con App Cabify"
+   "condiciones": "Viernes y sábados 25% OFF, tope de reintegro $5.000 con App Cabify"
   },
   {
    "id": "naranjax:cannon-p14ccuotas-d0123456-naranjax",
@@ -3127,7 +5588,15 @@
    "emisores": [
     "naranjax"
    ],
-   "url": "https://www.naranjax.com/promociones"
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "url": "https://www.naranjax.com/promociones",
+   "condiciones": "Todos los días en Cannon"
   },
   {
    "id": "naranjax:casa-del-audio-p14ccuotas-d0123456-naranjax",
@@ -3149,14 +5618,22 @@
    "emisores": [
     "naranjax"
    ],
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "canales": [
+    "presencial",
+    "online"
+   ],
    "url": "https://www.naranjax.com/promociones",
-   "condiciones": "Black friday"
+   "condiciones": "Black Friday, todos los días"
   },
   {
    "id": "naranjax:cata-10p6cdescuento-d0123456-naranjax",
    "fuente": "naranjax",
    "titulo": "10% off y 6 cuotas cero interés en Cata",
    "comercio": "Cata",
+   "rubro": "transporte",
    "porcentaje": 10.0,
    "cuotas_sin_interes": 6,
    "dias": [
@@ -3171,7 +5648,15 @@
    "emisores": [
     "naranjax"
    ],
-   "url": "https://www.naranjax.com/promociones"
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "url": "https://www.naranjax.com/promociones",
+   "condiciones": "Todos los días en Cata"
   },
   {
    "id": "naranjax:cetrogar-p18ccuotas-d0123456-naranjax",
@@ -3193,8 +5678,15 @@
    "emisores": [
     "naranjax"
    ],
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "canales": [
+    "presencial",
+    "online"
+   ],
    "url": "https://www.naranjax.com/promociones",
-   "condiciones": "Black friday"
+   "condiciones": "Black Friday, todos los días"
   },
   {
    "id": "naranjax:cinemark-pc2x1-d0123456-naranjax",
@@ -3215,7 +5707,12 @@
    "emisores": [
     "naranjax"
    ],
-   "url": "https://www.naranjax.com/"
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "url": "https://www.naranjax.com/",
+   "condiciones": "2x1 en Cinemark todos los días"
   },
   {
    "id": "naranjax:comercios-adheridos-25pcdescuento-d-naranjax",
@@ -3227,7 +5724,12 @@
    "emisores": [
     "naranjax"
    ],
-   "url": "https://www.naranjax.com/"
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "url": "https://www.naranjax.com/",
+   "condiciones": "Hasta 25% OFF en tus compras de super"
   },
   {
    "id": "naranjax:comercios-adheridos-p12ccuotas-d-naranjax",
@@ -3240,7 +5742,12 @@
    "emisores": [
     "naranjax"
    ],
-   "url": "https://www.naranjax.com/"
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "url": "https://www.naranjax.com/",
+   "condiciones": "Hasta 12 cuotas cero interés en Electro"
   },
   {
    "id": "naranjax:comercios-adheridos-p3ccuotas-d-naranjax",
@@ -3259,7 +5766,8 @@
     "presencial"
    ],
    "url": "https://www.naranjax.com/plan-z",
-   "condiciones": "Plan exclusivo de la tarjeta de crédito Naranja X. Se elige pagar en 1, 2 o 3 cuotas cero interés al llegar el resumen. Aplica a todas las compras del mes en dicho plan."
+   "condiciones": "Plan exclusivo de la tarjeta de crédito Naranja X. Se elige pagar en 1, 2 o 3 cuotas cero interés al llegar el resumen. Aplica a todas las compras del mes en dicho plan.",
+   "_faltas": 1
   },
   {
    "id": "naranjax:comercios-adheridos-p3ccuotas-d0123456-naranjax",
@@ -3281,8 +5789,15 @@
    "emisores": [
     "naranjax"
    ],
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "canales": [
+    "presencial",
+    "online"
+   ],
    "url": "https://www.naranjax.com/promociones",
-   "condiciones": "Plan Z"
+   "condiciones": "Plan Z en supermercados todos los días"
   },
   {
    "id": "naranjax:el-practico-10p6cdescuento-d0123456-naranjax",
@@ -3304,7 +5819,15 @@
    "emisores": [
     "naranjax"
    ],
-   "url": "https://www.naranjax.com/promociones"
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "url": "https://www.naranjax.com/promociones",
+   "condiciones": "Todos los días en El Practico"
   },
   {
    "id": "naranjax:exit-20p6cdescuento-d-naranjax",
@@ -3317,8 +5840,15 @@
    "emisores": [
     "naranjax"
    ],
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "canales": [
+    "presencial",
+    "online"
+   ],
    "url": "https://www.naranjax.com/promociones",
-   "condiciones": "Días seleccionados"
+   "condiciones": "Días seleccionados en Exit"
   },
   {
    "id": "naranjax:flecha-bus-10p6cdescuento-d0123456-naranjax",
@@ -3340,13 +5870,21 @@
    "emisores": [
     "naranjax"
    ],
-   "url": "https://www.naranjax.com/promociones"
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "url": "https://www.naranjax.com/promociones",
+   "condiciones": "Todos los días en Flecha Bus"
   },
   {
    "id": "naranjax:fravega-p18ccuotas-d0123456-naranjax",
    "fuente": "naranjax",
-   "titulo": "Hasta 18 cuotas cero interés en Fravega",
-   "comercio": "Fravega",
+   "titulo": "Hasta 18 cuotas cero interés en Frávega",
+   "comercio": "Frávega",
    "rubro": "electro",
    "tipo": "cuotas",
    "cuotas_sin_interes": 18,
@@ -3362,8 +5900,15 @@
    "emisores": [
     "naranjax"
    ],
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "canales": [
+    "presencial",
+    "online"
+   ],
    "url": "https://www.naranjax.com/promociones",
-   "condiciones": "Black friday"
+   "condiciones": "Black Friday, todos los días"
   },
   {
    "id": "naranjax:general-urquiza-transportes-10p6cdescuento-d0123456-naranjax",
@@ -3385,7 +5930,15 @@
    "emisores": [
     "naranjax"
    ],
-   "url": "https://www.naranjax.com/promociones"
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "url": "https://www.naranjax.com/promociones",
+   "condiciones": "Todos los días en General Urquiza Transportes"
   },
   {
    "id": "naranjax:la-cardeuse-p12ccuotas-d0123456-naranjax",
@@ -3407,7 +5960,15 @@
    "emisores": [
     "naranjax"
    ],
-   "url": "https://www.naranjax.com/promociones"
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "url": "https://www.naranjax.com/promociones",
+   "condiciones": "Todos los días en La Cardeuse"
   },
   {
    "id": "naranjax:la-martina-25pcdescuento-d-naranjax",
@@ -3419,8 +5980,15 @@
    "emisores": [
     "naranjax"
    ],
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "canales": [
+    "presencial",
+    "online"
+   ],
    "url": "https://www.naranjax.com/promociones",
-   "condiciones": "Días seleccionados"
+   "condiciones": "Días seleccionados en La Martina"
   },
   {
    "id": "naranjax:la-veloz-del-norte-10p6cdescuento-d0123456-naranjax",
@@ -3442,19 +6010,32 @@
    "emisores": [
     "naranjax"
    ],
-   "url": "https://www.naranjax.com/promociones"
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "url": "https://www.naranjax.com/promociones",
+   "condiciones": "Todos los días en La Veloz del Norte"
   },
   {
    "id": "naranjax:mcdonalds-30pcdescuento-d-naranjax",
    "fuente": "naranjax",
-   "titulo": "Hasta 30% OFF en McDonald's",
+   "titulo": "Hasta 30% OFF en combos de McDonald's",
    "comercio": "McDonald's",
    "rubro": "gastronomia",
    "porcentaje": 30.0,
    "emisores": [
     "naranjax"
    ],
-   "url": "https://www.naranjax.com/"
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "url": "https://www.naranjax.com/",
+   "condiciones": "Hasta 30% OFF en combos de McDonald's"
   },
   {
    "id": "naranjax:megatone-p18ccuotas-d0123456-naranjax",
@@ -3476,8 +6057,15 @@
    "emisores": [
     "naranjax"
    ],
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "canales": [
+    "presencial",
+    "online"
+   ],
    "url": "https://www.naranjax.com/promociones",
-   "condiciones": "Black friday"
+   "condiciones": "Black Friday, todos los días"
   },
   {
    "id": "naranjax:naldo-p18ccuotas-d0123456-naranjax",
@@ -3499,8 +6087,15 @@
    "emisores": [
     "naranjax"
    ],
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "canales": [
+    "presencial",
+    "online"
+   ],
    "url": "https://www.naranjax.com/promociones",
-   "condiciones": "Black friday"
+   "condiciones": "Black Friday, todos los días"
   },
   {
    "id": "naranjax:on-city-p18ccuotas-d0123456-naranjax",
@@ -3522,8 +6117,15 @@
    "emisores": [
     "naranjax"
    ],
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "canales": [
+    "presencial",
+    "online"
+   ],
    "url": "https://www.naranjax.com/promociones",
-   "condiciones": "Black friday"
+   "condiciones": "Black Friday, todos los días"
   },
   {
    "id": "naranjax:piero-p14ccuotas-d0123456-naranjax",
@@ -3545,7 +6147,15 @@
    "emisores": [
     "naranjax"
    ],
-   "url": "https://www.naranjax.com/promociones"
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "url": "https://www.naranjax.com/promociones",
+   "condiciones": "Todos los días en Piero"
   },
   {
    "id": "naranjax:plusmar-10p6cdescuento-d0123456-naranjax",
@@ -3567,7 +6177,15 @@
    "emisores": [
     "naranjax"
    ],
-   "url": "https://www.naranjax.com/promociones"
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "url": "https://www.naranjax.com/promociones",
+   "condiciones": "Todos los días en Plusmar"
   },
   {
    "id": "naranjax:punto-deportivo-p8ccuotas-d0123456-naranjax",
@@ -3589,7 +6207,15 @@
    "emisores": [
     "naranjax"
    ],
-   "url": "https://www.naranjax.com/promociones"
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "url": "https://www.naranjax.com/promociones",
+   "condiciones": "Todos los días en Punto Deportivo"
   },
   {
    "id": "naranjax:rosen-p14ccuotas-d0123456-naranjax",
@@ -3611,7 +6237,45 @@
    "emisores": [
     "naranjax"
    ],
-   "url": "https://www.naranjax.com/promociones"
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "url": "https://www.naranjax.com/promociones",
+   "condiciones": "Todos los días en Rosen"
+  },
+  {
+   "id": "naranjax:selu-len-sa-p5ccuotas-d0123456-naranjax",
+   "fuente": "naranjax",
+   "titulo": "Hasta 5 cuotas cero interés en Selu",
+   "comercio": "Selu Len Sa.",
+   "rubro": "indumentaria",
+   "tipo": "cuotas",
+   "cuotas_sin_interes": 5,
+   "dias": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "emisores": [
+    "naranjax"
+   ],
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "url": "https://www.naranjax.com/promociones",
+   "condiciones": "Black Friday, todos los días en Selu"
   },
   {
    "id": "naranjax:seven-sport-20p6cdescuento-d-naranjax",
@@ -3624,8 +6288,15 @@
    "emisores": [
     "naranjax"
    ],
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "canales": [
+    "presencial",
+    "online"
+   ],
    "url": "https://www.naranjax.com/promociones",
-   "condiciones": "Días seleccionados"
+   "condiciones": "Días seleccionados en Seven Sport"
   },
   {
    "id": "naranjax:shopgallery-10p9cdescuento-d1-naranjax",
@@ -3641,8 +6312,36 @@
    "emisores": [
     "naranjax"
    ],
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "canales": [
+    "presencial",
+    "online"
+   ],
    "url": "https://www.naranjax.com/promociones",
-   "condiciones": "Los martes"
+   "condiciones": "Los martes en Shopgallery"
+  },
+  {
+   "id": "naranjax:showsport-10p5cdescuento-d-naranjax",
+   "fuente": "naranjax",
+   "titulo": "Hasta 10% off y 5 cuotas cero interés en Showsport",
+   "comercio": "Showsport",
+   "rubro": "deportes",
+   "porcentaje": 10.0,
+   "cuotas_sin_interes": 5,
+   "emisores": [
+    "naranjax"
+   ],
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "url": "https://www.naranjax.com/promociones",
+   "condiciones": "Días seleccionados en Showsport"
   },
   {
    "id": "naranjax:simmons-p18ccuotas-d0123456-naranjax",
@@ -3664,8 +6363,15 @@
    "emisores": [
     "naranjax"
    ],
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "canales": [
+    "presencial",
+    "online"
+   ],
    "url": "https://www.naranjax.com/promociones",
-   "condiciones": "Black friday"
+   "condiciones": "Black Friday, todos los días en Simmons"
   },
   {
    "id": "naranjax:suavegom-p14ccuotas-d0123456-naranjax",
@@ -3687,7 +6393,15 @@
    "emisores": [
     "naranjax"
    ],
-   "url": "https://www.naranjax.com/promociones"
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "url": "https://www.naranjax.com/promociones",
+   "condiciones": "Todos los días en Suavegom"
   },
   {
    "id": "naranjax:suavestar-p14ccuotas-d0123456-naranjax",
@@ -3709,7 +6423,45 @@
    "emisores": [
     "naranjax"
    ],
-   "url": "https://www.naranjax.com/promociones"
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "url": "https://www.naranjax.com/promociones",
+   "condiciones": "Todos los días en Suavestar"
+  },
+  {
+   "id": "naranjax:viajes-naranja-x-p12ccuotas-d0123456-naranjax",
+   "fuente": "naranjax",
+   "titulo": "Hasta 12 cuotas cero interés en Viajes Naranja X",
+   "comercio": "Viajes Naranja X",
+   "rubro": "turismo",
+   "tipo": "cuotas",
+   "cuotas_sin_interes": 12,
+   "dias": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "emisores": [
+    "naranjax"
+   ],
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "url": "https://www.naranjax.com/promociones",
+   "condiciones": "Todos los días en Viajes NaranjaX"
   },
   {
    "id": "naranjax:viajes-naranjax-p12ccuotas-d0123456-naranjax",
@@ -3731,7 +6483,38 @@
    "emisores": [
     "naranjax"
    ],
-   "url": "https://www.naranjax.com/promociones"
+   "url": "https://www.naranjax.com/promociones",
+   "_faltas": 1
+  },
+  {
+   "id": "naranjax:zenit-10p6cdescuento-d0123456-naranjax",
+   "fuente": "naranjax",
+   "titulo": "10% off y 6 cuotas cero interés en Zenit",
+   "comercio": "Zenit",
+   "rubro": "indumentaria",
+   "porcentaje": 10.0,
+   "cuotas_sin_interes": 6,
+   "dias": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "emisores": [
+    "naranjax"
+   ],
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "url": "https://www.naranjax.com/promociones",
+   "condiciones": "Todos los días en Zenit"
   },
   {
    "id": "osde:arredo-20p3cdescuento-d-mercadopago-modo",
@@ -3947,7 +6730,9 @@
    "porcentaje": 10.0,
    "vigencia_hasta": "2027-12-01",
    "membresias": [
-    "osde",
+    "osde"
+   ],
+   "segmentos": [
     "pmi"
    ],
    "canales": [
@@ -4069,6 +6854,28 @@
    "url": "https://www.osde.com.ar/masosde/resultados?beneficiosDestacados=ok"
   },
   {
+   "id": "osde:sportclub-20pcdescuento-d",
+   "fuente": "osde",
+   "titulo": "SportClub - Plan Total Mensual",
+   "comercio": "SportClub",
+   "rubro": "deportes",
+   "porcentaje": 20.0,
+   "vigencia_desde": "2025-06-25",
+   "vigencia_hasta": "2027-12-31",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "membresias": [
+    "osde"
+   ],
+   "canales": [
+    "online"
+   ],
+   "acumulable": false,
+   "url": "https://www.osde.com.ar/masosde/categoria/movimiento-y-armonia-7/comercio/sportclub-plan-total-mensual-1570",
+   "condiciones": "Descuento exclusivo para contratación online en la cuota mensual del Plan Total Mensual. No acumulable. Forma de pago: tarjeta de crédito por débito automático."
+  },
+  {
    "id": "osde:sportclub-plan-total-mensual-20pcdescuento-d",
    "fuente": "osde",
    "titulo": "20% de descuento",
@@ -4088,7 +6895,8 @@
    ],
    "acumulable": false,
    "url": "https://www.osde.com.ar/masosde/categoria/movimiento-y-armonia-7/comercio/sportclub-plan-total-mensual-1570",
-   "condiciones": "Descuento exclusivo para contratación online en la cuota mensual del Plan Total Mensual. No acumulable con otras promociones. Forma de pago: tarjeta de crédito por débito automático."
+   "condiciones": "Descuento exclusivo para contratación online en la cuota mensual del Plan Total Mensual. No acumulable con otras promociones. Forma de pago: tarjeta de crédito por débito automático.",
+   "_faltas": 1
   },
   {
    "id": "osde:topper-15pcdescuento-d",
@@ -4126,113 +6934,113 @@
    "id": "sportclub:cafe-martinez-10pcdescuento-d",
    "fuente": "sportclub",
    "titulo": "10% OFF CAFÉ MARTINEZ",
-   "comercio": "CAFÉ MARTINEZ",
+   "comercio": "Café Martínez",
    "rubro": "gastronomia",
    "porcentaje": 10.0,
    "membresias": [
     "sportclub"
    ],
    "canales": [
-    "presencial"
+    "presencial",
+    "online"
    ],
-   "url": "https://beneficios.sportclub.com.ar/comerciossaludables",
-   "condiciones": "Beneficio exclusivo socios SportClub."
+   "url": "https://beneficios.sportclub.com.ar/comerciossaludables"
   },
   {
    "id": "sportclub:cinepolis-50pcdescuento-d",
    "fuente": "sportclub",
    "titulo": "50% OFF CINEPOLIS",
-   "comercio": "CINEPOLIS",
+   "comercio": "Cinepolis",
    "rubro": "entretenimiento",
    "porcentaje": 50.0,
    "membresias": [
     "sportclub"
    ],
    "canales": [
-    "presencial"
+    "presencial",
+    "online"
    ],
-   "url": "https://beneficios.sportclub.com.ar/comerciossaludables",
-   "condiciones": "Beneficio exclusivo socios SportClub."
+   "url": "https://beneficios.sportclub.com.ar/comerciossaludables"
   },
   {
    "id": "sportclub:fabric-sushi-10pcdescuento-d",
    "fuente": "sportclub",
    "titulo": "10% OFF FABRIC SUSHI",
-   "comercio": "FABRIC SUSHI",
+   "comercio": "Fabric Sushi",
    "rubro": "gastronomia",
    "porcentaje": 10.0,
    "membresias": [
     "sportclub"
    ],
    "canales": [
-    "presencial"
+    "presencial",
+    "online"
    ],
-   "url": "https://beneficios.sportclub.com.ar/comerciossaludables",
-   "condiciones": "Beneficio exclusivo socios SportClub."
+   "url": "https://beneficios.sportclub.com.ar/comerciossaludables"
   },
   {
    "id": "sportclub:garmin-35pcdescuento-d",
    "fuente": "sportclub",
    "titulo": "35% OFF GARMIN",
-   "comercio": "GARMIN",
+   "comercio": "Garmin",
    "rubro": "deportes",
    "porcentaje": 35.0,
    "membresias": [
     "sportclub"
    ],
    "canales": [
-    "presencial"
+    "presencial",
+    "online"
    ],
-   "url": "https://beneficios.sportclub.com.ar/comerciossaludables",
-   "condiciones": "Beneficio exclusivo socios SportClub."
+   "url": "https://beneficios.sportclub.com.ar/comerciossaludables"
   },
   {
    "id": "sportclub:grido-20pcdescuento-d",
    "fuente": "sportclub",
    "titulo": "20% OFF GRIDO",
-   "comercio": "GRIDO",
+   "comercio": "Grido",
    "rubro": "gastronomia",
    "porcentaje": 20.0,
    "membresias": [
     "sportclub"
    ],
    "canales": [
-    "presencial"
+    "presencial",
+    "online"
    ],
-   "url": "https://beneficios.sportclub.com.ar/comerciossaludables",
-   "condiciones": "Beneficio exclusivo socios SportClub."
+   "url": "https://beneficios.sportclub.com.ar/comerciossaludables"
   },
   {
    "id": "sportclub:havanna-15pcdescuento-d",
    "fuente": "sportclub",
    "titulo": "15% OFF HAVANNA",
-   "comercio": "HAVANNA",
+   "comercio": "Havanna",
    "rubro": "gastronomia",
    "porcentaje": 15.0,
    "membresias": [
     "sportclub"
    ],
    "canales": [
-    "presencial"
+    "presencial",
+    "online"
    ],
-   "url": "https://beneficios.sportclub.com.ar/comerciossaludables",
-   "condiciones": "Beneficio exclusivo socios SportClub."
+   "url": "https://beneficios.sportclub.com.ar/comerciossaludables"
   },
   {
    "id": "sportclub:macchiato-15pcdescuento-d",
    "fuente": "sportclub",
    "titulo": "15% OFF MACCHIATO",
-   "comercio": "MACCHIATO",
+   "comercio": "Macchiato",
    "rubro": "gastronomia",
    "porcentaje": 15.0,
    "membresias": [
     "sportclub"
    ],
    "canales": [
-    "presencial"
+    "presencial",
+    "online"
    ],
-   "url": "https://beneficios.sportclub.com.ar/comerciossaludables",
-   "condiciones": "Beneficio exclusivo socios SportClub."
+   "url": "https://beneficios.sportclub.com.ar/comerciossaludables"
   },
   {
    "id": "sportclub:mc-donald-s-20pcdescuento-d",
@@ -4248,136 +7056,198 @@
     "presencial"
    ],
    "url": "https://beneficios.sportclub.com.ar/comerciossaludables",
-   "condiciones": "Beneficio exclusivo socios SportClub."
+   "condiciones": "Beneficio exclusivo socios SportClub.",
+   "_faltas": 1
   },
   {
-   "id": "sportclub:menu-box-20pcdescuento-d",
+   "id": "sportclub:mcdonalds-20pcdescuento-d",
    "fuente": "sportclub",
-   "titulo": "20% OFF MENU BOX",
-   "comercio": "MENU BOX",
+   "titulo": "20% OFF MC DONALD´S",
+   "comercio": "McDonald's",
    "rubro": "gastronomia",
    "porcentaje": 20.0,
    "membresias": [
     "sportclub"
    ],
    "canales": [
-    "presencial"
+    "presencial",
+    "online"
    ],
-   "url": "https://beneficios.sportclub.com.ar/comerciossaludables",
-   "condiciones": "Beneficio exclusivo socios SportClub."
+   "url": "https://beneficios.sportclub.com.ar/comerciossaludables"
+  },
+  {
+   "id": "sportclub:menu-box-20pcdescuento-d",
+   "fuente": "sportclub",
+   "titulo": "20% OFF MENU BOX",
+   "comercio": "Menu Box",
+   "rubro": "gastronomia",
+   "porcentaje": 20.0,
+   "membresias": [
+    "sportclub"
+   ],
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "url": "https://beneficios.sportclub.com.ar/comerciossaludables"
   },
   {
    "id": "sportclub:reebok-20pcdescuento-d",
    "fuente": "sportclub",
    "titulo": "20% OFF REEBOK",
-   "comercio": "REEBOK",
+   "comercio": "Reebok",
    "rubro": "indumentaria",
    "porcentaje": 20.0,
    "membresias": [
     "sportclub"
    ],
    "canales": [
-    "presencial"
+    "presencial",
+    "online"
    ],
-   "url": "https://beneficios.sportclub.com.ar/comerciossaludables",
-   "condiciones": "Beneficio exclusivo socios SportClub."
+   "url": "https://beneficios.sportclub.com.ar/comerciossaludables"
   },
   {
    "id": "sportclub:star-nutrition-15pcdescuento-d",
    "fuente": "sportclub",
    "titulo": "15% OFF STAR NUTRITION ECOMMERCE",
-   "comercio": "STAR NUTRITION",
-   "rubro": "deportes",
+   "comercio": "Star Nutrition",
+   "rubro": "salud_belleza",
    "porcentaje": 15.0,
    "membresias": [
     "sportclub"
    ],
    "canales": [
+    "presencial",
     "online"
    ],
-   "url": "https://beneficios.sportclub.com.ar/comerciossaludables",
-   "condiciones": "Beneficio exclusivo socios SportClub."
+   "url": "https://beneficios.sportclub.com.ar/comerciossaludables"
   },
   {
    "id": "sportclub:sushiclub-50pcdescuento-d",
    "fuente": "sportclub",
    "titulo": "50% OFF SUSHICLUB",
-   "comercio": "SUSHICLUB",
+   "comercio": "SushiClub",
    "rubro": "gastronomia",
    "porcentaje": 50.0,
    "membresias": [
     "sportclub"
    ],
    "canales": [
-    "presencial"
+    "presencial",
+    "online"
    ],
-   "url": "https://beneficios.sportclub.com.ar/comerciossaludables",
-   "condiciones": "Beneficio exclusivo socios SportClub."
+   "url": "https://beneficios.sportclub.com.ar/comerciossaludables"
   },
   {
    "id": "sportclub:tienda-sportclub-15pcdescuento-d",
    "fuente": "sportclub",
    "titulo": "15% OFF TIENDA SPORTCLUB",
-   "comercio": "TIENDA SPORTCLUB",
+   "comercio": "Tienda SportClub",
    "rubro": "deportes",
    "porcentaje": 15.0,
    "membresias": [
     "sportclub"
    ],
    "canales": [
+    "presencial",
     "online"
    ],
-   "url": "https://beneficios.sportclub.com.ar/comerciossaludables",
-   "condiciones": "Beneficio exclusivo socios SportClub."
+   "url": "https://beneficios.sportclub.com.ar/comerciossaludables"
   },
   {
    "id": "sportclub:tostado-20pcdescuento-d",
    "fuente": "sportclub",
    "titulo": "20% OFF TOSTADO",
-   "comercio": "TOSTADO",
+   "comercio": "Tostado",
    "rubro": "gastronomia",
    "porcentaje": 20.0,
    "membresias": [
     "sportclub"
    ],
    "canales": [
-    "presencial"
+    "presencial",
+    "online"
    ],
-   "url": "https://beneficios.sportclub.com.ar/comerciossaludables",
-   "condiciones": "Beneficio exclusivo socios SportClub."
+   "url": "https://beneficios.sportclub.com.ar/comerciossaludables"
   },
   {
    "id": "sportclub:universal-assistance-40pcdescuento-d",
    "fuente": "sportclub",
    "titulo": "40% OFF UNIVERSAL ASSISTANCE",
-   "comercio": "UNIVERSAL ASSISTANCE",
+   "comercio": "Universal Assistance",
    "rubro": "turismo",
    "porcentaje": 40.0,
    "membresias": [
     "sportclub"
    ],
    "canales": [
-    "presencial"
+    "presencial",
+    "online"
    ],
-   "url": "https://beneficios.sportclub.com.ar/comerciossaludables",
-   "condiciones": "Beneficio exclusivo socios SportClub."
+   "url": "https://beneficios.sportclub.com.ar/comerciossaludables"
   },
   {
    "id": "supervielle:aerolineas-argentinas-p12ccuotas-d-supervielle",
    "fuente": "supervielle",
    "titulo": "12 cuotas sin interés en Aerolíneas Argentinas",
    "comercio": "Aerolíneas Argentinas",
-   "rubro": "turismo",
+   "rubro": "transporte",
    "tipo": "cuotas",
    "cuotas_sin_interes": 12,
    "emisores": [
     "supervielle"
    ],
+   "url": "https://www.supervielle.com.ar/",
+   "condiciones": "12 cuotas sin interés en Aerolíneas Argentinas."
+  },
+  {
+   "id": "supervielle:aerolineas-argentinas-p6ccuotas-d-supervielle",
+   "fuente": "supervielle",
+   "titulo": "6 cuotas sin interés en Aerolíneas Argentinas",
+   "comercio": "Aerolíneas Argentinas",
+   "rubro": "turismo",
+   "tipo": "cuotas",
+   "cuotas_sin_interes": 6,
+   "emisores": [
+    "supervielle"
+   ],
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "tipos_tarjeta": [
+    "credito"
+   ],
    "canales": [
+    "presencial",
     "online"
    ],
+   "url": "https://www.supervielle.com.ar/personas/beneficios/aerolineas-argentinas-plus",
+   "condiciones": "Aplica a pagos en Aerolíneas Argentinas con tarjetas de crédito Visa y Mastercard de Supervielle."
+  },
+  {
+   "id": "supervielle:alta-vista-wines-30p3cdescuento-d-supervielle",
+   "fuente": "supervielle",
+   "titulo": "30% de ahorro y 3 cuotas sin interés en Alta Vista Wines",
+   "comercio": "Alta Vista Wines",
+   "porcentaje": 30.0,
+   "cuotas_sin_interes": 3,
+   "vigencia_desde": "2026-12-01",
+   "vigencia_hasta": "2027-03-31",
+   "tope_monto": 30000.0,
+   "tope_periodo": "compra",
+   "emisores": [
+    "supervielle"
+   ],
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "membresias": [
+    "identité"
+   ],
    "url": "https://www.supervielle.com.ar/",
-   "condiciones": "Viajá con Aerolíneas Argentinas."
+   "condiciones": "30% de ahorro y 3 cuotas sin interés en Alta Vista Wines, tope de reintegro $30.000, válido del 01/12/26 al 31/03/27."
   },
   {
    "id": "supervielle:alta-vista-wines-30p3cdescuento-d0123456-modo-supervielle",
@@ -4413,7 +7283,31 @@
     "presencial"
    ],
    "url": "https://www.supervielle.com.ar/",
-   "condiciones": "Exclusivo Identité con MODO. Tope de reintegro $30.000."
+   "condiciones": "Exclusivo Identité con MODO. Tope de reintegro $30.000.",
+   "_faltas": 1
+  },
+  {
+   "id": "supervielle:altocedro-30p3cdescuento-d-supervielle",
+   "fuente": "supervielle",
+   "titulo": "30% de ahorro y 3 cuotas sin interés en Altocedro",
+   "comercio": "Altocedro",
+   "porcentaje": 30.0,
+   "cuotas_sin_interes": 3,
+   "vigencia_desde": "2026-12-01",
+   "vigencia_hasta": "2027-03-31",
+   "tope_monto": 30000.0,
+   "tope_periodo": "compra",
+   "emisores": [
+    "supervielle"
+   ],
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "membresias": [
+    "identité"
+   ],
+   "url": "https://www.supervielle.com.ar/",
+   "condiciones": "30% de ahorro y 3 cuotas sin interés en Altocedro, tope de reintegro $30.000, válido del 01/12/26 al 31/03/27."
   },
   {
    "id": "supervielle:altocedro-30p3cdescuento-d0123456-modo-supervielle",
@@ -4449,7 +7343,31 @@
     "presencial"
    ],
    "url": "https://www.supervielle.com.ar/",
-   "condiciones": "Exclusivo Identité con MODO. Tope de reintegro $30.000."
+   "condiciones": "Exclusivo Identité con MODO. Tope de reintegro $30.000.",
+   "_faltas": 1
+  },
+  {
+   "id": "supervielle:anaia-wines-30p3cdescuento-d-supervielle",
+   "fuente": "supervielle",
+   "titulo": "30% de ahorro y 3 cuotas sin interés en Anaia Wines",
+   "comercio": "Anaia Wines",
+   "porcentaje": 30.0,
+   "cuotas_sin_interes": 3,
+   "vigencia_desde": "2026-12-01",
+   "vigencia_hasta": "2027-03-31",
+   "tope_monto": 30000.0,
+   "tope_periodo": "compra",
+   "emisores": [
+    "supervielle"
+   ],
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "membresias": [
+    "identité"
+   ],
+   "url": "https://www.supervielle.com.ar/",
+   "condiciones": "30% de ahorro y 3 cuotas sin interés en Anaia Wines, tope de reintegro $30.000, válido del 01/12/26 al 31/03/27."
   },
   {
    "id": "supervielle:anaia-wines-30p3cdescuento-d0123456-modo-supervielle",
@@ -4485,7 +7403,8 @@
     "presencial"
    ],
    "url": "https://www.supervielle.com.ar/",
-   "condiciones": "Exclusivo Identité con MODO. Tope de reintegro $30.000."
+   "condiciones": "Exclusivo Identité con MODO. Tope de reintegro $30.000.",
+   "_faltas": 1
   },
   {
    "id": "supervielle:angelica-cocina-maestra-30p3cdescuento-d0123456-modo-supervielle",
@@ -4521,7 +7440,8 @@
     "presencial"
    ],
    "url": "https://www.supervielle.com.ar/",
-   "condiciones": "Exclusivo Identité con MODO. Tope de reintegro $30.000."
+   "condiciones": "Exclusivo Identité con MODO. Tope de reintegro $30.000.",
+   "_faltas": 1
   },
   {
    "id": "supervielle:autoshop-15pcdescuento-d345-modo-supervielle",
@@ -4549,7 +7469,56 @@
     "presencial"
    ],
    "url": "https://www.supervielle.com.ar/",
-   "condiciones": "Tarjeta de Crédito y Débito. Tope de reintegro $15.000."
+   "condiciones": "Tarjeta de Crédito y Débito. Tope de reintegro $15.000.",
+   "_faltas": 1
+  },
+  {
+   "id": "supervielle:autoshop-con-modo-15pcdescuento-d345-modo-supervielle",
+   "fuente": "supervielle",
+   "titulo": "15% de ahorro en Autoshop con MODO",
+   "comercio": "Autoshop con MODO",
+   "rubro": "transporte",
+   "porcentaje": 15.0,
+   "dias": [
+    3,
+    4,
+    5
+   ],
+   "vigencia_desde": "2026-11-05",
+   "vigencia_hasta": "2026-12-31",
+   "tope_monto": 15000.0,
+   "tope_periodo": "compra",
+   "emisores": [
+    "supervielle"
+   ],
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "billeteras": [
+    "modo"
+   ],
+   "url": "https://www.supervielle.com.ar/",
+   "condiciones": "15% de ahorro en Autoshop con MODO los jueves, viernes y sábado, tope de reintegro $15.000, válido del 05/11/26 al 31/12/26."
+  },
+  {
+   "id": "supervielle:autoshop-p12ccuotas-d-supervielle",
+   "fuente": "supervielle",
+   "titulo": "12 cuotas sin interés en Autoshop",
+   "comercio": "Autoshop",
+   "rubro": "transporte",
+   "tipo": "cuotas",
+   "cuotas_sin_interes": 12,
+   "vigencia_desde": "2026-08-01",
+   "vigencia_hasta": "2027-03-31",
+   "emisores": [
+    "supervielle"
+   ],
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "url": "https://www.supervielle.com.ar/",
+   "condiciones": "12 cuotas sin interés en Autoshop, válido del 01/08/26 al 31/03/27."
   },
   {
    "id": "supervielle:autoshop-p12ccuotas-d0123456-supervielle",
@@ -4577,12 +7546,13 @@
     "presencial"
    ],
    "url": "https://www.supervielle.com.ar/",
-   "condiciones": "Tarjeta de crédito."
+   "condiciones": "Tarjeta de crédito.",
+   "_faltas": 1
   },
   {
    "id": "supervielle:blaisten-p6ccuotas-d-supervielle",
    "fuente": "supervielle",
-   "titulo": "Hasta 6 cuotas sin interés en Blaisten",
+   "titulo": "6 cuotas sin interés en Blaisten",
    "comercio": "Blaisten",
    "rubro": "hogar",
    "tipo": "cuotas",
@@ -4590,11 +7560,30 @@
    "emisores": [
     "supervielle"
    ],
-   "canales": [
-    "presencial"
+   "tipos_tarjeta": [
+    "credito"
    ],
    "url": "https://www.supervielle.com.ar/",
-   "condiciones": "Remodelá tu casa con Blaisten."
+   "condiciones": "Hasta 6 cuotas sin interés en Blaisten para remodelación del hogar."
+  },
+  {
+   "id": "supervielle:bridgestone-p12ccuotas-d-supervielle",
+   "fuente": "supervielle",
+   "titulo": "12 cuotas sin interés en Bridgestone",
+   "comercio": "Bridgestone",
+   "rubro": "transporte",
+   "tipo": "cuotas",
+   "cuotas_sin_interes": 12,
+   "vigencia_desde": "2026-08-01",
+   "vigencia_hasta": "2027-03-31",
+   "emisores": [
+    "supervielle"
+   ],
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "url": "https://www.supervielle.com.ar/",
+   "condiciones": "12 cuotas sin interés en Bridgestone, válido del 01/08/26 al 31/03/27."
   },
   {
    "id": "supervielle:bridgestone-p12ccuotas-d0123456-supervielle",
@@ -4622,7 +7611,8 @@
     "presencial"
    ],
    "url": "https://www.supervielle.com.ar/",
-   "condiciones": "Tarjeta de crédito."
+   "condiciones": "Tarjeta de crédito.",
+   "_faltas": 1
   },
   {
    "id": "supervielle:casa-vigil-30p3cdescuento-d0123456-modo-supervielle",
@@ -4658,7 +7648,8 @@
     "presencial"
    ],
    "url": "https://www.supervielle.com.ar/",
-   "condiciones": "Exclusivo Identité con MODO. Tope de reintegro $30.000."
+   "condiciones": "Exclusivo Identité con MODO. Tope de reintegro $30.000.",
+   "_faltas": 1
   },
   {
    "id": "supervielle:casa-vigil-wine-club-30p3cdescuento-d0123456-modo-supervielle",
@@ -4694,7 +7685,8 @@
     "presencial"
    ],
    "url": "https://www.supervielle.com.ar/",
-   "condiciones": "Exclusivo Identité con MODO. Tope de reintegro $30.000."
+   "condiciones": "Exclusivo Identité con MODO. Tope de reintegro $30.000.",
+   "_faltas": 1
   },
   {
    "id": "supervielle:comercios-adheridos-20pcdescuento-d1-supervielle",
@@ -4713,7 +7705,7 @@
     "presencial"
    ],
    "url": "https://www.supervielle.com.ar/",
-   "condiciones": "20% de descuento los martes en supermercados y farmacias."
+   "condiciones": "20% de descuento los martes en supermercados y farmacias con tarjetas Supervielle."
   },
   {
    "id": "supervielle:comercios-adheridos-30pcdescuento-d3456-supervielle",
@@ -4738,7 +7730,8 @@
     "presencial"
    ],
    "url": "https://www.supervielle.com.ar/",
-   "condiciones": "De jueves a domingos. Exclusivo clientes Identité."
+   "condiciones": "De jueves a domingos. Exclusivo clientes Identité.",
+   "_faltas": 1
   },
   {
    "id": "supervielle:corazon-de-lunlunta-30p3cdescuento-d0123456-modo-supervielle",
@@ -4774,7 +7767,8 @@
     "presencial"
    ],
    "url": "https://www.supervielle.com.ar/",
-   "condiciones": "Exclusivo Identité con MODO. Tope de reintegro $30.000."
+   "condiciones": "Exclusivo Identité con MODO. Tope de reintegro $30.000.",
+   "_faltas": 1
   },
   {
    "id": "supervielle:cruzat-30p3cdescuento-d0123456-modo-supervielle",
@@ -4810,7 +7804,27 @@
     "presencial"
    ],
    "url": "https://www.supervielle.com.ar/",
-   "condiciones": "Exclusivo Identité con MODO. Tope de reintegro $30.000."
+   "condiciones": "Exclusivo Identité con MODO. Tope de reintegro $30.000.",
+   "_faltas": 1
+  },
+  {
+   "id": "supervielle:daytona-p12ccuotas-d-supervielle",
+   "fuente": "supervielle",
+   "titulo": "12 cuotas sin interés en Daytona",
+   "comercio": "Daytona",
+   "rubro": "transporte",
+   "tipo": "cuotas",
+   "cuotas_sin_interes": 12,
+   "vigencia_desde": "2026-08-01",
+   "vigencia_hasta": "2027-03-31",
+   "emisores": [
+    "supervielle"
+   ],
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "url": "https://www.supervielle.com.ar/",
+   "condiciones": "12 cuotas sin interés en Daytona, válido del 01/08/26 al 31/03/27."
   },
   {
    "id": "supervielle:daytona-p12ccuotas-d0123456-supervielle",
@@ -4838,7 +7852,8 @@
     "presencial"
    ],
    "url": "https://www.supervielle.com.ar/",
-   "condiciones": "Tarjeta de crédito."
+   "condiciones": "Tarjeta de crédito.",
+   "_faltas": 1
   },
   {
    "id": "supervielle:decathlon-p6ccuotas-d-supervielle",
@@ -4851,11 +7866,11 @@
    "emisores": [
     "supervielle"
    ],
-   "canales": [
-    "presencial"
+   "tipos_tarjeta": [
+    "credito"
    ],
    "url": "https://www.supervielle.com.ar/",
-   "condiciones": "Con tarjeta Supervielle de crédito."
+   "condiciones": "6 cuotas sin interés en Decathlon con tarjeta de crédito Supervielle."
   },
   {
    "id": "supervielle:domaine-bousquet-30p3cdescuento-d0123456-modo-supervielle",
@@ -4891,7 +7906,8 @@
     "presencial"
    ],
    "url": "https://www.supervielle.com.ar/",
-   "condiciones": "Exclusivo Identité con MODO. Tope de reintegro $30.000."
+   "condiciones": "Exclusivo Identité con MODO. Tope de reintegro $30.000.",
+   "_faltas": 1
   },
   {
    "id": "supervielle:durigutti-30p3cdescuento-d0123456-modo-supervielle",
@@ -4927,7 +7943,8 @@
     "presencial"
    ],
    "url": "https://www.supervielle.com.ar/",
-   "condiciones": "Exclusivo Identité con MODO. Tope de reintegro $30.000."
+   "condiciones": "Exclusivo Identité con MODO. Tope de reintegro $30.000.",
+   "_faltas": 1
   },
   {
    "id": "supervielle:finca-el-paraiso-luigi-bosca-30p3cdescuento-d0123456-modo-supervielle",
@@ -4963,7 +7980,8 @@
     "presencial"
    ],
    "url": "https://www.supervielle.com.ar/",
-   "condiciones": "Exclusivo Identité con MODO. Tope de reintegro $30.000."
+   "condiciones": "Exclusivo Identité con MODO. Tope de reintegro $30.000.",
+   "_faltas": 1
   },
   {
    "id": "supervielle:finca-savina-30p3cdescuento-d0123456-modo-supervielle",
@@ -4999,7 +8017,27 @@
     "presencial"
    ],
    "url": "https://www.supervielle.com.ar/",
-   "condiciones": "Exclusivo Identité con MODO. Tope de reintegro $30.000."
+   "condiciones": "Exclusivo Identité con MODO. Tope de reintegro $30.000.",
+   "_faltas": 1
+  },
+  {
+   "id": "supervielle:goldstein-p6ccuotas-d-supervielle",
+   "fuente": "supervielle",
+   "titulo": "6 cuotas sin interés en Goldstein",
+   "comercio": "Goldstein",
+   "rubro": "transporte",
+   "tipo": "cuotas",
+   "cuotas_sin_interes": 6,
+   "vigencia_desde": "2026-12-01",
+   "vigencia_hasta": "2027-03-31",
+   "emisores": [
+    "supervielle"
+   ],
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "url": "https://www.supervielle.com.ar/",
+   "condiciones": "6 cuotas sin interés en Goldstein, válido del 01/12/26 al 31/03/27."
   },
   {
    "id": "supervielle:goldstein-p6ccuotas-d0123456-supervielle",
@@ -5027,7 +8065,27 @@
     "presencial"
    ],
    "url": "https://www.supervielle.com.ar/",
-   "condiciones": "Tarjeta de crédito."
+   "condiciones": "Tarjeta de crédito.",
+   "_faltas": 1
+  },
+  {
+   "id": "supervielle:goodyear-p12ccuotas-d-supervielle",
+   "fuente": "supervielle",
+   "titulo": "12 cuotas sin interés en Goodyear",
+   "comercio": "Goodyear",
+   "rubro": "transporte",
+   "tipo": "cuotas",
+   "cuotas_sin_interes": 12,
+   "vigencia_desde": "2026-12-01",
+   "vigencia_hasta": "2027-03-31",
+   "emisores": [
+    "supervielle"
+   ],
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "url": "https://www.supervielle.com.ar/",
+   "condiciones": "12 cuotas sin interés en Goodyear, válido del 01/12/26 al 31/03/27."
   },
   {
    "id": "supervielle:goodyear-p12ccuotas-d0123456-supervielle",
@@ -5055,7 +8113,8 @@
     "presencial"
    ],
    "url": "https://www.supervielle.com.ar/",
-   "condiciones": "Tarjeta de crédito."
+   "condiciones": "Tarjeta de crédito.",
+   "_faltas": 1
   },
   {
    "id": "supervielle:huentala-hotel-wine-shop-30p3cdescuento-d0123456-modo-supervielle",
@@ -5091,7 +8150,8 @@
     "presencial"
    ],
    "url": "https://www.supervielle.com.ar/",
-   "condiciones": "Exclusivo Identité con MODO. Tope de reintegro $30.000."
+   "condiciones": "Exclusivo Identité con MODO. Tope de reintegro $30.000.",
+   "_faltas": 1
   },
   {
    "id": "supervielle:huentala-wines-30p3cdescuento-d0123456-modo-supervielle",
@@ -5127,7 +8187,27 @@
     "presencial"
    ],
    "url": "https://www.supervielle.com.ar/",
-   "condiciones": "Exclusivo Identité con MODO. Tope de reintegro $30.000."
+   "condiciones": "Exclusivo Identité con MODO. Tope de reintegro $30.000.",
+   "_faltas": 1
+  },
+  {
+   "id": "supervielle:kiehls-p9ccuotas-d-supervielle",
+   "fuente": "supervielle",
+   "titulo": "9 cuotas sin interés en Kiehl's",
+   "comercio": "Kiehl's",
+   "rubro": "salud_belleza",
+   "tipo": "cuotas",
+   "cuotas_sin_interes": 9,
+   "vigencia_desde": "2026-12-01",
+   "vigencia_hasta": "2027-03-31",
+   "emisores": [
+    "supervielle"
+   ],
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "url": "https://www.supervielle.com.ar/",
+   "condiciones": "9 cuotas sin interés en Kiehl's, válido del 01/12/26 al 31/03/27."
   },
   {
    "id": "supervielle:kiehls-p9ccuotas-d0123456-supervielle",
@@ -5155,7 +8235,8 @@
     "presencial"
    ],
    "url": "https://www.supervielle.com.ar/",
-   "condiciones": "Tarjeta de crédito."
+   "condiciones": "Tarjeta de crédito.",
+   "_faltas": 1
   },
   {
    "id": "supervielle:la-azul-casa-de-huespedes-30p3cdescuento-d0123456-modo-supervielle",
@@ -5191,7 +8272,27 @@
     "presencial"
    ],
    "url": "https://www.supervielle.com.ar/",
-   "condiciones": "Exclusivo Identité con MODO. Tope de reintegro $30.000."
+   "condiciones": "Exclusivo Identité con MODO. Tope de reintegro $30.000.",
+   "_faltas": 1
+  },
+  {
+   "id": "supervielle:lancome-p9ccuotas-d-supervielle",
+   "fuente": "supervielle",
+   "titulo": "9 cuotas sin interés en Lancome",
+   "comercio": "Lancome",
+   "rubro": "salud_belleza",
+   "tipo": "cuotas",
+   "cuotas_sin_interes": 9,
+   "vigencia_desde": "2026-12-01",
+   "vigencia_hasta": "2027-03-31",
+   "emisores": [
+    "supervielle"
+   ],
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "url": "https://www.supervielle.com.ar/",
+   "condiciones": "9 cuotas sin interés en Lancome, válido del 01/12/26 al 31/03/27."
   },
   {
    "id": "supervielle:lancome-p9ccuotas-d0123456-supervielle",
@@ -5219,7 +8320,8 @@
     "presencial"
    ],
    "url": "https://www.supervielle.com.ar/",
-   "condiciones": "Tarjeta de crédito."
+   "condiciones": "Tarjeta de crédito.",
+   "_faltas": 1
   },
   {
    "id": "supervielle:mercado-libre-p12ccuotas-d-supervielle",
@@ -5241,9 +8343,8 @@
   {
    "id": "supervielle:mercado-libre-p12ccuotas-d3-supervielle",
    "fuente": "supervielle",
-   "titulo": "Hasta 12 cuotas sin interés en Mercado Libre",
+   "titulo": "12 cuotas sin interés en Mercado Libre",
    "comercio": "Mercado Libre",
-   "rubro": "electro",
    "tipo": "cuotas",
    "cuotas_sin_interes": 12,
    "dias": [
@@ -5256,11 +8357,11 @@
     "visa",
     "mastercard"
    ],
-   "canales": [
-    "online"
+   "tipos_tarjeta": [
+    "credito"
    ],
    "url": "https://www.supervielle.com.ar/",
-   "condiciones": "En Tienda Oficial Supervielle los jueves con tarjetas Supervielle Visa y Mastercard."
+   "condiciones": "Hasta 12 cuotas sin interés en Mercado Libre los jueves con tarjetas Visa y Mastercard."
   },
   {
    "id": "supervielle:outlet-adidas-factory-p6ccuotas-d-supervielle",
@@ -5277,7 +8378,30 @@
     "presencial"
    ],
    "url": "https://www.supervielle.com.ar/",
-   "condiciones": "Con tarjeta Supervielle de crédito."
+   "condiciones": "Con tarjeta Supervielle de crédito.",
+   "_faltas": 1
+  },
+  {
+   "id": "supervielle:restaurantes-adheridos-30pcdescuento-d3456-supervielle",
+   "fuente": "supervielle",
+   "titulo": "30% de ahorro en restaurantes adheridos",
+   "comercio": "Restaurantes adheridos",
+   "rubro": "gastronomia",
+   "porcentaje": 30.0,
+   "dias": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "emisores": [
+    "supervielle"
+   ],
+   "membresias": [
+    "identité"
+   ],
+   "url": "https://www.supervielle.com.ar/",
+   "condiciones": "30% de ahorro en restaurantes adheridos de jueves a domingo, exclusivo clientes Identité."
   },
   {
    "id": "supervielle:shell-10pcdescuento-d6-modo-supervielle",
@@ -5292,17 +8416,33 @@
    "emisores": [
     "supervielle"
    ],
+   "tipos_tarjeta": [
+    "debito"
+   ],
    "billeteras": [
     "modo"
    ],
-   "segmentos": [
-    "superfamilia"
+   "url": "https://www.supervielle.com.ar/",
+   "condiciones": "10% de ahorro los domingos en Shell pagando con débito y MODO, exclusivo para organizadores de SuperFamilia."
+  },
+  {
+   "id": "supervielle:yudica-neumaticos-p12ccuotas-d-supervielle",
+   "fuente": "supervielle",
+   "titulo": "12 cuotas sin interés en Yúdica Neumáticos",
+   "comercio": "Yúdica Neumáticos",
+   "rubro": "transporte",
+   "tipo": "cuotas",
+   "cuotas_sin_interes": 12,
+   "vigencia_desde": "2026-12-01",
+   "vigencia_hasta": "2027-03-31",
+   "emisores": [
+    "supervielle"
    ],
-   "canales": [
-    "presencial"
+   "tipos_tarjeta": [
+    "credito"
    ],
    "url": "https://www.supervielle.com.ar/",
-   "condiciones": "Los domingos pagando con débito con MODO. Exclusivo para organizadores de SuperFamilia."
+   "condiciones": "12 cuotas sin interés en Yúdica Neumáticos, válido del 01/12/26 al 31/03/27."
   },
   {
    "id": "supervielle:yudica-neumaticos-p12ccuotas-d0123456-supervielle",
@@ -5330,12 +8470,13 @@
     "presencial"
    ],
    "url": "https://www.supervielle.com.ar/",
-   "condiciones": "Tarjeta de crédito."
+   "condiciones": "Tarjeta de crédito.",
+   "_faltas": 1
   },
   {
    "id": "uala:coderhouse-20pcdescuento-d-uala",
    "fuente": "uala",
-   "titulo": "Descuento adicional en Coderhouse",
+   "titulo": "20% de descuento Adicional en Coderhouse",
    "comercio": "Coderhouse",
    "rubro": "educacion",
    "porcentaje": 20.0,
@@ -5343,16 +8484,18 @@
     "uala"
    ],
    "tipos_tarjeta": [
-    "credito",
-    "prepaga"
+    "prepaga",
+    "credito"
    ],
-   "url": "https://www.uala.com.ar/promociones",
-   "condiciones": "Descuento adicional"
+   "canales": [
+    "online"
+   ],
+   "url": "https://www.uala.com.ar/promociones"
   },
   {
    "id": "uala:comercios-adheridos-10pcreintegro-d-uala",
    "fuente": "uala",
-   "titulo": "Reintegro en combustible",
+   "titulo": "10% de reintegro en combustible",
    "comercio": "Comercios adheridos",
    "rubro": "combustible",
    "tipo": "reintegro",
@@ -5364,28 +8507,34 @@
     "credito",
     "prepaga"
    ],
+   "canales": [
+    "presencial",
+    "online"
+   ],
    "url": "https://www.uala.com.ar/promociones"
   },
   {
    "id": "uala:comercios-adheridos-20pcdescuento-d-uala",
    "fuente": "uala",
-   "titulo": "Descuento en el Plan Anual",
+   "titulo": "20% de descuento en el Plan Anual",
    "comercio": "Comercios adheridos",
    "porcentaje": 20.0,
    "emisores": [
     "uala"
    ],
    "tipos_tarjeta": [
-    "credito",
-    "prepaga"
+    "prepaga",
+    "credito"
    ],
-   "url": "https://www.uala.com.ar/promociones",
-   "condiciones": "Aplica en el Plan Anual"
+   "canales": [
+    "online"
+   ],
+   "url": "https://www.uala.com.ar/promociones"
   },
   {
    "id": "uala:comercios-adheridos-25pcreintegro-d-uala",
    "fuente": "uala",
-   "titulo": "Reintegro en tus compras",
+   "titulo": "25% de reintegro en tus compras",
    "comercio": "Comercios adheridos",
    "tipo": "reintegro",
    "porcentaje": 25.0,
@@ -5396,12 +8545,16 @@
     "credito",
     "prepaga"
    ],
+   "canales": [
+    "presencial",
+    "online"
+   ],
    "url": "https://www.uala.com.ar/promociones"
   },
   {
    "id": "uala:comercios-adheridos-50pcdescuento-d-uala",
    "fuente": "uala",
-   "titulo": "Descuento en primeros 5 viajes",
+   "titulo": "50% de descuento en tus primeros 5 viajes",
    "comercio": "Comercios adheridos",
    "rubro": "transporte",
    "porcentaje": 50.0,
@@ -5412,24 +8565,28 @@
     "credito",
     "prepaga"
    ],
-   "url": "https://www.uala.com.ar/promociones",
-   "condiciones": "Aplica en los primeros 5 viajes"
+   "canales": [
+    "online"
+   ],
+   "url": "https://www.uala.com.ar/promociones"
   },
   {
    "id": "uala:rappi-90pcdescuento-d-uala",
    "fuente": "uala",
-   "titulo": "Descuento en primeros 3 meses de RappiPro",
+   "titulo": "90% de descuento en tus primeros 3 meses de RappiPro",
    "comercio": "Rappi",
    "porcentaje": 90.0,
    "emisores": [
     "uala"
    ],
    "tipos_tarjeta": [
-    "credito",
-    "prepaga"
+    "prepaga",
+    "credito"
    ],
-   "url": "https://www.uala.com.ar/promociones",
-   "condiciones": "Aplica a los primeros 3 meses de RappiPro"
+   "canales": [
+    "online"
+   ],
+   "url": "https://www.uala.com.ar/promociones"
   }
  ]
 }

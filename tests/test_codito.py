@@ -387,3 +387,10 @@ def test_detalle_enriquece_y_cachea(tmp_path, monkeypatch, modo):
     assert p.dias_texto() == "miércoles" and st["llm"] == 1
     (p2,), st2 = detalle.enriquecer(base, "modo", completion=llm, fetcher=lambda urls: {u: texto for u in urls})
     assert st2["cache"] == 1 and len(llamadas) == 1 and p2.tope_monto == 15000   # mismo texto -> sin LLM
+
+
+def test_sin_monto_no_inventa_y_explica_tope(demo):
+    r = responder_offline("¿qué hay en Coto el miércoles?", demo, perfil(("galicia", "visa", "credito")), date(2026, 12, 4))
+    t = r["respuesta"]
+    assert "50.000" not in t and "30%" in t and "tope $20.000" in t and "rinde hasta compras de $66.667" in t
+    assert r["datos"]["monto"] is None and r["datos"]["opciones"][0]["ahorro"] is None

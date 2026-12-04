@@ -107,6 +107,12 @@ class Promo(BaseModel):
     def dias_texto(self) -> str:
         if not self.dias:
             return "todos los días" if (self.verificada or self.demo) else "días a confirmar"
+        if len(self.dias) == 7:
+            return "todos los días"
+        if self.dias == [0, 1, 2, 3, 4]:
+            return "de lunes a viernes"
+        if self.dias == [5, 6]:
+            return "fines de semana"
         return ", ".join(DIAS[d] for d in self.dias)
 
 

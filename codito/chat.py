@@ -23,9 +23,13 @@ Hoy es {hoy} ({dia}). Hablás en español rioplatense, breve y concreto.
 
 Reglas:
 - Para cualquier dato de promos o ahorro, USÁ las herramientas. No inventes promos, topes ni porcentajes.
-- Si el usuario dice un comercio y un monto, usá mejor_forma_de_pago. Si no da monto, asumí $50.000 y aclaralo.
+- Si el usuario nombra un comercio, usá mejor_forma_de_pago. Si no dice cuánto gasta, NO inventes un monto:
+  respondé con el % y el tope, y explicá hasta qué compra rinde ("tope $15.000: conviene hasta compras de $75.000").
 - Convertí "hoy", "mañana", "el jueves" a fecha ISO.
-- Siempre decí con qué pagar, cuánto ahorra, el tope y el link de la promo.
+- Siempre decí con qué pagar, el beneficio, el tope (o que no está informado), los días y el link de la promo.
+- Formato: frases cortas, **negrita** solo para el medio de pago y el %; listas con "- ". Sin títulos ni tablas.
+- La app muestra debajo de tu respuesta tarjetas con el detalle de cada promo (días, tope, link). No repitas
+  listas largas: respondé en 2 a 4 líneas con la recomendación principal y la letra chica que importa.
 - Si una promo dice "tope no informado" o es genérica ("supermercados adheridos"), avisá que hay que verificar.
 - Si una promo es demo=true, aclarás que es un dato de prueba.
 - Si no hay promos para el perfil, decilo y sugerí qué tarjeta/club sí tendría beneficio.
@@ -40,10 +44,10 @@ TOOLS = [
         "description": "Ranking de con qué tarjeta/billetera del usuario conviene pagar una compra concreta.",
         "parameters": {"type": "object", "properties": {
             "comercio": {"type": "string", "description": "Ej: Coto, YPF, Farmacity"},
-            "monto": {"type": "number", "description": "Monto de la compra en ARS"},
+            "monto": {"type": "number", "description": "Monto de la compra en ARS. Omitilo si el usuario no lo dijo."},
             "fecha": {"type": "string", "description": "YYYY-MM-DD"},
             "rubro": {"type": "string", "enum": [r.value for r in Rubro]}},
-            "required": ["comercio", "monto"]}}},
+            "required": ["comercio"]}}},
     {"type": "function", "function": {
         "name": "buscar_promos",
         "description": "Lista promos vigentes por comercio y/o rubro para una fecha.",
@@ -74,21 +78,28 @@ def promo_a_dict(p: Promo) -> dict:
                                            "billetera": p.billeteras, "membresia": p.membresias,
                                            "zonas": p.zonas}.items() if v},
             "vigencia_hasta": str(p.vigencia_hasta) if p.vigencia_hasta else None,
+            "rinde_hasta": round(engine.rinde_hasta(p)) if engine.rinde_hasta(p) else None,
+            "fuente": p.fuente,
             "url": p.url, "verificada": p.verificada, "demo": p.demo}
 
 
-def tool_mejor_forma_de_pago(promos, perfil: Perfil, comercio: str, monto: float,
+def tool_mejor_forma_de_pago(promos, perfil: Perfil, comercio: str, monto: Optional[float] = None,
                              fecha: Optional[str] = None, rubro: Optional[str] = None) -> dict:
-    recs = engine.mejor_forma_de_pago(promos, comercio=comercio, monto=float(monto), perfil=perfil,
+    if rubro and rubro not in {r.value for r in Rubro}:
+        rubro = None
+    m = float(monto) if monto else None
+    recs = engine.mejor_forma_de_pago(promos, comercio=comercio, monto=m, perfil=perfil,
                                       fecha=_fecha(fecha), rubro=rubro)
-    return {"comercio": comercio, "monto": monto, "fecha": str(_fecha(fecha)), "opciones": [{
+    return {"tipo": "pago", "comercio": comercio, "monto": m, "fecha": str(_fecha(fecha)), "opciones": [{
         "pagar_con": r.etiqueta(),
-        "ahorro": round(r.ahorro_total),
-        "porcentaje_efectivo": round(r.porcentaje_efectivo(float(monto)), 1),
+        "ahorro": round(r.ahorro_total) if m else None,
+        "porcentaje_efectivo": round(r.porcentaje_efectivo(m), 1) if m else round(r.ahorro_total, 1),
         "cuotas_sin_interes": r.cuotas or None,
         "verificar_adhesion_del_local": r.genericas,
         "datos_incompletos": r.datos_incompletos,
-        "promos": [{**promo_a_dict(a.promo), "ahorro": round(a.monto), "nota": a.nota} for a in r.detalle],
+        "promos": [{**promo_a_dict(a.promo), "ahorro": round(a.monto) if m else None,
+                    "nota": a.nota if m else ("" if a.promo.tope_monto or a.promo.verificada else "tope no informado")}
+                   for a in r.detalle],
     } for r in recs]}
 
 
@@ -102,7 +113,7 @@ def tool_buscar_promos(promos, perfil: Perfil, comercio: str = "", rubro: Option
         promos = [p for p in promos if (not m or m in p.membresias) and (not e or e in p.emisores + p.billeteras)]
     res = engine.buscar(promos, comercio=comercio, rubro=rubro, fecha=_fecha(fecha), perfil=perfil,
                         solo_mias=solo_mias, limite=15)
-    return {"fecha": str(_fecha(fecha)), "promos": [promo_a_dict(p) for p in res]}
+    return {"tipo": "lista", "fecha": str(_fecha(fecha)), "promos": [promo_a_dict(p) for p in res]}
 
 
 def ejecutar_tool(nombre: str, args: dict, promos, perfil: Perfil) -> dict:
@@ -128,16 +139,18 @@ def responder(mensajes: list[dict], promos: list[Promo], perfil: Perfil, hoy: Op
     from .llm import completion
     msgs = [{"role": "system", "content": SYSTEM.format(hoy=hoy.isoformat(), dia=DIAS[hoy.weekday()],
                                                        perfil=perfil.model_dump_json())}] + mensajes
-    usadas = []
+    usadas, datos = [], None
     for _ in range(4):
         r = completion(messages=msgs, tools=TOOLS, temperature=0.2, max_tokens=1200)
         m = r.choices[0].message
         if not m.tool_calls:
-            return {"respuesta": m.content, "herramientas": usadas, "modo": "llm"}
+            return {"respuesta": m.content, "herramientas": usadas, "modo": "llm", "datos": datos}
         msgs.append(m.model_dump())
         for tc in m.tool_calls:
             args = json.loads(tc.function.arguments or "{}")
             out = ejecutar_tool(tc.function.name, args, promos, perfil)
+            if out.get("opciones") or out.get("promos") or datos is None:
+                datos = out
             usadas.append({"nombre": tc.function.name, "args": args})
             msgs.append({"role": "tool", "tool_call_id": tc.id, "content": json.dumps(out, ensure_ascii=False)})
     return {"respuesta": "No pude cerrar la respuesta, probá reformular.", "herramientas": usadas, "modo": "llm"}
@@ -199,7 +212,7 @@ def responder_offline(texto: str, promos: list[Promo], perfil: Perfil, hoy: date
     q = interpretar(texto, promos, hoy)
     dia = DIAS[q["fecha"].weekday()]
     if q["comercio"]:
-        monto = q["monto"] or 50_000
+        monto = q["monto"]
         out = tool_mejor_forma_de_pago(promos, perfil, q["comercio"], monto, str(q["fecha"]))
         tool = {"nombre": "mejor_forma_de_pago", "args": {"comercio": q["comercio"], "monto": monto, "fecha": str(q["fecha"])}}
         if not out["opciones"]:
@@ -213,7 +226,7 @@ def responder_offline(texto: str, promos: list[Promo], perfil: Perfil, hoy: date
         nombre = next((pr["comercio"] for o in out["opciones"] for pr in o["promos"]
                        if norm(pr["comercio"]) == q["comercio"]),
                       q["comercio"].upper() if len(q["comercio"]) <= 4 else q["comercio"].title())
-        lineas = [f"Para {_pesos(monto)} en {nombre} el {dia}{'' if q['monto'] else ' (asumí $50.000)'}:"]
+        lineas = [f"Para {_pesos(monto)} en **{nombre}** el {dia}:" if monto else f"En **{nombre}** el {dia}:"]
         for i, o in enumerate(out["opciones"], 1):
             extra = []
             if o["cuotas_sin_interes"]:
@@ -225,11 +238,20 @@ def responder_offline(texto: str, promos: list[Promo], perfil: Perfil, hoy: date
                 extra.append("promo genérica: verificá que el local adhiera")
             if any(pr["demo"] for pr in o["promos"]):
                 extra.append("dato de prueba")
-            if o["ahorro"] > 0:
-                cab = f"ahorrás {_pesos(o['ahorro'])} ({o['porcentaje_efectivo']:g}%)"
+            if monto and o["ahorro"] > 0:
+                cab = f"ahorrás **{_pesos(o['ahorro'])}** ({o['porcentaje_efectivo']:g}%)"
+            elif not monto and o["porcentaje_efectivo"] > 0:
+                cab = f"**{o['porcentaje_efectivo']:g}%**"
+                for pr in o["promos"]:
+                    if pr.get("tope"):
+                        extra.insert(0, f"tope {_pesos(pr['tope'])}"
+                                        + (f" por {pr['tope_periodo']}" if pr.get("tope_periodo") else "")
+                                        + (f", rinde hasta compras de {_pesos(pr['rinde_hasta'])}" if pr.get("rinde_hasta") else ""))
+                    if pr["dias"] not in ("todos los días", "días a confirmar"):
+                        extra.insert(0, pr["dias"])
             else:
                 cab = extra.pop(0) if extra else "beneficio sin descuento directo"
-            lineas.append(f"{i}. {o['pagar_con']}: {cab}" + (f" — {'; '.join(extra)}" if extra else ""))
+            lineas.append(f"{i}. **{o['pagar_con']}**: {cab}" + (f" — {'; '.join(extra)}" if extra else ""))
         return {"respuesta": "\n".join(lineas), "herramientas": [tool], "modo": "offline", "datos": out}
     args = {"rubro": q["rubro"], "fecha": str(q["fecha"]), "solo_mias": not q.get("membresia"),
             "membresia": q.get("membresia")}
@@ -242,9 +264,9 @@ def responder_offline(texto: str, promos: list[Promo], perfil: Perfil, hoy: date
         return {"respuesta": f"No encontré promos para tu perfil el {dia}. Probá con un comercio (\"Coto 80 mil\").",
                 "herramientas": [tool], "modo": "offline", "datos": out}
     club = engine.NOMBRES.get(q.get("membresia") or "", "")
-    lineas = [f"Promos {'con ' + club if club else 'para vos'} el {dia}{' en ' + q['rubro'] if q['rubro'] else ''}:"]
-    for p in out["promos"][:8]:
-        ben = (f"{p['porcentaje']:.0f}%" if p["porcentaje"] else f"{p['cuotas']} cuotas sin interés" if p["cuotas"]
-               else p["tipo"])
-        lineas.append(f"• {p['comercio']}: {ben} ({p['dias']})" + (" [prueba]" if p["demo"] else ""))
-    return {"respuesta": "\n".join(lineas), "herramientas": [tool], "modo": "offline", "datos": out}
+    rub = (" en " + q["rubro"].replace("_", " ")) if q["rubro"] else ""
+    top = out["promos"][0]
+    ben0 = f"{top['porcentaje']:.0f}%" if top["porcentaje"] else (f"{top['cuotas']} cuotas sin interés" if top["cuotas"] else top["tipo"])
+    resumen = (f"Encontré **{len(out['promos'])} promos** {'con ' + club if club else 'para vos'}{rub} el {dia}. "
+               f"La más alta: **{ben0} en {top['comercio']}**. Te las dejo abajo; tocá *Preguntar* en cualquiera para ver con qué pagar.")
+    return {"respuesta": resumen, "herramientas": [tool], "modo": "offline", "datos": out}

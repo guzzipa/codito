@@ -114,7 +114,9 @@ def relevancia(p: Promo) -> float:
     if p.rubro.value in ("otros", "educacion"):
         r -= 15
     if p.dias:
-        r += 5
+        r += 8   # datos completos primero: "miércoles, tope $15.000" sirve más que "días a confirmar"
+    if p.tope_monto:
+        r += 8
     return r
 
 
@@ -184,8 +186,15 @@ class Ahorro:
     nota: str = ""
 
 
-def ahorro_de(p: Promo, monto: float, tope_usado: float = 0.0) -> Ahorro:
-    if p.compra_minima and monto < p.compra_minima:
+def rinde_hasta(p: Promo) -> Optional[float]:
+    """Monto de compra a partir del cual se llega al tope (de ahí para arriba el % efectivo baja)."""
+    if p.tope_monto and p.porcentaje:
+        return p.tope_monto * 100 / p.porcentaje
+    return None
+
+
+def ahorro_de(p: Promo, monto: float, tope_usado: float = 0.0, ignorar_minimo: bool = False) -> Ahorro:
+    if p.compra_minima and monto < p.compra_minima and not ignorar_minimo:
         return Ahorro(p, 0.0, False, f"compra mínima {pesos(p.compra_minima)}")
     if p.tipo == TipoBeneficio.dos_por_uno and not p.porcentaje:
         return Ahorro(p, monto / 2, False, "2x1: el ahorro es la mitad si llevás 2 unidades")
@@ -224,7 +233,7 @@ class Recomendacion:
         else:
             base = "cualquier medio de pago"
         if clubes:
-            base += " + credencial " + ", ".join(NOMBRES.get(c, c) for c in clubes)
+            base += " + credencial " + " o ".join(NOMBRES.get(c, c) for c in clubes)
         return base
 
     @property
@@ -235,7 +244,7 @@ class Recomendacion:
         return 100 * self.ahorro_total / monto if monto else 0.0
 
 
-def mejor_forma_de_pago(promos: Iterable[Promo], *, comercio: str, monto: float, perfil: Perfil,
+def mejor_forma_de_pago(promos: Iterable[Promo], *, comercio: str, monto: Optional[float], perfil: Perfil,
                         fecha: Optional[date] = None, rubro: Optional[str] = None,
                         topes_usados: Optional[dict[str, float]] = None, top: int = 3) -> list[Recomendacion]:
     """Ranking de medios de pago del usuario para una compra concreta.
@@ -244,7 +253,10 @@ def mejor_forma_de_pago(promos: Iterable[Promo], *, comercio: str, monto: float,
       A) la mejor promo individual, y
       B) la suma de las promos marcadas explícitamente como acumulables.
     Si `acumulable` no está informado, se asume que NO acumula.
+    Sin `monto` (el usuario no dijo cuánto gasta) se rankea por % y `ahorro_total` es ese %.
     """
+    sin_monto = monto is None
+    monto = 100.0 if sin_monto else monto
     fecha = fecha or date.today()
     topes_usados = topes_usados or {}
     candidatas = buscar(promos, comercio=comercio, rubro=rubro, fecha=fecha, limite=10_000)
@@ -253,7 +265,8 @@ def mejor_forma_de_pago(promos: Iterable[Promo], *, comercio: str, monto: float,
         aplicables = [p for p in candidatas if aplica(p, op, perfil)]
         if not aplicables:
             continue
-        ahorros = [ahorro_de(p, monto, topes_usados.get(p.id, 0.0)) for p in aplicables]
+        ahorros = [ahorro_de(p, monto, 0.0 if sin_monto else topes_usados.get(p.id, 0.0), ignorar_minimo=sin_monto)
+                   for p in aplicables]
         mejor = max(ahorros, key=lambda a: a.monto)
         acum = [a for a in ahorros if a.promo.acumulable is True and a.monto > 0]
         if sum(a.monto for a in acum) > mejor.monto:

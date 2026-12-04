@@ -13,6 +13,7 @@ from __future__ import annotations
 import json
 import re
 from datetime import date, datetime, timedelta, timezone
+from typing import Optional
 
 from ...schema import Canal, Promo
 from ..normalize import emisores_en, inferir_rubro, parse_beneficio, zonas_en
@@ -110,3 +111,65 @@ def _promo(fuente: str, titulo: str, comercio: str, beneficio: str, slug: str,
                     + "Días y tope: ver detalle en MODO.",
         verificada=False,
     )
+
+
+# ---------------------------------------------------------------- sitemap (todas las promos, no solo 50)
+SITEMAP_URL = BASE + "sitemap.xml"
+MESES = {"ene": 1, "feb": 2, "mar": 3, "abr": 4, "may": 5, "jun": 6, "jul": 7, "ago": 8,
+         "sep": 9, "set": 9, "oct": 10, "nov": 11, "dic": 12}
+PLACEHOLDER = "(pendiente de detalle)"
+# Bancos que no tienen otra fuente propia andando: primero en la cola de detalles.
+PRIORIDAD_BANCOS = ["bbva", "santander", "galicia", "bna", "nacion", "icbc", "patagonia", "credicoop",
+                    "ciudad", "hipotecario", "supervielle", "comafi", "provincia", "brubank", "bsf", "macro"]
+
+
+def parse_sitemap(xml: str) -> list[tuple[str, Optional[str]]]:
+    """[(slug, lastmod)] de cada promo del sitemap."""
+    out = []
+    for bloque in re.findall(r"<url>(.*?)</url>", xml, re.S):
+        loc = re.search(r"<loc>\s*([^<]+?)\s*</loc>", bloque)
+        if not loc or "/promos/" not in loc.group(1):
+            continue
+        slug = loc.group(1).rstrip("/").rsplit("/", 1)[-1]
+        if slug in ("promos", "") or "." in slug:
+            continue
+        lm = re.search(r"<lastmod>\s*([^<]+?)\s*</lastmod>", bloque)
+        out.append((slug, lm.group(1)[:10] if lm else None))
+    return out
+
+
+def fecha_de_slug(slug: str) -> Optional[date]:
+    """'coto-noviembre26' -> 2026-11; '30off-zayn-macroselecta2-oct26' -> 2026-10; '2611-macro-...' -> 2026-11."""
+    s = slug.lower()
+    m = re.match(r"^(2[0-9])(0[1-9]|1[0-2])-", s)
+    if m:
+        return date(2000 + int(m.group(1)), int(m.group(2)), 1)
+    m = re.search(r"(ene|feb|mar|abr|may|jun|jul|ago|sep|set|oct|nov|dic)[a-z]*-?(2[0-9])(?:-|\d|$)", s)
+    if m:
+        return date(2000 + int(m.group(2)), MESES[m.group(1)], 1)
+    return None
+
+
+def candidatos_sitemap(xml: str, excluir: set[str], hoy: Optional[date] = None, meses: int = 3) -> list[Promo]:
+    """Promos 'esqueleto' del sitemap, recientes, ordenadas por prioridad. El detalle las completa."""
+    hoy = hoy or date.today()
+    limite = date(hoy.year - (1 if hoy.month <= meses else 0), (hoy.month - meses - 1) % 12 + 1, 1)
+    elegidos = []
+    for slug, lastmod in parse_sitemap(xml):
+        if f"modo:{slug}" in excluir:
+            continue
+        f = fecha_de_slug(slug)
+        reciente = (f and f >= limite) or (not f and lastmod and lastmod >= limite.isoformat())
+        if not reciente:
+            continue
+        prio = next((i for i, b in enumerate(PRIORIDAD_BANCOS) if b in slug.lower()), len(PRIORIDAD_BANCOS))
+        elegidos.append((prio, -(f.toordinal() if f else 0), slug))
+    elegidos.sort()
+    out = []
+    for _, _, slug in elegidos:
+        tipo, pct, cuotas = parse_beneficio(slug.replace("off", "%").replace("csi", " cuotas sin interes"))
+        out.append(Promo(id=f"modo:{slug}", fuente="modo", titulo=slug, comercio=PLACEHOLDER,
+                         tipo=tipo, porcentaje=pct, cuotas_sin_interes=cuotas,
+                         emisores=sorted(set(emisores_en(slug, en_slug=True))), billeteras=["modo"],
+                         zonas=zonas_en(slug), url=BASE + slug, canales=[Canal.presencial]))
+    return out

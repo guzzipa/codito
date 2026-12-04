@@ -56,6 +56,27 @@ def _links_promo(page, base: str) -> list[str]:
     return out
 
 
+def _bloque_links(page, base: str, maximo: int = 250) -> str:
+    """Lista 'texto | url' de los links del mismo sitio: así el extractor puede asignarle a cada
+    promo la URL de su detalle (después se abre para completar días y tope)."""
+    from urllib.parse import urljoin, urlparse
+    dom = urlparse(base).netloc.split(".", 1)[-1]
+    filas, vistos = [], set()
+    try:
+        pares = page.eval_on_selector_all("a[href]", "els => els.map(e => [e.href, (e.innerText||'').trim().slice(0,90)])")
+    except Exception:
+        return ""
+    for href, texto in pares:
+        u = urljoin(base, href).split("#")[0]
+        if not texto or not u.startswith("http") or dom not in urlparse(u).netloc or u in vistos:
+            continue
+        vistos.add(u)
+        filas.append(f"{' '.join(texto.split())} | {u}")
+        if len(filas) >= maximo:
+            break
+    return ("\n\nLINKS:\n" + "\n".join(filas)) if filas else ""
+
+
 def fetch_descubrir(fuente: str, url: str, max_paginas: int = 4, timeout_ms: int = 60_000) -> str:
     """Abre la URL; si no es la página de promos exacta, sigue hasta `max_paginas`
     links del mismo dominio que hablen de promos/beneficios y junta el texto."""
@@ -74,10 +95,10 @@ def fetch_descubrir(fuente: str, url: str, max_paginas: int = 4, timeout_ms: int
                 page.mouse.wheel(0, 4000)
                 page.wait_for_timeout(500)
             return page.inner_text("body")
-        textos.append(f"### {url}\n" + cargar(url))
+        textos.append(f"### {url}\n" + cargar(url) + _bloque_links(page, url))
         for u in _links_promo(page, url)[:max_paginas]:
             try:
-                textos.append(f"### {u}\n" + cargar(u))
+                textos.append(f"### {u}\n" + cargar(u) + _bloque_links(page, u))
             except Exception as e:
                 textos.append(f"### {u}\n(error {e})")
         browser.close()

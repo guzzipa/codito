@@ -34,7 +34,8 @@ supervielle, patagonia, credicoop, ciudad, comafi, hipotecario, brubank, uala, n
 redes (visa|mastercard|amex|cabal), tipos_tarjeta (credito|debito|prepaga), billeteras (modo|mercadopago|cuentadni|...),
 membresias (clarin365|clublanacion|sportclub|...), segmentos, canales (presencial|online), zonas,
 acumulable (true/false/null), condiciones (resumen de letra chica en <= 200 caracteres),
-url (si el texto tiene encabezados "### https://...", la URL de la sección donde aparece la promo).
+url (la URL del detalle de esa promo si aparece en la sección "LINKS:" (formato "texto | url"); si no,
+la URL del encabezado "### https://..." de la sección donde aparece la promo).
 Días de la semana en texto: {dias}.
 IMPORTANTE:
 - Solo promociones concretas de ahorro/financiación en un comercio o rubro (descuento, reintegro, cuotas sin interés, 2x1).
@@ -120,6 +121,11 @@ def extraer(texto: str, *, fuente: str, url: str, defaults: dict | None = None,
             medios = "-".join(sorted(set((raw.get("emisores") or []) + (raw.get("billeteras") or []))))
             raw["id"] = f"{fuente}:{slugify(raw['comercio'])[:50]}-{slugify(ben)}-d{dias}-{slugify(medios)[:30]}".rstrip("-")
             raw["fuente"] = fuente
+            # membresía circular: "50% en SportClub" que viene de ACA no requiere ser socio de SportClub
+            default_m = set((defaults or {}).get("membresias", []))
+            com = re.sub(r"[^a-z0-9]", "", str(raw.get("comercio", "")).lower())
+            raw["membresias"] = [m for m in raw.get("membresias", []) or []
+                                 if m in default_m or re.sub(r"[^a-z0-9]", "", m) not in com]
             if not str(raw.get("url", "")).startswith("http"):
                 raw["url"] = url
             try:

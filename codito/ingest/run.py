@@ -52,12 +52,7 @@ def correr_fuente(f: dict, offline: bool = False) -> list[Promo]:
         if not promos:
             promos = parse_llms_txt(fetch_simple("modo", f["url"]))
         if f.get("detalle", True) and promos:
-            from .detalle import enriquecer
-            try:
-                promos, st = enriquecer(promos, "modo")
-                print(f"  modo detalle: {st}")
-            except Exception as e:  # el detalle es un plus: si falla, seguimos con el listado
-                print(f"  ! modo detalle: {e}", file=sys.stderr)
+            promos = _modo_con_detalle(promos)
         return promos
     if offline:
         raise RuntimeError("no hay snapshot offline")
@@ -73,7 +68,55 @@ def correr_fuente(f: dict, offline: bool = False) -> list[Promo]:
         print(f"  ! {e}", file=sys.stderr)
     if not promos and errores:
         raise RuntimeError(f"extractor: {errores[0][:140]}")
+    if f.get("detalle") and promos:
+        promos = _detalle_generico(f, promos)
     return promos
+
+
+def _detalle_generico(f: dict, promos: list[Promo]) -> list[Promo]:
+    """Abre el detalle de las promos que tienen URL propia (no la del listado) y completa días/tope."""
+    from collections import Counter
+    from .detalle import enriquecer, podar_cache
+    usos = Counter(p.url for p in promos)
+    propias = [p for p in promos if p.url and usos[p.url] == 1 and p.url.rstrip("/") != f["url"].rstrip("/")]
+    resto = [p for p in promos if p not in propias]
+    try:
+        llenas, st = enriquecer(propias, f["id"], limite_nuevas=f.get("detalle_max", 40))
+        print(f"  {f['id']} detalle: {st}")
+        podar_cache(f["id"], {p.id for p in promos})
+        return llenas + resto
+    except Exception as e:
+        print(f"  ! {f['id']} detalle: {e}", file=sys.stderr)
+        return promos
+
+
+def _modo_con_detalle(destacadas: list[Promo]) -> list[Promo]:
+    """Las 50 destacadas + las promos recientes del sitemap (BBVA, Santander, Galicia... vía MODO),
+    completadas con el detalle de cada una. Lo que todavía no tiene detalle no se publica."""
+    from .adapters.modo import PLACEHOLDER, SITEMAP_URL, candidatos_sitemap
+    from .detalle import NUEVAS_POR_CORRIDA, enriquecer, podar_cache
+    from .fetch import fetch_simple
+    try:
+        destacadas, st = enriquecer(destacadas, "modo", limite_nuevas=NUEVAS_POR_CORRIDA // 2)
+        print(f"  modo detalle destacadas: {st}")
+    except Exception as e:  # el detalle es un plus: si falla, seguimos con el listado
+        print(f"  ! modo detalle: {e}", file=sys.stderr)
+    extra: list[Promo] = []
+    try:
+        xml = fetch_simple("modo", SITEMAP_URL)
+        esqueletos = candidatos_sitemap(xml, excluir={p.id for p in destacadas})
+        print(f"  modo sitemap: {len(esqueletos)} promos recientes")
+        llenas, st = enriquecer(esqueletos, "modo", completar_base=True,
+                                limite_nuevas=NUEVAS_POR_CORRIDA - NUEVAS_POR_CORRIDA // 2)
+        print(f"  modo detalle sitemap: {st}")
+        hoy = date.today()
+        extra = [p for p in llenas if p.comercio != PLACEHOLDER
+                 and (p.porcentaje or p.cuotas_sin_interes or p.tipo.value == "2x1")
+                 and not (p.vigencia_hasta and p.vigencia_hasta < hoy)]
+        podar_cache("modo", {p.id for p in destacadas} | {p.id for p in esqueletos})
+    except Exception as e:
+        print(f"  ! modo sitemap: {e}", file=sys.stderr)
+    return destacadas + extra
 
 
 def cargar_demo(con) -> dict:

@@ -386,7 +386,7 @@ def test_detalle_enriquece_y_cachea(tmp_path, monkeypatch, modo):
     assert p.emisores == ["bbva", "galicia"] and p.dias == [2] and p.tope_monto == 15000 and p.verificada
     assert p.dias_texto() == "miércoles" and st["llm"] == 1
     (p2,), st2 = detalle.enriquecer(base, "modo", completion=llm, fetcher=lambda urls: {u: texto for u in urls})
-    assert st2["cache"] == 1 and len(llamadas) == 1 and p2.tope_monto == 15000   # mismo texto -> sin LLM
+    assert st2["cache_fresca"] == 1 and len(llamadas) == 1 and p2.tope_monto == 15000   # fresca -> ni abre la página
 
 
 def test_sin_monto_no_inventa_y_explica_tope(demo):
@@ -394,3 +394,30 @@ def test_sin_monto_no_inventa_y_explica_tope(demo):
     t = r["respuesta"]
     assert "50.000" not in t and "30%" in t and "tope $20.000" in t and "rinde hasta compras de $66.667" in t
     assert r["datos"]["monto"] is None and r["datos"]["opciones"][0]["ahorro"] is None
+
+
+def test_dedupe_y_membresia_circular():
+    a = _p(comercio="Coto", porcentaje=25, billeteras=["modo"])
+    b = Promo(**{**a.model_dump(), "id": "y:coto", "fuente": "y", "tope_monto": 15000, "verificada": True})
+    res = engine.buscar([a, b], comercio="coto", fecha=MIE)
+    assert len(res) == 1 and res[0].tope_monto == 15000      # se queda la más completa
+    falso = lambda prompt: json.dumps({"promos": [{"titulo": "50% en SportClub", "comercio": "SportClub",
+                                                     "porcentaje": 50, "membresias": ["aca", "sportclub"]}]})
+    (p,), _ = extraer("x", fuente="aca", url="u", defaults={"membresias": ["aca"]}, completion=falso)
+    assert p.membresias == ["aca"]
+
+
+def test_detalle_completa_esqueletos_del_sitemap(tmp_path, monkeypatch):
+    from codito.ingest import detalle
+    from codito.ingest.adapters.modo import PLACEHOLDER, candidatos_sitemap
+    monkeypatch.setattr(detalle, "CACHE_DIR", tmp_path)
+    monkeypatch.setattr(detalle, "PAUSA", 0)
+    xml = "<url><loc>https://www.modo.com.ar/promos/25-bbva-jumbo-nov26</loc></url>"
+    (esq,) = candidatos_sitemap(xml, set(), hoy=date(2026, 12, 4))
+    assert esq.comercio == PLACEHOLDER and esq.emisores == ["bbva"]
+    llm = lambda prompt: json.dumps({"titulo": "25% en Jumbo con BBVA", "comercio": "Jumbo", "rubro": "supermercados",
+                                     "tipo": "reintegro", "porcentaje": 25, "dias": [1], "tope_monto": 20000,
+                                     "tope_periodo": "mes"})
+    (p,), st = detalle.enriquecer([esq], "modo", completion=llm, fetcher=lambda urls: {u: "x" * 300 for u in urls},
+                                  completar_base=True)
+    assert p.comercio == "Jumbo" and p.porcentaje == 25 and p.dias == [1] and p.emisores == ["bbva"] and p.verificada

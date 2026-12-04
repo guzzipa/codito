@@ -98,7 +98,29 @@ def buscar(promos: Iterable[Promo], *, comercio: str = "", rubro: Optional[str] 
             continue
         out.append((relevancia(p), p))
     out.sort(key=lambda t: (-t[0], t[1].comercio))
-    return [p for _, p in out[:limite]]
+    return [p for _, p in deduplicar(out)][:limite]
+
+
+def clave_promo(p: Promo) -> tuple:
+    """Misma promo publicada por dos fuentes (MODO y el banco, ACA y SportClub...)."""
+    return (compacto(p.comercio), p.porcentaje, p.cuotas_sin_interes, p.tipo.value, tuple(p.dias),
+            tuple(sorted(set(p.emisores))), tuple(sorted(set(p.membresias))), tuple(sorted(set(p.billeteras))))
+
+
+def deduplicar(items: list[tuple[float, Promo]]) -> list[tuple[float, Promo]]:
+    """Se queda con una por clave: la más completa (verificada, con días y tope)."""
+    mejor: dict[tuple, tuple[float, Promo]] = {}
+    orden: list[tuple] = []
+    def completitud(p: Promo) -> int:
+        return 4 * p.verificada + 2 * bool(p.tope_monto) + bool(p.dias) + bool(p.vigencia_hasta)
+    for r, p in items:
+        k = clave_promo(p)
+        if k not in mejor:
+            orden.append(k)
+            mejor[k] = (r, p)
+        elif completitud(p) > completitud(mejor[k][1]):
+            mejor[k] = (r, p)
+    return [mejor[k] for k in orden]
 
 
 RUBROS_COTIDIANOS = {"supermercados", "combustible", "farmacias", "gastronomia", "transporte"}

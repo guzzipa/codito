@@ -47,6 +47,7 @@ fuentes:
     url: https://www.naranjax.com/
     url_verificada: false
     frecuencia: diaria
+    detalle: true
     defaults: {emisores: [naranjax]}
 
   - id: uala
@@ -109,6 +110,7 @@ fuentes:
     url: https://www.macro.com.ar/
     url_verificada: false
     frecuencia: diaria
+    detalle: true
     defaults: {emisores: [macro]}
 
   - id: nacion
@@ -120,6 +122,7 @@ fuentes:
     notas: Portal oficial de 'Semana Nación' (lo citan los legales del BNA). Detalles en bna.com.ar/Personas/DescuentosYPromociones/<id>.
     url_verificada: false
     frecuencia: diaria
+    detalle: true
     defaults: {emisores: [nacion]}
 
   - id: provincia
@@ -150,6 +153,7 @@ fuentes:
     url: https://www.supervielle.com.ar/
     url_verificada: false
     frecuencia: diaria
+    detalle: true
     defaults: {emisores: [supervielle]}
 
   - id: patagonia
@@ -211,6 +215,7 @@ fuentes:
     url: https://365.clarin.com/
     url_verificada: false
     frecuencia: semanal
+    detalle: true
     defaults: {membresias: [clarin365]}
     notas: Bloquea fetch simple (probado). Necesita Playwright o la API de la app.
 
@@ -222,6 +227,7 @@ fuentes:
     url: https://club.lanacion.com.ar/
     url_verificada: false
     frecuencia: semanal
+    detalle: true
     defaults: {membresias: [clublanacion]}
 
   - id: sportclub
@@ -232,6 +238,7 @@ fuentes:
     url: https://www.sportclub.com.ar/
     url_verificada: false
     frecuencia: semanal
+    detalle: true
     defaults: {membresias: [sportclub]}
     notas: +7.500 comercios en la app; evaluar si la app expone API.
 
@@ -243,6 +250,7 @@ fuentes:
     url: https://www.personal.com.ar/
     url_verificada: false
     frecuencia: semanal
+    detalle: true
     defaults: {membresias: [clubpersonal]}
 
   - id: movistarclub
@@ -274,6 +282,7 @@ fuentes:
     url: https://www.osde.com.ar/masosde
     url_verificada: false   # URL citada por OSDE; la lista puede requerir JS/app
     frecuencia: semanal
+    detalle: true
     defaults: {membresias: [osde]}
 
   - id: swissmedical
@@ -325,6 +334,7 @@ fuentes:
     url: https://www.aca.org.ar/
     url_verificada: false
     frecuencia: semanal
+    detalle: true
     defaults: {membresias: [aca]}
     notas: ~7.000 comercios adheridos según la prensa; 5% en combustible YPF/ACA.
 

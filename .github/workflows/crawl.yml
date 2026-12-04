@@ -38,7 +38,7 @@ jobs:
     timeout-minutes: 25
     strategy:
       fail-fast: false
-      max-parallel: 4          # no saturar los free tiers de LLM
+      max-parallel: 3          # no saturar los free tiers de LLM
       matrix:
         fuente: ${{ fromJson(needs.plan.outputs.fuentes) }}
     steps:
@@ -57,6 +57,7 @@ jobs:
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           CODITO_EXTRACT_MODEL: ${{ vars.CODITO_MODEL || 'gemini/gemini-3.5-flash-lite,groq/openai/gpt-oss-120b' }}
+          CODITO_PAUSA_LLM: "4"
         run: python -m codito.ingest.run --fuente ${{ matrix.fuente }} --parte partes/${{ matrix.fuente }}.json
       - uses: actions/upload-artifact@v4
         if: always()

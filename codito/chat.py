@@ -14,7 +14,7 @@ from typing import Optional
 
 from . import engine
 from .engine import norm
-from .schema import DIAS, Perfil, Promo
+from .schema import DIAS, Perfil, Promo, Rubro
 
 
 SYSTEM = """Sos Codito, un asistente argentino que ayuda a ahorrar con promociones de bancos,
@@ -29,6 +29,8 @@ Reglas:
 - Si una promo dice "tope no informado" o es genérica ("supermercados adheridos"), avisá que hay que verificar.
 - Si una promo es demo=true, aclarás que es un dato de prueba.
 - Si no hay promos para el perfil, decilo y sugerí qué tarjeta/club sí tendría beneficio.
+- No des consejos financieros generales (inflación, inversiones, endeudamiento): solo promos y cuotas.
+- No inventes filtros: usá "emisor" o "membresia" solo si el usuario los nombró.
 Perfil del usuario: {perfil}
 """
 
@@ -40,14 +42,15 @@ TOOLS = [
             "comercio": {"type": "string", "description": "Ej: Coto, YPF, Farmacity"},
             "monto": {"type": "number", "description": "Monto de la compra en ARS"},
             "fecha": {"type": "string", "description": "YYYY-MM-DD"},
-            "rubro": {"type": "string"}},
+            "rubro": {"type": "string", "enum": [r.value for r in Rubro]}},
             "required": ["comercio", "monto"]}}},
     {"type": "function", "function": {
         "name": "buscar_promos",
         "description": "Lista promos vigentes por comercio y/o rubro para una fecha.",
         "parameters": {"type": "object", "properties": {
             "comercio": {"type": "string"},
-            "rubro": {"type": "string", "description": "supermercados, combustible, farmacias, gastronomia, ..."},
+            "rubro": {"type": "string", "enum": [r.value for r in Rubro],
+                      "description": "Rubro exacto. Cine/teatro -> entretenimiento; nafta -> combustible; ropa -> indumentaria."},
             "fecha": {"type": "string", "description": "YYYY-MM-DD"},
             "solo_mias": {"type": "boolean", "description": "Solo las que el usuario puede usar con su perfil"},
             "membresia": {"type": "string", "description": "Filtrar por club: clarin365, clublanacion, sportclub, osde, swissmedical, aca, ..."},
@@ -92,6 +95,8 @@ def tool_mejor_forma_de_pago(promos, perfil: Perfil, comercio: str, monto: float
 def tool_buscar_promos(promos, perfil: Perfil, comercio: str = "", rubro: Optional[str] = None,
                        fecha: Optional[str] = None, solo_mias: bool = False,
                        membresia: Optional[str] = None, emisor: Optional[str] = None) -> dict:
+    if rubro and rubro not in {r.value for r in Rubro}:
+        rubro = RUBRO_ALIAS.get(norm(rubro).rstrip("s"), RUBRO_ALIAS.get(norm(rubro)))
     if membresia or emisor:
         m, e = norm(membresia or "").replace(" ", ""), norm(emisor or "").replace(" ", "")
         promos = [p for p in promos if (not m or m in p.membresias) and (not e or e in p.emisores + p.billeteras)]

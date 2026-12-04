@@ -372,6 +372,7 @@ def test_gracia_sobrevive_export_import_y_partes(tmp_path, monkeypatch, modo):
 def test_detalle_enriquece_y_cachea(tmp_path, monkeypatch, modo):
     from codito.ingest import detalle
     monkeypatch.setattr(detalle, "CACHE_DIR", tmp_path)
+    monkeypatch.setattr(detalle, "PAUSA", 0)
     base = [p for p in modo if p.id == "modo:coto-noviembre26"]
     texto = "Coto 25% de reintegro los miércoles con tarjetas de crédito Galicia y BBVA. Tope $15.000 por mes. " * 5
     llamadas = []

@@ -13,6 +13,7 @@ import hashlib
 import json
 import os
 import re
+import time
 from pathlib import Path
 
 from ..schema import Promo
@@ -20,6 +21,7 @@ from .extract import _json_de
 
 CACHE_DIR = Path(__file__).resolve().parents[2] / "data" / "cache"
 MAX_DETALLES = int(os.environ.get("CODITO_MAX_DETALLES", "60"))
+PAUSA = float(os.environ.get("CODITO_PAUSA_LLM", "2"))
 CAMPOS = ["emisores", "redes", "tipos_tarjeta", "dias", "tope_monto", "tope_periodo", "compra_minima",
           "segmentos", "acumulable", "canales", "zonas", "condiciones", "vigencia_desde", "vigencia_hasta"]
 
@@ -105,7 +107,15 @@ def enriquecer(promos: list[Promo], fuente: str, completion=None, fetcher=None) 
             stats["cache"] += 1
         else:
             try:
-                extra = _json_de(completion(PROMPT.format(titulo=p.titulo, texto=_limpiar(texto))))
+                time.sleep(PAUSA)  # respetar los límites por minuto de los free tiers
+                try:
+                    respuesta = completion(PROMPT.format(titulo=p.titulo, texto=_limpiar(texto)))
+                except Exception as e:
+                    if "rate" not in str(e).lower() and "429" not in str(e):
+                        raise
+                    time.sleep(30)  # cuota por minuto agotada: esperar y reintentar una vez
+                    respuesta = completion(PROMPT.format(titulo=p.titulo, texto=_limpiar(texto)))
+                extra = _json_de(respuesta)
                 extra = extra if isinstance(extra, dict) and "promos" not in extra else {}
             except Exception as e:
                 print(f"  ! detalle {p.id}: {str(e)[:120]}")

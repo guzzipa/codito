@@ -9,22 +9,14 @@ Ningún ahorro sale de la cabeza del modelo, así que todo es auditable y testea
 
 ---
 
-## Estado (4-dic-2026)
+## Estado (4-dic-2026, noche)
 
-| Pieza | Estado |
-|---|---|
-| Esquema canónico `Promo` + `Perfil` | ✅ `codito/schema.py`, `sql/schema.sql` |
-| Registro de 26 fuentes (15 P0) | ✅ `sources.yaml` — solo MODO y Galicia con URL verificada |
-| Adapter MODO (`llms.txt`) | ✅ 50 promos reales, sin bancos/días/tope (están en el detalle, render JS) |
-| Fetch Playwright + PDF + snapshots | ✅ código listo, **no probado contra sitios reales** (el entorno de dev no tiene salida) |
-| Extractor LLM genérico | ✅ con validación Pydantic, defaults por fuente y test con LLM simulado |
-| Store con detección de altas/cambios/bajas | ✅ SQLite; DDL Postgres listo |
-| Motor: vigencia, días, requisitos, topes, mínimos, acumulables, zonas, segmentos | ✅ 18 tests |
-| Chat con tool calling (LiteLLM) + modo offline por reglas | ✅ loop testeado con LLM simulado; **falta probar con modelo real** |
-| Web app mobile-first con perfil | ✅ `web/index.html` |
-| Set de evaluación | ✅ 7 casos, 100% en modo reglas |
-
----
+- **395 promos reales de 17 fuentes**, actualizadas todos los días a las 06:17 (crawl en paralelo, ~12 min).
+- Bancos: Nación (45), Supervielle (47), Macro (19), Galicia, ICBC · Billeteras: MODO (50, con detalle), Naranja X, Ualá, Mercado Pago, Cuenta DNI.
+- Clubes: Clarín 365 (52), Club LA NACION (40), Club Personal (29), MÁS OSDE (24), SportClub (16), ACA (9), Movistar.
+- Chat con LLM real (Gemini → Groq de respaldo): 7/7 en el eval y smoke de preguntas reales después de cada crawl.
+- Calidad: `tools/auditoria.py` corre en cada crawl (cobertura de días/tope/vigencia por fuente).
+- Faltan: BBVA (0), Santander (timeout), Swiss Medical (sin club público), detalle de días/tope en clubes.
 
 ## Fases
 

@@ -329,3 +329,12 @@ def test_segmento_a_nivel_perfil():
     base = Perfil(instrumentos=[Instrumento(emisor="supervielle", red="visa", tipo="debito")])
     assert not engine.opciones_para(p, base)
     assert engine.opciones_para(p, base.model_copy(update={"segmentos": ["plan sueldo"]}))
+
+
+def test_id_estable_aunque_cambie_el_titulo():
+    a = lambda p: json.dumps({"promos": [{"titulo": "20% OFF en Garmin", "comercio": "Garmin", "porcentaje": 20}]})
+    b = lambda p: json.dumps({"promos": [{"titulo": "Beneficio en Garmin: 20% de descuento", "comercio": "Garmin",
+                                          "porcentaje": 20.0}]})
+    (pa,), _ = extraer("x", fuente="sportclub", url="u", completion=a)
+    (pb,), _ = extraer("x", fuente="sportclub", url="u", completion=b)
+    assert pa.id == pb.id

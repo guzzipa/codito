@@ -110,8 +110,13 @@ def extraer(texto: str, *, fuente: str, url: str, defaults: dict | None = None,
                     raw[k] = sorted(set(raw.get(k, [])) | set(v))
                 else:
                     raw.setdefault(k, v)
-            base = f"{raw.get('comercio','')}-{raw.get('titulo','')}-{raw.get('dias','')}"
-            raw["id"] = f"{fuente}:{slugify(base)[:80]}"
+            # id estable entre corridas: NO usar el título (el LLM lo redacta distinto cada vez).
+            # Comercio + beneficio + días + medio de pago identifican la promo.
+            dias = "".join(str(d) for d in sorted(raw.get("dias") or []))
+            num = lambda v: f"{float(v):g}" if isinstance(v, (int, float)) else ""
+            ben = f"{num(raw.get('porcentaje'))}p{num(raw.get('cuotas_sin_interes'))}c{raw.get('tipo') or ''}"
+            medios = "-".join(sorted(set((raw.get("emisores") or []) + (raw.get("billeteras") or []))))
+            raw["id"] = f"{fuente}:{slugify(raw['comercio'])[:50]}-{slugify(ben)}-d{dias}-{slugify(medios)[:30]}".rstrip("-")
             raw["fuente"] = fuente
             if not str(raw.get("url", "")).startswith("http"):
                 raw["url"] = url

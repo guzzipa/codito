@@ -12,7 +12,9 @@ from datetime import date
 from pathlib import Path
 
 RAW = Path(__file__).resolve().parents[2] / "data" / "raw"
-UA = "Codito/0.1 (+https://codito.ar/bot; contacto@codito.ar)"
+UA = "Codito/0.1 (+https://github.com/guzzipa/codito)"
+UA_NAVEGADOR = ("Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) "
+                "Chrome/131.0 Safari/537.36 Codito/0.1")
 
 
 def _snapshot_path(fuente: str, url: str, ext: str) -> Path:
@@ -41,9 +43,15 @@ def fetch_render(fuente: str, url: str, esperar_selector: str | None = None,
     el extractor LLM trabaja mejor y más barato con texto)."""
     from playwright.sync_api import sync_playwright
     with sync_playwright() as pw:
-        browser = pw.chromium.launch()
-        page = browser.new_page(user_agent=UA, locale="es-AR")
-        page.goto(url, wait_until="networkidle", timeout=timeout_ms)
+        # --disable-http2: algunos bancos (Santander) cortan HTTP/2 a Chromium headless
+        browser = pw.chromium.launch(args=["--disable-http2"])
+        page = browser.new_page(user_agent=UA_NAVEGADOR, locale="es-AR")
+        # "networkidle" nunca llega en sitios con analytics/websockets: cargamos DOM y esperamos
+        page.goto(url, wait_until="domcontentloaded", timeout=timeout_ms)
+        try:
+            page.wait_for_load_state("networkidle", timeout=8_000)
+        except Exception:
+            pass
         if esperar_selector:
             page.wait_for_selector(esperar_selector, timeout=timeout_ms)
         for _ in range(scroll):  # listados con scroll infinito

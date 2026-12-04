@@ -235,3 +235,30 @@ def test_fallback_entre_proveedores(monkeypatch):
     monkeypatch.setenv("CODITO_MODEL", "gemini/flash, groq/openai/gpt-oss-120b")
     monkeypatch.setattr(litellm, "completion", fake)
     assert llm.completion(messages=[]) == "ok" and probados == ["gemini/flash", "groq/openai/gpt-oss-120b"]
+
+
+def test_modo_jsonld_y_bullets():
+    from codito.ingest.adapters.modo import parse_jsonld, parse_llms_txt
+    feed = {"@context": "https://schema.org", "@graph": [
+        {"@type": "WebSite", "name": "MODO"},
+        {"@type": "ItemList", "numberOfItems": 2, "itemListElement": [
+            {"@type": "ListItem", "position": 1, "item": {
+                "@type": "Offer", "@id": "https://www.modo.com.ar/promos/jumbo-noviembre26",
+                "url": "https://www.modo.com.ar/promos/jumbo-noviembre26", "name": "20% en Jumbo",
+                "description": "20% de reintegro en Jumbo", "validFrom": "2026-10-23T03:00:00.000Z",
+                "validThrough": "2027-03-29T02:59:59.999Z",
+                "availableAtOrFrom": {"@type": "Place", "name": "Jumbo"}}},
+            {"@type": "ListItem", "position": 2, "item": {
+                "@type": "Offer", "url": "https://www.modo.com.ar/promos/9-fravega-icbc-jul26",
+                "name": "9 CSI en Frávega", "description": "9 cuotas sin interés",
+                "availableAtOrFrom": {"@type": "Place", "name": "Frávega"}}}]}]}
+    ps = parse_jsonld(json.dumps(feed))
+    assert [p.id for p in ps] == ["modo:jumbo-noviembre26", "modo:9-fravega-icbc-jul26"]
+    assert ps[0].porcentaje == 20 and ps[0].tipo.value == "reintegro"
+    assert str(ps[0].vigencia_hasta) == "2027-03-28" and str(ps[0].vigencia_desde) == "2026-10-23"  # hora AR
+    assert ps[1].cuotas_sin_interes == 9 and ps[1].emisores == ["icbc"]
+
+    txt = ("# MODO Promociones\n## Promociones destacadas\n"
+           "- [25% en COTO](https://www.modo.com.ar/promos/coto-noviembre26): 25% reintegro · COTO · vigente hasta 2027-02-28\n")
+    (p,) = parse_llms_txt(txt)
+    assert p.comercio == "COTO" and p.porcentaje == 25 and str(p.vigencia_hasta) == "2027-02-28"

@@ -17,6 +17,7 @@ def modelos(var: str = "CODITO_MODEL") -> list[str]:
 
 def completion(var: str = "CODITO_MODEL", **kwargs):
     import litellm
+    litellm.suppress_debug_info = True
     ultimo_error = None
     for m in modelos(var):
         try:

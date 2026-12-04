@@ -17,7 +17,7 @@ fuentes:
     url_verificada: true
     frecuencia: diaria
     defaults: {billeteras: [modo]}
-    notas: Índice para IAs con 50 destacadas; sitemap completo en /promos/sitemap.xml. Detalle requiere render JS.
+    notas: Se lee ai-feed.jsonld (schema.org, 50 destacadas) y si falla llms.txt. Sitemap completo en /promos/sitemap.xml. Detalle requiere render JS.
 
   - id: mercadopago
     nombre: Mercado Pago

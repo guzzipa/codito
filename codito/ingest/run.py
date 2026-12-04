@@ -27,7 +27,7 @@ import yaml
 
 from .. import store
 from ..schema import Promo
-from .adapters.modo import parse_llms_txt
+from .adapters.modo import JSONLD_URL, parse_jsonld, parse_llms_txt
 
 ROOT = Path(__file__).resolve().parents[2]
 SNAPSHOTS = ROOT / "data" / "snapshots"
@@ -44,6 +44,12 @@ def correr_fuente(f: dict, offline: bool = False) -> list[Promo]:
         if offline:
             snap = sorted(SNAPSHOTS.glob("modo_llms_*.md"))[-1]
             return parse_llms_txt(snap.read_text(encoding="utf-8"))
+        try:  # feed schema.org estructurado; si falla, el llms.txt
+            promos = parse_jsonld(fetch_simple("modo", JSONLD_URL))
+            if promos:
+                return promos
+        except Exception as e:
+            print(f"  ! modo jsonld: {e}", file=sys.stderr)
         return parse_llms_txt(fetch_simple("modo", f["url"]))
     if offline:
         raise RuntimeError("no hay snapshot offline")
@@ -52,6 +58,8 @@ def correr_fuente(f: dict, offline: bool = False) -> list[Promo]:
     promos, errores = extraer(texto, fuente=f["id"], url=f["url"], defaults=f.get("defaults"))
     for e in errores[:10]:
         print(f"  ! {e}", file=sys.stderr)
+    if not promos and errores:
+        raise RuntimeError(f"extractor: {errores[0][:140]}")
     return promos
 
 

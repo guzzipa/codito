@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-04T19:27:51+00:00",
+ "generado": "2026-12-04T19:51:59+00:00",
  "promos": [
   {
    "id": "modo:10off-farmacity-macro-nov26",
@@ -9,6 +9,7 @@
    "rubro": "farmacias",
    "tipo": "reintegro",
    "porcentaje": 10.0,
+   "vigencia_desde": "2026-11-01",
    "vigencia_hasta": "2027-05-31",
    "emisores": [
     "macro"
@@ -30,6 +31,7 @@
    "rubro": "electro",
    "tipo": "cuotas",
    "cuotas_sin_interes": 18,
+   "vigencia_desde": "2026-11-01",
    "vigencia_hasta": "2027-03-31",
    "emisores": [
     "galicia"
@@ -51,6 +53,7 @@
    "rubro": "supermercados",
    "tipo": "reintegro",
    "porcentaje": 20.0,
+   "vigencia_desde": "2026-11-01",
    "vigencia_hasta": "2027-05-31",
    "emisores": [
     "supervielle"
@@ -72,6 +75,7 @@
    "rubro": "transporte",
    "tipo": "reintegro",
    "porcentaje": 20.0,
+   "vigencia_desde": "2026-06-22",
    "vigencia_hasta": "2027-03-31",
    "emisores": [
     "macro"
@@ -93,6 +97,7 @@
    "rubro": "supermercados",
    "tipo": "reintegro",
    "porcentaje": 25.0,
+   "vigencia_desde": "2026-11-01",
    "vigencia_hasta": "2027-05-31",
    "emisores": [
     "supervielle"
@@ -107,48 +112,6 @@
    "condiciones": "Bancos inferidos del link, a verificar. Días y tope: ver detalle en MODO."
   },
   {
-   "id": "modo:25-mercado-municipal-ps-supervielle-dic26",
-   "fuente": "modo",
-   "titulo": "Mercado Municipal PS",
-   "comercio": "Mercado Municipal",
-   "rubro": "supermercados",
-   "tipo": "reintegro",
-   "porcentaje": 25.0,
-   "vigencia_hasta": "2027-05-31",
-   "emisores": [
-    "supervielle"
-   ],
-   "billeteras": [
-    "modo"
-   ],
-   "canales": [
-    "presencial"
-   ],
-   "url": "https://www.modo.com.ar/promos/25-mercado-municipal-ps-supervielle-dic26",
-   "condiciones": "Bancos inferidos del link, a verificar. Días y tope: ver detalle en MODO."
-  },
-  {
-   "id": "modo:25off-blackfriday-farmaplus-galicia-nov26",
-   "fuente": "modo",
-   "titulo": "Black Friday en Farma Plus - Galicia 2026",
-   "comercio": "FarmaPlus",
-   "rubro": "farmacias",
-   "porcentaje": 25.0,
-   "cuotas_sin_interes": 3,
-   "vigencia_hasta": "2027-05-31",
-   "emisores": [
-    "galicia"
-   ],
-   "billeteras": [
-    "modo"
-   ],
-   "canales": [
-    "presencial"
-   ],
-   "url": "https://www.modo.com.ar/promos/25off-blackfriday-farmaplus-galicia-nov26",
-   "condiciones": "Bancos inferidos del link, a verificar. Días y tope: ver detalle en MODO."
-  },
-  {
    "id": "modo:3-farmacity-bna-dic26",
    "fuente": "modo",
    "titulo": "3 cuotas sin interés en Farmacity con BNA y Mastercard",
@@ -156,6 +119,7 @@
    "rubro": "farmacias",
    "tipo": "cuotas",
    "cuotas_sin_interes": 3,
+   "vigencia_desde": "2026-11-01",
    "vigencia_hasta": "2027-01-31",
    "emisores": [
     "nacion"
@@ -177,6 +141,7 @@
    "rubro": "supermercados",
    "tipo": "reintegro",
    "porcentaje": 30.0,
+   "vigencia_desde": "2025-12-23",
    "vigencia_hasta": "2027-03-31",
    "billeteras": [
     "modo"
@@ -191,33 +156,13 @@
    "condiciones": "Días y tope: ver detalle en MODO."
   },
   {
-   "id": "modo:30off-parrillalaemilia-macrobusiness-jul26",
-   "fuente": "modo",
-   "titulo": "30% en PARRILLA LA EMILIA",
-   "comercio": "Parrilla La Emilia",
-   "rubro": "gastronomia",
-   "tipo": "reintegro",
-   "porcentaje": 30.0,
-   "vigencia_hasta": "2027-03-31",
-   "emisores": [
-    "macro"
-   ],
-   "billeteras": [
-    "modo"
-   ],
-   "canales": [
-    "presencial"
-   ],
-   "url": "https://www.modo.com.ar/promos/30off-parrillalaemilia-macrobusiness-jul26",
-   "condiciones": "Bancos inferidos del link, a verificar. Días y tope: ver detalle en MODO."
-  },
-  {
    "id": "modo:30off-tiendanova-comafi-nov26",
    "fuente": "modo",
    "titulo": "Tienda Nova CG PP",
    "comercio": "Tienda Nova",
    "tipo": "reintegro",
    "porcentaje": 30.0,
+   "vigencia_desde": "2026-10-22",
    "vigencia_hasta": "2027-04-30",
    "emisores": [
     "comafi"
@@ -238,6 +183,7 @@
    "comercio": "Tienda Nova",
    "tipo": "reintegro",
    "porcentaje": 30.0,
+   "vigencia_desde": "2026-10-22",
    "vigencia_hasta": "2027-04-30",
    "emisores": [
     "comafi"
@@ -262,6 +208,7 @@
    "rubro": "combustible",
    "tipo": "reintegro",
    "porcentaje": 30.0,
+   "vigencia_desde": "2026-05-31",
    "vigencia_hasta": "2027-04-30",
    "emisores": [
     "macro"
@@ -279,27 +226,6 @@
    "condiciones": "Bancos inferidos del link, a verificar. Días y tope: ver detalle en MODO."
   },
   {
-   "id": "modo:3csi-primaverasound-bbva-oct26",
-   "fuente": "modo",
-   "titulo": "Primavera Sound BBVA",
-   "comercio": "Primavera Sound",
-   "rubro": "entretenimiento",
-   "tipo": "cuotas",
-   "cuotas_sin_interes": 3,
-   "vigencia_hasta": "2027-01-03",
-   "emisores": [
-    "bbva"
-   ],
-   "billeteras": [
-    "modo"
-   ],
-   "canales": [
-    "presencial"
-   ],
-   "url": "https://www.modo.com.ar/promos/3csi-primaverasound-bbva-oct26",
-   "condiciones": "Bancos inferidos del link, a verificar. Días y tope: ver detalle en MODO."
-  },
-  {
    "id": "modo:3csi-vuelos-bna-viajes-jul26",
    "fuente": "modo",
    "titulo": "3 CSI Vuelos BNA Viajes",
@@ -307,6 +233,7 @@
    "rubro": "turismo",
    "tipo": "cuotas",
    "cuotas_sin_interes": 3,
+   "vigencia_desde": "2026-06-25",
    "vigencia_hasta": "2026-12-30",
    "emisores": [
     "nacion"
@@ -328,6 +255,7 @@
    "rubro": "turismo",
    "tipo": "cuotas",
    "cuotas_sin_interes": 3,
+   "vigencia_desde": "2026-06-25",
    "vigencia_hasta": "2026-12-30",
    "emisores": [
     "nacion"
@@ -349,6 +277,7 @@
    "rubro": "indumentaria",
    "tipo": "reintegro",
    "porcentaje": 30.0,
+   "vigencia_desde": "2026-11-16",
    "vigencia_hasta": "2027-07-31",
    "billeteras": [
     "modo"
@@ -367,6 +296,7 @@
    "rubro": "farmacias",
    "tipo": "cuotas",
    "cuotas_sin_interes": 6,
+   "vigencia_desde": "2026-11-01",
    "vigencia_hasta": "2027-01-31",
    "emisores": [
     "nacion"
@@ -381,6 +311,28 @@
    "condiciones": "Bancos inferidos del link, a verificar. Días y tope: ver detalle en MODO."
   },
   {
+   "id": "modo:6csi-vuelos-bna-viajes-jul26",
+   "fuente": "modo",
+   "titulo": "6 CSI Vuelos BNA Viajes",
+   "comercio": "Viaja+",
+   "rubro": "turismo",
+   "tipo": "cuotas",
+   "cuotas_sin_interes": 6,
+   "vigencia_desde": "2026-06-25",
+   "vigencia_hasta": "2026-12-30",
+   "emisores": [
+    "nacion"
+   ],
+   "billeteras": [
+    "modo"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "url": "https://www.modo.com.ar/promos/6csi-vuelos-bna-viajes-jul26",
+   "condiciones": "Bancos inferidos del link, a verificar. Días y tope: ver detalle en MODO."
+  },
+  {
    "id": "modo:6csi-vuelos-viajes-bna-viajes-jul26",
    "fuente": "modo",
    "titulo": "6 CSI Otros BNA Viajes",
@@ -388,6 +340,7 @@
    "rubro": "turismo",
    "tipo": "cuotas",
    "cuotas_sin_interes": 6,
+   "vigencia_desde": "2026-06-25",
    "vigencia_hasta": "2026-12-30",
    "emisores": [
     "nacion"
@@ -409,6 +362,7 @@
    "rubro": "electro",
    "tipo": "cuotas",
    "cuotas_sin_interes": 9,
+   "vigencia_desde": "2026-07-03",
    "vigencia_hasta": "2027-03-31",
    "emisores": [
     "icbc"
@@ -430,6 +384,7 @@
    "rubro": "turismo",
    "tipo": "cuotas",
    "cuotas_sin_interes": 9,
+   "vigencia_desde": "2026-06-25",
    "vigencia_hasta": "2026-12-30",
    "emisores": [
     "nacion"
@@ -451,6 +406,7 @@
    "rubro": "turismo",
    "tipo": "cuotas",
    "cuotas_sin_interes": 9,
+   "vigencia_desde": "2026-06-25",
    "vigencia_hasta": "2026-12-30",
    "emisores": [
     "nacion"
@@ -472,6 +428,7 @@
    "rubro": "supermercados",
    "tipo": "reintegro",
    "porcentaje": 10.0,
+   "vigencia_desde": "2026-10-30",
    "vigencia_hasta": "2027-02-28",
    "billeteras": [
     "modo"
@@ -490,6 +447,7 @@
    "rubro": "turismo",
    "tipo": "reintegro",
    "porcentaje": 10.0,
+   "vigencia_desde": "2026-11-26",
    "vigencia_hasta": "2026-12-31",
    "billeteras": [
     "modo"
@@ -509,6 +467,7 @@
    "tipo": "reintegro",
    "porcentaje": 20.0,
    "cuotas_sin_interes": 6,
+   "vigencia_desde": "2026-03-04",
    "vigencia_hasta": "2027-03-31",
    "billeteras": [
     "modo"
@@ -520,6 +479,42 @@
    "condiciones": "Días y tope: ver detalle en MODO."
   },
   {
+   "id": "modo:arredo-usuarios-buenosaires-dic26",
+   "fuente": "modo",
+   "titulo": "20% en Arredo - Usuarios nuevos Buenos Aires",
+   "comercio": "Arredo",
+   "tipo": "reintegro",
+   "porcentaje": 20.0,
+   "vigencia_desde": "2026-12-01",
+   "vigencia_hasta": "2027-03-31",
+   "billeteras": [
+    "modo"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "url": "https://www.modo.com.ar/promos/arredo-usuarios-buenosaires-dic26",
+   "condiciones": "Días y tope: ver detalle en MODO."
+  },
+  {
+   "id": "modo:arredo-usuariosinterior-dic26",
+   "fuente": "modo",
+   "titulo": "20% en Arredo - Usuarios nuevos interior",
+   "comercio": "Arredo",
+   "tipo": "reintegro",
+   "porcentaje": 20.0,
+   "vigencia_desde": "2026-12-01",
+   "vigencia_hasta": "2026-12-31",
+   "billeteras": [
+    "modo"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "url": "https://www.modo.com.ar/promos/arredo-usuariosinterior-dic26",
+   "condiciones": "Días y tope: ver detalle en MODO."
+  },
+  {
    "id": "modo:bedtime-black-nov26",
    "fuente": "modo",
    "titulo": "BedTime MODO Black",
@@ -527,6 +522,7 @@
    "rubro": "hogar",
    "tipo": "reintegro",
    "porcentaje": 20.0,
+   "vigencia_desde": "2026-11-26",
    "vigencia_hasta": "2027-03-24",
    "billeteras": [
     "modo"
@@ -548,6 +544,7 @@
    "rubro": "supermercados",
    "tipo": "reintegro",
    "porcentaje": 20.0,
+   "vigencia_desde": "2026-10-21",
    "vigencia_hasta": "2027-03-31",
    "billeteras": [
     "modo"
@@ -566,6 +563,7 @@
    "rubro": "combustible",
    "tipo": "reintegro",
    "porcentaje": 15.0,
+   "vigencia_desde": "2026-11-11",
    "vigencia_hasta": "2027-07-31",
    "billeteras": [
     "modo"
@@ -577,6 +575,24 @@
    "condiciones": "Días y tope: ver detalle en MODO."
   },
   {
+   "id": "modo:cooperativaobrera-villamaria-dic26",
+   "fuente": "modo",
+   "titulo": "25% en Cooperativa Obrera Villa Maria",
+   "comercio": "Cooperativa Obrera Villa Maria",
+   "tipo": "reintegro",
+   "porcentaje": 25.0,
+   "vigencia_desde": "2026-11-26",
+   "vigencia_hasta": "2027-03-31",
+   "billeteras": [
+    "modo"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "url": "https://www.modo.com.ar/promos/cooperativaobrera-villamaria-dic26",
+   "condiciones": "Días y tope: ver detalle en MODO."
+  },
+  {
    "id": "modo:coto-noviembre26",
    "fuente": "modo",
    "titulo": "25% en COTO",
@@ -584,6 +600,7 @@
    "rubro": "supermercados",
    "tipo": "reintegro",
    "porcentaje": 25.0,
+   "vigencia_desde": "2026-10-30",
    "vigencia_hasta": "2027-02-28",
    "billeteras": [
     "modo"
@@ -595,6 +612,25 @@
    "condiciones": "Días y tope: ver detalle en MODO."
   },
   {
+   "id": "modo:diarcomayorista-pdv-nov26",
+   "fuente": "modo",
+   "titulo": "15% en Diarco Mayorista",
+   "comercio": "Diarco Mayorista",
+   "rubro": "supermercados",
+   "tipo": "reintegro",
+   "porcentaje": 15.0,
+   "vigencia_desde": "2026-11-05",
+   "vigencia_hasta": "2027-02-28",
+   "billeteras": [
+    "modo"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "url": "https://www.modo.com.ar/promos/diarcomayorista-pdv-nov26",
+   "condiciones": "Días y tope: ver detalle en MODO."
+  },
+  {
    "id": "modo:diarcopueblo-pdv-nov26",
    "fuente": "modo",
    "titulo": "20% en Diarco Pueblo",
@@ -602,6 +638,7 @@
    "rubro": "supermercados",
    "tipo": "reintegro",
    "porcentaje": 20.0,
+   "vigencia_desde": "2026-11-05",
    "vigencia_hasta": "2027-02-28",
    "billeteras": [
     "modo"
@@ -620,6 +657,7 @@
    "rubro": "supermercados",
    "tipo": "reintegro",
    "porcentaje": 20.0,
+   "vigencia_desde": "2026-10-23",
    "vigencia_hasta": "2027-03-31",
    "billeteras": [
     "modo"
@@ -631,12 +669,31 @@
    "condiciones": "Días y tope: ver detalle en MODO."
   },
   {
+   "id": "modo:eltunel-sucursal-esperanza-1-nov26",
+   "fuente": "modo",
+   "titulo": "25% en El Tunel",
+   "comercio": "El Tunel",
+   "tipo": "reintegro",
+   "porcentaje": 25.0,
+   "vigencia_desde": "2026-11-05",
+   "vigencia_hasta": "2026-12-31",
+   "billeteras": [
+    "modo"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "url": "https://www.modo.com.ar/promos/eltunel-sucursal-esperanza-1-nov26",
+   "condiciones": "Días y tope: ver detalle en MODO."
+  },
+  {
    "id": "modo:exty-sep26",
    "fuente": "modo",
    "titulo": "20% en EXTY",
    "comercio": "EXTY",
    "tipo": "reintegro",
    "porcentaje": 20.0,
+   "vigencia_desde": "2026-09-14",
    "vigencia_hasta": "2027-03-31",
    "billeteras": [
     "modo"
@@ -655,6 +712,7 @@
    "rubro": "farmacias",
    "tipo": "reintegro",
    "porcentaje": 20.0,
+   "vigencia_desde": "2026-09-28",
    "vigencia_hasta": "2027-03-31",
    "billeteras": [
     "modo"
@@ -666,27 +724,6 @@
    "condiciones": "Días y tope: ver detalle en MODO."
   },
   {
-   "id": "modo:farmaciasparasur-black-nov26",
-   "fuente": "modo",
-   "titulo": "10% en Farmacias ParaSur MODO Black",
-   "comercio": "Farmacias ParaSur",
-   "rubro": "farmacias",
-   "tipo": "reintegro",
-   "porcentaje": 10.0,
-   "vigencia_hasta": "2027-03-31",
-   "billeteras": [
-    "modo"
-   ],
-   "segmentos": [
-    "black"
-   ],
-   "canales": [
-    "presencial"
-   ],
-   "url": "https://www.modo.com.ar/promos/farmaciasparasur-black-nov26",
-   "condiciones": "Días y tope: ver detalle en MODO."
-  },
-  {
    "id": "modo:granja-benedetti-nov26",
    "fuente": "modo",
    "titulo": "20% en Granja Benedetti",
@@ -694,6 +731,7 @@
    "rubro": "supermercados",
    "tipo": "reintegro",
    "porcentaje": 20.0,
+   "vigencia_desde": "2026-11-11",
    "vigencia_hasta": "2027-03-31",
    "billeteras": [
     "modo"
@@ -712,6 +750,7 @@
    "rubro": "supermercados",
    "tipo": "reintegro",
    "porcentaje": 20.0,
+   "vigencia_desde": "2026-10-21",
    "vigencia_hasta": "2027-03-31",
    "billeteras": [
     "modo"
@@ -723,24 +762,6 @@
    "condiciones": "Días y tope: ver detalle en MODO."
   },
   {
-   "id": "modo:jumbo-noviembre26",
-   "fuente": "modo",
-   "titulo": "20% en Jumbo",
-   "comercio": "Jumbo",
-   "rubro": "supermercados",
-   "tipo": "reintegro",
-   "porcentaje": 20.0,
-   "vigencia_hasta": "2027-03-28",
-   "billeteras": [
-    "modo"
-   ],
-   "canales": [
-    "presencial"
-   ],
-   "url": "https://www.modo.com.ar/promos/jumbo-noviembre26",
-   "condiciones": "Días y tope: ver detalle en MODO."
-  },
-  {
    "id": "modo:laanonima-noviembre26",
    "fuente": "modo",
    "titulo": "20% en La Anónima",
@@ -748,6 +769,7 @@
    "rubro": "supermercados",
    "tipo": "reintegro",
    "porcentaje": 20.0,
+   "vigencia_desde": "2026-10-23",
    "vigencia_hasta": "2027-04-30",
    "billeteras": [
     "modo"
@@ -759,30 +781,13 @@
    "condiciones": "Días y tope: ver detalle en MODO."
   },
   {
-   "id": "modo:makro-noviembre26",
-   "fuente": "modo",
-   "titulo": "20% en Makro",
-   "comercio": "Makro",
-   "rubro": "supermercados",
-   "tipo": "reintegro",
-   "porcentaje": 20.0,
-   "vigencia_hasta": "2027-03-28",
-   "billeteras": [
-    "modo"
-   ],
-   "canales": [
-    "presencial"
-   ],
-   "url": "https://www.modo.com.ar/promos/makro-noviembre26",
-   "condiciones": "Días y tope: ver detalle en MODO."
-  },
-  {
    "id": "modo:masgo-nov26",
    "fuente": "modo",
    "titulo": "20% de reintegro en MasGo",
    "comercio": "MasGo",
    "tipo": "reintegro",
    "porcentaje": 20.0,
+   "vigencia_desde": "2026-10-21",
    "vigencia_hasta": "2027-03-31",
    "billeteras": [
     "modo"
@@ -801,6 +806,7 @@
    "rubro": "supermercados",
    "tipo": "reintegro",
    "porcentaje": 20.0,
+   "vigencia_desde": "2026-11-03",
    "vigencia_hasta": "2027-03-31",
    "billeteras": [
     "modo"
@@ -819,6 +825,7 @@
    "rubro": "deportes",
    "tipo": "reintegro",
    "porcentaje": 20.0,
+   "vigencia_desde": "2026-11-25",
    "vigencia_hasta": "2027-03-31",
    "billeteras": [
     "modo"
@@ -830,23 +837,6 @@
    "condiciones": "Días y tope: ver detalle en MODO."
   },
   {
-   "id": "modo:octaviano-nov26",
-   "fuente": "modo",
-   "titulo": "20% en Octaviano",
-   "comercio": "Octaviano",
-   "tipo": "reintegro",
-   "porcentaje": 20.0,
-   "vigencia_hasta": "2027-03-31",
-   "billeteras": [
-    "modo"
-   ],
-   "canales": [
-    "presencial"
-   ],
-   "url": "https://www.modo.com.ar/promos/octaviano-nov26",
-   "condiciones": "Días y tope: ver detalle en MODO."
-  },
-  {
    "id": "modo:openfarma-dic26",
    "fuente": "modo",
    "titulo": "15% en Openfarma",
@@ -854,6 +844,7 @@
    "rubro": "farmacias",
    "tipo": "reintegro",
    "porcentaje": 15.0,
+   "vigencia_desde": "2026-12-01",
    "vigencia_hasta": "2027-03-31",
    "billeteras": [
     "modo"
@@ -865,6 +856,24 @@
    "condiciones": "Días y tope: ver detalle en MODO."
   },
   {
+   "id": "modo:plataforma10-dic26",
+   "fuente": "modo",
+   "titulo": "10% en Plataforma10",
+   "comercio": "Plataforma10",
+   "tipo": "reintegro",
+   "porcentaje": 10.0,
+   "vigencia_desde": "2026-12-01",
+   "vigencia_hasta": "2027-03-31",
+   "billeteras": [
+    "modo"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "url": "https://www.modo.com.ar/promos/plataforma10-dic26",
+   "condiciones": "Días y tope: ver detalle en MODO."
+  },
+  {
    "id": "modo:showsport-nov26",
    "fuente": "modo",
    "titulo": "20% en Showsport",
@@ -872,6 +881,7 @@
    "rubro": "deportes",
    "tipo": "reintegro",
    "porcentaje": 20.0,
+   "vigencia_desde": "2026-11-05",
    "vigencia_hasta": "2027-03-31",
    "billeteras": [
     "modo"
@@ -890,6 +900,7 @@
    "rubro": "supermercados",
    "tipo": "reintegro",
    "porcentaje": 20.0,
+   "vigencia_desde": "2026-10-28",
    "vigencia_hasta": "2027-03-28",
    "billeteras": [
     "modo"
@@ -908,6 +919,7 @@
    "rubro": "combustible",
    "tipo": "reintegro",
    "porcentaje": 50.0,
+   "vigencia_desde": "2026-08-27",
    "vigencia_hasta": "2027-07-03",
    "billeteras": [
     "modo"
@@ -926,6 +938,7 @@
    "rubro": "transporte",
    "tipo": "reintegro",
    "porcentaje": 50.0,
+   "vigencia_desde": "2026-10-29",
    "vigencia_hasta": "2027-01-31",
    "billeteras": [
     "modo"
@@ -944,6 +957,7 @@
    "rubro": "deportes",
    "tipo": "reintegro",
    "porcentaje": 20.0,
+   "vigencia_desde": "2026-11-25",
    "vigencia_hasta": "2027-03-31",
    "billeteras": [
     "modo"
@@ -962,6 +976,7 @@
    "rubro": "supermercados",
    "tipo": "reintegro",
    "porcentaje": 20.0,
+   "vigencia_desde": "2026-10-23",
    "vigencia_hasta": "2027-03-28",
    "billeteras": [
     "modo"

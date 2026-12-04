@@ -38,7 +38,7 @@ Ningún ahorro sale de la cabeza del modelo, así que todo es auditable y testea
 - [ ] MODO nivel 2: recorrer `/promos/sitemap.xml` + detalle con Playwright → bancos, días, tope (`verificada=True`).
 - [ ] Adapters P0 restantes (preferir API JSON; si no, `render_llm`).
 - [ ] Bases y condiciones en PDF → extractor (topes y exclusiones viven ahí).
-- [ ] Scheduler diario (Cloud Run Jobs / GitHub Actions) + alertas cuando una fuente cae a 0 promos o cambia >30%.
+- [x] Crawler diario en GitHub Actions con guardas (0 promos / caída >50% → conserva el dato anterior) y reporte por corrida. Ver `docs/CRAWLER.md`.
 - [ ] **QA de precisión:** muestreo semanal de 50 promos vs. fuente. Objetivo ≥ 95% de campos clave correctos.
 - [ ] Mapa de comercios → rubro y alias ("Chango Más" = "ChangoMás" = "Changomas").
 

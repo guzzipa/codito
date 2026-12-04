@@ -180,3 +180,42 @@ def test_loop_llm_con_herramientas(demo, monkeypatch):
                        perfil(("galicia", "visa", "credito")), date(2026, 12, 4))
     assert r["modo"] == "llm" and "Galicia" in r["respuesta"] and r["herramientas"][0]["nombre"] == "mejor_forma_de_pago"
     assert "miércoles" not in llamadas[0][0]["content"] and "viernes" in llamadas[0][0]["content"]
+
+
+# ------------------------------------------------------------ guardas del crawler
+def test_guardas_crawler(tmp_path, monkeypatch, modo):
+    from codito import store
+    from codito.ingest import run
+
+    con = store.connect(tmp_path / "t.db")
+    store.upsert_fuente(con, "modo", modo)  # corrida anterior: 50
+    f = {"id": "modo", "metodo": "llms_txt"}
+
+    monkeypatch.setattr(run, "correr_fuente", lambda f, offline=False: modo[:10])   # cae 80%
+    fila = run.correr(con, [f])[0]
+    assert fila["estado"] == "conservada" and len(store.cargar(con)) == 50
+
+    monkeypatch.setattr(run, "correr_fuente", lambda f, offline=False: [])          # 0 promos
+    assert run.correr(con, [f])[0]["estado"] == "conservada"
+
+    def roto(f, offline=False):
+        raise TimeoutError("sitio caído")
+    monkeypatch.setattr(run, "correr_fuente", roto)
+    assert run.correr(con, [f])[0]["estado"] == "conservada" and len(store.cargar(con)) == 50
+
+    monkeypatch.setattr(run, "correr_fuente", lambda f, offline=False: modo[:45])   # baja normal
+    fila = run.correr(con, [f])[0]
+    assert fila["estado"] == "ok" and "-5" in fila["detalle"] and len(store.cargar(con)) == 45
+
+
+def test_exportar_importar_sin_demo(tmp_path, demo, modo):
+    from codito import store
+    from codito.ingest import run
+
+    con = store.connect(tmp_path / "a.db")
+    store.upsert_fuente(con, "modo", modo)
+    store.upsert_fuente(con, "demo", demo)
+    assert run.exportar(con, tmp_path / "p.json") == 50          # los sintéticos no se publican
+    con2 = store.connect(tmp_path / "b.db")
+    assert run.importar(con2, tmp_path / "p.json") == 50
+    assert {p.id for p in store.cargar(con2)} == {p.id for p in modo}

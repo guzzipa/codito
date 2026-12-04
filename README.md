@@ -10,7 +10,7 @@ y clubes (Clarín 365, Club LA NACION, SportClub...) con tus tarjetas.
 ```bash
 pip install -r requirements.txt
 playwright install chromium            # solo para scrapear
-python -m codito.ingest.run --demo --fuente modo --offline   # datos de prueba + MODO (snapshot)
+python -m codito.ingest.run --importar data/promos.json --demo   # datos reales + sintéticos
 uvicorn codito.api:app --reload        # http://localhost:8000
 pytest -q && python eval/run_eval.py
 ```
@@ -26,6 +26,11 @@ Environment si querés el chat con IA (sin key responde por reglas).
 
 **Cloud Run:** `gcloud run deploy codito --source . --region southamerica-east1 --allow-unauthenticated`.
 Escala a cero; el free tier mensual alcanza de sobra para una beta.
+
+## Crawler automático
+
+Corre todos los días en GitHub Actions (`.github/workflows/crawl.yml`) con Playwright, actualiza
+`data/promos.json` y la web se redeploya sola. Detalle en [`docs/CRAWLER.md`](docs/CRAWLER.md).
 
 ## Estructura
 
@@ -60,5 +65,6 @@ Fuente nueva: agregarla en `sources.yaml` con `metodo: render_llm` y `defaults`
 (p.ej. `membresias: [clarin365]`). Si tiene API JSON, escribir un adapter en `ingest/adapters/`.
 
 ## Datos
+- `data/promos.json`: promos reales publicadas (lo escribe el crawler; nunca incluye datos sintéticos).
 - `data/snapshots/modo_llms_2026-12-02.md`: 50 promos reales de MODO (índice público para IAs). Sin bancos/días/tope todavía, por eso salen como "tope no informado".
 - `data/demo_promos.json`: **sintéticos**, marcados `demo=true`. El chat avisa "dato de prueba".

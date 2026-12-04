@@ -1,5 +1,8 @@
 name: ci
-on: [push, pull_request]
+on:
+  push:
+    paths-ignore: ["data/promos.json"]
+  pull_request:
 jobs:
   test:
     runs-on: ubuntu-latest
@@ -8,6 +11,6 @@ jobs:
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
       - run: pip install fastapi uvicorn pydantic pyyaml httpx litellm pytest
-      - run: python -m codito.ingest.run --demo --fuente modo --offline
+      - run: python -m codito.ingest.run --importar data/promos.json --demo
       - run: pytest -q
       - run: python eval/run_eval.py

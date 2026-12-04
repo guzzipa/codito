@@ -1,0 +1,7 @@
+# Alternativa a GitHub Actions: Cloud Run Job + Cloud Scheduler (ver docs/CRAWLER.md).
+FROM mcr.microsoft.com/playwright/python:v1.49.0-noble
+WORKDIR /app
+COPY requirements.txt .
+RUN pip install --no-cache-dir -r requirements.txt
+COPY . .
+CMD ["python", "-m", "codito.ingest.run", "--importar", "data/promos.json", "--prioridad", "P0", "--exportar", "/tmp/promos.json", "--reporte", "/tmp/reporte.md"]

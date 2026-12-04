@@ -1,11 +1,10 @@
-# Crawler diario en la nube (gratis con los minutos incluidos de GitHub Actions).
-# 1) recupera el snapshot anterior (data/promos.json)  2) corre las fuentes con Playwright
-# 3) aplica guardas  4) commitea data/promos.json si cambió -> Render redeploya solo.
+# Crawler diario en la nube, en paralelo: una job por fuente (matrix) y una job final
+# que combina con guardas, corre los tests y commitea data/promos.json -> Render redeploya solo.
 name: crawl
 on:
   schedule:
-    - cron: "17 9 * * *"     # 06:17 ART todos los días (antes de que la gente salga a comprar)
-  push:                      # también corre cuando cambian las fuentes o el código de ingesta
+    - cron: "17 9 * * *"     # 06:17 ART todos los días
+  push:                      # también corre cuando cambian las fuentes o el código
     branches: [main]
     paths: ["sources.yaml", "codito/**", "requirements.txt", ".github/workflows/crawl.yml"]
   workflow_dispatch:
@@ -16,51 +15,103 @@ on:
 permissions:
   contents: write
 concurrency: crawl
+
+env:
+  PRIORIDAD: ${{ inputs.prioridad || 'P0' }}
+
 jobs:
-  crawl:
+  plan:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    outputs:
+      fuentes: ${{ steps.ids.outputs.fuentes }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install pyyaml pydantic
+      - id: ids
+        run: echo "fuentes=$(python -m codito.ingest.run --listar-ids --prioridad $PRIORIDAD)" >> "$GITHUB_OUTPUT"
+
+  fuente:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      max-parallel: 4          # no saturar los free tiers de LLM
+      matrix:
+        fuente: ${{ fromJson(needs.plan.outputs.fuentes) }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: "3.12", cache: pip}
       - run: pip install -r requirements.txt
-      - name: Cache de Chromium
-        uses: actions/cache@v4
+      - uses: actions/cache@v4
         with:
           path: ~/.cache/ms-playwright
           key: playwright-${{ hashFiles('requirements.txt') }}
       - run: python -m playwright install --with-deps chromium
-      - name: Crawl
+      - name: Crawl ${{ matrix.fuente }}
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-          # Variable del repo, ej: "gemini/<flash>,groq/openai/gpt-oss-120b"
           CODITO_EXTRACT_MODEL: ${{ vars.CODITO_MODEL || 'gemini/gemini-3.5-flash-lite,groq/openai/gpt-oss-120b' }}
-        run: |
-          python -m codito.ingest.run \
-            --importar data/promos.json \
-            --prioridad "${{ inputs.prioridad || 'P0' }}" \
-            --exportar data/promos.json \
-            --reporte reporte.md \
-            --falla-si-todas-fallan
-          cat reporte.md >> "$GITHUB_STEP_SUMMARY"
-      - name: Tests sobre los datos nuevos
-        run: pytest -q
-      - name: Guardar snapshots crudos (auditoría, 14 días)
+        run: python -m codito.ingest.run --fuente ${{ matrix.fuente }} --parte partes/${{ matrix.fuente }}.json
+      - uses: actions/upload-artifact@v4
         if: always()
-        uses: actions/upload-artifact@v4
         with:
-          name: raw-${{ github.run_id }}
+          name: parte-${{ matrix.fuente }}
+          path: |
+            partes/
+            data/cache/
+          retention-days: 3
+          if-no-files-found: ignore
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: raw-${{ matrix.fuente }}
           path: data/raw
           retention-days: 14
           if-no-files-found: ignore
+
+  combinar:
+    needs: fuente
+    if: always() && needs.fuente.result != 'cancelled'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12", cache: pip}
+      - run: pip install fastapi uvicorn pydantic pyyaml httpx litellm pytest
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: parte-*
+          path: descarga
+          merge-multiple: true
+      - name: Ordenar partes y caches
+        run: |
+          mkdir -p partes data/cache
+          cp -r descarga/partes/. partes/ 2>/dev/null || true
+          cp -r descarga/data/cache/. data/cache/ 2>/dev/null || true
+          ls partes data/cache
+      - name: Combinar con guardas
+        run: |
+          python -m codito.ingest.run \
+            --importar data/promos.json \
+            --combinar partes \
+            --exportar data/promos.json \
+            --reporte reporte.md \
+            --falla-si-todas-fallan
+          { echo; echo '```'; python tools/auditoria.py; echo '```'; } >> reporte.md || true
+          cat reporte.md >> "$GITHUB_STEP_SUMMARY"
+      - run: pytest -q
       - name: Commit de datos
         run: |
-          if git diff --quiet data/promos.json; then echo "Sin cambios"; exit 0; fi
+          if git diff --quiet data/promos.json && git diff --quiet data/cache 2>/dev/null && [ -z "$(git ls-files --others data/cache)" ]; then echo "Sin cambios"; exit 0; fi
           git config user.name "codito-bot"
           git config user.email "codito-bot@users.noreply.github.com"
-          git add data/promos.json
+          git add data/promos.json data/cache || true
           git commit -m "datos: crawl $(date -u +%F)"
+          git pull --rebase
           git push

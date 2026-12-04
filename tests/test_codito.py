@@ -204,9 +204,12 @@ def test_guardas_crawler(tmp_path, monkeypatch, modo):
     monkeypatch.setattr(run, "correr_fuente", roto)
     assert run.correr(con, [f])[0]["estado"] == "conservada" and len(store.cargar(con)) == 50
 
-    monkeypatch.setattr(run, "correr_fuente", lambda f, offline=False: modo[:45])   # baja normal
+    monkeypatch.setattr(run, "correr_fuente", lambda f, offline=False: modo[:45])   # faltan 5
     fila = run.correr(con, [f])[0]
-    assert fila["estado"] == "ok" and "-5" in fila["detalle"] and len(store.cargar(con)) == 45
+    assert fila["estado"] == "ok" and "-0" in fila["detalle"] and "5 en gracia" in fila["detalle"]
+    assert len(store.cargar(con)) == 50          # primera falta: siguen activas
+    fila = run.correr(con, [f])[0]               # segunda corrida sin ellas: baja
+    assert "-5" in fila["detalle"] and len(store.cargar(con)) == 45
 
 
 def test_exportar_importar_sin_demo(tmp_path, demo, modo):
@@ -338,3 +341,48 @@ def test_id_estable_aunque_cambie_el_titulo():
     (pa,), _ = extraer("x", fuente="sportclub", url="u", completion=a)
     (pb,), _ = extraer("x", fuente="sportclub", url="u", completion=b)
     assert pa.id == pb.id
+
+
+def test_gracia_sobrevive_export_import_y_partes(tmp_path, monkeypatch, modo):
+    from codito import store
+    from codito.ingest import run
+    monkeypatch.setattr(run, "fuentes", lambda: [{"id": "modo", "metodo": "llms_txt", "prioridad": "P0"}])
+    con = store.connect(tmp_path / "a.db")
+    store.upsert_fuente(con, "modo", modo)
+    monkeypatch.setattr(run, "correr_fuente", lambda f, offline=False: modo[:45])
+    run.correr(con, run.fuentes())                       # 5 en gracia
+    run.exportar(con, tmp_path / "p.json")
+    data = json.loads((tmp_path / "p.json").read_text())
+    assert sum(1 for p in data["promos"] if p.get("_faltas") == 1) == 5
+
+    # día siguiente, crawl paralelo: una parte por fuente y combinar
+    run.guardar_parte(tmp_path / "partes" / "modo.json", run.fuentes()[0])
+    con2 = store.connect(tmp_path / "b.db")
+    run.importar(con2, tmp_path / "p.json")
+    assert len(store.cargar(con2)) == 50
+    (fila,) = run.combinar(con2, tmp_path / "partes")
+    assert fila["estado"] == "ok" and len(store.cargar(con2)) == 45   # segunda falta -> baja
+
+    # parte con error -> se conserva lo anterior
+    (tmp_path / "partes" / "modo.json").write_text(json.dumps({"fuente": "modo", "ok": False, "error": "timeout", "promos": []}))
+    (fila,) = run.combinar(con2, tmp_path / "partes")
+    assert fila["estado"] == "conservada" and len(store.cargar(con2)) == 45
+
+
+def test_detalle_enriquece_y_cachea(tmp_path, monkeypatch, modo):
+    from codito.ingest import detalle
+    monkeypatch.setattr(detalle, "CACHE_DIR", tmp_path)
+    base = [p for p in modo if p.id == "modo:coto-noviembre26"]
+    texto = "Coto 25% de reintegro los miércoles con tarjetas de crédito Galicia y BBVA. Tope $15.000 por mes. " * 5
+    llamadas = []
+
+    def llm(prompt):
+        llamadas.append(prompt)
+        return json.dumps({"emisores": ["galicia", "bbva"], "tipos_tarjeta": ["credito"], "dias": [2],
+                           "tope_monto": 15000, "tope_periodo": "mes"})
+
+    (p,), st = detalle.enriquecer(base, "modo", completion=llm, fetcher=lambda urls: {u: texto for u in urls})
+    assert p.emisores == ["bbva", "galicia"] and p.dias == [2] and p.tope_monto == 15000 and p.verificada
+    assert p.dias_texto() == "miércoles" and st["llm"] == 1
+    (p2,), st2 = detalle.enriquecer(base, "modo", completion=llm, fetcher=lambda urls: {u: texto for u in urls})
+    assert st2["cache"] == 1 and len(llamadas) == 1 and p2.tope_monto == 15000   # mismo texto -> sin LLM

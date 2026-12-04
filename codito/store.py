@@ -14,6 +14,10 @@ from typing import Iterable
 
 from .schema import Promo
 
+# Una promo se da de baja recién cuando falta en GRACIA corridas seguidas: el extractor LLM
+# no siempre devuelve exactamente lo mismo de una página que no cambió.
+GRACIA = int(os.environ.get("CODITO_GRACIA", "2"))
+
 DB_PATH = Path(os.environ.get("CODITO_DB", Path(__file__).resolve().parent.parent / "data" / "codito.db"))
 
 DDL = """
@@ -27,7 +31,8 @@ CREATE TABLE IF NOT EXISTS promos (
   hash TEXT NOT NULL,
   activa INTEGER NOT NULL DEFAULT 1,
   primera_vez TEXT NOT NULL,
-  ultima_vez TEXT NOT NULL
+  ultima_vez TEXT NOT NULL,
+  faltas INTEGER NOT NULL DEFAULT 0
 );
 CREATE INDEX IF NOT EXISTS ix_promos_comercio ON promos(comercio);
 CREATE INDEX IF NOT EXISTS ix_promos_rubro ON promos(rubro);
@@ -54,8 +59,11 @@ def _hash(p: Promo) -> str:
     return hashlib.sha256(p.model_dump_json().encode()).hexdigest()[:16]
 
 
-def upsert_fuente(con: sqlite3.Connection, fuente: str, promos: Iterable[Promo]) -> dict[str, int]:
-    """Reemplaza el snapshot de una fuente. Lo que no vino se marca inactivo."""
+def upsert_fuente(con: sqlite3.Connection, fuente: str, promos: Iterable[Promo],
+                  faltas_previas: dict[str, int] | None = None, gracia: int | None = None) -> dict[str, int]:
+    """Actualiza el snapshot de una fuente. Lo que no vino suma una 'falta'; se da de baja
+    al llegar a `gracia` faltas seguidas (gracia=1: baja inmediata, se usa al importar)."""
+    gracia = GRACIA if gracia is None else gracia
     ahora = datetime.now(timezone.utc).isoformat()
     previos = {r[0]: r[1] for r in con.execute("SELECT id, hash FROM promos WHERE fuente=? AND activa=1", (fuente,))}
     vistos, stats = set(), {"altas": 0, "cambios": 0, "bajas": 0}
@@ -69,19 +77,35 @@ def upsert_fuente(con: sqlite3.Connection, fuente: str, promos: Iterable[Promo])
                 con.execute("UPDATE promos SET payload=?, hash=?, activa=1, ultima_vez=?, comercio=?, rubro=?, vigencia_hasta=? WHERE id=?",
                             (p.model_dump_json(), h, ahora, p.comercio, p.rubro.value, str(p.vigencia_hasta or ""), p.id))
                 continue
-            con.execute("INSERT INTO promos VALUES (?,?,?,?,?,?,?,1,?,?)",
-                        (p.id, fuente, p.comercio, p.rubro.value, str(p.vigencia_hasta or ""), p.model_dump_json(), h, ahora, ahora))
+            con.execute("INSERT INTO promos VALUES (?,?,?,?,?,?,?,1,?,?,?)",
+                        (p.id, fuente, p.comercio, p.rubro.value, str(p.vigencia_hasta or ""), p.model_dump_json(), h, ahora, ahora,
+                         (faltas_previas or {}).get(p.id, 0)))
         else:
             if previos[p.id] != h:
                 stats["cambios"] += 1
-            con.execute("UPDATE promos SET payload=?, hash=?, ultima_vez=?, comercio=?, rubro=?, vigencia_hasta=? WHERE id=?",
+            con.execute("UPDATE promos SET payload=?, hash=?, ultima_vez=?, comercio=?, rubro=?, vigencia_hasta=?, faltas=0 WHERE id=?",
                         (p.model_dump_json(), h, ahora, p.comercio, p.rubro.value, str(p.vigencia_hasta or ""), p.id))
-    bajas = set(previos) - vistos
-    for pid in bajas:
-        con.execute("UPDATE promos SET activa=0, ultima_vez=? WHERE id=?", (ahora, pid))
-    stats["bajas"] = len(bajas)
+    ausentes = set(previos) - vistos
+    bajas = 0
+    for pid in ausentes:
+        (f,) = con.execute("SELECT faltas FROM promos WHERE id=?", (pid,)).fetchone()
+        if f + 1 >= gracia:
+            con.execute("UPDATE promos SET activa=0, faltas=?, ultima_vez=? WHERE id=?", (f + 1, ahora, pid))
+            bajas += 1
+        else:
+            con.execute("UPDATE promos SET faltas=? WHERE id=?", (f + 1, pid))
+    stats["bajas"] = bajas
+    stats["en_gracia"] = len(ausentes) - bajas
     con.commit()
     return stats
+
+
+def cargar_fuente(con: sqlite3.Connection, fuente: str) -> list[str]:
+    return [r[0] for r in con.execute("SELECT id FROM promos WHERE fuente=? AND activa=1", (fuente,))]
+
+
+def faltas(con: sqlite3.Connection) -> dict[str, int]:
+    return dict(con.execute("SELECT id, faltas FROM promos WHERE activa=1 AND faltas>0").fetchall())
 
 
 def cargar(con: sqlite3.Connection, incluir_demo: bool = True) -> list[Promo]:

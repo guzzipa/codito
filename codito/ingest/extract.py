@@ -64,6 +64,8 @@ def _json_de(respuesta: str) -> dict:
         return json.loads(txt[: txt.rfind("}") + 1])
     except json.JSONDecodeError:
         pass
+    if '"promos"' not in txt:
+        return {}
     promos, dec, i = [], json.JSONDecoder(), txt.find("[")
     while i != -1 and i < len(txt):
         j = txt.find("{", i)

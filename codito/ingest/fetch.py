@@ -119,3 +119,22 @@ def pdf_a_texto(path: Path) -> str:
     except ImportError as e:  # pragma: no cover
         raise RuntimeError("pip install pypdf para leer bases y condiciones en PDF") from e
     return "\n".join((pg.extract_text() or "") for pg in PdfReader(str(path)).pages)
+
+
+def fetch_varias(fuente: str, urls: list[str], timeout_ms: int = 45_000, espera_ms: int = 2_500) -> dict[str, str]:
+    """Renderiza varias páginas reutilizando un solo navegador (detalle de promos)."""
+    from playwright.sync_api import sync_playwright
+    out: dict[str, str] = {}
+    with sync_playwright() as pw:
+        browser = pw.chromium.launch(args=["--disable-http2"])
+        page = browser.new_page(user_agent=UA_NAVEGADOR, locale="es-AR")
+        for u in urls:
+            try:
+                page.goto(u, wait_until="domcontentloaded", timeout=timeout_ms)
+                page.wait_for_timeout(espera_ms)
+                out[u] = page.inner_text("body")
+            except Exception as e:
+                out[u] = ""
+                print(f"  ! {u}: {e}")
+        browser.close()
+    return out

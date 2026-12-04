@@ -20,7 +20,7 @@ import argparse
 import json
 import os
 import sys
-from datetime import datetime, timezone
+from datetime import date, datetime, timezone
 from pathlib import Path
 
 import yaml
@@ -44,13 +44,21 @@ def correr_fuente(f: dict, offline: bool = False) -> list[Promo]:
         if offline:
             snap = sorted(SNAPSHOTS.glob("modo_llms_*.md"))[-1]
             return parse_llms_txt(snap.read_text(encoding="utf-8"))
+        promos = []
         try:  # feed schema.org estructurado; si falla, el llms.txt
             promos = parse_jsonld(fetch_simple("modo", JSONLD_URL))
-            if promos:
-                return promos
         except Exception as e:
             print(f"  ! modo jsonld: {e}", file=sys.stderr)
-        return parse_llms_txt(fetch_simple("modo", f["url"]))
+        if not promos:
+            promos = parse_llms_txt(fetch_simple("modo", f["url"]))
+        if f.get("detalle", True) and promos:
+            from .detalle import enriquecer
+            try:
+                promos, st = enriquecer(promos, "modo")
+                print(f"  modo detalle: {st}")
+            except Exception as e:  # el detalle es un plus: si falla, seguimos con el listado
+                print(f"  ! modo detalle: {e}", file=sys.stderr)
+        return promos
     if offline:
         raise RuntimeError("no hay snapshot offline")
     from .extract import extraer
@@ -82,33 +90,47 @@ def importar(con, path: Path) -> int:
         return 0
     data = json.loads(path.read_text(encoding="utf-8"))
     por_fuente: dict[str, list[Promo]] = {}
+    faltas = {}
     for raw in data["promos"]:
-        p = Promo.model_validate(raw)
+        if raw.get("_faltas"):
+            faltas[raw["id"]] = raw["_faltas"]
+        p = Promo.model_validate({k: v for k, v in raw.items() if not k.startswith("_")})
         por_fuente.setdefault(p.fuente, []).append(p)
     for fuente, ps in por_fuente.items():
-        store.upsert_fuente(con, fuente, ps)
+        store.upsert_fuente(con, fuente, ps, faltas_previas=faltas, gracia=1)
     return sum(len(v) for v in por_fuente.values())
 
 
 def exportar(con, path: Path) -> int:
-    ps = sorted(store.cargar(con, incluir_demo=False), key=lambda p: p.id)  # nunca publicar datos sintéticos
+    hoy = date.today()
+    ps = sorted((p for p in store.cargar(con, incluir_demo=False)  # nunca publicar datos sintéticos
+                 if not (p.vigencia_hasta and p.vigencia_hasta < hoy)), key=lambda p: p.id)
+    fal = store.faltas(con)
+    filas = []
+    for p in ps:
+        d = json.loads(p.model_dump_json(exclude_defaults=True))
+        if fal.get(p.id):
+            d["_faltas"] = fal[p.id]
+        filas.append(d)
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps({
         "generado": datetime.now(timezone.utc).isoformat(timespec="seconds"),
-        "promos": [json.loads(p.model_dump_json(exclude_defaults=True)) for p in ps],
+        "promos": filas,
     }, ensure_ascii=False, indent=1), encoding="utf-8")
     return len(ps)
 
 
-def correr(con, elegidas: list[dict], offline: bool = False) -> list[dict]:
-    """Corre fuentes aplicando las guardas. Devuelve una fila de reporte por fuente."""
+def correr(con, elegidas: list[dict], offline: bool = False, obtener=None) -> list[dict]:
+    """Corre fuentes aplicando las guardas. Devuelve una fila de reporte por fuente.
+    `obtener(f)` permite inyectar el resultado (p.ej. las partes del crawl en paralelo)."""
+    obtener = obtener or (lambda f: correr_fuente(f, offline=offline))
     filas, previas = [], activas_por_fuente(con)
     for f in elegidas:
         inicio = datetime.now(timezone.utc).isoformat()
         antes = previas.get(f["id"], 0)
         fila = {"fuente": f["id"], "antes": antes, "despues": antes, "estado": "", "detalle": ""}
         try:
-            promos = correr_fuente(f, offline=offline)
+            promos = obtener(f)
             n = len(promos)
             if n == 0:
                 raise RuntimeError("devolvió 0 promos")
@@ -116,13 +138,42 @@ def correr(con, elegidas: list[dict], offline: bool = False) -> list[dict]:
                 raise RuntimeError(f"cayó de {antes} a {n} promos (>{CAIDA_MAXIMA:.0%})")
             stats = store.upsert_fuente(con, f["id"], promos)
             store.registrar_corrida(con, f["id"], inicio, True, stats)
-            fila.update(despues=n, estado="ok", detalle=f"+{stats['altas']} ~{stats['cambios']} -{stats['bajas']}")
+            fila.update(despues=len(store.cargar_fuente(con, f["id"])), estado="ok",
+                        detalle=f"+{stats['altas']} ~{stats['cambios']} -{stats['bajas']}"
+                                + (f" ({stats['en_gracia']} en gracia)" if stats.get("en_gracia") else ""))
         except Exception as e:
             store.registrar_corrida(con, f["id"], inicio, False, error=str(e)[:500])
             fila.update(estado="conservada" if antes else "error", detalle=str(e)[:160])
         print(f"{fila['fuente']:<14} {fila['estado']:<10} {fila['antes']:>4} -> {fila['despues']:<4} {fila['detalle']}")
         filas.append(fila)
     return filas
+
+
+def guardar_parte(path: Path, f: dict, offline: bool = False) -> None:
+    """Corre UNA fuente y guarda el resultado crudo (sin guardas): lo usa cada job del crawl paralelo."""
+    parte = {"fuente": f["id"], "ok": True, "error": None, "promos": []}
+    try:
+        parte["promos"] = [json.loads(p.model_dump_json(exclude_defaults=True)) for p in correr_fuente(f, offline)]
+    except Exception as e:
+        parte.update(ok=False, error=str(e)[:500])
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(parte, ensure_ascii=False), encoding="utf-8")
+    print(f"{f['id']}: {'ok' if parte['ok'] else 'ERROR'} {len(parte['promos'])} promos {parte['error'] or ''}")
+
+
+def combinar(con, carpeta: Path) -> list[dict]:
+    """Junta las partes del crawl paralelo aplicando las mismas guardas que la corrida secuencial."""
+    partes = {}
+    for archivo in sorted(carpeta.rglob("*.json")):
+        d = json.loads(archivo.read_text(encoding="utf-8"))
+        partes[d["fuente"]] = d
+    def obtener(f):
+        d = partes[f["id"]]
+        if not d["ok"]:
+            raise RuntimeError(d["error"])
+        return [Promo.model_validate(x) for x in d["promos"]]
+    elegidas = [f for f in fuentes() if f["id"] in partes]
+    return correr(con, elegidas, obtener=obtener)
 
 
 def reporte_md(filas: list[dict], total: int) -> str:
@@ -147,11 +198,21 @@ def main(argv=None):
     ap.add_argument("--exportar", type=Path, help="Escribe todas las promos activas a este JSON")
     ap.add_argument("--reporte", type=Path, help="Escribe un resumen en markdown")
     ap.add_argument("--falla-si-todas-fallan", action="store_true")
+    ap.add_argument("--parte", type=Path, help="Con --fuente: guarda el resultado crudo en este JSON (crawl paralelo)")
+    ap.add_argument("--combinar", type=Path, help="Carpeta con partes del crawl paralelo a combinar")
+    ap.add_argument("--listar-ids", action="store_true", help="Imprime los ids de --prioridad como JSON (para la matrix)")
     a = ap.parse_args(argv)
     con = store.connect()
 
     if a.importar:
         print(f"importadas {importar(con, a.importar)} promos de {a.importar}")
+    if a.listar_ids:
+        print(json.dumps([f["id"] for f in fuentes() if not a.prioridad or f["prioridad"] == a.prioridad]))
+        return
+    if a.parte and a.fuente:
+        f = next(f for f in fuentes() if f["id"] == a.fuente)
+        guardar_parte(a.parte, f, offline=a.offline)
+        return
     if a.listar:
         conteo = activas_por_fuente(con)
         for f in fuentes():
@@ -159,8 +220,11 @@ def main(argv=None):
         return
     if a.demo:
         print("demo:", cargar_demo(con))
-    elegidas = [f for f in fuentes() if (a.fuente and f["id"] == a.fuente) or (a.prioridad and f["prioridad"] == a.prioridad)]
-    filas = correr(con, elegidas, offline=a.offline)
+    if a.combinar:
+        filas = combinar(con, a.combinar)
+    else:
+        elegidas = [f for f in fuentes() if (a.fuente and f["id"] == a.fuente) or (a.prioridad and f["prioridad"] == a.prioridad)]
+        filas = correr(con, elegidas, offline=a.offline)
     total = len(store.cargar(con))
     if a.exportar:
         print(f"exportadas {exportar(con, a.exportar)} promos a {a.exportar}")

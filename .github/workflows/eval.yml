@@ -1,0 +1,30 @@
+# Evalúa el chat con el LLM real (usa los secrets). Corre a mano o después de cada crawl.
+name: eval
+on:
+  workflow_dispatch:
+  workflow_run:
+    workflows: [crawl]
+    types: [completed]
+jobs:
+  eval:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12", cache: pip}
+      - run: pip install fastapi uvicorn pydantic pyyaml httpx litellm pytest
+      - name: Eval (casos con respuesta conocida)
+        env: &keys
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          CODITO_MODEL: ${{ vars.CODITO_MODEL || 'gemini/gemini-3.5-flash-lite,groq/openai/gpt-oss-120b' }}
+        run: |
+          echo '## Eval con LLM' >> "$GITHUB_STEP_SUMMARY"
+          echo '```' >> "$GITHUB_STEP_SUMMARY"
+          python eval/run_eval.py --llm | tee -a "$GITHUB_STEP_SUMMARY"
+          echo '```' >> "$GITHUB_STEP_SUMMARY"
+      - name: Smoke sobre datos reales
+        env: *keys
+        run: python tools/smoke_chat.py | tee -a "$GITHUB_STEP_SUMMARY"

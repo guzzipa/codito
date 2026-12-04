@@ -271,8 +271,11 @@ def mejor_forma_de_pago(promos: Iterable[Promo], *, comercio: str, monto: float,
     vistos, unicas = set(), []
     for r in recs:
         clave = (round(r.ahorro_total, 2), r.cuotas, tuple(sorted(a.promo.id for a in r.detalle)))
-        if clave in vistos:
+        # misma tarjeta, mismo ahorro y mismas cuotas: pagar directo o vía billetera es indistinto -> mostrar una
+        clave_tarjeta = (r.opcion.instrumento.etiqueta() if r.opcion.instrumento else r.etiqueta(),
+                         round(r.ahorro_total, 2), r.cuotas)
+        if clave in vistos or clave_tarjeta in vistos:
             continue
-        vistos.add(clave)
+        vistos.update({clave, clave_tarjeta})
         unicas.append(r)
     return unicas[:top]

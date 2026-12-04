@@ -34,7 +34,7 @@ fuentes:
     tipo: billetera
     prioridad: P0
     metodo: render_llm
-    url: https://www.bancoprovincia.com.ar/cuentadni/
+    url: https://www.bancoprovincia.com.ar/cuentadni/contenidos/cdnibeneficios/
     url_verificada: false
     frecuencia: diaria
     defaults: {billeteras: [cuentadni], zonas: [buenos aires]}
@@ -96,7 +96,7 @@ fuentes:
     tipo: banco
     prioridad: P0
     metodo: render_llm
-    url: https://go.bbva.com.ar/
+    url: https://www.bbva.com.ar/personas/servicios/beneficios/
     url_verificada: false
     frecuencia: diaria
     defaults: {emisores: [bbva]}
@@ -116,7 +116,8 @@ fuentes:
     tipo: banco
     prioridad: P0
     metodo: render_llm
-    url: https://www.bna.com.ar/
+    url: https://www.semananacion.com.ar/
+    notas: Portal oficial de 'Semana Nación' (lo citan los legales del BNA). Detalles en bna.com.ar/Personas/DescuentosYPromociones/<id>.
     url_verificada: false
     frecuencia: diaria
     defaults: {emisores: [nacion]}
@@ -126,7 +127,7 @@ fuentes:
     tipo: banco
     prioridad: P1
     metodo: render_llm
-    url: https://www.bancoprovincia.com.ar/
+    url: https://www.bancoprovincia.com.ar/beneficios
     url_verificada: false
     frecuencia: diaria
     defaults: {emisores: [provincia]}
@@ -278,7 +279,7 @@ fuentes:
   - id: swissmedical
     nombre: Swiss Medical (beneficios afiliados)
     tipo: club
-    prioridad: P0
+    prioridad: P2   # no se encontró un club de descuentos público (dic-2026); revisar la app
     metodo: render_llm
     url: https://www.swissmedical.com.ar/
     url_verificada: false

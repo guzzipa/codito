@@ -150,7 +150,7 @@ def fecha_de_slug(slug: str) -> Optional[date]:
     return None
 
 
-def candidatos_sitemap(xml: str, excluir: set[str], hoy: Optional[date] = None, meses: int = 3) -> list[Promo]:
+def candidatos_sitemap(xml: str, excluir: set[str], hoy: Optional[date] = None, meses: int = 2) -> list[Promo]:
     """Promos 'esqueleto' del sitemap, recientes, ordenadas por prioridad. El detalle las completa."""
     hoy = hoy or date.today()
     limite = date(hoy.year - (1 if hoy.month <= meses else 0), (hoy.month - meses - 1) % 12 + 1, 1)
@@ -159,8 +159,8 @@ def candidatos_sitemap(xml: str, excluir: set[str], hoy: Optional[date] = None, 
         if f"modo:{slug}" in excluir:
             continue
         f = fecha_de_slug(slug)
-        reciente = (f and f >= limite) or (not f and lastmod and lastmod >= limite.isoformat())
-        if not reciente:
+        # solo slugs con fecha: el lastmod del sitemap se regenera para todo y no sirve para filtrar
+        if not f or f < limite:
             continue
         prio = next((i for i, b in enumerate(PRIORIDAD_BANCOS) if b in slug.lower()), len(PRIORIDAD_BANCOS))
         elegidos.append((prio, -(f.toordinal() if f else 0), slug))

@@ -63,9 +63,10 @@ jobs:
         if: always()
         with:
           name: parte-${{ matrix.fuente }}
+          # solo la cache de ESTA fuente: si cada job sube todo data/cache, los archivos se pisan al combinar
           path: |
             partes/
-            data/cache/
+            data/cache/${{ matrix.fuente }}_detalle.json
           retention-days: 3
           if-no-files-found: ignore
       - uses: actions/upload-artifact@v4

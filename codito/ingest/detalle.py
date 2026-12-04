@@ -58,7 +58,13 @@ def _cache_path(fuente: str) -> Path:
 
 def cargar_cache(fuente: str) -> dict:
     p = _cache_path(fuente)
-    return json.loads(p.read_text(encoding="utf-8")) if p.exists() else {}
+    if not p.exists():
+        return {}
+    try:
+        return json.loads(p.read_text(encoding="utf-8"))
+    except json.JSONDecodeError:
+        print(f"  ! cache {fuente} ilegible: se empieza de cero")
+        return {}
 
 
 def guardar_cache(fuente: str, cache: dict) -> None:

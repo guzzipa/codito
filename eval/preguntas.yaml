@@ -1,0 +1,27 @@
+# Set de evaluación del chat. Corre contra data/demo_promos.json.
+# Métrica principal: % de respuestas cuyo primer medio de pago y ahorro coinciden con lo esperado.
+# Sumar casos reales cada vez que un usuario beta reporte una respuesta mala.
+hoy: 2026-12-04   # viernes
+perfil_base:
+  instrumentos:
+    - {emisor: galicia, red: visa, tipo: credito}
+    - {emisor: santander, red: visa, tipo: debito}
+  billeteras: [modo]
+  membresias: [clarin365]
+
+casos:
+  - pregunta: "Coto el miércoles 100 mil"
+    esperado: {comercio: coto, primer_medio_contiene: "Galicia", ahorro: 20000}
+  - pregunta: "cuánto me ahorro en coto el miercoles si gasto 50000"
+    # a $50k conviene apilar Santander+MODO (10.000 + 7.500) antes que Galicia (15.000)
+    esperado: {comercio: coto, primer_medio_contiene: "Santander", ahorro: 17500}
+  - pregunta: "voy a Coto el martes con 20 mil"
+    esperado: {comercio: coto, primer_medio_contiene: "Clarín 365", ahorro: 3000}
+  - pregunta: "Farmacity el jueves 30 mil"
+    esperado: {comercio: farmacity, primer_medio_contiene: "Galicia", ahorro: 7500}
+  - pregunta: "Jumbo el miércoles 80k"
+    esperado: {comercio: jumbo, primer_medio_contiene: "Galicia", ahorro: 0, cuotas: 6}
+  - pregunta: "Showsport 60000"
+    esperado: {comercio: showsport, sin_opciones: true}
+  - pregunta: "nafta en Shell 40 mil"
+    esperado: {comercio: shell, sin_opciones: true}

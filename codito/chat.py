@@ -1,0 +1,209 @@
+"""Chat de Codito.
+
+El LLM interpreta la pregunta y llama herramientas del motor; nunca calcula
+ahorros por su cuenta. Si no hay API key configurada, cae a un intérprete
+por reglas (modo offline) para poder demoear y testear sin costo.
+"""
+from __future__ import annotations
+
+import json
+import os
+import re
+from datetime import date, timedelta
+from typing import Optional
+
+from . import engine
+from .engine import norm
+from .schema import DIAS, Perfil, Promo
+
+MODELO = os.environ.get("CODITO_MODEL", "anthropic/claude-sonnet-5-5")
+
+SYSTEM = """Sos Codito, un asistente argentino que ayuda a ahorrar con promociones de bancos,
+billeteras y clubes de beneficios (Clarín 365, Club La Nación, SportClub, etc.).
+Hoy es {hoy} ({dia}). Hablás en español rioplatense, breve y concreto.
+
+Reglas:
+- Para cualquier dato de promos o ahorro, USÁ las herramientas. No inventes promos, topes ni porcentajes.
+- Si el usuario dice un comercio y un monto, usá mejor_forma_de_pago. Si no da monto, asumí $50.000 y aclaralo.
+- Convertí "hoy", "mañana", "el jueves" a fecha ISO.
+- Siempre decí con qué pagar, cuánto ahorra, el tope y el link de la promo.
+- Si una promo dice "tope no informado" o es genérica ("supermercados adheridos"), avisá que hay que verificar.
+- Si una promo es demo=true, aclarás que es un dato de prueba.
+- Si no hay promos para el perfil, decilo y sugerí qué tarjeta/club sí tendría beneficio.
+Perfil del usuario: {perfil}
+"""
+
+TOOLS = [
+    {"type": "function", "function": {
+        "name": "mejor_forma_de_pago",
+        "description": "Ranking de con qué tarjeta/billetera del usuario conviene pagar una compra concreta.",
+        "parameters": {"type": "object", "properties": {
+            "comercio": {"type": "string", "description": "Ej: Coto, YPF, Farmacity"},
+            "monto": {"type": "number", "description": "Monto de la compra en ARS"},
+            "fecha": {"type": "string", "description": "YYYY-MM-DD"},
+            "rubro": {"type": "string"}},
+            "required": ["comercio", "monto"]}}},
+    {"type": "function", "function": {
+        "name": "buscar_promos",
+        "description": "Lista promos vigentes por comercio y/o rubro para una fecha.",
+        "parameters": {"type": "object", "properties": {
+            "comercio": {"type": "string"},
+            "rubro": {"type": "string", "description": "supermercados, combustible, farmacias, gastronomia, ..."},
+            "fecha": {"type": "string", "description": "YYYY-MM-DD"},
+            "solo_mias": {"type": "boolean", "description": "Solo las que el usuario puede usar con su perfil"}}}}},
+]
+
+
+# ---------------------------------------------------------------- herramientas
+def _fecha(s: Optional[str]) -> date:
+    try:
+        return date.fromisoformat(s) if s else date.today()
+    except ValueError:
+        return date.today()
+
+
+def promo_a_dict(p: Promo) -> dict:
+    return {"id": p.id, "titulo": p.titulo, "comercio": p.comercio, "rubro": p.rubro.value,
+            "tipo": p.tipo.value, "porcentaje": p.porcentaje, "cuotas": p.cuotas_sin_interes,
+            "dias": p.dias_texto(), "tope": p.tope_monto, "tope_periodo": p.tope_periodo.value if p.tope_periodo else None,
+            "requiere": {k: v for k, v in {"bancos": p.emisores, "redes": p.redes, "tipo_tarjeta": p.tipos_tarjeta,
+                                           "billetera": p.billeteras, "membresia": p.membresias,
+                                           "zonas": p.zonas}.items() if v},
+            "vigencia_hasta": str(p.vigencia_hasta) if p.vigencia_hasta else None,
+            "url": p.url, "verificada": p.verificada, "demo": p.demo}
+
+
+def tool_mejor_forma_de_pago(promos, perfil: Perfil, comercio: str, monto: float,
+                             fecha: Optional[str] = None, rubro: Optional[str] = None) -> dict:
+    recs = engine.mejor_forma_de_pago(promos, comercio=comercio, monto=float(monto), perfil=perfil,
+                                      fecha=_fecha(fecha), rubro=rubro)
+    return {"comercio": comercio, "monto": monto, "fecha": str(_fecha(fecha)), "opciones": [{
+        "pagar_con": r.etiqueta(),
+        "ahorro": round(r.ahorro_total),
+        "porcentaje_efectivo": round(r.porcentaje_efectivo(float(monto)), 1),
+        "cuotas_sin_interes": r.cuotas or None,
+        "verificar_adhesion_del_local": r.genericas,
+        "datos_incompletos": r.datos_incompletos,
+        "promos": [{**promo_a_dict(a.promo), "ahorro": round(a.monto), "nota": a.nota} for a in r.detalle],
+    } for r in recs]}
+
+
+def tool_buscar_promos(promos, perfil: Perfil, comercio: str = "", rubro: Optional[str] = None,
+                       fecha: Optional[str] = None, solo_mias: bool = False) -> dict:
+    res = engine.buscar(promos, comercio=comercio, rubro=rubro, fecha=_fecha(fecha), perfil=perfil,
+                        solo_mias=solo_mias, limite=15)
+    return {"fecha": str(_fecha(fecha)), "promos": [promo_a_dict(p) for p in res]}
+
+
+def ejecutar_tool(nombre: str, args: dict, promos, perfil: Perfil) -> dict:
+    if nombre == "mejor_forma_de_pago":
+        return tool_mejor_forma_de_pago(promos, perfil, **args)
+    if nombre == "buscar_promos":
+        return tool_buscar_promos(promos, perfil, **args)
+    return {"error": f"herramienta desconocida {nombre}"}
+
+
+# ---------------------------------------------------------------- chat con LLM
+def hay_llm() -> bool:
+    return any(os.environ.get(k) for k in ("ANTHROPIC_API_KEY", "OPENAI_API_KEY", "GEMINI_API_KEY",
+                                           "VERTEXAI_PROJECT", "LITELLM_PROXY_API_BASE", "OPENAI_API_BASE"))
+
+
+def responder(mensajes: list[dict], promos: list[Promo], perfil: Perfil, hoy: Optional[date] = None) -> dict:
+    """mensajes: historial [{role, content}]. Devuelve {respuesta, herramientas, modo}."""
+    hoy = hoy or date.today()
+    if not hay_llm():
+        return responder_offline(mensajes[-1]["content"], promos, perfil, hoy)
+    import litellm
+    msgs = [{"role": "system", "content": SYSTEM.format(hoy=hoy.isoformat(), dia=DIAS[hoy.weekday()],
+                                                       perfil=perfil.model_dump_json())}] + mensajes
+    usadas = []
+    for _ in range(4):
+        r = litellm.completion(model=MODELO, messages=msgs, tools=TOOLS, temperature=0.2, max_tokens=1200)
+        m = r.choices[0].message
+        if not m.tool_calls:
+            return {"respuesta": m.content, "herramientas": usadas, "modo": "llm"}
+        msgs.append(m.model_dump())
+        for tc in m.tool_calls:
+            args = json.loads(tc.function.arguments or "{}")
+            out = ejecutar_tool(tc.function.name, args, promos, perfil)
+            usadas.append({"nombre": tc.function.name, "args": args})
+            msgs.append({"role": "tool", "tool_call_id": tc.id, "content": json.dumps(out, ensure_ascii=False)})
+    return {"respuesta": "No pude cerrar la respuesta, probá reformular.", "herramientas": usadas, "modo": "llm"}
+
+
+# ---------------------------------------------------------------- modo offline
+DIA_ALIAS = {"lunes": 0, "martes": 1, "miercoles": 2, "jueves": 3, "viernes": 4, "sabado": 5, "domingo": 6}
+RUBRO_ALIAS = {"super": "supermercados", "supermercado": "supermercados", "nafta": "combustible",
+               "combustible": "combustible", "farmacia": "farmacias", "resto": "gastronomia",
+               "restaurante": "gastronomia", "comer": "gastronomia"}
+
+
+def interpretar(texto: str, promos: list[Promo], hoy: date) -> dict:
+    t = norm(texto)
+    fecha = hoy
+    if "manana" in t:
+        fecha = hoy + timedelta(days=1)
+    for nombre, wd in DIA_ALIAS.items():
+        if re.search(rf"\b{nombre}\b", t):
+            fecha = hoy + timedelta(days=(wd - hoy.weekday()) % 7)
+    monto = None
+    m = re.search(r"\$?\s*(\d{1,3}(?:[.\s]\d{3})+|\d+)\s*(k|mil|lucas)?\b", t)
+    if m:
+        monto = float(re.sub(r"[.\s]", "", m.group(1))) * (1000 if m.group(2) else 1)
+        if monto < 100:  # "en 3 cuotas", etc.
+            monto = None
+    conocidos = {norm(p.comercio) for p in promos} | set(engine.COMERCIO_RUBRO)
+    conocidos -= engine.GENERICOS
+    comercio = next((c for c in sorted(conocidos, key=len, reverse=True)
+                     if len(c) >= 3 and re.search(rf"\b{re.escape(c)}\b", t)), "")
+    rubro = next((v for k, v in RUBRO_ALIAS.items() if re.search(rf"\b{k}s?\b", t)), None)
+    return {"fecha": fecha, "monto": monto, "comercio": comercio, "rubro": None if comercio else rubro}
+
+
+def _pesos(x: float) -> str:
+    return "$" + f"{x:,.0f}".replace(",", ".")
+
+
+def responder_offline(texto: str, promos: list[Promo], perfil: Perfil, hoy: date) -> dict:
+    q = interpretar(texto, promos, hoy)
+    dia = DIAS[q["fecha"].weekday()]
+    if q["comercio"]:
+        monto = q["monto"] or 50_000
+        out = tool_mejor_forma_de_pago(promos, perfil, q["comercio"], monto, str(q["fecha"]))
+        tool = {"nombre": "mejor_forma_de_pago", "args": {"comercio": q["comercio"], "monto": monto, "fecha": str(q["fecha"])}}
+        if not out["opciones"]:
+            otras = engine.buscar(promos, comercio=q["comercio"], fecha=q["fecha"], limite=3)
+            txt = f"No encontré promos en {q['comercio'].title()} para tus medios de pago el {dia}."
+            if otras:
+                txt += " Hay promos con otros medios: " + "; ".join(
+                    f"{p.titulo} ({', '.join(p.emisores + p.billeteras + p.membresias) or 'ver condiciones'})" for p in otras)
+            return {"respuesta": txt, "herramientas": [tool], "modo": "offline", "datos": out}
+        nombre = next((pr["comercio"] for o in out["opciones"] for pr in o["promos"]
+                       if norm(pr["comercio"]) == q["comercio"]),
+                      q["comercio"].upper() if len(q["comercio"]) <= 4 else q["comercio"].title())
+        lineas = [f"Para {_pesos(monto)} en {nombre} el {dia}{'' if q['monto'] else ' (asumí $50.000)'}:"]
+        for i, o in enumerate(out["opciones"], 1):
+            extra = []
+            if o["cuotas_sin_interes"]:
+                extra.append(f"{o['cuotas_sin_interes']} cuotas sin interés")
+            for pr in o["promos"]:
+                if pr["nota"]:
+                    extra.append(pr["nota"])
+            if o["verificar_adhesion_del_local"]:
+                extra.append("promo genérica: verificá que el local adhiera")
+            if any(pr["demo"] for pr in o["promos"]):
+                extra.append("dato de prueba")
+            lineas.append(f"{i}. {o['pagar_con']}: ahorrás {_pesos(o['ahorro'])} ({o['porcentaje_efectivo']}%)"
+                          + (f" — {'; '.join(extra)}" if extra else ""))
+        return {"respuesta": "\n".join(lineas), "herramientas": [tool], "modo": "offline", "datos": out}
+    out = tool_buscar_promos(promos, perfil, rubro=q["rubro"], fecha=str(q["fecha"]), solo_mias=True)
+    tool = {"nombre": "buscar_promos", "args": {"rubro": q["rubro"], "fecha": str(q["fecha"]), "solo_mias": True}}
+    if not out["promos"]:
+        return {"respuesta": f"No encontré promos para tu perfil el {dia}. Probá con un comercio (\"Coto 80 mil\").",
+                "herramientas": [tool], "modo": "offline", "datos": out}
+    lineas = [f"Promos para vos el {dia}{' en ' + q['rubro'] if q['rubro'] else ''}:"]
+    for p in out["promos"][:8]:
+        ben = f"{p['porcentaje']:.0f}%" if p["porcentaje"] else f"{p['cuotas']} CSI"
+        lineas.append(f"• {p['comercio']}: {ben} ({p['dias']})" + (" [prueba]" if p["demo"] else ""))
+    return {"respuesta": "\n".join(lineas), "herramientas": [tool], "modo": "offline", "datos": out}

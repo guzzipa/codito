@@ -1,0 +1,5 @@
+data/codito.db
+data/raw/
+__pycache__/
+.pytest_cache/
+.env

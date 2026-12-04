@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Codito — ahorrá en cada compra</title>
+<style>
+  :root{
+    --bg:#fbfaf7; --card:#ffffff; --ink:#202124; --muted:#5f6368; --line:#e8e6e1;
+    --blue:#4285f4; --red:#ea4335; --yellow:#fbbc04; --green:#34a853;
+    --radius:18px;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;height:100%;background:var(--bg);color:var(--ink);
+    font:16px/1.45 "Google Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+  .app{max-width:760px;margin:0 auto;height:100%;display:flex;flex-direction:column}
+  header{display:flex;align-items:center;justify-content:space-between;padding:16px 20px 8px}
+  .logo{font-weight:700;font-size:22px;letter-spacing:-.3px}
+  .logo i{font-style:normal;display:inline-block;width:7px;height:7px;border-radius:50%;margin-left:2px;vertical-align:super}
+  .btn{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:8px 14px;font:inherit;font-size:14px;cursor:pointer;color:var(--ink)}
+  .btn:hover{border-color:#cfccc5}
+  #chat{flex:1;overflow-y:auto;padding:8px 20px 16px;display:flex;flex-direction:column;gap:12px}
+  .msg{max-width:88%;padding:12px 16px;border-radius:var(--radius);white-space:pre-wrap;word-wrap:break-word}
+  .yo{align-self:flex-end;background:#eef3fe;border-bottom-right-radius:6px}
+  .codito{align-self:flex-start;background:var(--card);border:1px solid var(--line);border-bottom-left-radius:6px}
+  .meta{font-size:12px;color:var(--muted);margin-top:6px}
+  .vacio{margin:auto 0;text-align:center;color:var(--muted)}
+  .vacio h1{color:var(--ink);font-size:26px;margin:0 0 6px;font-weight:600}
+  .sug{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:18px}
+  form{display:flex;gap:8px;padding:12px 16px calc(12px + env(safe-area-inset-bottom));border-top:1px solid var(--line);background:var(--bg)}
+  #q{flex:1;min-width:0;border:1px solid var(--line);border-radius:999px;padding:12px 18px;font:inherit;background:var(--card);outline:none}
+  #q:focus{border-color:var(--blue)}
+  #enviar{flex:none;background:var(--ink);color:#fff;border:none;border-radius:999px;padding:0 18px;font:inherit;cursor:pointer}
+  /* perfil */
+  dialog{border:none;border-radius:24px;padding:0;max-width:560px;width:calc(100% - 24px);background:var(--card)}
+  dialog::backdrop{background:rgba(32,33,36,.35)}
+  .dlg{padding:22px}
+  .dlg h2{margin:0 0 4px;font-size:20px}
+  .dlg h3{font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:18px 0 8px}
+  .chips{display:flex;flex-wrap:wrap;gap:8px}
+  .chip{border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-size:14px;cursor:pointer;user-select:none;background:var(--card)}
+  .chip.on{border-color:var(--blue);background:#eef3fe}
+  .tarjetas{display:flex;flex-direction:column;gap:6px}
+  .fila{display:flex;gap:6px;align-items:center}
+  .fila select{flex:1;min-width:0;border:1px solid var(--line);border-radius:10px;padding:8px;font:inherit;background:var(--card)}
+  .x{border:none;background:none;color:var(--muted);font-size:20px;cursor:pointer}
+  .acciones{display:flex;justify-content:space-between;margin-top:20px}
+  .dots{display:inline-flex;gap:4px}
+  .dots span{width:6px;height:6px;border-radius:50%;animation:b 1s infinite}
+  .dots span:nth-child(1){background:var(--blue)}.dots span:nth-child(2){background:var(--red);animation-delay:.15s}
+  .dots span:nth-child(3){background:var(--yellow);animation-delay:.3s}.dots span:nth-child(4){background:var(--green);animation-delay:.45s}
+  @keyframes b{0%,100%{opacity:.3}50%{opacity:1}}
+</style>
+</head>
+<body>
+<div class="app">
+  <header>
+    <div class="logo">codito<i style="background:var(--blue)"></i></div>
+    <button class="btn" id="abrirPerfil">Mis tarjetas y clubes</button>
+  </header>
+  <main id="chat">
+    <div class="vacio" id="vacio">
+      <h1>¿Dónde vas a comprar?</h1>
+      <div>Te digo con qué pagar para ahorrar más.</div>
+      <div class="sug">
+        <button class="btn s">Coto el miércoles 100 mil</button>
+        <button class="btn s">¿Qué promos tengo hoy en súper?</button>
+        <button class="btn s">Cargo nafta en YPF el domingo 40000</button>
+        <button class="btn s">Farmacity el jueves 30 mil</button>
+      </div>
+    </div>
+  </main>
+  <form id="f"><input id="q" autocomplete="off" placeholder="Ej: Jumbo mañana 80 mil"><button id="enviar">Enviar</button></form>
+</div>
+
+<dialog id="perfil"><div class="dlg">
+  <h2>Tu billetera</h2>
+  <div class="meta">Codito solo usa esto para filtrar promos. No pide números de tarjeta.</div>
+  <h3>Tarjetas</h3>
+  <div class="tarjetas" id="tarjetas"></div>
+  <button class="btn" id="addT" style="margin-top:8px">+ Agregar tarjeta</button>
+  <h3>Billeteras</h3><div class="chips" id="billeteras"></div>
+  <h3>Clubes de beneficios</h3><div class="chips" id="membresias"></div>
+  <div class="acciones"><span class="meta" id="resumen"></span><button class="btn" id="cerrar">Listo</button></div>
+</div></dialog>
+
+<script>
+const BANCOS = ["galicia","santander","bbva","macro","nacion","provincia","icbc","supervielle","patagonia","credicoop","ciudad","comafi","hipotecario","brubank","uala","naranjax"];
+const REDES = ["visa","mastercard","amex","cabal"];
+const TIPOS = ["credito","debito","prepaga"];
+const BILLETERAS = {modo:"MODO",mercadopago:"Mercado Pago",cuentadni:"Cuenta DNI",personalpay:"Personal Pay"};
+const CLUBES = {clarin365:"Clarín 365",clublanacion:"Club LA NACION",sportclub:"SportClub",clubpersonal:"Club Personal",movistarclub:"Movistar Club",serviclub:"YPF Serviclub"};
+const DEFAULT = {instrumentos:[{emisor:"galicia",red:"visa",tipo:"credito"}],billeteras:["modo"],membresias:[]};
+
+const mem = {}; // fallback si localStorage no está disponible
+function leer(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return k in mem?mem[k]:d}}
+function guardar(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){mem[k]=v}}
+
+let perfil = leer("codito.perfil", DEFAULT);
+let historial = [];
+const $ = s => document.querySelector(s);
+
+const NOMBRE={bbva:"BBVA",icbc:"ICBC",uala:"Ualá",naranjax:"Naranja X",nacion:"Nación",credito:"Crédito",debito:"Débito",amex:"Amex"};
+const lindo=o=>NOMBRE[o]||o[0].toUpperCase()+o.slice(1);
+function sel(opts, val, on){const s=document.createElement("select");opts.forEach(o=>{const e=document.createElement("option");e.value=o;e.textContent=lindo(o);if(o===val)e.selected=true;s.append(e)});s.onchange=()=>on(s.value);return s}
+function pintarPerfil(){
+  const t=$("#tarjetas"); t.innerHTML="";
+  perfil.instrumentos.forEach((ins,i)=>{
+    const f=document.createElement("div");f.className="fila";
+    f.append(sel(BANCOS,ins.emisor,v=>{ins.emisor=v;save()}),sel(REDES,ins.red,v=>{ins.red=v;save()}),sel(TIPOS,ins.tipo,v=>{ins.tipo=v;save()}));
+    const x=document.createElement("button");x.className="x";x.textContent="×";x.onclick=()=>{perfil.instrumentos.splice(i,1);save();pintarPerfil()};f.append(x);t.append(f)});
+  chips("#billeteras",BILLETERAS,"billeteras");chips("#membresias",CLUBES,"membresias");
+  $("#resumen").textContent=`${perfil.instrumentos.length} tarjetas · ${perfil.billeteras.length} billeteras · ${perfil.membresias.length} clubes`;
+}
+function chips(sel_,dict,key){const c=$(sel_);c.innerHTML="";Object.entries(dict).forEach(([k,v])=>{const e=document.createElement("span");e.className="chip"+(perfil[key].includes(k)?" on":"");e.textContent=v;e.onclick=()=>{perfil[key]=perfil[key].includes(k)?perfil[key].filter(x=>x!==k):[...perfil[key],k];save();pintarPerfil()};c.append(e)})}
+function save(){guardar("codito.perfil",perfil);$("#resumen").textContent=`${perfil.instrumentos.length} tarjetas · ${perfil.billeteras.length} billeteras · ${perfil.membresias.length} clubes`}
+
+$("#abrirPerfil").onclick=()=>{pintarPerfil();$("#perfil").showModal()};
+$("#cerrar").onclick=()=>$("#perfil").close();
+$("#addT").onclick=()=>{perfil.instrumentos.push({emisor:"santander",red:"visa",tipo:"debito"});save();pintarPerfil()};
+
+function burbuja(txt,quien,meta){$("#vacio")?.remove();const d=document.createElement("div");d.className="msg "+quien;d.textContent=txt;if(meta){const m=document.createElement("div");m.className="meta";m.textContent=meta;d.append(m)}$("#chat").append(d);$("#chat").scrollTop=1e9;return d}
+async function preguntar(texto){
+  burbuja(texto,"yo"); historial.push({role:"user",content:texto});
+  const espera=burbuja("","codito");espera.innerHTML='<span class="dots"><span></span><span></span><span></span><span></span></span>';
+  try{
+    const r=await fetch("/api/chat",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({mensajes:historial,perfil})});
+    const j=await r.json(); espera.remove();
+    burbuja(j.respuesta,"codito",j.modo==="offline"?"modo sin IA (reglas)":"");
+    historial.push({role:"assistant",content:j.respuesta});
+  }catch(e){espera.remove();burbuja("Uy, no pude conectar con el servidor.","codito")}
+}
+$("#f").onsubmit=e=>{e.preventDefault();const v=$("#q").value.trim();if(v){$("#q").value="";preguntar(v)}};
+document.querySelectorAll(".s").forEach(b=>b.onclick=()=>preguntar(b.textContent));
+</script>
+</body>
+</html>

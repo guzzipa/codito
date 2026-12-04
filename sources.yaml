@@ -1,0 +1,276 @@
+# Registro de fuentes de Codito.
+# prioridad: P0 = MVP (primeras 15), P1 = siguiente ola, P2 = cola larga.
+# metodo: llms_txt | render_llm (Playwright + extractor LLM) | pdf_llm | api
+# url_verificada: true solo si ya se confirmó que la URL lista las promos.
+#   Las demás apuntan al sitio y hay que encontrar la página exacta en Fase 0.
+# defaults: campos que se fuerzan en todo lo extraído de esa fuente.
+
+fuentes:
+  # ------------------------------------------------------------ billeteras
+  - id: modo
+    nombre: MODO
+    tipo: billetera
+    prioridad: P0
+    metodo: llms_txt
+    url: https://www.modo.com.ar/promos/llms.txt
+    detalle_url: https://www.modo.com.ar/promos/{slug}
+    url_verificada: true
+    frecuencia: diaria
+    defaults: {billeteras: [modo]}
+    notas: Índice para IAs con 50 destacadas; sitemap completo en /promos/sitemap.xml. Detalle requiere render JS.
+
+  - id: mercadopago
+    nombre: Mercado Pago
+    tipo: billetera
+    prioridad: P0
+    metodo: render_llm
+    url: https://www.mercadopago.com.ar/
+    url_verificada: false
+    frecuencia: diaria
+    defaults: {billeteras: [mercadopago]}
+
+  - id: cuentadni
+    nombre: Cuenta DNI (Banco Provincia)
+    tipo: billetera
+    prioridad: P0
+    metodo: render_llm
+    url: https://www.bancoprovincia.com.ar/cuentadni/
+    url_verificada: false
+    frecuencia: diaria
+    defaults: {billeteras: [cuentadni], zonas: [buenos aires]}
+
+  - id: naranjax
+    nombre: Naranja X
+    tipo: billetera
+    prioridad: P0
+    metodo: render_llm
+    url: https://www.naranjax.com/
+    url_verificada: false
+    frecuencia: diaria
+    defaults: {emisores: [naranjax]}
+
+  - id: uala
+    nombre: Ualá
+    tipo: billetera
+    prioridad: P0
+    metodo: render_llm
+    url: https://www.uala.com.ar/
+    url_verificada: false
+    frecuencia: diaria
+    defaults: {emisores: [uala]}
+
+  - id: personalpay
+    nombre: Personal Pay
+    tipo: billetera
+    prioridad: P1
+    metodo: render_llm
+    url: https://www.personalpay.com.ar/
+    url_verificada: false
+    frecuencia: diaria
+    defaults: {billeteras: [personalpay]}
+
+  # ------------------------------------------------------------ bancos
+  - id: galicia
+    nombre: Banco Galicia
+    tipo: banco
+    prioridad: P0
+    metodo: render_llm
+    url: https://www.galicia.ar/personas/promociones
+    url_verificada: true
+    frecuencia: diaria
+    defaults: {emisores: [galicia]}
+    notas: SPA (requiere JS). Buscar la API JSON que consume el front con read_network_requests.
+
+  - id: santander
+    nombre: Santander
+    tipo: banco
+    prioridad: P0
+    metodo: render_llm
+    url: https://www.santander.com.ar/
+    url_verificada: false
+    frecuencia: diaria
+    defaults: {emisores: [santander]}
+
+  - id: bbva
+    nombre: BBVA (BBVA Go)
+    tipo: banco
+    prioridad: P0
+    metodo: render_llm
+    url: https://www.bbva.com.ar/
+    url_verificada: false
+    frecuencia: diaria
+    defaults: {emisores: [bbva]}
+
+  - id: macro
+    nombre: Banco Macro
+    tipo: banco
+    prioridad: P0
+    metodo: render_llm
+    url: https://www.macro.com.ar/
+    url_verificada: false
+    frecuencia: diaria
+    defaults: {emisores: [macro]}
+
+  - id: nacion
+    nombre: Banco Nación
+    tipo: banco
+    prioridad: P0
+    metodo: render_llm
+    url: https://www.bna.com.ar/
+    url_verificada: false
+    frecuencia: diaria
+    defaults: {emisores: [nacion]}
+
+  - id: provincia
+    nombre: Banco Provincia
+    tipo: banco
+    prioridad: P1
+    metodo: render_llm
+    url: https://www.bancoprovincia.com.ar/
+    url_verificada: false
+    frecuencia: diaria
+    defaults: {emisores: [provincia]}
+
+  - id: icbc
+    nombre: ICBC
+    tipo: banco
+    prioridad: P0
+    metodo: render_llm
+    url: https://www.icbc.com.ar/
+    url_verificada: false
+    frecuencia: diaria
+    defaults: {emisores: [icbc]}
+
+  - id: supervielle
+    nombre: Supervielle
+    tipo: banco
+    prioridad: P0
+    metodo: render_llm
+    url: https://www.supervielle.com.ar/
+    url_verificada: false
+    frecuencia: diaria
+    defaults: {emisores: [supervielle]}
+
+  - id: patagonia
+    nombre: Banco Patagonia
+    tipo: banco
+    prioridad: P1
+    metodo: render_llm
+    url: https://www.bancopatagonia.com.ar/
+    url_verificada: false
+    frecuencia: semanal
+    defaults: {emisores: [patagonia]}
+
+  - id: credicoop
+    nombre: Credicoop
+    tipo: banco
+    prioridad: P1
+    metodo: render_llm
+    url: https://www.bancocredicoop.coop/
+    url_verificada: false
+    frecuencia: semanal
+    defaults: {emisores: [credicoop]}
+
+  - id: ciudad
+    nombre: Banco Ciudad
+    tipo: banco
+    prioridad: P1
+    metodo: render_llm
+    url: https://www.bancociudad.com.ar/
+    url_verificada: false
+    frecuencia: semanal
+    defaults: {emisores: [ciudad]}
+
+  - id: brubank
+    nombre: Brubank
+    tipo: banco
+    prioridad: P2
+    metodo: render_llm
+    url: https://www.brubank.com/
+    url_verificada: false
+    frecuencia: semanal
+    defaults: {emisores: [brubank]}
+
+  - id: comafi
+    nombre: Banco Comafi
+    tipo: banco
+    prioridad: P2
+    metodo: render_llm
+    url: https://www.comafi.com.ar/
+    url_verificada: false
+    frecuencia: semanal
+    defaults: {emisores: [comafi]}
+
+  # ------------------------------------------------------------ clubes de beneficios
+  - id: clarin365
+    nombre: Clarín 365
+    tipo: club
+    prioridad: P0
+    metodo: render_llm
+    url: https://365.clarin.com/
+    url_verificada: false
+    frecuencia: semanal
+    defaults: {membresias: [clarin365]}
+    notas: Bloquea fetch simple (probado). Necesita Playwright o la API de la app.
+
+  - id: clublanacion
+    nombre: Club LA NACION
+    tipo: club
+    prioridad: P0
+    metodo: render_llm
+    url: https://club.lanacion.com.ar/
+    url_verificada: false
+    frecuencia: semanal
+    defaults: {membresias: [clublanacion]}
+
+  - id: sportclub
+    nombre: SportClub (beneficios socios)
+    tipo: club
+    prioridad: P0
+    metodo: render_llm
+    url: https://www.sportclub.com.ar/
+    url_verificada: false
+    frecuencia: semanal
+    defaults: {membresias: [sportclub]}
+    notas: +7.500 comercios en la app; evaluar si la app expone API.
+
+  - id: clubpersonal
+    nombre: Club Personal
+    tipo: club
+    prioridad: P1
+    metodo: render_llm
+    url: https://www.personal.com.ar/
+    url_verificada: false
+    frecuencia: semanal
+    defaults: {membresias: [clubpersonal]}
+
+  - id: movistarclub
+    nombre: Movistar Club
+    tipo: club
+    prioridad: P1
+    metodo: render_llm
+    url: https://www.movistar.com.ar/
+    url_verificada: false
+    frecuencia: semanal
+    defaults: {membresias: [movistarclub]}
+
+  - id: serviclub
+    nombre: YPF Serviclub
+    tipo: club
+    prioridad: P1
+    metodo: render_llm
+    url: https://www.ypf.com/
+    url_verificada: false
+    frecuencia: semanal
+    defaults: {membresias: [serviclub]}
+
+  # ------------------------------------------------------------ programas públicos
+  - id: anses
+    nombre: Beneficios ANSES
+    tipo: gobierno
+    prioridad: P1
+    metodo: render_llm
+    url: https://www.anses.gob.ar/
+    url_verificada: false
+    frecuencia: mensual
+    defaults: {segmentos: [jubilados]}

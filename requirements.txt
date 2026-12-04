@@ -1,0 +1,9 @@
+fastapi>=0.110
+uvicorn>=0.29
+pydantic>=2.6
+pyyaml>=6
+httpx>=0.27
+litellm>=1.40
+playwright>=1.44   # luego: playwright install chromium
+pypdf>=4           # bases y condiciones en PDF
+pytest>=8

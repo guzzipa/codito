@@ -1,0 +1,245 @@
+"""Motor de consulta: filtra promos y calcula con qué conviene pagar.
+
+Determinístico a propósito: el LLM del chat NO calcula ahorros, llama a
+estas funciones. Así las respuestas son auditables y testeables.
+"""
+from __future__ import annotations
+
+import unicodedata
+from dataclasses import dataclass, field
+from datetime import date
+from typing import Iterable, Optional
+
+from .schema import Instrumento, Perfil, Promo, Rubro, TipoBeneficio
+
+# Comercios conocidos -> rubro. Sirve para matchear promos genéricas
+# ("30% en supermercados") cuando el usuario nombra un comercio puntual.
+COMERCIO_RUBRO: dict[str, Rubro] = {
+    **{k: Rubro.supermercados for k in [
+        "coto", "jumbo", "disco", "vea", "carrefour", "dia", "changomas", "la anonima",
+        "makro", "vital", "diarco", "chango mas", "walmart", "la gallega", "mayorista nini",
+        "maxiconsumo", "yaguar", "cordiez", "libertad", "toledo", "josimar"]},
+    **{k: Rubro.combustible for k in ["ypf", "shell", "axion", "puma", "gulf", "wico"]},
+    **{k: Rubro.farmacias for k in ["farmacity", "farmaplus", "farmavip", "openfarma", "simplicity", "dr ahorro"]},
+    **{k: Rubro.electro for k in ["fravega", "musimundo", "megatone", "cetrogar", "on city", "naldo"]},
+    **{k: Rubro.deportes for k in ["sportclub", "showsport", "dexter", "moov", "stock center", "megatlon"]},
+}
+NOMBRES = {"clarin365": "Clarín 365", "clublanacion": "Club LA NACION", "sportclub": "SportClub",
+           "clubpersonal": "Club Personal", "movistarclub": "Movistar Club", "serviclub": "YPF Serviclub"}
+BILLETERA_NOMBRE = {"modo": "MODO", "mercadopago": "Mercado Pago", "cuentadni": "Cuenta DNI",
+                    "personalpay": "Personal Pay", "naranjax": "Naranja X", "googlepay": "Google Pay"}
+GENERICOS = {"comercios adheridos", "supermercados", "combustibles", "farmacias", "transporte",
+             "estaciones de servicio", "gastronomia", "mercado municipal"}
+
+
+def norm(s: Optional[str]) -> str:
+    if not s:
+        return ""
+    s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode()
+    return " ".join(s.lower().replace("-", " ").split())
+
+
+def pesos(x: float) -> str:
+    return "$" + f"{x:,.0f}".replace(",", ".")
+
+
+def vigente(p: Promo, d: date) -> bool:
+    if p.vigencia_desde and d < p.vigencia_desde:
+        return False
+    if p.vigencia_hasta and d > p.vigencia_hasta:
+        return False
+    return not p.dias or d.weekday() in p.dias
+
+
+def rubro_de_comercio(comercio: str) -> Optional[Rubro]:
+    return COMERCIO_RUBRO.get(norm(comercio))
+
+
+def match_comercio(p: Promo, comercio: str) -> tuple[bool, bool]:
+    """Devuelve (matchea, es_generica)."""
+    c, pc = norm(comercio), norm(p.comercio)
+    if not c:
+        return True, False
+    if pc == c or (len(c) >= 3 and (c in pc.split() or pc.startswith(c) or c.startswith(pc))):
+        return True, False
+    rub = rubro_de_comercio(comercio)
+    if pc in GENERICOS and rub is not None and p.rubro == rub:
+        return True, True
+    return False, False
+
+
+# ---------------------------------------------------------------- búsqueda
+def buscar(promos: Iterable[Promo], *, comercio: str = "", rubro: Optional[str] = None,
+           fecha: Optional[date] = None, perfil: Optional[Perfil] = None,
+           solo_mias: bool = False, limite: int = 30) -> list[Promo]:
+    fecha = fecha or date.today()
+    out: list[tuple[float, Promo]] = []
+    for p in promos:
+        if not vigente(p, fecha):
+            continue
+        if rubro and p.rubro.value != norm(rubro).replace(" ", "_"):
+            continue
+        ok, _ = match_comercio(p, comercio)
+        if not ok:
+            continue
+        if solo_mias and perfil is not None and not opciones_para(p, perfil):
+            continue
+        out.append((p.porcentaje or 0, p))
+    out.sort(key=lambda t: (-t[0], t[1].comercio))
+    return [p for _, p in out[:limite]]
+
+
+# ------------------------------------------------- elegibilidad por medio de pago
+@dataclass(frozen=True)
+class OpcionPago:
+    instrumento: Optional[Instrumento]
+    billetera: Optional[str]
+
+    def etiqueta(self) -> str:
+        if self.instrumento and self.billetera:
+            return f"{self.instrumento.etiqueta()} vía {BILLETERA_NOMBRE.get(self.billetera, self.billetera.title())}"
+        if self.instrumento:
+            return self.instrumento.etiqueta()
+        return BILLETERA_NOMBRE.get(self.billetera, (self.billetera or "cualquier medio").title())
+
+
+# Billeteras que operan con tarjetas/cuentas bancarias del usuario.
+BILLETERAS_CON_TARJETA = {"modo", "mercadopago", "googlepay", "naranjax"}
+
+
+def opciones_de_perfil(perfil: Perfil) -> list[OpcionPago]:
+    ops: list[OpcionPago] = []
+    for ins in perfil.instrumentos:
+        ops.append(OpcionPago(ins, None))
+        for b in perfil.billeteras:
+            if b in BILLETERAS_CON_TARJETA:
+                ops.append(OpcionPago(ins, b))
+    for b in perfil.billeteras:
+        ops.append(OpcionPago(None, b))  # saldo en cuenta / QR propio
+    if not ops:
+        ops.append(OpcionPago(None, None))
+    return ops
+
+
+def aplica(p: Promo, op: OpcionPago, perfil: Perfil) -> bool:
+    if p.membresias and not set(p.membresias) & set(perfil.membresias):
+        return False
+    if p.billeteras and op.billetera not in p.billeteras:
+        return False
+    ins = op.instrumento
+    if p.emisores and (ins is None or ins.emisor not in p.emisores):
+        return False
+    if p.redes and (ins is None or (ins.red or "") not in p.redes):
+        return False
+    if p.tipos_tarjeta and (ins is None or (ins.tipo or "") not in p.tipos_tarjeta):
+        return False
+    if p.segmentos and (ins is None or not set(p.segmentos) & set(ins.segmentos)):
+        return False
+    if p.zonas and norm(perfil.zona or "caba") not in {norm(z) for z in p.zonas}:
+        return False
+    return True
+
+
+def opciones_para(p: Promo, perfil: Perfil) -> list[OpcionPago]:
+    return [op for op in opciones_de_perfil(perfil) if aplica(p, op, perfil)]
+
+
+# ---------------------------------------------------------------- cálculo
+@dataclass
+class Ahorro:
+    promo: Promo
+    monto: float
+    topeado: bool
+    nota: str = ""
+
+
+def ahorro_de(p: Promo, monto: float, tope_usado: float = 0.0) -> Ahorro:
+    if p.compra_minima and monto < p.compra_minima:
+        return Ahorro(p, 0.0, False, f"compra mínima {pesos(p.compra_minima)}")
+    if p.tipo in (TipoBeneficio.cuotas,) or not p.porcentaje:
+        return Ahorro(p, 0.0, False, f"{p.cuotas_sin_interes} cuotas sin interés" if p.cuotas_sin_interes else "")
+    bruto = monto * p.porcentaje / 100
+    if p.tope_monto is not None:
+        disponible = max(p.tope_monto - tope_usado, 0)
+        if bruto > disponible:
+            return Ahorro(p, disponible, True, f"tope {pesos(p.tope_monto)} por {p.tope_periodo.value if p.tope_periodo else 'período'}")
+        return Ahorro(p, bruto, False)
+    return Ahorro(p, bruto, False, "" if p.verificada or p.demo else "tope no informado: el ahorro real puede ser menor")
+
+
+@dataclass
+class Recomendacion:
+    opcion: OpcionPago
+    ahorro_total: float
+    detalle: list[Ahorro] = field(default_factory=list)
+    cuotas: int = 0
+    genericas: bool = False  # incluye promos genéricas: verificar adhesión del local
+    promo_cuotas: Optional[Promo] = None
+
+    def etiqueta(self) -> str:
+        """Describe el medio de pago según lo que las promos realmente exigen."""
+        exigentes = [a.promo for a in self.detalle] + ([self.promo_cuotas] if self.promo_cuotas else [])
+        exige_tarjeta = any(p.emisores or p.redes or p.tipos_tarjeta or p.segmentos for p in exigentes)
+        bill = self.opcion.billetera
+        clubes = sorted({m for a in self.detalle for m in a.promo.membresias})
+        if exige_tarjeta:
+            base = self.opcion.etiqueta()
+        elif bill:
+            base = BILLETERA_NOMBRE.get(bill, bill.title())
+            if bill == "modo":
+                base += " (cualquier banco adherido)"
+        else:
+            base = "cualquier medio de pago"
+        if clubes:
+            base += " + credencial " + ", ".join(NOMBRES.get(c, c) for c in clubes)
+        return base
+
+    @property
+    def datos_incompletos(self) -> bool:
+        return any(not (a.promo.verificada or a.promo.demo) for a in self.detalle)
+
+    def porcentaje_efectivo(self, monto: float) -> float:
+        return 100 * self.ahorro_total / monto if monto else 0.0
+
+
+def mejor_forma_de_pago(promos: Iterable[Promo], *, comercio: str, monto: float, perfil: Perfil,
+                        fecha: Optional[date] = None, rubro: Optional[str] = None,
+                        topes_usados: Optional[dict[str, float]] = None, top: int = 3) -> list[Recomendacion]:
+    """Ranking de medios de pago del usuario para una compra concreta.
+
+    Regla de combinación (conservadora): se toma lo mejor entre
+      A) la mejor promo individual, y
+      B) la suma de las promos marcadas explícitamente como acumulables.
+    Si `acumulable` no está informado, se asume que NO acumula.
+    """
+    fecha = fecha or date.today()
+    topes_usados = topes_usados or {}
+    candidatas = buscar(promos, comercio=comercio, rubro=rubro, fecha=fecha, limite=10_000)
+    recs: list[Recomendacion] = []
+    for op in opciones_de_perfil(perfil):
+        aplicables = [p for p in candidatas if aplica(p, op, perfil)]
+        if not aplicables:
+            continue
+        ahorros = [ahorro_de(p, monto, topes_usados.get(p.id, 0.0)) for p in aplicables]
+        mejor = max(ahorros, key=lambda a: a.monto)
+        acum = [a for a in ahorros if a.promo.acumulable is True and a.monto > 0]
+        if sum(a.monto for a in acum) > mejor.monto:
+            elegidas, total = acum, sum(a.monto for a in acum)
+        else:
+            elegidas, total = ([mejor] if mejor.monto > 0 else []), mejor.monto
+        p_cuotas = max(aplicables, key=lambda p: p.cuotas_sin_interes or 0)
+        cuotas = p_cuotas.cuotas_sin_interes or 0
+        if not elegidas and cuotas == 0:
+            continue
+        genericas = any(match_comercio(a.promo, comercio)[1] for a in elegidas)
+        recs.append(Recomendacion(op, total, elegidas, cuotas, genericas, p_cuotas if cuotas else None))
+    # dedupe: si pagar "directo" y "vía billetera" dan lo mismo, preferir directo
+    recs.sort(key=lambda r: (-round(r.ahorro_total, 2), -r.cuotas, r.opcion.billetera is not None))
+    vistos, unicas = set(), []
+    for r in recs:
+        clave = (round(r.ahorro_total, 2), r.cuotas, tuple(sorted(a.promo.id for a in r.detalle)))
+        if clave in vistos:
+            continue
+        vistos.add(clave)
+        unicas.append(r)
+    return unicas[:top]

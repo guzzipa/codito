@@ -1,0 +1,182 @@
+import json
+from datetime import date
+from pathlib import Path
+
+import pytest
+
+from codito import engine
+from codito.chat import interpretar, responder_offline, tool_mejor_forma_de_pago
+from codito.ingest.adapters.modo import parse_llms_txt
+from codito.ingest.extract import extraer
+from codito.schema import Instrumento, Perfil, Promo
+
+ROOT = Path(__file__).resolve().parents[1]
+MIE = date(2026, 12, 9)   # miércoles
+JUE = date(2026, 12, 10)  # jueves
+
+
+@pytest.fixture(scope="module")
+def demo():
+    data = json.loads((ROOT / "data" / "demo_promos.json").read_text())
+    return [Promo.model_validate(p) for p in data["promos"]]
+
+
+@pytest.fixture(scope="module")
+def modo():
+    snap = sorted((ROOT / "data" / "snapshots").glob("modo_llms_*.md"))[-1]
+    return parse_llms_txt(snap.read_text())
+
+
+def perfil(*ins, billeteras=(), membresias=()):
+    return Perfil(instrumentos=[Instrumento(emisor=e, red=r, tipo=t) for e, r, t in ins],
+                  billeteras=list(billeteras), membresias=list(membresias))
+
+
+# ------------------------------------------------------------ adapter MODO
+def test_modo_parsea_50(modo):
+    assert len(modo) == 50
+    assert all(p.billeteras == ["modo"] and not p.verificada for p in modo)
+
+
+def test_modo_campos(modo):
+    by = {p.id: p for p in modo}
+    coto = by["modo:coto-noviembre26"]
+    assert coto.porcentaje == 25 and coto.rubro.value == "supermercados" and str(coto.vigencia_hasta) == "2027-02-28"
+    fravega = by["modo:9-fravega-icbc-jul26"]
+    assert fravega.tipo.value == "cuotas" and fravega.cuotas_sin_interes == 9 and fravega.emisores == ["icbc"]
+    assert by["modo:3-farmacity-bna-dic26"].emisores == ["nacion"]
+    assert by["modo:30-corrientes-supermercados-ene26"].zonas == ["corrientes"]
+    assert by["modo:combustibles-wico-nov26"].rubro.value == "combustible"
+
+
+# ------------------------------------------------------------ motor
+def test_vencida_no_aparece(demo):
+    assert "demo:vencida" not in {p.id for p in engine.buscar(demo, comercio="coto", fecha=MIE)}
+
+
+def test_dias(demo):
+    ids_mie = {p.id for p in engine.buscar(demo, comercio="coto", fecha=MIE)}
+    ids_jue = {p.id for p in engine.buscar(demo, comercio="coto", fecha=JUE)}
+    assert "demo:galicia-coto-mie" in ids_mie and "demo:galicia-coto-mie" not in ids_jue
+
+
+def test_tope_aplica(demo):
+    p = next(x for x in demo if x.id == "demo:galicia-coto-mie")
+    assert engine.ahorro_de(p, 100_000).monto == 20_000      # 30% = 30k, topeado a 20k
+    assert engine.ahorro_de(p, 50_000).monto == 15_000
+    assert engine.ahorro_de(p, 100_000, tope_usado=15_000).monto == 5_000
+
+
+def test_compra_minima(demo):
+    p = next(x for x in demo if x.id == "demo:uala-dia-min")
+    assert engine.ahorro_de(p, 20_000).monto == 0
+    assert engine.ahorro_de(p, 30_000).monto == 6_000
+
+
+def test_requisitos_emisor_y_tipo(demo):
+    # Galicia débito no califica para promo que pide crédito
+    recs = engine.mejor_forma_de_pago(demo, comercio="coto", monto=100_000, fecha=MIE,
+                                      perfil=perfil(("galicia", "visa", "debito")))
+    assert all("demo:galicia-coto-mie" not in [a.promo.id for a in r.detalle] for r in recs)
+
+
+def test_acumulables_se_suman(demo):
+    # Santander vía MODO miércoles: 20% (tope 10k) + 15% (tope 8k), ambas acumulables = 18k
+    recs = engine.mejor_forma_de_pago(demo, comercio="coto", monto=100_000, fecha=MIE,
+                                      perfil=perfil(("santander", "visa", "debito"), billeteras=["modo"]))
+    assert recs[0].ahorro_total == 18_000
+    assert {a.promo.id for a in recs[0].detalle} == {"demo:santander-modo-coto", "demo:modo-coto"}
+    assert "MODO" in recs[0].opcion.etiqueta()
+
+
+def test_ranking_elige_mejor(demo):
+    p = perfil(("galicia", "visa", "credito"), ("santander", "visa", "debito"), billeteras=["modo"])
+    recs = engine.mejor_forma_de_pago(demo, comercio="coto", monto=100_000, fecha=MIE, perfil=p)
+    assert recs[0].ahorro_total == 20_000 and recs[0].opcion.instrumento.emisor == "galicia"
+    assert recs[0].opcion.billetera is None  # directo, no hace falta MODO
+
+
+def test_membresia_generica(demo):
+    # Clarín 365 en "Supermercados" los martes aplica a Coto como promo genérica
+    martes = date(2026, 12, 8)
+    recs = engine.mejor_forma_de_pago(demo, comercio="coto", monto=20_000, fecha=martes,
+                                      perfil=perfil(membresias=["clarin365"]))
+    assert recs and recs[0].ahorro_total == 3_000 and recs[0].genericas
+
+
+def test_sin_membresia_no_aplica(demo):
+    recs = engine.mejor_forma_de_pago(demo, comercio="showsport", monto=10_000, fecha=MIE, perfil=perfil())
+    assert recs == []
+
+
+def test_zona_excluye_otra_provincia(modo):
+    p = perfil(("galicia", "visa", "credito"), billeteras=["modo"])
+    recs = engine.mejor_forma_de_pago(modo, comercio="coto", monto=100_000, fecha=MIE, perfil=p)
+    assert recs[0].detalle[0].promo.id == "modo:coto-noviembre26"   # no la de Corrientes
+    assert recs[0].datos_incompletos
+
+
+def test_cuotas_sin_ahorro(demo):
+    recs = engine.mejor_forma_de_pago(demo, comercio="jumbo", monto=100_000, fecha=MIE,
+                                      perfil=perfil(("galicia", "visa", "credito")))
+    assert recs[0].ahorro_total == 0 and recs[0].cuotas == 6
+
+
+# ------------------------------------------------------------ chat offline
+def test_interpretar(demo):
+    q = interpretar("cuánto me ahorro en Coto el miércoles con 80 mil", demo, date(2026, 12, 4))
+    assert q["comercio"] == "coto" and q["monto"] == 80_000 and q["fecha"] == MIE
+    q = interpretar("Jumbo mañana $120.000", demo, date(2026, 12, 4))
+    assert q["comercio"] == "jumbo" and q["monto"] == 120_000 and q["fecha"] == date(2026, 12, 5)
+
+
+def test_responder_offline(demo):
+    r = responder_offline("Coto el miércoles 100 mil", demo,
+                          perfil(("galicia", "visa", "credito")), date(2026, 12, 4))
+    assert "Galicia" in r["respuesta"] and "$20.000" in r["respuesta"]
+
+
+def test_tool_json_serializable(demo):
+    out = tool_mejor_forma_de_pago(demo, perfil(("galicia", "visa", "credito")), "coto", 100_000, "2026-12-09")
+    json.dumps(out)
+
+
+# ------------------------------------------------------------ extractor LLM (con LLM falso)
+def test_extractor_valida_y_mezcla_defaults():
+    falso = lambda prompt: json.dumps({"promos": [
+        {"titulo": "20% en Café X", "comercio": "Café X", "rubro": "gastronomia", "tipo": "descuento",
+         "porcentaje": 20, "dias": [0, 1], "tope_monto": None},
+        {"titulo": "roto", "comercio": "Y", "porcentaje": 250},  # inválida -> error, no rompe
+    ]})
+    promos, errores = extraer("texto", fuente="clarin365", url="https://x", defaults={"membresias": ["clarin365"]},
+                              completion=falso)
+    assert len(promos) == 1 and promos[0].membresias == ["clarin365"] and promos[0].id.startswith("clarin365:")
+    assert len(errores) == 1
+
+
+# ------------------------------------------------------------ loop de tool calling (LLM simulado)
+def test_loop_llm_con_herramientas(demo, monkeypatch):
+    import types
+    import litellm
+    from codito import chat
+
+    llamadas = []
+
+    def fake_completion(model, messages, tools, **kw):
+        llamadas.append(messages)
+        if len(llamadas) == 1:
+            tc = types.SimpleNamespace(id="t1", function=types.SimpleNamespace(
+                name="mejor_forma_de_pago", arguments='{"comercio":"coto","monto":100000,"fecha":"2026-12-09"}'))
+            msg = types.SimpleNamespace(tool_calls=[tc], content=None,
+                                        model_dump=lambda: {"role": "assistant", "content": None, "tool_calls": []})
+        else:
+            assert messages[-1]["role"] == "tool" and '"ahorro": 20000' in messages[-1]["content"]
+            msg = types.SimpleNamespace(tool_calls=None, content="Pagá con Galicia crédito: ahorrás $20.000.")
+        return types.SimpleNamespace(choices=[types.SimpleNamespace(message=msg)])
+
+    monkeypatch.setenv("ANTHROPIC_API_KEY", "x")
+    monkeypatch.setattr(litellm, "completion", fake_completion)
+    r = chat.responder([{"role": "user", "content": "Coto el miércoles 100 mil"}], demo,
+                       perfil(("galicia", "visa", "credito")), date(2026, 12, 4))
+    assert r["modo"] == "llm" and "Galicia" in r["respuesta"] and r["herramientas"][0]["nombre"] == "mejor_forma_de_pago"
+    assert "miércoles" not in llamadas[0][0]["content"] and "viernes" in llamadas[0][0]["content"]

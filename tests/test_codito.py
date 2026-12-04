@@ -162,7 +162,7 @@ def test_loop_llm_con_herramientas(demo, monkeypatch):
 
     llamadas = []
 
-    def fake_completion(model, messages, tools, **kw):
+    def fake_completion(model, messages, tools, **kw):  # noqa: ARG001
         llamadas.append(messages)
         if len(llamadas) == 1:
             tc = types.SimpleNamespace(id="t1", function=types.SimpleNamespace(
@@ -219,3 +219,19 @@ def test_exportar_importar_sin_demo(tmp_path, demo, modo):
     con2 = store.connect(tmp_path / "b.db")
     assert run.importar(con2, tmp_path / "p.json") == 50
     assert {p.id for p in store.cargar(con2)} == {p.id for p in modo}
+
+
+def test_fallback_entre_proveedores(monkeypatch):
+    import litellm
+    from codito import llm
+    probados = []
+
+    def fake(model, **kw):
+        probados.append(model)
+        if model.startswith("gemini/"):
+            raise Exception("429 RESOURCE_EXHAUSTED")
+        return "ok"
+
+    monkeypatch.setenv("CODITO_MODEL", "gemini/flash, groq/openai/gpt-oss-120b")
+    monkeypatch.setattr(litellm, "completion", fake)
+    assert llm.completion(messages=[]) == "ok" and probados == ["gemini/flash", "groq/openai/gpt-oss-120b"]

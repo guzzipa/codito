@@ -20,7 +20,6 @@ from pydantic import ValidationError
 from ..schema import DIAS, Promo, Rubro
 from .normalize import slugify
 
-MODELO = os.environ.get("CODITO_EXTRACT_MODEL", os.environ.get("CODITO_MODEL", "anthropic/claude-sonnet-5-5"))
 MAX_CHARS = 24_000
 
 PROMPT = """Sos un extractor de promociones bancarias y de clubes de beneficios de Argentina.
@@ -42,8 +41,8 @@ TEXTO:
 
 
 def _completion(prompt: str) -> str:
-    import litellm
-    r = litellm.completion(model=MODELO, messages=[{"role": "user", "content": prompt}],
+    from ..llm import completion
+    r = completion("CODITO_EXTRACT_MODEL", messages=[{"role": "user", "content": prompt}],
                            temperature=0, max_tokens=8000)
     return r.choices[0].message.content or ""
 

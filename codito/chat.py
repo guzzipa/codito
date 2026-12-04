@@ -16,7 +16,6 @@ from . import engine
 from .engine import norm
 from .schema import DIAS, Perfil, Promo
 
-MODELO = os.environ.get("CODITO_MODEL", "anthropic/claude-sonnet-5-5")
 
 SYSTEM = """Sos Codito, un asistente argentino que ayuda a ahorrar con promociones de bancos,
 billeteras y clubes de beneficios (Clarín 365, Club La Nación, SportClub, etc.).
@@ -106,7 +105,8 @@ def ejecutar_tool(nombre: str, args: dict, promos, perfil: Perfil) -> dict:
 # ---------------------------------------------------------------- chat con LLM
 def hay_llm() -> bool:
     return any(os.environ.get(k) for k in ("ANTHROPIC_API_KEY", "OPENAI_API_KEY", "GEMINI_API_KEY",
-                                           "VERTEXAI_PROJECT", "LITELLM_PROXY_API_BASE", "OPENAI_API_BASE"))
+                                           "GROQ_API_KEY", "OPENROUTER_API_KEY", "VERTEXAI_PROJECT",
+                                           "LITELLM_PROXY_API_BASE", "OPENAI_API_BASE"))
 
 
 def responder(mensajes: list[dict], promos: list[Promo], perfil: Perfil, hoy: Optional[date] = None) -> dict:
@@ -114,12 +114,12 @@ def responder(mensajes: list[dict], promos: list[Promo], perfil: Perfil, hoy: Op
     hoy = hoy or date.today()
     if not hay_llm():
         return responder_offline(mensajes[-1]["content"], promos, perfil, hoy)
-    import litellm
+    from .llm import completion
     msgs = [{"role": "system", "content": SYSTEM.format(hoy=hoy.isoformat(), dia=DIAS[hoy.weekday()],
                                                        perfil=perfil.model_dump_json())}] + mensajes
     usadas = []
     for _ in range(4):
-        r = litellm.completion(model=MODELO, messages=msgs, tools=TOOLS, temperature=0.2, max_tokens=1200)
+        r = completion(messages=msgs, tools=TOOLS, temperature=0.2, max_tokens=1200)
         m = r.choices[0].message
         if not m.tool_calls:
             return {"respuesta": m.content, "herramientas": usadas, "modo": "llm"}

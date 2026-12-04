@@ -15,9 +15,9 @@
 y el historial de git es la historia de cada promo: `git log -p data/promos.json` muestra qué cambió y cuándo.
 
 ## Puesta en marcha (una vez)
-1. En el repo: Settings → Secrets and variables → Actions → `ANTHROPIC_API_KEY`
-   (la usa el extractor LLM en las fuentes `render_llm`; MODO no la necesita).
-2. Opcional: variable `CODITO_EXTRACT_MODEL` con un modelo más barato para extraer.
+1. En el repo: Settings → Secrets and variables → Actions → secrets `GEMINI_API_KEY` y `GROQ_API_KEY`
+   (free tiers; los usa el extractor LLM en las fuentes `render_llm`; MODO no necesita LLM).
+2. Variable del repo `CODITO_MODEL`, ej. `gemini/<flash vigente>,groq/openai/gpt-oss-120b` (fallback en orden).
 3. Actions → crawl → *Run workflow* para la primera corrida. Después corre solo todos los días.
 4. En Render, dejar *Auto-Deploy* activado: cada commit del bot redeploya la web con los datos nuevos.
 

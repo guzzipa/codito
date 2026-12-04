@@ -5,7 +5,9 @@ services:
     plan: free
     healthCheckPath: /api/salud
     envVars:
-      - key: ANTHROPIC_API_KEY
+      - key: CODITO_MODEL       # ej: gemini/<flash>,groq/openai/gpt-oss-120b
         sync: false
-      - key: CODITO_MODEL
-        value: anthropic/claude-sonnet-5-5
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: GROQ_API_KEY
+        sync: false

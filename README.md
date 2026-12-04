@@ -18,6 +18,15 @@ pytest -q && python eval/run_eval.py
 Sin API key el chat responde con un intérprete por reglas. Con `ANTHROPIC_API_KEY`
 (u otra, ver `.env.example`) usa el LLM con tool calling. Funciona también con un proxy LiteLLM propio.
 
+## Ponerlo online gratis
+
+**Render (recomendado para la demo):** New → Blueprint → elegí este repo. Usa `render.yaml` y el `Dockerfile`.
+Plan free: se duerme a los 15 min sin tráfico y tarda ~1 min en despertar. Cargá `ANTHROPIC_API_KEY` en
+Environment si querés el chat con IA (sin key responde por reglas).
+
+**Cloud Run:** `gcloud run deploy codito --source . --region southamerica-east1 --allow-unauthenticated`.
+Escala a cero; el free tier mensual alcanza de sobra para una beta.
+
 ## Estructura
 
 ```

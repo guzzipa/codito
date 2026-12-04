@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: codito
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/salud
+    envVars:
+      - key: ANTHROPIC_API_KEY
+        sync: false
+      - key: CODITO_MODEL
+        value: anthropic/claude-sonnet-5-5

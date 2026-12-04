@@ -34,7 +34,7 @@ jobs:
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           # Variable del repo, ej: "gemini/<flash>,groq/openai/gpt-oss-120b"
-          CODITO_EXTRACT_MODEL: ${{ vars.CODITO_MODEL }}
+          CODITO_EXTRACT_MODEL: ${{ vars.CODITO_MODEL || 'gemini/gemini-3.5-flash-lite,groq/openai/gpt-oss-120b' }}
         run: |
           python -m codito.ingest.run \
             --importar data/promos.json \

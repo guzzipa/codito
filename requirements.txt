@@ -7,3 +7,4 @@ litellm>=1.40
 playwright>=1.44   # luego: playwright install chromium
 pypdf>=4           # bases y condiciones en PDF
 pytest>=8
+tenacity>=8         # reintentos de LiteLLM

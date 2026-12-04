@@ -21,7 +21,7 @@ def completion(var: str = "CODITO_MODEL", **kwargs):
     ultimo_error = None
     for m in modelos(var):
         try:
-            return litellm.completion(model=m, num_retries=1, **kwargs)
+            return litellm.completion(model=m, **kwargs)  # el reintento es la cadena de fallback
         except Exception as e:  # cuota, red, modelo inexistente: probar el siguiente
             ultimo_error = e
     raise RuntimeError(f"Todos los modelos fallaron ({', '.join(modelos(var))}): {ultimo_error}")

@@ -112,7 +112,10 @@
   .sumar{background:var(--green-soft);border:1px solid #cfe8d6;border-radius:14px;padding:12px 14px;display:flex;gap:10px;align-items:center;margin-bottom:8px}
   .sumar .q{flex:1}.sumar .v{font-weight:700;color:#1e7a3a;white-space:nowrap}
   .sync{display:flex;gap:8px;flex-wrap:wrap;margin-top:6px}
-  .mono{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;color:#fff;font-weight:700;font-size:13px;flex:none;letter-spacing:-.3px}
+  .mono{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;color:#fff;font-weight:700;font-size:13px;flex:none;letter-spacing:-.3px;position:relative;overflow:hidden}
+  .mono img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;padding:6px;background:#fff;opacity:0}
+  .mono.logo{background:#fff!important;box-shadow:inset 0 0 0 1px #e8eaed}
+  .mono.logo img{opacity:1}
   .grid-cat{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:8px}
   .tile{border:1px solid var(--line);border-radius:14px;background:var(--card);padding:10px 6px;display:flex;flex-direction:column;align-items:center;gap:6px;cursor:pointer;font-size:12.5px;text-align:center;position:relative;line-height:1.2}
   .tile:hover{background:var(--hover)}
@@ -285,14 +288,21 @@ function quien(p){
   if(!t.length) t.push(`<span class="tag">Cualquier medio</span>`);
   return t.join("");
 }
+// Si no sabemos días ni tope, una sola línea discreta en vez de dos "a confirmar".
+// En cuotas sin interés el tope casi nunca aplica: no se muestra.
+function metaDiasTope(p,tope){
+  const sinDias = p.dias==="días a confirmar", cuotas = p.tipo==="cuotas" && !p.porcentaje;
+  if(sinDias && !p.tope && !p.verificada) return `<span>📄 Días y tope en las condiciones</span>`;
+  return `<span>📅 ${esc(sinDias?"ver condiciones":p.dias)}</span>` + (cuotas&&!p.tope ? "" : `<span>${p.tope?"🎯":"ℹ️"} ${tope}</span>`);
+}
 function tarjetaPromo(p){
   const c=el("div","promo");
-  const tope = p.tope ? `Tope ${pesos(p.tope)}${p.tope_periodo?" por "+esc(p.tope_periodo):""}${p.rinde_hasta?` · rinde hasta ${pesos(p.rinde_hasta)}`:""}` : (p.verificada ? "Sin tope informado" : "Tope a confirmar");
+  const tope = p.tope ? `Tope ${pesos(p.tope)}${p.tope_periodo?" por "+esc(p.tope_periodo):""}${p.rinde_hasta?` · rinde hasta ${pesos(p.rinde_hasta)}`:""}` : (p.verificada ? "Sin tope" : "Tope en condiciones");
   c.innerHTML = `
     <div class="top"><div class="ben">${beneficio(p)}</div><div class="rub">${ICONO[p.rubro]||"🏷️"}</div></div>
     <div class="com">${esc(nombreCom(p.comercio))}</div>
     <div class="tags">${quien(p)}</div>
-    <div class="meta"><span>📅 ${esc(p.dias)}</span><span>${p.tope?"🎯":"❔"} ${tope}</span>
+    <div class="meta">${metaDiasTope(p,tope)}
       ${p.vigencia_hasta?`<span>Hasta el ${new Date(p.vigencia_hasta+"T12:00").toLocaleDateString("es-AR",{day:"numeric",month:"short"})}</span>`:""}</div>
     <div class="acc">${p.url?`<a href="${esc(p.url)}" target="_blank" rel="noopener">Ver promo ↗</a>`:""}<button>Preguntar</button></div>`;
   c.querySelector("button").onclick = () => { irA("preguntar"); preguntar(`¿Con qué me conviene pagar en ${nombreCom(p.comercio)}?`); };
@@ -308,7 +318,7 @@ function anexo(datos){
       const p=o.promos[0]||{};
       const valor = datos.monto ? (o.ahorro>0?pesos(o.ahorro):(o.cuotas_sin_interes?`${o.cuotas_sin_interes} cuotas`:"—"))
                                : (o.porcentaje_efectivo>0?`${o.porcentaje_efectivo}%`:(o.cuotas_sin_interes?`${o.cuotas_sin_interes} cuotas`:"—"));
-      const det=[p.dias, p.tope?`tope ${pesos(p.tope)}${p.tope_periodo?"/"+p.tope_periodo:""}`:"tope a confirmar",
+      const det=[p.dias!=="días a confirmar"?p.dias:null, p.tope?`tope ${pesos(p.tope)}${p.tope_periodo?"/"+p.tope_periodo:""}`:(p.verificada?"sin tope":null),
                  p.rinde_hasta&&!datos.monto?`rinde hasta ${pesos(p.rinde_hasta)}`:null,
                  o.cuotas_sin_interes&&o.porcentaje_efectivo>0?`+ ${o.cuotas_sin_interes} cuotas`:null].filter(Boolean).join(" · ");
       const c=el("div","op");
@@ -414,8 +424,24 @@ const MARCAS = {
   galeno:["#00a9e0","GA"], medife:["#7b2a8c","MF"], omint:["#1f3c88","OM"], aca:["#003399","ACA"], clubpersonal:["#00b0e3","PE"],
   movistarclub:["#019df4","MV"], claroclub:["#da291c","CL"], serviclub:["#0066b3","YPF"],
 };
+// Ícono oficial de cada marca (el favicon de su sitio, vía el servicio de íconos de Google).
+// Si no carga o viene el globo genérico, queda el monograma de color.
+const DOMINIOS = {
+  galicia:"bancogalicia.com", santander:"santander.com.ar", bbva:"bbva.com.ar", macro:"macro.com.ar", nacion:"bna.com.ar",
+  provincia:"bancoprovincia.com.ar", icbc:"icbc.com.ar", supervielle:"supervielle.com.ar", patagonia:"bancopatagonia.com.ar",
+  credicoop:"bancocredicoop.coop", ciudad:"bancociudad.com.ar", comafi:"comafi.com.ar", hipotecario:"hipotecario.com.ar",
+  brubank:"brubank.com", uala:"uala.com.ar", naranjax:"naranjax.com", modo:"modo.com.ar", mercadopago:"mercadopago.com.ar",
+  cuentadni:"bancoprovincia.com.ar", personalpay:"personalpay.com.ar", clarin365:"365.clarin.com", clublanacion:"club.lanacion.com.ar",
+  sportclub:"sportclub.com.ar", osde:"osde.com.ar", swissmedical:"swissmedical.com.ar", galeno:"e-galeno.com.ar", medife:"medife.com.ar",
+  omint:"omint.com.ar", aca:"aca.org.ar", clubpersonal:"personal.com.ar", movistarclub:"movistar.com.ar", claroclub:"claro.com.ar",
+  serviclub:"ypf.com",
+};
+function logoOk(img){ if(img.naturalWidth<=16){ logoMal(img); return; } img.parentElement.classList.add("logo"); }
+function logoMal(img){ img.remove(); }
 const mono = (id, size) => { const [c,t]=MARCAS[id]||["#9aa0a6",(lindo(id)||"?").slice(0,2).toUpperCase()];
-  return `<span class="mono" style="background:${c}${size?`;width:${size}px;height:${size}px`:""}">${esc(t)}</span>`; };
+  const d=DOMINIOS[id];
+  const img = d ? `<img alt="" loading="lazy" referrerpolicy="no-referrer" src="https://www.google.com/s2/favicons?sz=64&domain=${d}" onload="logoOk(this)" onerror="logoMal(this)">` : "";
+  return `<span class="mono" style="background:${c}${size?`;width:${size}px;height:${size}px`:""}">${esc(t)}${img}</span>`; };
 const norm = t => (t||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
 function catalogo(){
   return [

@@ -40,8 +40,10 @@ indumentaria|electro|hogar|turismo|entretenimiento|transporte|deportes|educacion
 jugueterias_librerias|otros), tipo (descuento|reintegro|cuotas|2x1|otro), porcentaje (número), cuotas_sin_interes (entero),
 emisores (bancos en minúscula: galicia, santander, bbva, macro, nacion, provincia, icbc, supervielle, patagonia,
 credicoop, ciudad, comafi, hipotecario, brubank, uala, naranjax, columbia, ...), redes (visa|mastercard|amex|cabal),
-tipos_tarjeta (credito|debito|prepaga), dias (enteros 0=lunes..6=domingo; [] = todos los días),
-tope_monto (ARS, número), tope_periodo (compra|dia|semana|mes|vigencia), compra_minima (ARS),
+tipos_tarjeta (credito|debito|prepaga), dias (enteros 0=lunes..6=domingo; [] si vale todos los días o el texto
+no restringe días), tope_monto (ARS, número), tope_periodo (compra|dia|semana|mes|vigencia),
+sin_tope (true si el texto dice que no hay tope o, leyendo las condiciones completas, no menciona ningún tope ni
+límite de reintegro/descuento), compra_minima (ARS),
 segmentos (ej. jubilados, plan sueldo, black, selecta, eminent), acumulable (true/false/null),
 canales (presencial|online), zonas (provincias si está limitado), condiciones (<= 200 caracteres),
 vigencia_desde, vigencia_hasta (YYYY-MM-DD).
@@ -83,6 +85,8 @@ def _fresca(entrada: Optional[dict]) -> bool:
 
 
 def mezclar(base: Promo, extra: dict, completar_base: bool = False) -> Promo:
+    leida = isinstance(extra, dict) and any(extra.get(k) not in (None, [], "") for k in
+                                            ("porcentaje", "cuotas_sin_interes", "comercio", "condiciones", "tipo"))
     upd = {}
     campos = CAMPOS + (CAMPOS_BASE if completar_base else [])
     for k in campos:
@@ -92,10 +96,12 @@ def mezclar(base: Promo, extra: dict, completar_base: bool = False) -> Promo:
         if k in ("emisores", "redes", "tipos_tarjeta", "segmentos", "zonas", "canales"):
             v = sorted(set(getattr(base, k) or []) | {str(x).lower() for x in v})
         upd[k] = v
-    if not upd:
+    if not upd and not (leida and not base.verificada):
         return base
     data = {**json.loads(base.model_dump_json()), **upd}
-    data["verificada"] = bool(upd.get("emisores") or upd.get("dias") or upd.get("tope_monto"))
+    # Leímos la página de detalle completa: lo que no figura (días, tope) se interpreta como
+    # "todos los días" / "sin tope" en vez de quedar "a confirmar".
+    data["verificada"] = bool(leida or upd.get("emisores") or upd.get("dias") or upd.get("tope_monto"))
     if data["verificada"]:
         data["condiciones"] = upd.get("condiciones") or "Datos del detalle oficial."
     try:
@@ -148,7 +154,8 @@ def enriquecer(promos: list[Promo], fuente: str, completion: Optional[Callable[[
             a_abrir.append(p)
 
     # 2) abrir el resto respetando el presupuesto (primero lo que nunca vimos)
-    a_abrir.sort(key=lambda p: p.id in cache)
+    # primero lo que nunca vimos; después lo que sigue incompleto (sin días ni tope confirmados)
+    a_abrir.sort(key=lambda p: (p.id in cache, p.verificada))
     a_abrir, sobran = a_abrir[:limite_nuevas], a_abrir[limite_nuevas:]
     stats["pendientes"] = len(sobran)
     for p in sobran:  # usar lo viejo de la cache mientras tanto

@@ -497,3 +497,35 @@ def test_config_login(monkeypatch):
     monkeypatch.setenv("SUPABASE_ANON_KEY", "anon")
     j = c.get("/api/config").json()
     assert j["login"] is True and j["supabase_url"] == "https://x.supabase.co"
+
+
+def test_detalle_leido_completa_dias_y_tope():
+    from codito.ingest.detalle import mezclar
+    from codito.schema import Promo
+    base = Promo(id="x:1", fuente="x", titulo="20% en Coto", comercio="Coto", porcentaje=20, url="https://x/1")
+    assert base.dias_texto() == "días a confirmar"
+    leida = mezclar(base, {"comercio": "Coto", "porcentaje": 20, "dias": [], "tope_monto": None})
+    assert leida.verificada and leida.dias_texto() == "todos los días" and leida.tope_monto is None
+    # página basura (nada reconocible): no se da por completa
+    assert mezclar(base, {"dias": [], "tope_monto": None}).verificada is False
+
+
+def test_cadena_llm_github_models_y_descanso(monkeypatch):
+    import litellm
+    from codito import llm
+    monkeypatch.setenv("CODITO_MODEL", "gemini/a,ghm/openai/gpt-4.1-mini,cerebras/b")
+    monkeypatch.setenv("GEMINI_API_KEY", "k"); monkeypatch.setenv("GITHUB_TOKEN", "t")
+    monkeypatch.delenv("CEREBRAS_API_KEY", raising=False)
+    llm._descansando.clear()
+    llamadas = []
+
+    def falso(**kw):
+        llamadas.append(kw["model"])
+        if kw["model"] == "gemini/a":
+            raise litellm.RateLimitError("429 quota", llm_provider="gemini", model="a")
+        assert kw["api_base"] == llm.GHM_BASE and kw["api_key"] == "t"
+        return "ok"
+    monkeypatch.setattr(litellm, "completion", falso)
+    assert llm.completion(messages=[]) == "ok"
+    assert llm.completion(messages=[]) == "ok"
+    assert llamadas == ["gemini/a", "openai/openai/gpt-4.1-mini", "openai/openai/gpt-4.1-mini"]  # gemini queda en pausa

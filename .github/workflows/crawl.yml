@@ -14,6 +14,7 @@ on:
         default: "P0"
 permissions:
   contents: write
+  models: read
 concurrency: crawl
 
 env:
@@ -56,7 +57,11 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-          CODITO_EXTRACT_MODEL: ${{ vars.CODITO_MODEL || 'gemini/gemini-3.5-flash-lite,groq/openai/gpt-oss-120b' }}
+          CEREBRAS_API_KEY: ${{ secrets.CEREBRAS_API_KEY }}
+          MISTRAL_API_KEY: ${{ secrets.MISTRAL_API_KEY }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}  # GitHub Models (permissions: models: read)
+          CODITO_EXTRACT_MODEL: ${{ vars.CODITO_MODEL }}
           CODITO_PAUSA_LLM: "4"
         run: python -m codito.ingest.run --fuente ${{ matrix.fuente }} --parte partes/${{ matrix.fuente }}.json
       - uses: actions/upload-artifact@v4

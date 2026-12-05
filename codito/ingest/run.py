@@ -68,7 +68,7 @@ def correr_fuente(f: dict, offline: bool = False) -> list[Promo]:
         print(f"  ! {e}", file=sys.stderr)
     if not promos and errores:
         raise RuntimeError(f"extractor: {errores[0][:140]}")
-    if f.get("detalle") and promos:
+    if f.get("detalle", True) and promos:  # por defecto todas: solo abre promos con URL propia
         promos = _detalle_generico(f, promos)
     return promos
 
@@ -81,7 +81,7 @@ def _detalle_generico(f: dict, promos: list[Promo]) -> list[Promo]:
     propias = [p for p in promos if p.url and usos[p.url] == 1 and p.url.rstrip("/") != f["url"].rstrip("/")]
     resto = [p for p in promos if p not in propias]
     try:
-        llenas, st = enriquecer(propias, f["id"], limite_nuevas=f.get("detalle_max", 40))
+        llenas, st = enriquecer(propias, f["id"], limite_nuevas=f.get("detalle_max", 60))
         print(f"  {f['id']} detalle: {st}")
         podar_cache(f["id"], {p.id for p in promos})
         return llenas + resto

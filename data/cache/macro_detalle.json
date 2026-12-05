@@ -1,1 +1,114 @@
-{}
+{
+ "macro:comercios-adheridos-20pcdescuento-d-macro": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": null,
+   "compra_minima": null,
+   "condiciones": "30% de ahorro en farmacias (jueves), ópticas (miércoles) y desayunos (lunes). Beneficio exclusivo para jubilados con Tarjeta de Débito Macro Selecta.",
+   "cuotas_sin_interes": null,
+   "dias": [
+    0,
+    2,
+    3
+   ],
+   "emisores": [
+    "macro"
+   ],
+   "porcentaje": 30,
+   "redes": [
+    "visa"
+   ],
+   "rubro": "otros",
+   "segmentos": [
+    "jubilados",
+    "selecta"
+   ],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "debito"
+   ],
+   "titulo": "Beneficios Tarjeta de Débito Macro Selecta",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "ce66fac4125b704b"
+ },
+ "macro:ypf-30pcdescuento-d3-macro": {
+  "campos": {
+   "acumulable": false,
+   "canales": null,
+   "comercio": "YPF",
+   "compra_minima": null,
+   "condiciones": "Cargá combustible los miércoles con tu Tarjeta de Crédito Visa Macro. No acumula con otra promoción.",
+   "cuotas_sin_interes": null,
+   "dias": [
+    2
+   ],
+   "emisores": [
+    "macro"
+   ],
+   "porcentaje": 30,
+   "redes": [
+    "visa"
+   ],
+   "rubro": "combustible",
+   "segmentos": [],
+   "sin_tope": null,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Ahorro en YPF",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": null
+  },
+  "fecha": "2026-12-05",
+  "hash": "78dd4d809da824dc"
+ },
+ "macro:ypf-30pcreintegro-d-macro": {
+  "campos": {
+   "acumulable": false,
+   "canales": null,
+   "comercio": "YPF",
+   "compra_minima": null,
+   "condiciones": "Cargá combustible los miércoles con tu Tarjeta de Crédito Visa Macro. No acumula con otra promoción.",
+   "cuotas_sin_interes": null,
+   "dias": [
+    2
+   ],
+   "emisores": [
+    "macro"
+   ],
+   "porcentaje": 30,
+   "redes": [
+    "visa"
+   ],
+   "rubro": "combustible",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "30% de ahorro en YPF",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "78dd4d809da824dc"
+ }
+}

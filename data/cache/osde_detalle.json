@@ -30,35 +30,6 @@
   "fecha": "2026-12-05",
   "hash": "e859fbf4cf835214"
  },
- "osde:bio-oil-20pcdescuento-d": {
-  "campos": {
-   "acumulable": true,
-   "canales": [
-    "online"
-   ],
-   "comercio": "Bio Oil",
-   "compra_minima": null,
-   "condiciones": "Acumulable con descuentos vigentes en el sitio. No se acumula con otras promociones. Ingresar código de descuento antes de finalizar la compra.",
-   "cuotas_sin_interes": null,
-   "dias": [],
-   "emisores": [],
-   "porcentaje": 20,
-   "redes": [],
-   "rubro": "farmacias",
-   "segmentos": [],
-   "sin_tope": true,
-   "tipo": "descuento",
-   "tipos_tarjeta": [],
-   "titulo": "20% de descuento online",
-   "tope_monto": null,
-   "tope_periodo": null,
-   "vigencia_desde": "2026-06-24",
-   "vigencia_hasta": "2027-06-04",
-   "zonas": []
-  },
-  "fecha": "2026-12-05",
-  "hash": "4dcba467f2e2f5cf"
- },
  "osde:cetaphil-30pcdescuento-d": {
   "campos": {
    "acumulable": false,
@@ -182,38 +153,6 @@
   "fecha": "2026-12-05",
   "hash": "b91dcce993efbbd8"
  },
- "osde:forleden-15pcdescuento-d": {
-  "campos": {
-   "acumulable": false,
-   "canales": [
-    "online"
-   ],
-   "comercio": "Forleden",
-   "compra_minima": null,
-   "condiciones": "Tope $15.000. No acumulable con otras promos/ofertas ni AFA, River o Boca. Requiere e-cupón de OSDE.",
-   "cuotas_sin_interes": 3,
-   "dias": [],
-   "emisores": [],
-   "porcentaje": 15,
-   "redes": [],
-   "rubro": "indumentaria",
-   "segmentos": [],
-   "sin_tope": false,
-   "tipo": "descuento",
-   "tipos_tarjeta": [
-    "credito",
-    "debito"
-   ],
-   "titulo": "15% de descuento online",
-   "tope_monto": 15000,
-   "tope_periodo": null,
-   "vigencia_desde": "2025-12-16",
-   "vigencia_hasta": "2027-06-30",
-   "zonas": []
-  },
-  "fecha": "2026-12-05",
-  "hash": "00666225db00870d"
- },
  "osde:lancome-10pcdescuento-d": {
   "campos": {
    "acumulable": true,
@@ -242,37 +181,6 @@
   },
   "fecha": "2026-12-05",
   "hash": "d03ccb368c85a2d6"
- },
- "osde:merrell-10pcdescuento-d": {
-  "campos": {
-   "acumulable": false,
-   "canales": [
-    "online"
-   ],
-   "comercio": "Merrell",
-   "compra_minima": null,
-   "condiciones": "No acumulable con otras promociones. Requiere generar e-cupón de la app OSDE e ingresarlo en el sitio web.",
-   "cuotas_sin_interes": null,
-   "dias": [],
-   "emisores": [],
-   "porcentaje": 10,
-   "redes": [],
-   "rubro": "indumentaria",
-   "segmentos": [
-    "osde"
-   ],
-   "sin_tope": true,
-   "tipo": "descuento",
-   "tipos_tarjeta": [],
-   "titulo": "10% de descuento",
-   "tope_monto": null,
-   "tope_periodo": null,
-   "vigencia_desde": "2025-12-18",
-   "vigencia_hasta": "2027-02-28",
-   "zonas": []
-  },
-  "fecha": "2026-12-05",
-  "hash": "30661be2ac973d4f"
  },
  "osde:natura-cosmeticos-15pcdescuento-d": {
   "campos": {

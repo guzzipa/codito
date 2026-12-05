@@ -106,32 +106,36 @@
   "fecha": "2026-12-05",
   "hash": "c5592b2bdbfd9ae5"
  },
- "uala:gravl-20pcdescuento-d-uala": {
+ "uala:comercios-adheridos-20pcdescuento-d-uala": {
   "campos": {
    "acumulable": false,
-   "canales": "online",
-   "comercio": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Gravl",
    "compra_minima": null,
-   "condiciones": "Descuento del 20% en la suscripción anual de Gravl usando cupón “UALA”, válido para usuarios nuevos, con tarjeta prepaga o crédito Ualá, sin tope, del 24/07/2026 al 30/07/2027.",
+   "condiciones": "Válido todos los días con tarjeta prepaga y/o crédito Ualá ingresando el código UALA en el sitio web de Gravl. Único para nuevos usuarios. No acumulable.",
    "cuotas_sin_interes": null,
    "dias": [],
-   "emisores": [],
+   "emisores": [
+    "uala"
+   ],
    "porcentaje": 20,
    "redes": [],
-   "rubro": null,
-   "segmentos": null,
+   "rubro": "deportes",
+   "segmentos": [],
    "sin_tope": true,
    "tipo": "descuento",
    "tipos_tarjeta": [
-    "prepaga",
-    "credito"
+    "credito",
+    "prepaga"
    ],
-   "titulo": "20% de descuento",
+   "titulo": "20% de descuento en el Plan Anual",
    "tope_monto": null,
    "tope_periodo": null,
    "vigencia_desde": "2026-07-24",
    "vigencia_hasta": "2027-07-30",
-   "zonas": null
+   "zonas": []
   },
   "fecha": "2026-12-05",
   "hash": "875f1e8a2bfef1e2"
@@ -177,7 +181,7 @@
   "fecha": "2026-12-05",
   "hash": "be9b643ce7ea739e"
  },
- "uala:rappi-90pcdescuento-d-uala": {
+ "uala:rappipro-90pcdescuento-d-uala": {
   "campos": {
    "acumulable": false,
    "canales": [
@@ -185,7 +189,7 @@
    ],
    "comercio": "Rappi",
    "compra_minima": null,
-   "condiciones": "Válido para usuarios nuevos de Rappi Pro o sin actividad en los últimos 3 meses ingresando el cupón RappiProUala. Pagando con tarjetas emitidas por Ualá.",
+   "condiciones": "Válido para usuarios nuevos de Rappi Pro o sin suscripción en los últimos 3 meses. Ingresando cupón RappiProUala. Sin tope de descuento.",
    "cuotas_sin_interes": null,
    "dias": [],
    "emisores": [

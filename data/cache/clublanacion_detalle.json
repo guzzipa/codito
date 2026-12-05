@@ -308,6 +308,33 @@
   "fecha": "2026-12-05",
   "hash": "d8fe8911e5b479f1"
  },
+ "clublanacion:avon-10pcdescuento-d": {
+  "campos": {
+   "acumulable": true,
+   "canales": [],
+   "comercio": "Avon",
+   "compra_minima": null,
+   "condiciones": "Acumulable con promociones. Todos los días.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 15,
+   "redes": [],
+   "rubro": "salud_belleza",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [],
+   "titulo": "15% y 10% OFF en Avon",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "b1563662624d894c"
+ },
  "clublanacion:avon-15pcdescuento-d": {
   "campos": {
    "acumulable": true,
@@ -368,6 +395,39 @@
   },
   "fecha": "2026-12-04",
   "hash": "9c7b866f83c1620c"
+ },
+ "clublanacion:bebesit-5pcdescuento-d": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Bebesit",
+   "compra_minima": null,
+   "condiciones": "5% de descuento acumulable sobre el total de tu compra en la web de BEBESIT para socios de Club LA NACION.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 5,
+   "redes": [],
+   "rubro": "otros",
+   "segmentos": [
+    "black",
+    "premium",
+    "classic"
+   ],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [],
+   "titulo": "5% OFF sobre el total de la factura",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2025-12-23",
+   "vigencia_hasta": "2026-12-31",
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "a6ab3bc061aa6de2"
  },
  "clublanacion:bon-marche-15pcdescuento-d": {
   "campos": {

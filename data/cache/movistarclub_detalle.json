@@ -26,6 +26,70 @@
   "fecha": "2026-12-05",
   "hash": "4706f6f10b52dd00"
  },
+ "movistarclub:movistar-19p12ccuotas-d": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Movistar",
+   "compra_minima": null,
+   "condiciones": "19% off y hasta 12 cuotas sin interés pagando con tarjeta.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 19,
+   "redes": [],
+   "rubro": "electro",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Motorola Moto G06 64GB NFC",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "98d936a83cc6a507"
+ },
+ "movistarclub:movistar-26p12ccuotas-d": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online",
+    "presencial"
+   ],
+   "comercio": "Movistar",
+   "compra_minima": null,
+   "condiciones": "Hasta 12 cuotas sin interés y 26% de descuento pagando con tarjeta.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 26,
+   "redes": [],
+   "rubro": "electro",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Samsung Galaxy A17 4G 128GB - 26% off y cuotas",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "c7cc7cc661c26f68"
+ },
  "movistarclub:movistar-28p12ccuotas-d": {
   "campos": {
    "acumulable": null,

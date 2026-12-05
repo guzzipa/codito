@@ -1,0 +1,32 @@
+{
+ "mercadopago:comercios-adheridos-p24ccuotas-d-mercadopago": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online",
+    "presencial"
+   ],
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": "Compras y pagos en hasta 24 cuotas con Mercado Crédito.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": null,
+   "redes": [],
+   "rubro": "otros",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [],
+   "titulo": "Compras y pagos en hasta 24 cuotas con Mercado Crédito",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "7eda269085c1d81d"
+ }
+}

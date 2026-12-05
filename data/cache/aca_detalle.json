@@ -27,26 +27,28 @@
   "fecha": "2026-12-04",
   "hash": "95b3c9133ba1cece"
  },
- "aca:automovil-club-argentino-10pcdescuento-d": {
+ "aca:automovil-club-argentino-aca-5pcdescuento-d": {
   "campos": {
    "acumulable": null,
    "canales": [
     "presencial"
    ],
-   "comercio": "Tiendas ACA",
+   "comercio": "Automóvil Club Argentino",
    "compra_minima": null,
-   "condiciones": "10% de descuento presentando carnet de socio ACA. Todos los días. Sin tope mensual. En tiendas adheridas.",
+   "condiciones": "5% de descuento en combustibles líquidos. Presentando carnet de socio o QR desde la app en Sede Central. Todos los días. Con cualquier modalidad de pago.",
    "cuotas_sin_interes": null,
    "dias": [],
    "emisores": [],
-   "porcentaje": 10,
+   "porcentaje": 5,
    "redes": [],
-   "rubro": "otros",
-   "segmentos": [],
+   "rubro": "combustible",
+   "segmentos": [
+    "socios"
+   ],
    "sin_tope": true,
    "tipo": "descuento",
    "tipos_tarjeta": [],
-   "titulo": "10% de Descuento en Tiendas ACA",
+   "titulo": "5% de Descuento en Combustibles",
    "tope_monto": null,
    "tope_periodo": null,
    "vigencia_desde": null,
@@ -54,6 +56,35 @@
    "zonas": []
   },
   "fecha": "2026-12-05",
-  "hash": "005dcc3beea556d5"
+  "hash": "1c3452529d064cd2"
+ },
+ "aca:comercios-adheridos-10pcdescuento-d": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Automóvil Club Argentino",
+   "compra_minima": null,
+   "condiciones": "Sólo presentando tu carnet de socio. Todos los días del año. Con cualquier modalidad de pago. Beneficio con renovación mensual. Disponible en todas las estaciones del país adheridas.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 10,
+   "redes": [],
+   "rubro": "combustible",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [],
+   "titulo": "10% de Descuento en Lubricantes",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "95b3c9133ba1cece"
  }
 }

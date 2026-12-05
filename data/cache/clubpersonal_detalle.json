@@ -39,6 +39,67 @@
   "fecha": "2026-12-05",
   "hash": "3885faa9bc5ccddd"
  },
+ "clubpersonal:personal-19p12cdescuento-d": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Tienda Personal",
+   "compra_minima": null,
+   "condiciones": "Oferta de alcance nacional excepto Tierra del Fuego, exclusiva para Tienda Personal. Stock: 50 un.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 19,
+   "redes": [
+    "visa",
+    "mastercard",
+    "amex",
+    "cabal"
+   ],
+   "rubro": "electro",
+   "segmentos": [
+    "individuos"
+   ],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Nubia Neo 5 GT 512 GB",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-01",
+   "vigencia_hasta": "2026-12-15",
+   "zonas": [
+    "Buenos Aires",
+    "Catamarca",
+    "Chaco",
+    "Chubut",
+    "Córdoba",
+    "Corrientes",
+    "Entre Ríos",
+    "Formosa",
+    "Jujuy",
+    "La Pampa",
+    "La Rioja",
+    "Mendoza",
+    "Misiones",
+    "Neuquén",
+    "Río Negro",
+    "Salta",
+    "San Juan",
+    "San Luis",
+    "Santa Cruz",
+    "Santa Fe",
+    "Santiago del Estero",
+    "Tucumán"
+   ]
+  },
+  "fecha": "2026-12-05",
+  "hash": "fb50888ebff7181c"
+ },
  "clubpersonal:personal-21p12cdescuento-d": {
   "campos": {
    "acumulable": null,
@@ -108,6 +169,75 @@
   "fecha": "2026-12-05",
   "hash": "398333238802513f"
  },
+ "clubpersonal:personal-26p12cdescuento-d": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Tienda Personal",
+   "compra_minima": null,
+   "condiciones": "26% de descuento, precio $329.999, válido del 01/12/2026 al 09/12/2026 o hasta agotar stock (50 unidades). Financiamiento hasta 6 cuotas sin interés con Visa, Mastercard, Amex y Cabal. Oferta nacional excepto Tierra del Fuego. Segmento individuos.",
+   "cuotas_sin_interes": 6,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 26,
+   "redes": [
+    "visa",
+    "mastercard",
+    "amex",
+    "cabal"
+   ],
+   "rubro": "electro",
+   "segmentos": [
+    "individuos"
+   ],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": "credito",
+   "titulo": "ZTE Blade V80 Max 256 GB",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-01",
+   "vigencia_hasta": "2026-12-09",
+   "zonas": [
+    "tierra del fuego"
+   ]
+  },
+  "fecha": "2026-12-05",
+  "hash": "33342ac231c2f5b0"
+ },
+ "clubpersonal:personal-31p12cdescuento-d": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Personal",
+   "compra_minima": null,
+   "condiciones": "Motorola Moto G37 5G 128 GB con 31% OFF y hasta 12 cuotas sin interés.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 31,
+   "redes": [],
+   "rubro": "electro",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Motorola Moto G37 5G 128 GB",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "49548a4f74abadb0"
+ },
  "clubpersonal:personal-36p12cdescuento-d": {
   "campos": {
    "acumulable": null,
@@ -175,6 +305,50 @@
   "fecha": "2026-12-05",
   "hash": "e1a9cd1c82c6cf25"
  },
+ "clubpersonal:personal-47p12cdescuento-d": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Personal",
+   "compra_minima": null,
+   "condiciones": "Oferta nacional excluyendo Tierra del Fuego, válida para individuos del 01/12/2026 al 09/12/2026 o hasta agotar stock (50 unidades). 47% de descuento y hasta 6 cuotas sin interés con Visa, Mastercard, Amex y Cabal.",
+   "cuotas_sin_interes": 6,
+   "dias": [],
+   "emisores": [
+    "visa",
+    "mastercard",
+    "amex",
+    "cabal"
+   ],
+   "porcentaje": 47,
+   "redes": [
+    "visa",
+    "mastercard",
+    "amex",
+    "cabal"
+   ],
+   "rubro": "electro",
+   "segmentos": [
+    "individuos"
+   ],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Smartwatch Samsung Galaxy Watch5 Pro 44mm Black",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-01",
+   "vigencia_hasta": "2026-12-09",
+   "zonas": null
+  },
+  "fecha": "2026-12-05",
+  "hash": "e7426d27367edddd"
+ },
  "clubpersonal:personal-50p18cdescuento-d-personal-pay": {
   "campos": {
    "acumulable": null,
@@ -235,22 +409,19 @@
   "fecha": "2026-12-05",
   "hash": "b27725c499308c0d"
  },
- "clubpersonal:tienda-personal-19p12cdescuento-d": {
+ "clubpersonal:personal-p12ccuotas-d": {
   "campos": {
    "acumulable": null,
-   "canales": null,
+   "canales": [
+    "online"
+   ],
    "comercio": "Tienda Personal",
    "compra_minima": null,
-   "condiciones": "19% OFF, precio de promoción $1.199.999, hasta 12 cuotas sin interés con tarjetas Visa, Mastercard, Amex y Cabal, válida para individuos del 01/12/2026 al 15/12/2026, excluye Tierra del Fuego.",
-   "cuotas_sin_interes": 12,
+   "condiciones": "Hasta 3 cuotas sin interés abonando con tarjetas de crédito Visa, Mastercard, American Express y Cabal emitidas en Argentina.",
+   "cuotas_sin_interes": 3,
    "dias": [],
-   "emisores": [
-    "visa",
-    "mastercard",
-    "amex",
-    "cabal"
-   ],
-   "porcentaje": 19,
+   "emisores": [],
+   "porcentaje": null,
    "redes": [
     "visa",
     "mastercard",
@@ -262,21 +433,23 @@
     "individuos"
    ],
    "sin_tope": true,
-   "tipo": "descuento",
+   "tipo": "cuotas",
    "tipos_tarjeta": [
     "credito"
    ],
-   "titulo": "Nubia Neo 5 GT 512 GB",
+   "titulo": "Smart TV 50\" Samsung UHD U8000F",
    "tope_monto": null,
    "tope_periodo": null,
-   "vigencia_desde": "2026-12-01",
-   "vigencia_hasta": "2026-12-15",
-   "zonas": null
+   "vigencia_desde": "2026-08-21",
+   "vigencia_hasta": "2026-12-20",
+   "zonas": [
+    "Nacional (excepto Tierra del Fuego)"
+   ]
   },
   "fecha": "2026-12-05",
-  "hash": "fb50888ebff7181c"
+  "hash": "bc0ac4bbf996afee"
  },
- "clubpersonal:tienda-personal-p9ccuotas-d": {
+ "clubpersonal:personal-p9ccuotas-d": {
   "campos": {
    "acumulable": null,
    "canales": [
@@ -284,7 +457,7 @@
    ],
    "comercio": "Personal",
    "compra_minima": null,
-   "condiciones": "Hasta 3 cuotas sin interés abonando con tarjetas de crédito Visa, Mastercard, American Express y Cabal emitidas en Argentina. Válido para Tienda Personal.",
+   "condiciones": "Hasta 3 cuotas sin interés abonando con tarjetas de crédito Visa, Mastercard, American Express y Cabal emitidas en Argentina. Válida hasta agotar stock 10.000 unidades.",
    "cuotas_sin_interes": 3,
    "dias": [],
    "emisores": [],
@@ -309,9 +482,7 @@
    "tope_periodo": null,
    "vigencia_desde": "2026-08-21",
    "vigencia_hasta": "2026-12-20",
-   "zonas": [
-    "Argentina (excepto Tierra del Fuego)"
-   ]
+   "zonas": []
   },
   "fecha": "2026-12-05",
   "hash": "377d547d081d5ac9"

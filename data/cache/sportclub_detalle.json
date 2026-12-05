@@ -26,7 +26,7 @@
   "fecha": "2026-12-05",
   "hash": "4ee9ad348017d9f0"
  },
- "sportclub:che-bonche-20pcotro-d": {
+ "sportclub:che-bonche-20pcdescuento-d": {
   "campos": {
    "acumulable": null,
    "canales": [
@@ -86,6 +86,67 @@
   },
   "fecha": "2026-12-05",
   "hash": "779e2547a94a29df"
+ },
+ "sportclub:fabric-sushi-10pcdescuento-d": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Fabric Sushi",
+   "compra_minima": null,
+   "condiciones": "Acumulable con otras promociones. Descuento aplicable solo de forma presencial. Canje mediante App SportClub.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 10,
+   "redes": [],
+   "rubro": "gastronomia",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [],
+   "titulo": "10% OFF FABRIC SUSHI",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "9b407b9e885f3399"
+ },
+ "sportclub:garmin-35pcdescuento-d": {
+  "campos": {
+   "acumulable": false,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Garmin",
+   "compra_minima": null,
+   "condiciones": "35% de descuento. Válida para pagos en efectivo, débito o crédito en 1 pago. No acumulable con productos en promoción.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 35,
+   "redes": [],
+   "rubro": "electro",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "35% OFF GARMIN",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "498d55c9802ce69b"
  },
  "sportclub:grido-20pcdescuento-d": {
   "campos": {
@@ -156,7 +217,7 @@
   "fecha": "2026-12-05",
   "hash": "44c7aa2246a3f5b5"
  },
- "sportclub:kansas-10pcotro-d": {
+ "sportclub:kansas-10pcdescuento-d": {
   "campos": {
    "acumulable": false,
    "canales": [
@@ -164,17 +225,15 @@
    ],
    "comercio": "Kansas",
    "compra_minima": null,
-   "condiciones": "10% de reintegro abonando con dinero en cuenta en QR SportClub. Válido en locales Las Lomitas y Leloir (con restricciones horarias). No acumulable. Aplica cada 4 comensales por socio presente.",
+   "condiciones": "Abonando con dinero en cuenta en QR SportClub. Las Lomitas todos los días. Leloir lun-jue 12 a 16hs. Cada 4 comensales por un socio presente.",
    "cuotas_sin_interes": null,
    "dias": [],
    "emisores": [],
    "porcentaje": 10,
    "redes": [],
    "rubro": "gastronomia",
-   "segmentos": [
-    "socios"
-   ],
-   "sin_tope": false,
+   "segmentos": [],
+   "sin_tope": true,
    "tipo": "reintegro",
    "tipos_tarjeta": [
     "prepaga"
@@ -321,7 +380,7 @@
   "fecha": "2026-12-05",
   "hash": "808d606e4f058913"
  },
- "sportclub:sedes-sportclub-30pcotro-d": {
+ "sportclub:sedes-sportclub-30pcdescuento-d": {
   "campos": {
    "acumulable": null,
    "canales": [
@@ -329,7 +388,7 @@
    ],
    "comercio": "Sedes SportClub",
    "compra_minima": null,
-   "condiciones": "30% de reintegro en Créditos SportClub al pagar con dinero en cuenta mediante QR SportClub en productos seleccionados. Disponible todos los días.",
+   "condiciones": "30% de reintegro en Créditos SportClub al pagar con dinero en cuenta vía QR, en productos seleccionados. Aplica en locales físicos Sedes SportClub. Disponible todos los días.",
    "cuotas_sin_interes": null,
    "dias": [],
    "emisores": [],
@@ -350,15 +409,16 @@
   "fecha": "2026-12-05",
   "hash": "4f5872d054286100"
  },
- "sportclub:selvia-15pcotro-d": {
+ "sportclub:selvia-15pcdescuento-d": {
   "campos": {
    "acumulable": false,
    "canales": [
-    "presencial"
+    "presencial",
+    "online"
    ],
    "comercio": "Selvia",
    "compra_minima": null,
-   "condiciones": "15% de reintegro en tratamientos no invasivos. Un tratamiento por visita. No acumulable.",
+   "condiciones": "15% de reintegro en tratamientos no invasivos, un tratamiento por visita, no acumulable ni con otras promociones.",
    "cuotas_sin_interes": null,
    "dias": [],
    "emisores": [],
@@ -369,7 +429,7 @@
    "sin_tope": true,
    "tipo": "reintegro",
    "tipos_tarjeta": [],
-   "titulo": "15% en creditos SELVIA",
+   "titulo": "15% Reintegro en Créditos Sportclub",
    "tope_monto": null,
    "tope_periodo": null,
    "vigencia_desde": null,
@@ -449,6 +509,35 @@
   },
   "fecha": "2026-12-05",
   "hash": "82a7ad37077dc63c"
+ },
+ "sportclub:tienda-sportclub-15pcdescuento-d": {
+  "campos": {
+   "acumulable": false,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Tienda Sportclub",
+   "compra_minima": null,
+   "condiciones": "15% OFF abonando por transferencia. No acumulable con otras promociones vigentes.",
+   "cuotas_sin_interes": 6,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 15,
+   "redes": [],
+   "rubro": "deportes",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [],
+   "titulo": "15% OFF TIENDA SPORTCLUB",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "af81dad0b8108d3b"
  },
  "sportclub:tostado-20pcdescuento-d": {
   "campos": {

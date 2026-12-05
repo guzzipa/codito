@@ -1,0 +1,457 @@
+{
+ "nacion:comercios-adheridos-15p3cdescuento-d-nacion": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Pop Fest",
+   "compra_minima": null,
+   "condiciones": "Hasta 3 CSI con tarjeta de crédito. -15% pagando con tarjeta de débito. Tope: $10.000 por tarjeta.",
+   "cuotas_sin_interes": 3,
+   "dias": [],
+   "emisores": [
+    "nacion"
+   ],
+   "porcentaje": 15,
+   "redes": [],
+   "rubro": "entretenimiento",
+   "segmentos": [],
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "Pop Fest - Venta GENERAL -15% o 3 cuotas sin interés",
+   "tope_monto": 10000,
+   "tope_periodo": "vigencia",
+   "vigencia_desde": "2026-08-13",
+   "vigencia_hasta": "2026-12-05",
+   "zonas": []
+  },
+  "fecha": "2026-12-04",
+  "hash": "af635262a9d1bb3c"
+ },
+ "nacion:comercios-adheridos-15pcdescuento-d-nacion": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": "Pagando con MODO desde tu app BNA+.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [
+    "nacion"
+   ],
+   "porcentaje": 15,
+   "redes": [],
+   "rubro": "farmacias",
+   "segmentos": [
+    "jubilados"
+   ],
+   "tipo": "descuento",
+   "tipos_tarjeta": [],
+   "titulo": "Farmacias Especial",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-04",
+  "hash": "c8af39749c05c47d"
+ },
+ "nacion:comercios-adheridos-60pcdescuento-d-nacion": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": "-60% en tus viajes en subte y colectivo con tu tarjeta de crédito Mastercard BNA. Tope: $40.000 por mes por tarjeta",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [
+    "nacion"
+   ],
+   "porcentaje": 60,
+   "redes": [
+    "mastercard"
+   ],
+   "rubro": "transporte",
+   "segmentos": [],
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Colectivo y Subte transporte",
+   "tope_monto": 40000,
+   "tope_periodo": "mes",
+   "vigencia_desde": "2026-12-01",
+   "vigencia_hasta": "2026-12-31",
+   "zonas": []
+  },
+  "fecha": "2026-12-04",
+  "hash": "f29858b9fd76d500"
+ },
+ "nacion:comercios-adheridos-p12ccuotas-d-nacion": {
+  "campos": {
+   "acumulable": null,
+   "canales": null,
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": "TNA FIJA: 0,00% - TEA FIJA: 0,00% - CFTEA: 0,00%.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [
+    "nacion"
+   ],
+   "porcentaje": null,
+   "redes": null,
+   "rubro": "turismo",
+   "segmentos": [],
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "Planeá tus vacaciones con BNA",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-04",
+  "hash": "e8500e8d9fd526a0"
+ },
+ "nacion:comercios-adheridos-p20ccuotas-d-nacion": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": "TNA FIJA: 0,00% - TEA FIJA: 0,00% - CFTEA 0,00%.",
+   "cuotas_sin_interes": 20,
+   "dias": [],
+   "emisores": [
+    "nacion"
+   ],
+   "porcentaje": null,
+   "redes": [],
+   "rubro": "hogar",
+   "segmentos": [],
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Comprá en GRANDE hasta 20 cuotas sin interés",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-03-27",
+   "vigencia_hasta": "2027-01-31",
+   "zonas": []
+  },
+  "fecha": "2026-12-04",
+  "hash": "a772f0e4a77759bd"
+ },
+ "nacion:comercios-adheridos-p3ccuotas-d-nacion": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Karol G",
+   "compra_minima": null,
+   "condiciones": "Tarjeta de débito en un pago. TNA 0,00%, TEA 0,00%, CFTEA 0,00%.",
+   "cuotas_sin_interes": 3,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": null,
+   "redes": [],
+   "rubro": "entretenimiento",
+   "segmentos": [],
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "VENTA GENERAL - SHOW 05/02/2027",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-05-21",
+   "vigencia_hasta": "2027-02-05",
+   "zonas": []
+  },
+  "fecha": "2026-12-04",
+  "hash": "e714b3118b640501"
+ },
+ "nacion:disney-p6ccuotas-d-nacion": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Disney: El Show de Navidad",
+   "compra_minima": null,
+   "condiciones": "TNA FIJA: 0,00% - TEA FIJA: 0,00% - CFTEA 0,00%.",
+   "cuotas_sin_interes": 6,
+   "dias": [],
+   "emisores": [
+    "nacion"
+   ],
+   "porcentaje": null,
+   "redes": [
+    "mastercard"
+   ],
+   "rubro": "entretenimiento",
+   "segmentos": [],
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Venta general - Disney: Una Navidad Inolvidable",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-10-02",
+   "vigencia_hasta": "2026-12-22",
+   "zonas": []
+  },
+  "fecha": "2026-12-04",
+  "hash": "e8175d1719a91474"
+ },
+ "nacion:eros-ramazzotti-10p3cdescuento-d-nacion": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": null,
+   "compra_minima": null,
+   "condiciones": "Venta general - Show 6/11/27. TNA 0,00%, TEA 0,00%, CFTEA 0,00%.",
+   "cuotas_sin_interes": 3,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 10,
+   "redes": [],
+   "rubro": "entretenimiento",
+   "segmentos": [],
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Eros Ramazzotti -10% y hasta 3 cuotas sin interés",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2025-11-28",
+   "vigencia_hasta": "2027-11-06",
+   "zonas": []
+  },
+  "fecha": "2026-12-04",
+  "hash": "4dc31ebfac10c501"
+ },
+ "nacion:ieb-argentina-open-p6ccuotas-d-nacion": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": null,
+   "compra_minima": null,
+   "condiciones": "Pagando con tarjeta de crédito BNA. Del 02/11/26 al 29/11/26.",
+   "cuotas_sin_interes": 6,
+   "dias": [],
+   "emisores": [
+    "nacion"
+   ],
+   "porcentaje": null,
+   "redes": [],
+   "rubro": "entretenimiento",
+   "segmentos": [],
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "IEB+ Argentina Open ATP y WTA hasta 6 cuotas sin interés",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-11-02",
+   "vigencia_hasta": "2026-11-29",
+   "zonas": []
+  },
+  "fecha": "2026-12-04",
+  "hash": "9070305b04fd9541"
+ },
+ "nacion:las-lenas-p12ccuotas-d-nacion": {
+  "campos": {
+   "acumulable": null,
+   "canales": [],
+   "comercio": "Las Leñas",
+   "compra_minima": null,
+   "condiciones": "TNA FIJA: 0,00% - TEA FIJA: 0,00% - CFTEA 0,00%.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [
+    "nacion"
+   ],
+   "porcentaje": null,
+   "redes": [],
+   "rubro": "turismo",
+   "segmentos": [],
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "Preventa hospedaje Las Leñas hasta 12 cuotas sin interés",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": [
+    "Mendoza"
+   ]
+  },
+  "fecha": "2026-12-04",
+  "hash": "dc07edef7fcfb76a"
+ },
+ "nacion:laura-pausini-p6ccuotas-d-nacion": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": "TNA 0,00%, TEA 0,00%, CFTEA 0,00%.",
+   "cuotas_sin_interes": 6,
+   "dias": [],
+   "emisores": [
+    "nacion"
+   ],
+   "porcentaje": null,
+   "redes": [],
+   "rubro": "entretenimiento",
+   "segmentos": [],
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "VENTA GENERAL Laura Pausini hasta 6 cuotas sin interés",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-10-21",
+   "vigencia_hasta": "2027-02-17",
+   "zonas": []
+  },
+  "fecha": "2026-12-04",
+  "hash": "fd1e0d2ddc6838bd"
+ },
+ "nacion:parense-de-manos-20p6cdescuento-d-nacion": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": "-20% pagando con tarjeta de débito Mastercard BNA. Tope de reintegro: $15.000. 12 cuotas sin interés con tarjeta de crédito Mastercard BNA.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [
+    "nacion"
+   ],
+   "porcentaje": 20,
+   "redes": [
+    "mastercard"
+   ],
+   "rubro": "entretenimiento",
+   "segmentos": [],
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "Párense de Manos IV - ENTRADAS",
+   "tope_monto": 15000,
+   "tope_periodo": "vigencia",
+   "vigencia_desde": "2026-11-29",
+   "vigencia_hasta": "2026-12-05",
+   "zonas": []
+  },
+  "fecha": "2026-12-04",
+  "hash": "46503a61bff42971"
+ },
+ "nacion:pirelli-p12ccuotas-d-nacion": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Pirelli",
+   "compra_minima": null,
+   "condiciones": "TNA FIJA: 0,00% - TEA FIJA: 0,00% - CFTEA 0,00%.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": null,
+   "redes": [],
+   "rubro": "otros",
+   "segmentos": [],
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "PIRELLI 3, 6 o 12 cuotas sin interés",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-09-01",
+   "vigencia_hasta": "2026-12-31",
+   "zonas": []
+  },
+  "fecha": "2026-12-04",
+  "hash": "9192979f7286da2a"
+ },
+ "nacion:rodo-p18ccuotas-d-nacion": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": "TNA FIJA: 0,00% - TEA FIJA: 0,00% - CFTEA 0,00%.",
+   "cuotas_sin_interes": 18,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": null,
+   "redes": [],
+   "rubro": "electro",
+   "segmentos": [],
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Hasta 18 cuotas sin interés",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-09-01",
+   "vigencia_hasta": "2026-12-31",
+   "zonas": [
+    "Capital Federal",
+    "Buenos Aires"
+   ]
+  },
+  "fecha": "2026-12-04",
+  "hash": "c07b3102032186a3"
+ }
+}

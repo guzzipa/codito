@@ -1,0 +1,37 @@
+{
+ "supervielle:aerolineas-argentinas-p6ccuotas-d-supervielle": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Aerolíneas Argentinas",
+   "compra_minima": null,
+   "condiciones": "Aplica a pagos con tarjetas de crédito Supervielle Visa y Mastercard.",
+   "cuotas_sin_interes": 6,
+   "dias": [],
+   "emisores": [
+    "supervielle"
+   ],
+   "porcentaje": null,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": "turismo",
+   "segmentos": [],
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "6 Cuotas sin interés en Aerolíneas Argentinas",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-04",
+  "hash": "8d3ba47d25846754"
+ }
+}

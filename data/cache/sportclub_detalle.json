@@ -1,0 +1,656 @@
+{
+ "sportclub:cafe-martinez-10pcdescuento-d": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Café Martinez",
+   "compra_minima": null,
+   "condiciones": null,
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 10,
+   "redes": [],
+   "rubro": "gastronomia",
+   "segmentos": [],
+   "tipo": "descuento",
+   "tipos_tarjeta": null,
+   "titulo": "10% OFF CAFÉ MARTINEZ",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-04",
+  "hash": "4ee9ad348017d9f0"
+ },
+ "sportclub:che-bonche-20pcotro-d": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Che Bonche",
+   "compra_minima": null,
+   "condiciones": "Abonando con dinero en cuenta en QR SportClub.",
+   "cuotas_sin_interes": null,
+   "dias": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "emisores": [],
+   "porcentaje": 20,
+   "redes": [],
+   "rubro": "gastronomia",
+   "segmentos": [],
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "prepaga"
+   ],
+   "titulo": "20% en creditos CHE BONCHE",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-04",
+  "hash": "98d8f63127d0d70f"
+ },
+ "sportclub:cinepolis-50pcdescuento-d": {
+  "campos": {
+   "acumulable": false,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Cinepolis",
+   "compra_minima": null,
+   "condiciones": "Válido todos los días abonando por la web. 2x1 en entradas 2D, 3D y Monster Screen. No acumulable. No válido para salas 4D, privadas ni Avant Premieres. Obligatorio acreditar ser Socio SportClub.",
+   "cuotas_sin_interes": null,
+   "dias": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "emisores": [],
+   "porcentaje": 50,
+   "redes": [],
+   "rubro": "entretenimiento",
+   "segmentos": [
+    "socios"
+   ],
+   "tipo": "descuento",
+   "tipos_tarjeta": [],
+   "titulo": "50% OFF CINEPOLIS",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-04",
+  "hash": "779e2547a94a29df"
+ },
+ "sportclub:comercios-adheridos-50pcdescuento-d": {
+  "campos": {
+   "acumulable": null,
+   "canales": [],
+   "comercio": null,
+   "compra_minima": null,
+   "condiciones": null,
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": null,
+   "redes": [],
+   "rubro": null,
+   "segmentos": [],
+   "tipo": null,
+   "tipos_tarjeta": [],
+   "titulo": null,
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-04",
+  "hash": "8b15189bac5fb6c3"
+ },
+ "sportclub:fabric-sushi-10pcdescuento-d": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Fabric Sushi",
+   "compra_minima": null,
+   "condiciones": "Acumulable con otras promociones. Descuento aplicable solo de forma presencial. Pago con tarjeta o efectivo.",
+   "cuotas_sin_interes": null,
+   "dias": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "emisores": [],
+   "porcentaje": 10,
+   "redes": [],
+   "rubro": "gastronomia",
+   "segmentos": [],
+   "tipo": "descuento",
+   "tipos_tarjeta": [],
+   "titulo": "10% OFF FABRIC SUSHI",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-04",
+  "hash": "9b407b9e885f3399"
+ },
+ "sportclub:garmin-35pcdescuento-d": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Garmin",
+   "compra_minima": null,
+   "condiciones": "35% de descuento. No acumulable con productos en promoción. Pago en efectivo, débito o crédito en 1 pago o 10% acumulable con 12 cuotas sin interés.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": null,
+   "porcentaje": 35,
+   "redes": null,
+   "rubro": "electro",
+   "segmentos": null,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "35% OFF GARMIN",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": null
+  },
+  "fecha": "2026-12-04",
+  "hash": "498d55c9802ce69b"
+ },
+ "sportclub:grido-20pcdescuento-d": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Grido",
+   "compra_minima": null,
+   "condiciones": "20% de descuento de Mar a Dom y 25% de descuento los dias Lunes en productos seleccionados. Canje mediante App SportClub.",
+   "cuotas_sin_interes": null,
+   "dias": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "emisores": [],
+   "porcentaje": 20,
+   "redes": [],
+   "rubro": "gastronomia",
+   "segmentos": [],
+   "tipo": "descuento",
+   "tipos_tarjeta": [],
+   "titulo": "20% OFF GRIDO",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-04",
+  "hash": "56626bdb95e406d2"
+ },
+ "sportclub:havanna-15pcdescuento-d": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Havanna",
+   "compra_minima": null,
+   "condiciones": "Descuento del 15% al abonar con tarjetas de crédito o débito. Tope mensual por persona equivalente al 15% del valor de 5 cajas de 12 alfajores. Acumulable solo con promociones bancarias del mismo titular.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 15,
+   "redes": [],
+   "rubro": "gastronomia",
+   "segmentos": [],
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "15% OFF HAVANNA",
+   "tope_monto": null,
+   "tope_periodo": "mes",
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": null
+  },
+  "fecha": "2026-12-04",
+  "hash": "44c7aa2246a3f5b5"
+ },
+ "sportclub:kansas-10pcotro-d": {
+  "campos": {
+   "acumulable": false,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Kansas",
+   "compra_minima": null,
+   "condiciones": "Abonando con dinero en cuenta en QR SportClub. Válido en Las Lomitas todos los días, y en Leloir lun a jue de 12 a 16hs. Máx 4 comensales por socio.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 10,
+   "redes": [],
+   "rubro": "gastronomia",
+   "segmentos": [
+    "socios"
+   ],
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "prepaga"
+   ],
+   "titulo": "10% de reintegro en Crédito SportClub",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-04",
+  "hash": "651a38edc79ec30e"
+ },
+ "sportclub:macchiato-15pcdescuento-d": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Macchiato",
+   "compra_minima": null,
+   "condiciones": "15% de descuento abonando con tarjeta. App SportClub",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 15,
+   "redes": [],
+   "rubro": "gastronomia",
+   "segmentos": [],
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "15% OFF MACCHIATO",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-04",
+  "hash": "a534778d7ef384ed"
+ },
+ "sportclub:mc-donald-s-20pcdescuento-d": {
+  "campos": {
+   "acumulable": false,
+   "canales": "online",
+   "comercio": "Mc Donald´s",
+   "compra_minima": 10000,
+   "condiciones": "Aplica pidiendo por la App de Mc Donald´s con código MCSPORT20. Mínimo $10.000. No acumulable.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 20,
+   "redes": [],
+   "rubro": "gastronomia",
+   "segmentos": [],
+   "tipo": "descuento",
+   "tipos_tarjeta": [],
+   "titulo": "20% descuento en Mc Donald´s",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-04",
+  "hash": "4935f69d2a392c21"
+ },
+ "sportclub:menu-box-20pcdescuento-d": {
+  "campos": {
+   "acumulable": false,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Menu box",
+   "compra_minima": null,
+   "condiciones": "20% de descuento aplicable a todos los productos de la web. No acumulable con otras promociones y descuentos.",
+   "cuotas_sin_interes": null,
+   "dias": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "emisores": [],
+   "porcentaje": 20,
+   "redes": [],
+   "rubro": "gastronomia",
+   "segmentos": [],
+   "tipo": "descuento",
+   "tipos_tarjeta": [],
+   "titulo": "20% OFF MENU BOX",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-04",
+  "hash": "0b6a5bf95a9991b6"
+ },
+ "sportclub:reebok-20pcdescuento-d": {
+  "campos": {
+   "acumulable": false,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Reebok",
+   "compra_minima": null,
+   "condiciones": "Exclusivo Socios Activos SportClub. Válido para dos artículos por mes y un uso por Socio por mes en Ecommerce Reebok.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 20,
+   "redes": [],
+   "rubro": "indumentaria",
+   "segmentos": [
+    "socios sportclub"
+   ],
+   "tipo": "descuento",
+   "tipos_tarjeta": [],
+   "titulo": "20% Off en total de la compra en Reebok",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-04",
+  "hash": "808d606e4f058913"
+ },
+ "sportclub:sedes-sportclub-30pcotro-d": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "SportClub",
+   "compra_minima": null,
+   "condiciones": "Abonando con dinero en cuenta con cualquier medio virtual en QR SportClub. El reintegro aplica en productos seleccionados.",
+   "cuotas_sin_interes": null,
+   "dias": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "emisores": [],
+   "porcentaje": 30,
+   "redes": [],
+   "rubro": "deportes",
+   "segmentos": [],
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "prepaga"
+   ],
+   "titulo": "30% en creditos SEDES SPORTCLUB",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-04",
+  "hash": "4f5872d054286100"
+ },
+ "sportclub:selvia-15pcotro-d": {
+  "campos": {
+   "acumulable": false,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Selvia",
+   "compra_minima": null,
+   "condiciones": "15% de reintegro en tratamientos no invasivos. Un tratamiento por visita. No acumulable.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 15,
+   "redes": [],
+   "rubro": "salud_belleza",
+   "segmentos": [],
+   "tipo": "reintegro",
+   "tipos_tarjeta": [],
+   "titulo": "15% en creditos SELVIA",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-04",
+  "hash": "e9530d946577d6cd"
+ },
+ "sportclub:star-nutrition-15pcdescuento-d": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Star Nutrition Ecommerce",
+   "compra_minima": null,
+   "condiciones": "Abonando con tarjeta. Modo de Canje: App SportClub.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 15,
+   "redes": [],
+   "rubro": "deportes",
+   "segmentos": [],
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito",
+    "debito",
+    "prepaga"
+   ],
+   "titulo": "15% OFF STAR NUTRITION ECOMMERCE",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-04",
+  "hash": "30570126d2f63eec"
+ },
+ "sportclub:sushiclub-50pcdescuento-d": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Sushiclub",
+   "compra_minima": null,
+   "condiciones": "Exclusivo socios SportClub con carnet digital. Salones: 2x1 en sushi todos los días. 30% delivery y 40% take away.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [
+    "galicia"
+   ],
+   "porcentaje": 50,
+   "redes": [
+    "visa"
+   ],
+   "rubro": "gastronomia",
+   "segmentos": [
+    "minent"
+   ],
+   "tipo": "2x1",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "50% OFF SUSHICLUB",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-11-19",
+   "vigencia_hasta": "2026-12-31",
+   "zonas": []
+  },
+  "fecha": "2026-12-04",
+  "hash": "82a7ad37077dc63c"
+ },
+ "sportclub:tienda-sportclub-15pcdescuento-d": {
+  "campos": {
+   "acumulable": false,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Tienda Sportclub",
+   "compra_minima": null,
+   "condiciones": "15% de descuento abonando por transferencia. Envío sin cargo en compras superiores a $70.000. 2, 3 y 6 cuotas sin interés. No acumulable con otras promociones vigentes.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 15,
+   "redes": [],
+   "rubro": "deportes",
+   "segmentos": [],
+   "tipo": "descuento",
+   "tipos_tarjeta": [],
+   "titulo": "15% OFF abonando por transferencia",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-04",
+  "hash": "af81dad0b8108d3b"
+ },
+ "sportclub:tostado-20pcdescuento-d": {
+  "campos": {
+   "acumulable": false,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Tostado",
+   "compra_minima": null,
+   "condiciones": "Tope de reintegro $ 2500. No acumulable con otras promociones. No aplica en Puerto Nizuk y Aeropuertos.",
+   "cuotas_sin_interes": null,
+   "dias": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "emisores": [],
+   "porcentaje": 20,
+   "redes": [],
+   "rubro": "gastronomia",
+   "segmentos": [
+    "socios"
+   ],
+   "tipo": "descuento",
+   "tipos_tarjeta": [],
+   "titulo": "20% OFF TOSTADO",
+   "tope_monto": 2500,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-04",
+  "hash": "9f6251a34c8d351d"
+ },
+ "sportclub:universal-assistance-40pcdescuento-d": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Universal Assistance",
+   "compra_minima": null,
+   "condiciones": "Hasta un 40% de descuento y valores preferenciales abonando con tarjeta de débito o crédito.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 40,
+   "redes": [],
+   "rubro": "salud_belleza",
+   "segmentos": [],
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "40% OFF UNIVERSAL ASSISTANCE",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-04",
+  "hash": "0dc74a3944f018ea"
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "aca:aca-10pcdescuento-d": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Automóvil Club Argentino",
+   "compra_minima": null,
+   "condiciones": "Sólo presentando tu carnet de socio. Beneficio con renovación mensual. Disponible en estaciones del país adheridas.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 10,
+   "redes": [],
+   "rubro": "combustible",
+   "segmentos": [],
+   "tipo": "descuento",
+   "tipos_tarjeta": [],
+   "titulo": "10% de Descuento en Lubricantes",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-04",
+  "hash": "95b3c9133ba1cece"
+ }
+}

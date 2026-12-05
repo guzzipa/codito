@@ -107,7 +107,7 @@ def _modo_con_detalle(destacadas: list[Promo]) -> list[Promo]:
         esqueletos = candidatos_sitemap(xml, excluir={p.id for p in destacadas})
         print(f"  modo sitemap: {len(esqueletos)} promos recientes")
         llenas, st = enriquecer(esqueletos, "modo", completar_base=True,
-                                limite_nuevas=NUEVAS_POR_CORRIDA - NUEVAS_POR_CORRIDA // 2)
+                                limite_nuevas=int(os.environ.get("CODITO_MODO_SITEMAP_MAX", "300")))
         print(f"  modo detalle sitemap: {st}")
         hoy = date.today()
         extra = [p for p in llenas if p.comercio != PLACEHOLDER

@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-05T19:27:43+00:00",
+ "generado": "2026-12-05T19:54:36+00:00",
  "promos": [
   {
    "id": "aca:aca-10pcdescuento-d",
@@ -2753,6 +2753,7 @@
    "fuente": "icbc",
    "titulo": "50% de ahorro en primera compra en ICBC Mall",
    "comercio": "ICBC Mall",
+   "rubro": "hogar",
    "porcentaje": 50.0,
    "emisores": [
     "icbc"
@@ -2761,8 +2762,7 @@
     "online"
    ],
    "url": "https://mall.icbc.com.ar/",
-   "condiciones": "Error 403 The request could not be satisfied.",
-   "verificada": true
+   "condiciones": "Válido para la primera compra en ICBC Mall."
   },
   {
    "id": "icbc:malba-20pcdescuento-d0123456-icbc",
@@ -2808,8 +2808,7 @@
     "icbc"
    ],
    "canales": [
-    "presencial",
-    "online"
+    "presencial"
    ],
    "url": "https://www.icbc.com.ar/personas/como-ayudarte/lifestyle/malba",
    "condiciones": "Todos los días, 10% de ahorro en Tienda Malba con tarjetas ICBC."
@@ -8414,7 +8413,8 @@
     "online"
    ],
    "url": "https://www.naranjax.com/promociones",
-   "condiciones": "Especial"
+   "condiciones": "Especial",
+   "_faltas": 1
   },
   {
    "id": "naranjax:aerolineas-argentinas-p6ccuotas-d0123456-naranjax",
@@ -8436,12 +8436,15 @@
    "emisores": [
     "naranjax"
    ],
+   "tipos_tarjeta": [
+    "credito"
+   ],
    "canales": [
     "presencial",
     "online"
    ],
    "url": "https://www.naranjax.com/promociones",
-   "_faltas": 1
+   "condiciones": "Especial"
   },
   {
    "id": "naranjax:andesmar-10p6cdescuento-d-naranjax",
@@ -8461,7 +8464,8 @@
     "presencial",
     "online"
    ],
-   "url": "https://www.naranjax.com/promociones"
+   "url": "https://www.naranjax.com/promociones",
+   "_faltas": 1
   },
   {
    "id": "naranjax:andesmar-10p6cdescuento-d0123456-naranjax",
@@ -8483,12 +8487,43 @@
    "emisores": [
     "naranjax"
    ],
+   "tipos_tarjeta": [
+    "credito"
+   ],
    "canales": [
     "presencial",
     "online"
    ],
-   "url": "https://www.naranjax.com/promociones",
-   "_faltas": 1
+   "url": "https://www.naranjax.com/promociones"
+  },
+  {
+   "id": "naranjax:cannon-p14ccuotas-d0123456-naranjax",
+   "fuente": "naranjax",
+   "titulo": "Hasta 14 cuotas cero interés en Cannon",
+   "comercio": "Cannon",
+   "rubro": "hogar",
+   "tipo": "cuotas",
+   "cuotas_sin_interes": 14,
+   "dias": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "emisores": [
+    "naranjax"
+   ],
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "url": "https://www.naranjax.com/promociones"
   },
   {
    "id": "naranjax:casa-del-audio-p14ccuotas-d-naranjax",
@@ -8509,7 +8544,8 @@
     "online"
    ],
    "url": "https://www.naranjax.com/promociones",
-   "condiciones": "Black friday"
+   "condiciones": "Black friday",
+   "_faltas": 1
   },
   {
    "id": "naranjax:casa-del-audio-p14ccuotas-d0123456-naranjax",
@@ -8531,13 +8567,15 @@
    "emisores": [
     "naranjax"
    ],
+   "tipos_tarjeta": [
+    "credito"
+   ],
    "canales": [
     "presencial",
     "online"
    ],
    "url": "https://www.naranjax.com/promociones",
-   "condiciones": "Black friday",
-   "_faltas": 1
+   "condiciones": "Black friday"
   },
   {
    "id": "naranjax:cata-10p6cdescuento-d-naranjax",
@@ -8557,14 +8595,14 @@
     "presencial",
     "online"
    ],
-   "url": "https://www.naranjax.com/promociones"
+   "url": "https://www.naranjax.com/promociones",
+   "_faltas": 1
   },
   {
    "id": "naranjax:cata-10p6cdescuento-d0123456-naranjax",
    "fuente": "naranjax",
    "titulo": "10% off y 6 cuotas cero interés en Cata",
    "comercio": "Cata",
-   "rubro": "transporte",
    "porcentaje": 10.0,
    "cuotas_sin_interes": 6,
    "dias": [
@@ -8579,12 +8617,14 @@
    "emisores": [
     "naranjax"
    ],
+   "tipos_tarjeta": [
+    "credito"
+   ],
    "canales": [
     "presencial",
     "online"
    ],
-   "url": "https://www.naranjax.com/promociones",
-   "_faltas": 1
+   "url": "https://www.naranjax.com/promociones"
   },
   {
    "id": "naranjax:cetrogar-p18ccuotas-d-naranjax",
@@ -8605,7 +8645,8 @@
     "online"
    ],
    "url": "https://www.naranjax.com/promociones",
-   "condiciones": "Black friday"
+   "condiciones": "Black friday",
+   "_faltas": 1
   },
   {
    "id": "naranjax:cetrogar-p18ccuotas-d0123456-naranjax",
@@ -8627,13 +8668,15 @@
    "emisores": [
     "naranjax"
    ],
+   "tipos_tarjeta": [
+    "credito"
+   ],
    "canales": [
     "presencial",
     "online"
    ],
    "url": "https://www.naranjax.com/promociones",
-   "condiciones": "Black friday",
-   "_faltas": 1
+   "condiciones": "Black friday"
   },
   {
    "id": "naranjax:chevallier-10p6cdescuento-d-naranjax",
@@ -8653,7 +8696,8 @@
     "presencial",
     "online"
    ],
-   "url": "https://www.naranjax.com/promociones"
+   "url": "https://www.naranjax.com/promociones",
+   "_faltas": 1
   },
   {
    "id": "naranjax:chevallier-10p6cdescuento-d0123456-naranjax",
@@ -8675,12 +8719,14 @@
    "emisores": [
     "naranjax"
    ],
+   "tipos_tarjeta": [
+    "credito"
+   ],
    "canales": [
     "presencial",
     "online"
    ],
-   "url": "https://www.naranjax.com/promociones",
-   "_faltas": 1
+   "url": "https://www.naranjax.com/promociones"
   },
   {
    "id": "naranjax:cinemark-pc2x1-d0123456-naranjax",
@@ -8705,8 +8751,7 @@
     "presencial",
     "online"
    ],
-   "url": "https://www.naranjax.com/",
-   "_faltas": 1
+   "url": "https://www.naranjax.com/"
   },
   {
    "id": "naranjax:comercios-adheridos-25pcdescuento-d-naranjax",
@@ -8722,8 +8767,7 @@
     "presencial",
     "online"
    ],
-   "url": "https://www.naranjax.com/",
-   "_faltas": 1
+   "url": "https://www.naranjax.com/"
   },
   {
    "id": "naranjax:comercios-adheridos-p12ccuotas-d-naranjax",
@@ -8740,8 +8784,7 @@
     "presencial",
     "online"
    ],
-   "url": "https://www.naranjax.com/",
-   "_faltas": 1
+   "url": "https://www.naranjax.com/"
   },
   {
    "id": "naranjax:comercios-adheridos-p3ccuotas-d-naranjax",
@@ -8762,7 +8805,8 @@
     "online"
    ],
    "url": "https://www.naranjax.com/promociones",
-   "condiciones": "Plan Z"
+   "condiciones": "Plan Z",
+   "_faltas": 1
   },
   {
    "id": "naranjax:comercios-adheridos-p3ccuotas-d0123456-naranjax",
@@ -8784,13 +8828,73 @@
    "emisores": [
     "naranjax"
    ],
+   "tipos_tarjeta": [
+    "credito"
+   ],
    "canales": [
     "presencial",
     "online"
    ],
    "url": "https://www.naranjax.com/promociones",
-   "condiciones": "Plan Z",
-   "_faltas": 1
+   "condiciones": "Plan Z"
+  },
+  {
+   "id": "naranjax:el-norte-10p6cdescuento-d0123456-naranjax",
+   "fuente": "naranjax",
+   "titulo": "10% off y 6 cuotas cero interés en El Norte",
+   "comercio": "El Norte",
+   "rubro": "transporte",
+   "porcentaje": 10.0,
+   "cuotas_sin_interes": 6,
+   "dias": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "emisores": [
+    "naranjax"
+   ],
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "url": "https://www.naranjax.com/promociones"
+  },
+  {
+   "id": "naranjax:el-practico-10p6cdescuento-d0123456-naranjax",
+   "fuente": "naranjax",
+   "titulo": "10% off y 6 cuotas cero interés en El Práctico",
+   "comercio": "El Práctico",
+   "rubro": "transporte",
+   "porcentaje": 10.0,
+   "cuotas_sin_interes": 6,
+   "dias": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "emisores": [
+    "naranjax"
+   ],
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "url": "https://www.naranjax.com/promociones"
   },
   {
    "id": "naranjax:essen-p18ccuotas-d-naranjax",
@@ -8810,7 +8914,8 @@
     "presencial",
     "online"
    ],
-   "url": "https://www.naranjax.com/promociones"
+   "url": "https://www.naranjax.com/promociones",
+   "_faltas": 1
   },
   {
    "id": "naranjax:essen-p18ccuotas-d0123456-naranjax",
@@ -8832,12 +8937,14 @@
    "emisores": [
     "naranjax"
    ],
+   "tipos_tarjeta": [
+    "credito"
+   ],
    "canales": [
     "presencial",
     "online"
    ],
-   "url": "https://www.naranjax.com/promociones",
-   "_faltas": 1
+   "url": "https://www.naranjax.com/promociones"
   },
   {
    "id": "naranjax:exit-20p6cdescuento-d-naranjax",
@@ -8878,32 +8985,6 @@
     "presencial",
     "online"
    ],
-   "url": "https://www.naranjax.com/promociones"
-  },
-  {
-   "id": "naranjax:flecha-bus-10p6cdescuento-d0123456-naranjax",
-   "fuente": "naranjax",
-   "titulo": "10% off y 6 cuotas cero interés en Flecha Bus",
-   "comercio": "Flecha Bus",
-   "rubro": "transporte",
-   "porcentaje": 10.0,
-   "cuotas_sin_interes": 6,
-   "dias": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
-   ],
-   "emisores": [
-    "naranjax"
-   ],
-   "canales": [
-    "presencial",
-    "online"
-   ],
    "url": "https://www.naranjax.com/promociones",
    "_faltas": 1
   },
@@ -8926,7 +9007,8 @@
     "online"
    ],
    "url": "https://www.naranjax.com/promociones",
-   "condiciones": "Black friday"
+   "condiciones": "Black friday",
+   "_faltas": 1
   },
   {
    "id": "naranjax:fravega-p18ccuotas-d0123456-naranjax",
@@ -8948,13 +9030,15 @@
    "emisores": [
     "naranjax"
    ],
+   "tipos_tarjeta": [
+    "credito"
+   ],
    "canales": [
     "presencial",
     "online"
    ],
    "url": "https://www.naranjax.com/promociones",
-   "condiciones": "Black friday",
-   "_faltas": 1
+   "condiciones": "Black friday"
   },
   {
    "id": "naranjax:general-urquiza-transportes-10p6cdescuento-d-naranjax",
@@ -8969,32 +9053,6 @@
    ],
    "tipos_tarjeta": [
     "credito"
-   ],
-   "canales": [
-    "presencial",
-    "online"
-   ],
-   "url": "https://www.naranjax.com/promociones"
-  },
-  {
-   "id": "naranjax:general-urquiza-transportes-10p6cdescuento-d0123456-naranjax",
-   "fuente": "naranjax",
-   "titulo": "10% off y 6 cuotas cero interés en General Urquiza Transportes",
-   "comercio": "General Urquiza Transportes",
-   "rubro": "transporte",
-   "porcentaje": 10.0,
-   "cuotas_sin_interes": 6,
-   "dias": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
-   ],
-   "emisores": [
-    "naranjax"
    ],
    "canales": [
     "presencial",
@@ -9021,7 +9079,8 @@
     "presencial",
     "online"
    ],
-   "url": "https://www.naranjax.com/promociones"
+   "url": "https://www.naranjax.com/promociones",
+   "_faltas": 1
   },
   {
    "id": "naranjax:la-cardeuse-p12ccuotas-d0123456-naranjax",
@@ -9043,12 +9102,14 @@
    "emisores": [
     "naranjax"
    ],
+   "tipos_tarjeta": [
+    "credito"
+   ],
    "canales": [
     "presencial",
     "online"
    ],
-   "url": "https://www.naranjax.com/promociones",
-   "_faltas": 1
+   "url": "https://www.naranjax.com/promociones"
   },
   {
    "id": "naranjax:la-martina-25pcdescuento-d-naranjax",
@@ -9088,7 +9149,8 @@
     "presencial",
     "online"
    ],
-   "url": "https://www.naranjax.com/promociones"
+   "url": "https://www.naranjax.com/promociones",
+   "_faltas": 1
   },
   {
    "id": "naranjax:la-veloz-del-norte-10p6cdescuento-d0123456-naranjax",
@@ -9110,12 +9172,14 @@
    "emisores": [
     "naranjax"
    ],
+   "tipos_tarjeta": [
+    "credito"
+   ],
    "canales": [
     "presencial",
     "online"
    ],
-   "url": "https://www.naranjax.com/promociones",
-   "_faltas": 1
+   "url": "https://www.naranjax.com/promociones"
   },
   {
    "id": "naranjax:masonline-20pcdescuento-d-naranjax",
@@ -9133,7 +9197,8 @@
    "canales": [
     "online"
    ],
-   "url": "https://www.naranjax.com/promociones"
+   "url": "https://www.naranjax.com/promociones",
+   "_faltas": 1
   },
   {
    "id": "naranjax:masonline-20pcdescuento-d0123456-naranjax",
@@ -9154,11 +9219,13 @@
    "emisores": [
     "naranjax"
    ],
+   "tipos_tarjeta": [
+    "credito"
+   ],
    "canales": [
     "online"
    ],
-   "url": "https://www.naranjax.com/promociones",
-   "_faltas": 1
+   "url": "https://www.naranjax.com/promociones"
   },
   {
    "id": "naranjax:mcdonalds-30pcdescuento-d-naranjax",
@@ -9174,8 +9241,7 @@
     "presencial",
     "online"
    ],
-   "url": "https://www.naranjax.com/",
-   "_faltas": 1
+   "url": "https://www.naranjax.com/"
   },
   {
    "id": "naranjax:megatone-online-p18ccuotas-d-naranjax",
@@ -9195,7 +9261,8 @@
     "online"
    ],
    "url": "https://www.naranjax.com/promociones",
-   "condiciones": "Black friday"
+   "condiciones": "Black friday",
+   "_faltas": 1
   },
   {
    "id": "naranjax:megatone-p18ccuotas-d-naranjax",
@@ -9216,7 +9283,8 @@
     "online"
    ],
    "url": "https://www.naranjax.com/promociones",
-   "condiciones": "Black friday"
+   "condiciones": "Black friday",
+   "_faltas": 1
   },
   {
    "id": "naranjax:megatone-p18ccuotas-d0123456-naranjax",
@@ -9238,13 +9306,15 @@
    "emisores": [
     "naranjax"
    ],
+   "tipos_tarjeta": [
+    "credito"
+   ],
    "canales": [
     "presencial",
     "online"
    ],
    "url": "https://www.naranjax.com/promociones",
-   "condiciones": "Black friday",
-   "_faltas": 1
+   "condiciones": "Black friday"
   },
   {
    "id": "naranjax:naldo-online-p18ccuotas-d-naranjax",
@@ -9264,7 +9334,8 @@
     "online"
    ],
    "url": "https://www.naranjax.com/promociones",
-   "condiciones": "Black friday"
+   "condiciones": "Black friday",
+   "_faltas": 1
   },
   {
    "id": "naranjax:naldo-p18ccuotas-d-naranjax",
@@ -9285,7 +9356,8 @@
     "online"
    ],
    "url": "https://www.naranjax.com/promociones",
-   "condiciones": "Black friday"
+   "condiciones": "Black friday",
+   "_faltas": 1
   },
   {
    "id": "naranjax:naldo-p18ccuotas-d0123456-naranjax",
@@ -9307,13 +9379,15 @@
    "emisores": [
     "naranjax"
    ],
+   "tipos_tarjeta": [
+    "credito"
+   ],
    "canales": [
     "presencial",
     "online"
    ],
    "url": "https://www.naranjax.com/promociones",
-   "condiciones": "Black friday",
-   "_faltas": 1
+   "condiciones": "Black friday"
   },
   {
    "id": "naranjax:on-city-p18ccuotas-d-naranjax",
@@ -9334,7 +9408,8 @@
     "online"
    ],
    "url": "https://www.naranjax.com/promociones",
-   "condiciones": "Black friday"
+   "condiciones": "Black friday",
+   "_faltas": 1
   },
   {
    "id": "naranjax:on-city-p18ccuotas-d0123456-naranjax",
@@ -9356,13 +9431,15 @@
    "emisores": [
     "naranjax"
    ],
+   "tipos_tarjeta": [
+    "credito"
+   ],
    "canales": [
     "presencial",
     "online"
    ],
    "url": "https://www.naranjax.com/promociones",
-   "condiciones": "Black friday",
-   "_faltas": 1
+   "condiciones": "Black friday"
   },
   {
    "id": "naranjax:piero-p14ccuotas-d-naranjax",
@@ -9382,7 +9459,8 @@
     "presencial",
     "online"
    ],
-   "url": "https://www.naranjax.com/promociones"
+   "url": "https://www.naranjax.com/promociones",
+   "_faltas": 1
   },
   {
    "id": "naranjax:piero-p14ccuotas-d0123456-naranjax",
@@ -9404,12 +9482,14 @@
    "emisores": [
     "naranjax"
    ],
+   "tipos_tarjeta": [
+    "credito"
+   ],
    "canales": [
     "presencial",
     "online"
    ],
-   "url": "https://www.naranjax.com/promociones",
-   "_faltas": 1
+   "url": "https://www.naranjax.com/promociones"
   },
   {
    "id": "naranjax:plusmar-10p6cdescuento-d-naranjax",
@@ -9429,7 +9509,8 @@
     "presencial",
     "online"
    ],
-   "url": "https://www.naranjax.com/promociones"
+   "url": "https://www.naranjax.com/promociones",
+   "_faltas": 1
   },
   {
    "id": "naranjax:plusmar-10p6cdescuento-d0123456-naranjax",
@@ -9451,12 +9532,14 @@
    "emisores": [
     "naranjax"
    ],
+   "tipos_tarjeta": [
+    "credito"
+   ],
    "canales": [
     "presencial",
     "online"
    ],
-   "url": "https://www.naranjax.com/promociones",
-   "_faltas": 1
+   "url": "https://www.naranjax.com/promociones"
   },
   {
    "id": "naranjax:punto-deportivo-p8ccuotas-d-naranjax",
@@ -9476,7 +9559,8 @@
     "presencial",
     "online"
    ],
-   "url": "https://www.naranjax.com/promociones"
+   "url": "https://www.naranjax.com/promociones",
+   "_faltas": 1
   },
   {
    "id": "naranjax:punto-deportivo-p8ccuotas-d0123456-naranjax",
@@ -9498,12 +9582,14 @@
    "emisores": [
     "naranjax"
    ],
+   "tipos_tarjeta": [
+    "credito"
+   ],
    "canales": [
     "presencial",
     "online"
    ],
-   "url": "https://www.naranjax.com/promociones",
-   "_faltas": 1
+   "url": "https://www.naranjax.com/promociones"
   },
   {
    "id": "naranjax:rosen-p14ccuotas-d-naranjax",
@@ -9523,7 +9609,8 @@
     "presencial",
     "online"
    ],
-   "url": "https://www.naranjax.com/promociones"
+   "url": "https://www.naranjax.com/promociones",
+   "_faltas": 1
   },
   {
    "id": "naranjax:rosen-p14ccuotas-d0123456-naranjax",
@@ -9545,12 +9632,14 @@
    "emisores": [
     "naranjax"
    ],
+   "tipos_tarjeta": [
+    "credito"
+   ],
    "canales": [
     "presencial",
     "online"
    ],
-   "url": "https://www.naranjax.com/promociones",
-   "_faltas": 1
+   "url": "https://www.naranjax.com/promociones"
   },
   {
    "id": "naranjax:selu-len-sa-p5ccuotas-d-naranjax",
@@ -9571,13 +9660,14 @@
     "online"
    ],
    "url": "https://www.naranjax.com/promociones",
-   "condiciones": "Black friday"
+   "condiciones": "Black friday",
+   "_faltas": 1
   },
   {
-   "id": "naranjax:selu-len-sa-p5ccuotas-d0123456-naranjax",
+   "id": "naranjax:selu-p5ccuotas-d0123456-naranjax",
    "fuente": "naranjax",
-   "titulo": "Hasta 5 cuotas cero interés en Selu Len Sa.",
-   "comercio": "Selu Len Sa.",
+   "titulo": "Hasta 5 cuotas cero interés en Selu",
+   "comercio": "Selu",
    "rubro": "indumentaria",
    "tipo": "cuotas",
    "cuotas_sin_interes": 5,
@@ -9593,13 +9683,15 @@
    "emisores": [
     "naranjax"
    ],
+   "tipos_tarjeta": [
+    "credito"
+   ],
    "canales": [
     "presencial",
     "online"
    ],
    "url": "https://www.naranjax.com/promociones",
-   "condiciones": "Black friday",
-   "_faltas": 1
+   "condiciones": "Black friday"
   },
   {
    "id": "naranjax:seven-sport-20p6cdescuento-d-naranjax",
@@ -9643,8 +9735,7 @@
     "presencial",
     "online"
    ],
-   "url": "https://www.naranjax.com/promociones",
-   "condiciones": "Los martes"
+   "url": "https://www.naranjax.com/promociones"
   },
   {
    "id": "naranjax:showsport-10p5cdescuento-d-naranjax",
@@ -9686,7 +9777,8 @@
     "online"
    ],
    "url": "https://www.naranjax.com/promociones",
-   "condiciones": "Black friday"
+   "condiciones": "Black friday",
+   "_faltas": 1
   },
   {
    "id": "naranjax:simmons-p18ccuotas-d0123456-naranjax",
@@ -9708,13 +9800,15 @@
    "emisores": [
     "naranjax"
    ],
+   "tipos_tarjeta": [
+    "credito"
+   ],
    "canales": [
     "presencial",
     "online"
    ],
    "url": "https://www.naranjax.com/promociones",
-   "condiciones": "Black friday",
-   "_faltas": 1
+   "condiciones": "Black friday"
   },
   {
    "id": "naranjax:suavegom-p14ccuotas-d-naranjax",
@@ -9734,7 +9828,8 @@
     "presencial",
     "online"
    ],
-   "url": "https://www.naranjax.com/promociones"
+   "url": "https://www.naranjax.com/promociones",
+   "_faltas": 1
   },
   {
    "id": "naranjax:suavegom-p14ccuotas-d0123456-naranjax",
@@ -9756,12 +9851,14 @@
    "emisores": [
     "naranjax"
    ],
+   "tipos_tarjeta": [
+    "credito"
+   ],
    "canales": [
     "presencial",
     "online"
    ],
-   "url": "https://www.naranjax.com/promociones",
-   "_faltas": 1
+   "url": "https://www.naranjax.com/promociones"
   },
   {
    "id": "naranjax:suavestar-p14ccuotas-d-naranjax",
@@ -9781,14 +9878,15 @@
     "presencial",
     "online"
    ],
-   "url": "https://www.naranjax.com/promociones"
+   "url": "https://www.naranjax.com/promociones",
+   "_faltas": 1
   },
   {
-   "id": "naranjax:suavestar-p14ccuotas-d0123456-naranjax",
+   "id": "naranjax:tecno-compro-p14ccuotas-d0123456-naranjax",
    "fuente": "naranjax",
-   "titulo": "Hasta 14 cuotas cero interés en Suavestar",
-   "comercio": "Suavestar",
-   "rubro": "hogar",
+   "titulo": "Hasta 14 cuotas cero interés en Tecno Compro",
+   "comercio": "Tecno Compro",
+   "rubro": "electro",
    "tipo": "cuotas",
    "cuotas_sin_interes": 14,
    "dias": [
@@ -9803,12 +9901,15 @@
    "emisores": [
     "naranjax"
    ],
+   "tipos_tarjeta": [
+    "credito"
+   ],
    "canales": [
     "presencial",
     "online"
    ],
    "url": "https://www.naranjax.com/promociones",
-   "_faltas": 1
+   "condiciones": "Black friday"
   },
   {
    "id": "naranjax:vaypol-p5ccuotas-d-naranjax",
@@ -9828,7 +9929,8 @@
     "presencial",
     "online"
    ],
-   "url": "https://www.naranjax.com/promociones"
+   "url": "https://www.naranjax.com/promociones",
+   "_faltas": 1
   },
   {
    "id": "naranjax:vea-20pcdescuento-d-naranjax",
@@ -9846,7 +9948,8 @@
    "canales": [
     "online"
    ],
-   "url": "https://www.naranjax.com/promociones"
+   "url": "https://www.naranjax.com/promociones",
+   "_faltas": 1
   },
   {
    "id": "naranjax:vea-20pcdescuento-d0123456-naranjax",
@@ -9867,11 +9970,13 @@
    "emisores": [
     "naranjax"
    ],
+   "tipos_tarjeta": [
+    "credito"
+   ],
    "canales": [
     "online"
    ],
-   "url": "https://www.naranjax.com/promociones",
-   "_faltas": 1
+   "url": "https://www.naranjax.com/promociones"
   },
   {
    "id": "naranjax:viajes-naranja-x-p12ccuotas-d0123456-naranjax",
@@ -9893,12 +9998,14 @@
    "emisores": [
     "naranjax"
    ],
+   "tipos_tarjeta": [
+    "credito"
+   ],
    "canales": [
     "presencial",
     "online"
    ],
-   "url": "https://www.naranjax.com/promociones",
-   "_faltas": 1
+   "url": "https://www.naranjax.com/promociones"
   },
   {
    "id": "naranjax:viajes-naranjax-p12ccuotas-d-naranjax",
@@ -9918,7 +10025,8 @@
     "presencial",
     "online"
    ],
-   "url": "https://www.naranjax.com/promociones"
+   "url": "https://www.naranjax.com/promociones",
+   "_faltas": 1
   },
   {
    "id": "naranjax:zenit-10p6cdescuento-d-naranjax",
@@ -9933,32 +10041,6 @@
    ],
    "tipos_tarjeta": [
     "credito"
-   ],
-   "canales": [
-    "presencial",
-    "online"
-   ],
-   "url": "https://www.naranjax.com/promociones"
-  },
-  {
-   "id": "naranjax:zenit-10p6cdescuento-d0123456-naranjax",
-   "fuente": "naranjax",
-   "titulo": "10% off y 6 cuotas cero interés en Zenit",
-   "comercio": "Zenit",
-   "rubro": "indumentaria",
-   "porcentaje": 10.0,
-   "cuotas_sin_interes": 6,
-   "dias": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
-   ],
-   "emisores": [
-    "naranjax"
    ],
    "canales": [
     "presencial",

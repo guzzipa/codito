@@ -237,7 +237,7 @@
   "fecha": "2026-12-05",
   "hash": "b9d2f0b38f0ff510"
  },
- "osde:sportclub-20pcdescuento-d": {
+ "osde:sportclub-plan-total-mensual-20pcdescuento-d": {
   "campos": {
    "acumulable": false,
    "canales": [
@@ -245,7 +245,7 @@
    ],
    "comercio": "SportClub",
    "compra_minima": null,
-   "condiciones": "Descuento del 20% en la cuota mensual del Plan Total Mensual al contratar online. No acumulable, no aplica a productos en promoción. Pago con tarjeta de crédito por débito automático.",
+   "condiciones": "Descuento exclusivo para contratación online. Pago con tarjeta de crédito por débito automático. No acumulable.",
    "cuotas_sin_interes": null,
    "dias": [],
    "emisores": [],
@@ -255,7 +255,9 @@
    "segmentos": [],
    "sin_tope": true,
    "tipo": "descuento",
-   "tipos_tarjeta": "credito",
+   "tipos_tarjeta": [
+    "credito"
+   ],
    "titulo": "SportClub - Plan Total Mensual",
    "tope_monto": null,
    "tope_periodo": null,

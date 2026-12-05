@@ -1,4 +1,36 @@
 {
+ "movistarclub:movistar-11p12ccuotas-d": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Movistar",
+   "compra_minima": null,
+   "condiciones": "11% off pagando con tarjeta. Hasta 12 cuotas sin interés.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 11,
+   "redes": [],
+   "rubro": "electro",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "XIAOMI Redmi 15C 256GB",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "d1ba1362b088bb7f"
+ },
  "movistarclub:movistar-14p12ccuotas-d": {
   "campos": {
    "acumulable": null,
@@ -152,6 +184,37 @@
   "fecha": "2026-12-05",
   "hash": "e0378a761d324d31"
  },
+ "movistarclub:movistar-30p12ccuotas-d": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Movistar",
+   "compra_minima": null,
+   "condiciones": "Hasta 12 cuotas sin interés y 30% off pagando con tarjeta.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 30,
+   "redes": [],
+   "rubro": "electro",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "XIAOMI Redmi 14C 256GB",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "0bd645d93976bd51"
+ },
  "movistarclub:movistar-32p12ccuotas-d": {
   "campos": {
    "acumulable": null,
@@ -180,6 +243,38 @@
   },
   "fecha": "2026-12-05",
   "hash": "e19bc3f0913d5837"
+ },
+ "movistarclub:movistar-35p12ccuotas-d": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online",
+    "presencial"
+   ],
+   "comercio": "Movistar",
+   "compra_minima": null,
+   "condiciones": "35% off y hasta 12 cuotas sin interés pagando con tarjeta.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 35,
+   "redes": [],
+   "rubro": "electro",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "TCL K70 5G 128GB",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "dcaa89108d6e2eb0"
  },
  "movistarclub:movistar-37p12ccuotas-d": {
   "campos": {
@@ -211,5 +306,34 @@
   },
   "fecha": "2026-12-05",
   "hash": "396a7af18cc14e28"
+ },
+ "movistarclub:movistar-p12ccuotas-d": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Movistar",
+   "compra_minima": null,
+   "condiciones": "Ofertas de celulares en Tienda Movistar.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": null,
+   "redes": [],
+   "rubro": "electro",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [],
+   "titulo": "Cuotas sin interés en celulares seleccionados",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "b88dac4679d743f8"
  }
 }

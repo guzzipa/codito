@@ -822,6 +822,37 @@
   "fecha": "2026-12-05",
   "hash": "61cd45d9923a3959"
  },
+ "modo:12-vueltaalcole-utiles-uniformes-galicia-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": "Hasta 12 cuotas sin interés. Válido online del 01/12/26 al 31/03/27.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": null,
+   "redes": [],
+   "rubro": "jugueterias_librerias",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Hasta 12 cuotas sin interés en útiles y uniformes",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-01",
+   "vigencia_hasta": "2027-03-31",
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "61cd45d9923a3959"
+ },
  "modo:12csi-almundo-galicia-oct26": {
   "campos": {
    "acumulable": null,
@@ -885,6 +916,33 @@
   },
   "fecha": "2026-12-05",
   "hash": "11192b749858eba1"
+ },
+ "modo:12csi-electro-santander-cyber-nov26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [],
+   "comercio": null,
+   "compra_minima": null,
+   "condiciones": null,
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": null,
+   "redes": [],
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": null,
+   "tipo": null,
+   "tipos_tarjeta": [],
+   "titulo": null,
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "daf49ac07cbdc93a"
  },
  "modo:12csi-essen-bbva-online-nov26": {
   "campos": {
@@ -1232,6 +1290,37 @@
   "fecha": "2026-12-05",
   "hash": "daf49ac07cbdc93a"
  },
+ "modo:12csi-vuelos-bnaviajes-bna-nov261": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "BNA viajes",
+   "compra_minima": null,
+   "condiciones": "12 cuotas sin interés en compras online con tarjetas de crédito y dinero en cuenta.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": null,
+   "redes": [],
+   "rubro": null,
+   "segmentos": null,
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "12 cuotas sin interés",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-11-05",
+   "vigencia_hasta": "2026-11-09",
+   "zonas": null
+  },
+  "fecha": "2026-12-05",
+  "hash": "0610db2dfc3ea3a0"
+ },
  "modo:15-6csi-perfumerias-ddm-bbva-oct26": {
   "campos": {
    "acumulable": null,
@@ -1339,6 +1428,43 @@
   "fecha": "2026-12-05",
   "hash": "207ac2ee30762dcd"
  },
+ "modo:15-combustible-galicia-nov26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": "Aplica pagando a través de MODO con tarjetas de crédito Mastercard de Banco Galicia. Exclusivo cartera Éminent.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [
+    "galicia"
+   ],
+   "porcentaje": 15,
+   "redes": [
+    "mastercard"
+   ],
+   "rubro": "combustible",
+   "segmentos": [
+    "eminent"
+   ],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "15% de reintegro",
+   "tope_monto": 15000,
+   "tope_periodo": "mes",
+   "vigencia_desde": "2026-11-10",
+   "vigencia_hasta": "2026-11-10",
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "d6d030ba00f3ffea"
+ },
  "modo:15-farmacias-galicia-dic26": {
   "campos": {
    "acumulable": null,
@@ -1377,6 +1503,142 @@
   },
   "fecha": "2026-12-05",
   "hash": "d5695ebbf202cdc7"
+ },
+ "modo:1500-r-bna-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": null,
+   "compra_minima": 1500,
+   "condiciones": "Reintegro de $1500 por usuario por pago al usar tarjetas Visa o Mastercard del Banco Nación en compras de mínimo $1500 en cualquier día, presencial u online, con tope de $1500.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [
+    "nacion"
+   ],
+   "porcentaje": null,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": null,
+   "segmentos": null,
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "$1500 de reintegro",
+   "tope_monto": 1500,
+   "tope_periodo": "compra",
+   "vigencia_desde": "2026-12-07",
+   "vigencia_hasta": "2026-12-13",
+   "zonas": null
+  },
+  "fecha": "2026-12-05",
+  "hash": "c2723a13507aa1b3"
+ },
+ "modo:15csi-cyber-samsung-galicia-nov26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [],
+   "comercio": null,
+   "compra_minima": null,
+   "condiciones": "Promoción no disponible. Podés explorar las promos activas que tenemos para vos.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": null,
+   "redes": [],
+   "rubro": "otros",
+   "segmentos": [],
+   "sin_tope": null,
+   "tipo": "otro",
+   "tipos_tarjeta": [],
+   "titulo": "Promoción no disponible",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "daf49ac07cbdc93a"
+ },
+ "modo:15csi-galicia-bf-electro-nov26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": "Realizando una compra con tus tarjetas de crédito Visa, Mastercard y/o American Express, a través de MODO en tiendas online adheridas.",
+   "cuotas_sin_interes": 15,
+   "dias": [],
+   "emisores": [
+    "galicia"
+   ],
+   "porcentaje": null,
+   "redes": [
+    "visa",
+    "mastercard",
+    "amex"
+   ],
+   "rubro": "electro",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Black Friday con Galicia - Hasta 15 cuotas sin interés",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-11-26",
+   "vigencia_hasta": "2026-12-08",
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "277e2e19832e8d13"
+ },
+ "modo:18-almundo-eminent-galicia-nov26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Almundo",
+   "compra_minima": null,
+   "condiciones": "Hasta 18 cuotas sin interés en Almundo pagando con Galicia.",
+   "cuotas_sin_interes": 18,
+   "dias": [],
+   "emisores": [
+    "galicia"
+   ],
+   "porcentaje": null,
+   "redes": [],
+   "rubro": "turismo",
+   "segmentos": [
+    "eminent"
+   ],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Hasta 18 cuotas sin interés en Almundo con Galicia",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-11-23",
+   "vigencia_hasta": "2026-11-29",
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "87377fa2f2d2f2a7"
  },
  "modo:18-blackfriday-electro-galicia-nov26": {
   "campos": {
@@ -1437,6 +1699,167 @@
   "fecha": "2026-12-05",
   "hash": "daf49ac07cbdc93a"
  },
+ "modo:18-pintureriasrex-galicia-oct26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Pinturerías Rex",
+   "compra_minima": null,
+   "condiciones": "3, 6, 9, 12, 15 y 18 cuotas sin interés. Aplica todos los días. Modalidad de uso online. Vigencia del 13/10/26 al 30/11/26.",
+   "cuotas_sin_interes": 18,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": null,
+   "redes": [],
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "18 cuotas sin interés",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-10-13",
+   "vigencia_hasta": "2026-11-30",
+   "zonas": null
+  },
+  "fecha": "2026-12-05",
+  "hash": "3ef4c2ca689c4a43"
+ },
+ "modo:18csi-cyber-galicia-nov26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": "Realizando una compra con tus tarjetas de crédito Visa, Mastercard y/o American Express del Banco Galicia, a través de MODO.",
+   "cuotas_sin_interes": 18,
+   "dias": [],
+   "emisores": [
+    "galicia"
+   ],
+   "porcentaje": null,
+   "redes": [
+    "visa",
+    "mastercard",
+    "amex"
+   ],
+   "rubro": "otros",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Cyber con Galicia",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-11-02",
+   "vigencia_hasta": "2026-11-09",
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "84c5c59b0dbcbb75"
+ },
+ "modo:18csi-ddm-electro-galicia-oct26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [],
+   "comercio": null,
+   "compra_minima": null,
+   "condiciones": null,
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": null,
+   "redes": [],
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": null,
+   "tipo": null,
+   "tipos_tarjeta": [],
+   "titulo": null,
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "daf49ac07cbdc93a"
+ },
+ "modo:18csi-macstation-eminent-galicia-oct26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "MacStation",
+   "compra_minima": null,
+   "condiciones": "Cuotas sin interés en todas las tarjetas de crédito de Galicia, válido todos los días, modalidad online, del 10/10/26 al 18/10/26.",
+   "cuotas_sin_interes": 18,
+   "dias": [],
+   "emisores": [
+    "galicia"
+   ],
+   "porcentaje": null,
+   "redes": [],
+   "rubro": "electro",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "MacStation con Galicia",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-10-10",
+   "vigencia_hasta": "2026-10-18",
+   "zonas": null
+  },
+  "fecha": "2026-12-05",
+  "hash": "65151e808bbc242c"
+ },
+ "modo:18csi-macstation-master-galicia-oct26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "MacStation",
+   "compra_minima": null,
+   "condiciones": "1,2,3,4,5,6,8,9,10,12,15 y 18 cuotas sin interés, válido todos los días, modalidad online, del 09/10/26 al 31/12/26.",
+   "cuotas_sin_interes": 18,
+   "dias": [],
+   "emisores": [
+    "galicia"
+   ],
+   "porcentaje": null,
+   "redes": null,
+   "rubro": "electro",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "MacStation con Galicia",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-10-09",
+   "vigencia_hasta": "2026-12-31",
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "27795fe30f65f577"
+ },
  "modo:18csi-psa-ddm-bbva-oct26": {
   "campos": {
    "acumulable": null,
@@ -1465,6 +1888,80 @@
   },
   "fecha": "2026-12-05",
   "hash": "daf49ac07cbdc93a"
+ },
+ "modo:20-activacion-0-30-bna-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": "Tope de reintegro $2.000 por usuario por pago. Aplica todos los días. Modalidad presencial y online. Sólo tarjetas Visa y Mastercard del Banco Nación.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [
+    "nacion"
+   ],
+   "porcentaje": 20,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": null,
+   "segmentos": null,
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "20% de reintegro",
+   "tope_monto": 2000,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-01",
+   "vigencia_hasta": "2026-12-31",
+   "zonas": null
+  },
+  "fecha": "2026-12-05",
+  "hash": "5c627c808f4f8d11"
+ },
+ "modo:20-activacion-31-90-bna-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": "Tope de reintegro $2.000 por usuario por pago. Aplica todos los días. Modalidad presencial y online. Sólo con tarjetas Visa o Mastercard del Banco Nación.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [
+    "nacion"
+   ],
+   "porcentaje": 20,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": null,
+   "segmentos": null,
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "20% de reintegro",
+   "tope_monto": 2000,
+   "tope_periodo": "compra",
+   "vigencia_desde": "2026-12-01",
+   "vigencia_hasta": "2026-12-31",
+   "zonas": null
+  },
+  "fecha": "2026-12-05",
+  "hash": "d050b68715b4de35"
  },
  "modo:20-dexter-bbva-nov26": {
   "campos": {
@@ -1840,6 +2337,44 @@
   "fecha": "2026-12-05",
   "hash": "d1a038aa61d547c2"
  },
+ "modo:20off-blackfriday-grupofarmacity-galicia-nov26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Grupo Farmacity",
+   "compra_minima": null,
+   "condiciones": "20% de reintegro y hasta 6 cuotas sin interés pagando con MODO con tarjetas de crédito Visa, Mastercard, Amex o débito Visa de Banco Galicia. Tope $20.000 por usuario.",
+   "cuotas_sin_interes": 6,
+   "dias": [],
+   "emisores": [
+    "galicia"
+   ],
+   "porcentaje": 20,
+   "redes": [
+    "visa",
+    "mastercard",
+    "amex"
+   ],
+   "rubro": "farmacias",
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "20% y hasta 6 cuotas sin interés en Grupo Farmacity con Galicia",
+   "tope_monto": 20000,
+   "tope_periodo": "vigencia",
+   "vigencia_desde": "2026-11-26",
+   "vigencia_hasta": "2026-12-02",
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "6c75756eca382197"
+ },
  "modo:20off-gastronomia-baguette-bbva-oct26": {
   "campos": {
    "acumulable": null,
@@ -2146,6 +2681,122 @@
   "fecha": "2026-12-05",
   "hash": "c739810226c3ad0e"
  },
+ "modo:25off-blackfriday-farmaplus-galicia-nov26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "FarmaPlus",
+   "compra_minima": null,
+   "condiciones": "Pagando a través de MODO con tarjetas de crédito Visa, Mastercard y/o Amex o débito Visa de Banco Galicia. Válido en la tienda online de Farmaplus.",
+   "cuotas_sin_interes": 3,
+   "dias": [],
+   "emisores": [
+    "galicia"
+   ],
+   "porcentaje": 25,
+   "redes": [
+    "visa",
+    "mastercard",
+    "amex"
+   ],
+   "rubro": "farmacias",
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "25% y hasta 3 cuotas sin interés en Farmaplus",
+   "tope_monto": 15000,
+   "tope_periodo": "vigencia",
+   "vigencia_desde": "2026-11-27",
+   "vigencia_hasta": "2026-12-02",
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "c21bdddc188b2811"
+ },
+ "modo:25off-blackfriday-grupofarmacity-galicia-nov26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Grupo Farmacity",
+   "compra_minima": null,
+   "condiciones": "Exclusivo clientes Éminent. Pagando a través de MODO con tarjetas de crédito Visa, Mastercard, AMEX o débito Visa de Galicia. Tiendas online adheridas.",
+   "cuotas_sin_interes": 6,
+   "dias": [],
+   "emisores": [
+    "galicia"
+   ],
+   "porcentaje": 25,
+   "redes": [
+    "visa",
+    "mastercard",
+    "amex"
+   ],
+   "rubro": "farmacias",
+   "segmentos": [
+    "eminent"
+   ],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "25% y hasta 6 cuotas s...",
+   "tope_monto": 40000,
+   "tope_periodo": "vigencia",
+   "vigencia_desde": "2026-11-26",
+   "vigencia_hasta": "2026-12-02",
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "2e79c2510e4d5f32"
+ },
+ "modo:25off-farmaplus-galicia-nov26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Farmaplus",
+   "compra_minima": null,
+   "condiciones": "Pagando con MODO con tarjetas de crédito Visa, Mastercard y/o Amex o débito Visa del Banco Galicia. Tienda online adherida.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [
+    "galicia"
+   ],
+   "porcentaje": 25,
+   "redes": [
+    "visa",
+    "mastercard",
+    "amex"
+   ],
+   "rubro": "farmacias",
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "Farmaplus con Galicia",
+   "tope_monto": 15000,
+   "tope_periodo": "semana",
+   "vigencia_desde": "2026-11-11",
+   "vigencia_hasta": "2026-12-31",
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "4e78a954df175368"
+ },
  "modo:2610-adidas-bbva-30off-6csi": {
   "campos": {
    "acumulable": null,
@@ -2348,6 +2999,186 @@
   },
   "fecha": "2026-12-05",
   "hash": "808dc63e9262f193"
+ },
+ "modo:2610-ddm-master-galicia-crocs-10off": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Crocs",
+   "compra_minima": null,
+   "condiciones": "Tope de reintegro $10.000 por usuario por promo. Aplica todos los días. Modalidad presencial y online. Pago con tarjeta de crédito Mastercard Galicia a través de MODO.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [
+    "galicia"
+   ],
+   "porcentaje": 10,
+   "redes": [
+    "mastercard"
+   ],
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Crocs con Galicia",
+   "tope_monto": 10000,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-10-10",
+   "vigencia_hasta": "2026-10-18",
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "21aacf4fe129a5bf"
+ },
+ "modo:2610-ddm-master-galicia-digitalsport-10off": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Digital Sport",
+   "compra_minima": null,
+   "condiciones": "10% de reintegro con tope $10.000 por usuario, válido del 10/10/26 al 18/10/26, aplicable todos los días, con tarjetas de crédito Mastercard Galicia, uso presencial y online.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [
+    "galicia"
+   ],
+   "porcentaje": 10,
+   "redes": [
+    "mastercard"
+   ],
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Digital Sport con Galicia 10% de reintegro",
+   "tope_monto": 10000,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-10-10",
+   "vigencia_hasta": "2026-10-18",
+   "zonas": null
+  },
+  "fecha": "2026-12-05",
+  "hash": "6d0a90f878457934"
+ },
+ "modo:2610-ddm-master-galicia-lazaro-10off": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Lazaro",
+   "compra_minima": null,
+   "condiciones": "10% de reintegro con tope de $10.000 por usuario, válido del 10/10/26 al 18/10/26, aplica todos los días, pago con tarjeta Mastercard Galicia vía MODO, presencial y online.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [
+    "galicia"
+   ],
+   "porcentaje": 10,
+   "redes": [
+    "mastercard"
+   ],
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Lazaro con Galicia 10% de reintegro",
+   "tope_monto": 10000,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-10-10",
+   "vigencia_hasta": "2026-10-18",
+   "zonas": null
+  },
+  "fecha": "2026-12-05",
+  "hash": "5ed95fff1094875c"
+ },
+ "modo:2610-ddm-master-galicia-opensports-10off": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": null,
+   "compra_minima": null,
+   "condiciones": "10% de reintegro con tope $10.000 por usuario, válido del 10/10/26 al 18/10/26, aplicable todos los días, con tarjetas de crédito Mastercard Galicia, uso presencial y online.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [
+    "galicia"
+   ],
+   "porcentaje": 10,
+   "redes": [
+    "mastercard"
+   ],
+   "rubro": null,
+   "segmentos": null,
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Open Sports con Galicia 10% de reintegro",
+   "tope_monto": 10000,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-10-10",
+   "vigencia_hasta": "2026-10-18",
+   "zonas": null
+  },
+  "fecha": "2026-12-05",
+  "hash": "03b0e6210a19b1bc"
+ },
+ "modo:2610-ddm-master-galicia-paruolo-10off": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Paruolo",
+   "compra_minima": null,
+   "condiciones": "10% de reintegro con tope $10.000 por usuario, válido del 10/10/26 al 18/10/26, aplicable todos los días con tarjetas Mastercard Galicia, uso presencial y online.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [
+    "galicia"
+   ],
+   "porcentaje": 10,
+   "redes": [
+    "mastercard"
+   ],
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Paruolo con Galicia 10% de reintegro",
+   "tope_monto": 10000,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-10-10",
+   "vigencia_hasta": "2026-10-18",
+   "zonas": null
+  },
+  "fecha": "2026-12-05",
+  "hash": "2f15aeb4a1dbc473"
  },
  "modo:2611-bbva-cyber-grupofarmacity-30off": {
   "campos": {
@@ -2740,6 +3571,218 @@
   "fecha": "2026-12-05",
   "hash": "9089bf03f1746c87"
  },
+ "modo:2611-galicia-cyber-tienda-eminent-18csi": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Tienda Galicia",
+   "compra_minima": null,
+   "condiciones": "Cuotas sin interés en compras online con tarjetas Visa, Mastercard o American Express del Banco Galicia Eminent, todos los días, del 02/11/26 al 09/11/26.",
+   "cuotas_sin_interes": 18,
+   "dias": [],
+   "emisores": [
+    "galicia"
+   ],
+   "porcentaje": null,
+   "redes": [
+    "visa",
+    "mastercard",
+    "amex"
+   ],
+   "rubro": null,
+   "segmentos": [
+    "eminent"
+   ],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Tienda Galicia Cyber",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-11-02",
+   "vigencia_hasta": "2026-11-09",
+   "zonas": null
+  },
+  "fecha": "2026-12-05",
+  "hash": "d4e7b3cb8e96961e"
+ },
+ "modo:2611-galicia-cyber-tienda-masivo-12csi": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Tienda Galicia",
+   "compra_minima": null,
+   "condiciones": "3, 6, 9 y 12 cuotas sin interés en compras online con tarjetas Visa, Mastercard o American Express del Banco Galicia.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [
+    "galicia"
+   ],
+   "porcentaje": null,
+   "redes": [
+    "visa",
+    "mastercard",
+    "amex"
+   ],
+   "rubro": "otros",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Tienda Galicia Cyber",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-11-02",
+   "vigencia_hasta": "2026-11-09",
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "c1acfe728296348a"
+ },
+ "modo:2611-galicia-essen-18csi": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Essen",
+   "compra_minima": null,
+   "condiciones": "3, 6, 9, 12, 15 y 18 cuotas sin interés; aplica todos los días; modalidad online; vigencia del 02/11/26 al 09/11/26.",
+   "cuotas_sin_interes": 18,
+   "dias": [],
+   "emisores": [
+    "galicia"
+   ],
+   "porcentaje": null,
+   "redes": null,
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Essen con Galicia",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-11-02",
+   "vigencia_hasta": "2026-11-09",
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "ec2faaf40af6de27"
+ },
+ "modo:2611-galicia-ianlucas-6csi": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": "2, 3, 4, 5 y 6 cuotas sin interés. Días que aplica: TODOS LOS DÍAS. Modalidad de uso: Online. Vigencia del 24/11/26 al 14/03/27.",
+   "cuotas_sin_interes": 6,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": null,
+   "redes": [],
+   "rubro": "otros",
+   "segmentos": null,
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Ian Lucas",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-11-24",
+   "vigencia_hasta": "2027-03-14",
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "ca2f79d49c284d48"
+ },
+ "modo:2611-galicia-jetsmart-black-masivo-6csi": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "JetSmart",
+   "compra_minima": null,
+   "condiciones": "Hasta 6 cuotas sin interés en compras online con tarjetas MasterCard del banco Galicia, válido todos los días del 25/11/26 al 02/12/26.",
+   "cuotas_sin_interes": 6,
+   "dias": [],
+   "emisores": [
+    "galicia"
+   ],
+   "porcentaje": null,
+   "redes": [
+    "mastercard"
+   ],
+   "rubro": "turismo",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "JetSmart con Galicia",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-11-25",
+   "vigencia_hasta": "2026-12-02",
+   "zonas": null
+  },
+  "fecha": "2026-12-05",
+  "hash": "fa12a049c20e11bb"
+ },
+ "modo:2611-galicia-jetsmart-black-master-12csi": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "JetSmart",
+   "compra_minima": null,
+   "condiciones": "Hasta 12 cuotas sin interés en compras online con tarjetas Mastercard del Banco Galicia, exclusivo para cartera Eminent. Aplica todos los días.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [
+    "galicia"
+   ],
+   "porcentaje": null,
+   "redes": [
+    "mastercard"
+   ],
+   "rubro": "turismo",
+   "segmentos": [
+    "eminent"
+   ],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "JetSmart con Galicia",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-11-25",
+   "vigencia_hasta": "2026-12-02",
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "6c877f0bc025bd54"
+ },
  "modo:2611-galicia-nike-masivo-20off-12csi": {
   "campos": {
    "acumulable": null,
@@ -2984,6 +4027,44 @@
   "fecha": "2026-12-05",
   "hash": "7f588fdc1cae773e"
  },
+ "modo:2612-coto-supervielle-25off": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Coto",
+   "compra_minima": null,
+   "condiciones": "Exclusivo tarjetas de crédito Visa y/o Mastercard de Supervielle a través de MODO. Cartera Identité.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [
+    "supervielle"
+   ],
+   "porcentaje": 25,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": "supermercados",
+   "segmentos": [
+    "identité"
+   ],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "25% de reintegro en Coto con Supervielle",
+   "tope_monto": 15000,
+   "tope_periodo": "mes",
+   "vigencia_desde": "2026-12-05",
+   "vigencia_hasta": "2026-12-06",
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "1a352824c9d587d7"
+ },
  "modo:2612-galicia-alparamis-6csi": {
   "campos": {
    "acumulable": null,
@@ -3096,33 +4177,6 @@
   },
   "fecha": "2026-12-05",
   "hash": "a1c92ec3b26813b2"
- },
- "modo:2612-galicia-patrick-watson-venti-6csi": {
-  "campos": {
-   "acumulable": null,
-   "canales": [],
-   "comercio": null,
-   "compra_minima": null,
-   "condiciones": "Promoción no disponible",
-   "cuotas_sin_interes": null,
-   "dias": [],
-   "emisores": [],
-   "porcentaje": null,
-   "redes": [],
-   "rubro": "otros",
-   "segmentos": [],
-   "sin_tope": false,
-   "tipo": "otro",
-   "tipos_tarjeta": [],
-   "titulo": "Promoción no disponible",
-   "tope_monto": null,
-   "tope_periodo": null,
-   "vigencia_desde": null,
-   "vigencia_hasta": null,
-   "zonas": []
-  },
-  "fecha": "2026-12-05",
-  "hash": "daf49ac07cbdc93a"
  },
  "modo:2612-galicia-quilmes-rock-9csi": {
   "campos": {
@@ -3299,6 +4353,39 @@
   "fecha": "2026-12-05",
   "hash": "62ba9453aa06be6f"
  },
+ "modo:2612-santander-fravega-3-6y12csi": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Fravega",
+   "compra_minima": null,
+   "condiciones": "3, 6 y 12 cuotas sin interés todos los días. Online.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [
+    "santander"
+   ],
+   "porcentaje": null,
+   "redes": [],
+   "rubro": "electro",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Hasta 12 cuotas sin interés en Frávega con Santander",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-02",
+   "vigencia_hasta": "2026-12-15",
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "e9d0d03555859410"
+ },
  "modo:3-blackfriday-electro-galicia-nov26": {
   "campos": {
    "acumulable": null,
@@ -3400,6 +4487,35 @@
   "fecha": "2026-12-05",
   "hash": "eeba534edaa276a5"
  },
+ "modo:3-grupofarmacity-santander-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Grupo Farmacity",
+   "compra_minima": null,
+   "condiciones": "2 y 3 cuotas sin interés, aplica todos los días, modalidad online, vigencia del 01/12/26 al 28/02/27.",
+   "cuotas_sin_interes": 3,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": null,
+   "redes": [],
+   "rubro": "farmacias",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": "credito",
+   "titulo": null,
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-01",
+   "vigencia_hasta": "2027-02-28",
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "14f4f63a0262927a"
+ },
  "modo:3-samsung-bbva-nov26": {
   "campos": {
    "acumulable": null,
@@ -3483,6 +4599,177 @@
   "fecha": "2026-12-05",
   "hash": "daf49ac07cbdc93a"
  },
+ "modo:30-6csi-indumentaria-ddm-bbva-oct26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Comercios de indumentaria adheridos",
+   "compra_minima": null,
+   "condiciones": "Aplica pagando con tarjetas de crédito Visa del BBVA a través de MODO.",
+   "cuotas_sin_interes": 6,
+   "dias": [],
+   "emisores": [
+    "bbva"
+   ],
+   "porcentaje": 30,
+   "redes": [
+    "visa"
+   ],
+   "rubro": "indumentaria",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Día de la Madre con BBVA - 30% y hasta 6 cuotas s...",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-10-15",
+   "vigencia_hasta": "2026-10-17",
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "320cab79e51516b1"
+ },
+ "modo:30-6csi-indumentaria-ddm-bbva-oct26-2": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Comercios de indumentaria adheridos",
+   "compra_minima": null,
+   "condiciones": "30% y hasta 6 cuotas s/i con tarjetas de crédito Visa BBVA a través de MODO. Tope de reintegro $50.000 por usuario por promo.",
+   "cuotas_sin_interes": 6,
+   "dias": [],
+   "emisores": [
+    "bbva"
+   ],
+   "porcentaje": 30,
+   "redes": [
+    "visa"
+   ],
+   "rubro": "indumentaria",
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Día de la Madre con BBVA - 30% y hasta 6 cuotas sin interés",
+   "tope_monto": 50000,
+   "tope_periodo": "vigencia",
+   "vigencia_desde": "2026-10-15",
+   "vigencia_hasta": "2026-10-17",
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "75fc2cacb1de418c"
+ },
+ "modo:30-6csi-opensports-ddm-bbva-oct26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [],
+   "comercio": "Open Sports",
+   "compra_minima": null,
+   "condiciones": "Promoción no disponible",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [
+    "bbva"
+   ],
+   "porcentaje": null,
+   "redes": [],
+   "rubro": "deportes",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "otro",
+   "tipos_tarjeta": [],
+   "titulo": null,
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "daf49ac07cbdc93a"
+ },
+ "modo:30-6csi-puma-ddm-bbva-oct26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Puma",
+   "compra_minima": null,
+   "condiciones": "Aplicando con tarjetas de crédito Visa del BBVA a través de MODO. El reintegro se verá acreditado en la cuenta del BBVA.",
+   "cuotas_sin_interes": 6,
+   "dias": [],
+   "emisores": [
+    "bbva"
+   ],
+   "porcentaje": 30,
+   "redes": [
+    "visa"
+   ],
+   "rubro": "indumentaria",
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Día de la Madre con BBVA - 30% y hasta 6 cuotas sin interés",
+   "tope_monto": 40000,
+   "tope_periodo": "vigencia",
+   "vigencia_desde": "2026-10-15",
+   "vigencia_hasta": "2026-10-17",
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "9b302c1eb51da95f"
+ },
+ "modo:30-6csi-shoppings-ddm-bbva-oct26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": "Válido pagando con MODO con tarjetas de crédito Visa del BBVA en comercios físicos adheridos en shoppings.",
+   "cuotas_sin_interes": 6,
+   "dias": [],
+   "emisores": [
+    "bbva"
+   ],
+   "porcentaje": 30,
+   "redes": [
+    "visa"
+   ],
+   "rubro": "indumentaria",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Día de la Madre con BBVA - 30% y hasta 6 cuotas sin interés",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-10-15",
+   "vigencia_hasta": "2026-10-17",
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "27be4c5a4a28e9af"
+ },
  "modo:30-corrientes-supermercados-ene26": {
   "campos": {
    "acumulable": null,
@@ -3515,6 +4802,117 @@
   },
   "fecha": "2026-12-05",
   "hash": "44d235c3fc546d97"
+ },
+ "modo:30-paruolo-bbva-oct26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [],
+   "comercio": null,
+   "compra_minima": null,
+   "condiciones": "Promoción no disponible.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [
+    "bbva"
+   ],
+   "porcentaje": null,
+   "redes": [],
+   "rubro": "otros",
+   "segmentos": [],
+   "sin_tope": null,
+   "tipo": null,
+   "tipos_tarjeta": [],
+   "titulo": "Promoción no disponible",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "daf49ac07cbdc93a"
+ },
+ "modo:30-paruolo-bbva-oct26-2": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Paruolo",
+   "compra_minima": null,
+   "condiciones": "30% y hasta 9 cuotas sin interés pagando con tarjetas de crédito Visa y/o Mastercard del BBVA a través de MODO. Sin tope de reintegro.",
+   "cuotas_sin_interes": 9,
+   "dias": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "emisores": [
+    "bbva"
+   ],
+   "porcentaje": 30,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": "indumentaria",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Paruolo con BBVA",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-10-24",
+   "vigencia_hasta": "2026-10-25",
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "81dc460ff9286d21"
+ },
+ "modo:30off-6csi-bbva-paruolo-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Paruolo",
+   "compra_minima": null,
+   "condiciones": "Aplica pagando con tarjetas de crédito Visa y/o Mastercard del Banco BBVA a través de MODO.",
+   "cuotas_sin_interes": 6,
+   "dias": [],
+   "emisores": [
+    "bbva"
+   ],
+   "porcentaje": 30,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": "indumentaria",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Paruolo con BBVA",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-05",
+   "vigencia_hasta": "2026-12-06",
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "311fa9cba652bbef"
  },
  "modo:30off-6csi-dexter-bbva-presencialonline-nov26": {
   "campos": {
@@ -3623,6 +5021,42 @@
   },
   "fecha": "2026-12-05",
   "hash": "eb6844e3584b60f9"
+ },
+ "modo:30off-bbva-grupofarmacity-oct26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Farmacity, Get The Look, Simplicity",
+   "compra_minima": null,
+   "condiciones": "Pagando con tarjeta de crédito Mastercard BBVA a través de MODO. 30% de reintegro. Tope $15.000 por usuario por mes.",
+   "cuotas_sin_interes": 3,
+   "dias": [],
+   "emisores": [
+    "bbva"
+   ],
+   "porcentaje": 30,
+   "redes": [
+    "mastercard"
+   ],
+   "rubro": "farmacias",
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Grupo Farmacity con BBVA",
+   "tope_monto": 15000,
+   "tope_periodo": "mes",
+   "vigencia_desde": "2026-10-26",
+   "vigencia_hasta": "2026-11-30",
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "6db2b09dba9cbbfa"
  },
  "modo:30off-tiendanova-comafi-nov26": {
   "campos": {
@@ -4046,6 +5480,42 @@
   "fecha": "2026-12-05",
   "hash": "43b2ba2bb84ddfb0"
  },
+ "modo:3csi-primaverasound-bbva-oct26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Primavera Sound",
+   "compra_minima": null,
+   "condiciones": "3 cuotas sin interés pagando con tarjetas de crédito Visa y/o Mastercard de BBVA a través de MODO en tienda online adherida.",
+   "cuotas_sin_interes": 3,
+   "dias": [],
+   "emisores": [
+    "bbva"
+   ],
+   "porcentaje": null,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": "entretenimiento",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Primavera Sound con BBVA",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-10-16",
+   "vigencia_hasta": "2026-12-03",
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "2d3822ee6b2fcb8b"
+ },
  "modo:3csi-puppis-bbva-nov26": {
   "campos": {
    "acumulable": null,
@@ -4387,6 +5857,47 @@
   "fecha": "2026-12-05",
   "hash": "628701db97c2e29b"
  },
+ "modo:6-vueltaalcole-utiles-uniformes-galicia-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": "1, 2, 3, 4, 5 y 6 cuotas sin interés. Válido online.",
+   "cuotas_sin_interes": 6,
+   "dias": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "emisores": [
+    "galicia"
+   ],
+   "porcentaje": null,
+   "redes": [],
+   "rubro": "jugueterias_librerias",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Hasta 6 cuotas sin interés",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-01",
+   "vigencia_hasta": "2027-03-31",
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "628701db97c2e29b"
+ },
  "modo:6csi-adiosapache-preventa-bbva-nov26": {
   "campos": {
    "acumulable": null,
@@ -4566,6 +6077,41 @@
   },
   "fecha": "2026-12-05",
   "hash": "daf49ac07cbdc93a"
+ },
+ "modo:6csi-galicia-patrick-watson-venti-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Venti",
+   "compra_minima": null,
+   "condiciones": "Realizando una compra con tus tarjetas de crédito Visa emitidas por Galicia, a través de MODO.",
+   "cuotas_sin_interes": 6,
+   "dias": [],
+   "emisores": [
+    "galicia"
+   ],
+   "porcentaje": null,
+   "redes": [
+    "visa"
+   ],
+   "rubro": "entretenimiento",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Patrick Watson con Galicia",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-04",
+   "vigencia_hasta": "2027-04-06",
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "d1e7b6e1e1e52e3e"
  },
  "modo:6csi-lacasadelaudio-santander-cyber-nov26": {
   "campos": {
@@ -4937,6 +6483,41 @@
   "fecha": "2026-12-05",
   "hash": "c87c73187c2cba98"
  },
+ "modo:9csi-adidas-bbva-oct26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Adidas",
+   "compra_minima": 250000,
+   "condiciones": "Pagando con tarjetas de crédito Mastercard del BBVA a través de MODO. Monto mínimo de compra $250.000.",
+   "cuotas_sin_interes": 9,
+   "dias": [],
+   "emisores": [
+    "bbva"
+   ],
+   "porcentaje": null,
+   "redes": [
+    "mastercard"
+   ],
+   "rubro": "indumentaria",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Adidas Exclusivo Master - 9 cuotas sin interés",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-10-02",
+   "vigencia_hasta": "2026-10-03",
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "982f3875e688418b"
+ },
  "modo:9csi-cyberdabra-bbva-nov26": {
   "campos": {
    "acumulable": null,
@@ -4972,6 +6553,42 @@
   },
   "fecha": "2026-12-05",
   "hash": "fe557e49eb5688d2"
+ },
+ "modo:9csi-ddm-bbva-oct26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Comercios adheridos",
+   "compra_minima": 250000,
+   "condiciones": "9 cuotas sin interés con tarjetas de crédito Visa del BBVA a través de MODO. Monto mínimo de compra: $250.000.",
+   "cuotas_sin_interes": 9,
+   "dias": [],
+   "emisores": [
+    "bbva"
+   ],
+   "porcentaje": null,
+   "redes": [
+    "visa"
+   ],
+   "rubro": "indumentaria",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Día de la Madre con BBVA",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-10-15",
+   "vigencia_hasta": "2026-10-17",
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "d3e3107e8894ad7c"
  },
  "modo:9csi-especialclientes-perfumerias-indumentaria-santander-nov26": {
   "campos": {

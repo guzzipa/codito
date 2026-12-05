@@ -1,29 +1,35 @@
 {
- "icbc:icbc-mall-50pcdescuento-d-icbc": {
+ "icbc:malba-20pcdescuento-d0123456-icbc": {
   "campos": {
    "acumulable": null,
-   "canales": [],
-   "comercio": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Malba",
    "compra_minima": null,
-   "condiciones": "Error 403 The request could not be satisfied.",
+   "condiciones": "20% de ahorro en entradas al museo y 10% en productos de Tienda Malba pagando con tarjetas ICBC. Válido en la República Argentina.",
    "cuotas_sin_interes": null,
    "dias": [],
-   "emisores": [],
-   "porcentaje": null,
+   "emisores": [
+    "icbc"
+   ],
+   "porcentaje": 20,
    "redes": [],
-   "rubro": "otros",
+   "rubro": "entretenimiento",
    "segmentos": [],
-   "sin_tope": null,
-   "tipo": null,
+   "sin_tope": false,
+   "tipo": "descuento",
    "tipos_tarjeta": [],
-   "titulo": null,
+   "titulo": "Ahorro en entradas y Tienda Malba",
    "tope_monto": null,
    "tope_periodo": null,
-   "vigencia_desde": null,
-   "vigencia_hasta": null,
-   "zonas": []
+   "vigencia_desde": "2026-11-01",
+   "vigencia_hasta": "2027-03-15",
+   "zonas": [
+    "Ciudad Autónoma de Buenos Aires"
+   ]
   },
   "fecha": "2026-12-05",
-  "hash": "8ba1b205aafa7e0f"
+  "hash": "a0528dcd8999ee2e"
  }
 }

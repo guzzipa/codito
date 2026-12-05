@@ -27,37 +27,6 @@
   "fecha": "2026-12-04",
   "hash": "95b3c9133ba1cece"
  },
- "aca:automovil-club-argentino-aca-5pcdescuento-d": {
-  "campos": {
-   "acumulable": null,
-   "canales": [
-    "presencial"
-   ],
-   "comercio": "Automóvil Club Argentino",
-   "compra_minima": null,
-   "condiciones": "5% de descuento en combustibles líquidos. Presentando carnet de socio o QR desde la app en Sede Central. Todos los días. Con cualquier modalidad de pago.",
-   "cuotas_sin_interes": null,
-   "dias": [],
-   "emisores": [],
-   "porcentaje": 5,
-   "redes": [],
-   "rubro": "combustible",
-   "segmentos": [
-    "socios"
-   ],
-   "sin_tope": true,
-   "tipo": "descuento",
-   "tipos_tarjeta": [],
-   "titulo": "5% de Descuento en Combustibles",
-   "tope_monto": null,
-   "tope_periodo": null,
-   "vigencia_desde": null,
-   "vigencia_hasta": null,
-   "zonas": []
-  },
-  "fecha": "2026-12-05",
-  "hash": "1c3452529d064cd2"
- },
  "aca:comercios-adheridos-10pcdescuento-d": {
   "campos": {
    "acumulable": null,

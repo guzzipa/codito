@@ -181,7 +181,7 @@
   "fecha": "2026-12-05",
   "hash": "be9b643ce7ea739e"
  },
- "uala:rappipro-90pcdescuento-d-uala": {
+ "uala:rappi-90pcdescuento-d-uala": {
   "campos": {
    "acumulable": false,
    "canales": [
@@ -189,7 +189,7 @@
    ],
    "comercio": "Rappi",
    "compra_minima": null,
-   "condiciones": "Válido para usuarios nuevos de Rappi Pro o sin suscripción en los últimos 3 meses. Ingresando cupón RappiProUala. Sin tope de descuento.",
+   "condiciones": "Válido para usuarios nuevos de Rappi Pro o sin serlo en los últimos 3 meses. Ingresando cupón RappiProUala. Abonando con tarjetas emitidas por Ualá.",
    "cuotas_sin_interes": null,
    "dias": [],
    "emisores": [

@@ -182,7 +182,7 @@ def enriquecer(promos: list[Promo], fuente: str, completion: Optional[Callable[[
                 extra = _json_de(_llamar(completion, PROMPT.format(titulo=p.titulo, texto=_limpiar(texto))))
                 extra = extra if isinstance(extra, dict) and "promos" not in extra else {}
             except Exception as e:
-                print(f"  ! detalle {p.id}: {str(e)[:120]}")
+                print(f"  ! detalle {p.id}: {str(e)[:120] if stats['errores'] > 2 else str(e)[:1500]}")
                 stats["errores"] += 1
                 continue
             cache[p.id] = {"hash": h, "campos": extra, "fecha": hoy}

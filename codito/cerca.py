@@ -80,11 +80,35 @@ def cerca(promos: list[Promo], perfil: Perfil, lat: float, lon: float, radio: in
     tiene_algo = bool(perfil.instrumentos or perfil.billeteras or perfil.membresias)
     res = []
     vistos = set()
+    # índice barato: solo se corre el motor contra promos cuyo comercio comparte inicio o palabra con el lugar
+    por_inicio: dict[str, list[Promo]] = {}
+    for p in promos:
+        pcc = engine.compacto(p.comercio)
+        if len(pcc) >= 3 and engine.norm(p.comercio) not in engine.GENERICOS:
+            por_inicio.setdefault(pcc[:3], []).append(p)
+    palabras: dict[str, list[Promo]] = {}
+    for lst in por_inicio.values():
+        for p in lst:
+            for w in engine.norm(p.comercio).split():
+                if len(w) >= 3:
+                    palabras.setdefault(w, []).append(p)
+    memo: dict[str, list[Promo]] = {}
+
+    def candidatas_para(nombre: str) -> list[Promo]:
+        cc = engine.compacto(nombre)
+        if cc not in memo:
+            sub = {id(p): p for p in por_inicio.get(cc[:3], [])}
+            for w in engine.norm(nombre).split():
+                for p in palabras.get(w, []):
+                    sub[id(p)] = p
+            memo[cc] = engine.buscar(list(sub.values()), comercio=nombre, fecha=fecha, perfil=perfil,
+                                     solo_mias=tiene_algo, limite=3) if sub else []
+        return memo[cc]
+
     for l in (lugares if lugares is not None else lugares_osm(lat, lon, radio, fetch)):
         mejor = None
         for nombre in filter(None, [l["marca"], l["nombre"]]):
-            candidatas = engine.buscar(promos, comercio=nombre, fecha=fecha, perfil=perfil,
-                                       solo_mias=tiene_algo, limite=3)
+            candidatas = candidatas_para(nombre)
             # solo matches por nombre (no "supermercados adheridos" genérico): queremos certeza en el mapa
             candidatas = [p for p in candidatas if not engine.match_comercio(p, nombre)[1]]
             if candidatas:

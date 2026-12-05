@@ -30,6 +30,130 @@
   "fecha": "2026-12-05",
   "hash": "e859fbf4cf835214"
  },
+ "osde:bio-oil-20pcdescuento-d": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Bio Oil",
+   "compra_minima": null,
+   "condiciones": "Acumulable con descuentos vigentes en el sitio. No se acumula con otras promociones. Ingresar código de descuento antes de finalizar la compra.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 20,
+   "redes": [],
+   "rubro": "farmacias",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [],
+   "titulo": "20% de descuento online",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-06-24",
+   "vigencia_hasta": "2027-06-04",
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "4dcba467f2e2f5cf"
+ },
+ "osde:cetaphil-30pcdescuento-d": {
+  "campos": {
+   "acumulable": false,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": "No acumulable, no aplica a productos en promoción, no válido para compras online. Presentar código e‑cupón en farmacia adherida.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 30,
+   "redes": [],
+   "rubro": "farmacias",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [],
+   "titulo": "30% de descuento en farmacias adheridas",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2024-09-26",
+   "vigencia_hasta": "2027-09-09",
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "ec93fb688f3d5656"
+ },
+ "osde:cinemacenter-buenos-aires-pc2x1-d": {
+  "campos": {
+   "acumulable": false,
+   "canales": [
+    "online",
+    "presencial"
+   ],
+   "comercio": "Cinemacenter",
+   "compra_minima": null,
+   "condiciones": "Válido en complejos Cinemacenter de Bahía Blanca, Tandil y Mar del Plata. No combinable con otras promos, avant premieres ni funciones especiales. Requiere código de app MÁS OSDE.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": null,
+   "redes": [],
+   "rubro": "entretenimiento",
+   "segmentos": [
+    "osde"
+   ],
+   "sin_tope": true,
+   "tipo": "2x1",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "2 x 1 en entradas de cine Cinemacenter",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2024-04-18",
+   "vigencia_hasta": "2027-04-30",
+   "zonas": [
+    "Buenos Aires"
+   ]
+  },
+  "fecha": "2026-12-05",
+  "hash": "3791a7ffe8f7aea4"
+ },
+ "osde:coderhouse-20pcdescuento-d": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Coderhouse",
+   "compra_minima": null,
+   "condiciones": "Válido para carreras, cursos y diplomaturas de CODERHOUSE, excepto Servicios de Desarrollo Profesional. Uso ilimitado, una vez por carrera, curso o diplomatura.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 20,
+   "redes": [],
+   "rubro": "educacion",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [],
+   "titulo": "20% de descuento",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2024-04-13",
+   "vigencia_hasta": "2027-12-31",
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "375a6379022ac8f8"
+ },
  "osde:eucerin-30pcdescuento-d": {
   "campos": {
    "acumulable": false,
@@ -57,5 +181,181 @@
   },
   "fecha": "2026-12-05",
   "hash": "b91dcce993efbbd8"
+ },
+ "osde:forleden-15pcdescuento-d": {
+  "campos": {
+   "acumulable": false,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Forleden",
+   "compra_minima": null,
+   "condiciones": "Tope $15.000. No acumulable con otras promos/ofertas ni AFA, River o Boca. Requiere e-cupón de OSDE.",
+   "cuotas_sin_interes": 3,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 15,
+   "redes": [],
+   "rubro": "indumentaria",
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "15% de descuento online",
+   "tope_monto": 15000,
+   "tope_periodo": null,
+   "vigencia_desde": "2025-12-16",
+   "vigencia_hasta": "2027-06-30",
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "00666225db00870d"
+ },
+ "osde:lancome-10pcdescuento-d": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Lancôme",
+   "compra_minima": null,
+   "condiciones": "Acumulable con otras promociones; no aplica a productos en promoción ni a lanzamientos del mes. Se paga con tarjeta de crédito y se usa el código e‑cupón en la compra online.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 10,
+   "redes": [],
+   "rubro": "salud_belleza",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": "credito",
+   "titulo": "10% de descuento",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2024-10-04",
+   "vigencia_hasta": "2027-09-30",
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "d03ccb368c85a2d6"
+ },
+ "osde:merrell-10pcdescuento-d": {
+  "campos": {
+   "acumulable": false,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Merrell",
+   "compra_minima": null,
+   "condiciones": "No acumulable con otras promociones. Requiere generar e-cupón de la app OSDE e ingresarlo en el sitio web.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 10,
+   "redes": [],
+   "rubro": "indumentaria",
+   "segmentos": [
+    "osde"
+   ],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [],
+   "titulo": "10% de descuento",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2025-12-18",
+   "vigencia_hasta": "2027-02-28",
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "30661be2ac973d4f"
+ },
+ "osde:natura-cosmeticos-15pcdescuento-d": {
+  "campos": {
+   "acumulable": false,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Natura Cosméticos",
+   "compra_minima": null,
+   "condiciones": "No acumulable. Un uso por mes. Excluye Creer para Ver, Click Sale, Biome, Eau de Parfum, Bothanica. Requiere e-cupón de la app OSDE.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 15,
+   "redes": [],
+   "rubro": "salud_belleza",
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "15% de descuento online",
+   "tope_monto": 8000,
+   "tope_periodo": "mes",
+   "vigencia_desde": "2024-05-30",
+   "vigencia_hasta": "2027-12-31",
+   "zonas": [
+    "Buenos Aires",
+    "Catamarca",
+    "Chaco",
+    "Chubut",
+    "Córdoba",
+    "Corrientes",
+    "Entre Ríos",
+    "Formosa",
+    "Jujuy",
+    "La Pampa",
+    "La Rioja",
+    "Mendoza",
+    "Misiones",
+    "Neuquén",
+    "Río Negro",
+    "Salta",
+    "San Juan",
+    "San Luis",
+    "Santa Cruz",
+    "Santa Fe",
+    "Santiago del Estero",
+    "Tucumán"
+   ]
+  },
+  "fecha": "2026-12-05",
+  "hash": "b9d2f0b38f0ff510"
+ },
+ "osde:sportclub-20pcdescuento-d": {
+  "campos": {
+   "acumulable": false,
+   "canales": [
+    "online"
+   ],
+   "comercio": "SportClub",
+   "compra_minima": null,
+   "condiciones": "Descuento del 20% en la cuota mensual del Plan Total Mensual al contratar online. No acumulable, no aplica a productos en promoción. Pago con tarjeta de crédito por débito automático.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 20,
+   "redes": [],
+   "rubro": "deportes",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": "credito",
+   "titulo": "SportClub - Plan Total Mensual",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2025-06-25",
+   "vigencia_hasta": "2027-12-31",
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "66eebcdb233e1138"
  }
 }

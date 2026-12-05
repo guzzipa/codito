@@ -1,0 +1,290 @@
+{
+ "uala:cabify-50pcdescuento-d-uala": {
+  "campos": {
+   "acumulable": false,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Cabify",
+   "compra_minima": null,
+   "condiciones": "Válido todos los días para nuevos usuarios o sin viajes en 90 días. 50% de descuento en los próximos 5 viajes con Mastercard Ualá ingresando código 5MASTER. Tope $4000 por viaje.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [
+    "uala"
+   ],
+   "porcentaje": 50,
+   "redes": [
+    "mastercard"
+   ],
+   "rubro": "transporte",
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito",
+    "prepaga"
+   ],
+   "titulo": "50% de descuento en tus primeros 5 viajes",
+   "tope_monto": 4000,
+   "tope_periodo": "viaje",
+   "vigencia_desde": "2026-06-24",
+   "vigencia_hasta": "2026-12-31",
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "8614ed411964b7b8"
+ },
+ "uala:civitatis-10pcdescuento-d-uala": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Civitatis",
+   "compra_minima": null,
+   "condiciones": "10% de descuento directo en Civitatis abonando con tarjetas Ualá (crédito o prepaga) a través del link del beneficio. Válido del 01/12/2026 al 31/12/2027.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [
+    "uala"
+   ],
+   "porcentaje": 10,
+   "redes": [],
+   "rubro": "turismo",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito",
+    "prepaga"
+   ],
+   "titulo": "10% de descuento en tus compras",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-01",
+   "vigencia_hasta": "2027-12-31",
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "e235603c85bdf008"
+ },
+ "uala:coderhouse-20pcdescuento-d-uala": {
+  "campos": {
+   "acumulable": false,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Coderhouse",
+   "compra_minima": null,
+   "condiciones": "20% de descuento con cupón GRACIASUALA en cursos Coderhouse, usando Tarjeta Prepaga MasterCard Ualá o Tarjeta de Crédito Ualá; sin tope, no acumulable, válido 01/07/2026‑30/06/2027.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [
+    "uala"
+   ],
+   "porcentaje": 20,
+   "redes": [
+    "mastercard"
+   ],
+   "rubro": "educacion",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "prepaga",
+    "credito"
+   ],
+   "titulo": "20% de descuento adicional",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-07-01",
+   "vigencia_hasta": "2027-06-30",
+   "zonas": null
+  },
+  "fecha": "2026-12-05",
+  "hash": "c5592b2bdbfd9ae5"
+ },
+ "uala:gravl-20pcdescuento-d-uala": {
+  "campos": {
+   "acumulable": false,
+   "canales": "online",
+   "comercio": null,
+   "compra_minima": null,
+   "condiciones": "Descuento del 20% en la suscripción anual de Gravl usando cupón “UALA”, válido para usuarios nuevos, con tarjeta prepaga o crédito Ualá, sin tope, del 24/07/2026 al 30/07/2027.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 20,
+   "redes": [],
+   "rubro": null,
+   "segmentos": null,
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "prepaga",
+    "credito"
+   ],
+   "titulo": "20% de descuento",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-07-24",
+   "vigencia_hasta": "2027-07-30",
+   "zonas": null
+  },
+  "fecha": "2026-12-05",
+  "hash": "875f1e8a2bfef1e2"
+ },
+ "uala:grimoldi-25pcreintegro-d-uala": {
+  "campos": {
+   "acumulable": false,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Grupo Grimoldi",
+   "compra_minima": null,
+   "condiciones": "Válido sábados y domingos pagando con Mastercard Ualá vía Click to Pay en e-commerce de Grupo Grimoldi. Tope ARS 80.000 por compra. No acumulable.",
+   "cuotas_sin_interes": null,
+   "dias": [
+    5,
+    6
+   ],
+   "emisores": [
+    "uala"
+   ],
+   "porcentaje": 25,
+   "redes": [
+    "mastercard"
+   ],
+   "rubro": "indumentaria",
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "prepaga"
+   ],
+   "titulo": "25% de reintegro en tiendas online de Grupo Grimoldi pagando con Click to Pay",
+   "tope_monto": 80000,
+   "tope_periodo": "compra",
+   "vigencia_desde": "2026-12-05",
+   "vigencia_hasta": "2026-12-31",
+   "zonas": [
+    "Todo el país"
+   ]
+  },
+  "fecha": "2026-12-05",
+  "hash": "be9b643ce7ea739e"
+ },
+ "uala:rappi-90pcdescuento-d-uala": {
+  "campos": {
+   "acumulable": false,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Rappi",
+   "compra_minima": null,
+   "condiciones": "Válido para usuarios nuevos de Rappi Pro o sin actividad en los últimos 3 meses ingresando el cupón RappiProUala. Pagando con tarjetas emitidas por Ualá.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [
+    "uala"
+   ],
+   "porcentaje": 90,
+   "redes": [
+    "mastercard"
+   ],
+   "rubro": "otros",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito",
+    "prepaga"
+   ],
+   "titulo": "90% de descuento en tus primeros 3 meses de RappiPro",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-08-03",
+   "vigencia_hasta": "2026-12-31",
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "72c479261a718535"
+ },
+ "uala:sportclub-20pcdescuento-d-uala": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "SportClub",
+   "compra_minima": null,
+   "condiciones": "20% de descuento en planes Total y Plus Mensual de SportClub abonando con tarjeta prepaga y de crédito Mastercard Ualá ingresando cupón. Válido hasta 31/07/2027.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [
+    "uala"
+   ],
+   "porcentaje": 20,
+   "redes": [
+    "mastercard"
+   ],
+   "rubro": "deportes",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito",
+    "prepaga"
+   ],
+   "titulo": "20% de descuento en los planes Total y Plus mensual",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-04-01",
+   "vigencia_hasta": "2027-07-31",
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "4c4f066dff79ced2"
+ },
+ "uala:ypf-10pcreintegro-d-uala": {
+  "campos": {
+   "acumulable": false,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "YPF",
+   "compra_minima": 35000,
+   "condiciones": "Válido pagando a través de la app de YPF con tarjetas Mastercard de Ualá. Lunes. Monto mínimo $35.000. Tope semanal $6.000.",
+   "cuotas_sin_interes": null,
+   "dias": [
+    0
+   ],
+   "emisores": [
+    "uala"
+   ],
+   "porcentaje": 10,
+   "redes": [
+    "mastercard"
+   ],
+   "rubro": "combustible",
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "prepaga"
+   ],
+   "titulo": "10% de reintegro en combustible",
+   "tope_monto": 6000,
+   "tope_periodo": "semana",
+   "vigencia_desde": "2026-09-28",
+   "vigencia_hasta": "2026-12-31",
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "5b0f4a5c8cb28db0"
+ }
+}

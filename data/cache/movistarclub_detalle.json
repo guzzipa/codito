@@ -1,0 +1,151 @@
+{
+ "movistarclub:movistar-14p12ccuotas-d": {
+  "campos": {
+   "acumulable": null,
+   "canales": "online",
+   "comercio": null,
+   "compra_minima": null,
+   "condiciones": "14% de descuento y hasta 12 cuotas sin interés de $62.500. Precio sin impuestos $619.834. Protección Móvil Plus solo con pago con tarjeta.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 14,
+   "redes": [],
+   "rubro": "electro",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": null,
+   "titulo": "Samsung Galaxy A17 5G 256GB",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": null
+  },
+  "fecha": "2026-12-05",
+  "hash": "4706f6f10b52dd00"
+ },
+ "movistarclub:movistar-28p12ccuotas-d": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Movistar",
+   "compra_minima": null,
+   "condiciones": "28% de descuento y hasta 12 cuotas sin interés en la compra del TCL NXTPAPER 70 Pro 5G 512GB.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 28,
+   "redes": [],
+   "rubro": "electro",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [],
+   "titulo": "TCL NXTPAPER 70 Pro 5G 512GB",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "6b3b4faa16e0132a"
+ },
+ "movistarclub:movistar-29p12ccuotas-d": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online",
+    "presencial"
+   ],
+   "comercio": "Movistar",
+   "compra_minima": null,
+   "condiciones": "Hasta 12 cuotas sin interés y 29% off pagando con tarjeta.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 29,
+   "redes": null,
+   "rubro": "electro",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "MOTOROLA Moto G67 5G 256GB",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "e0378a761d324d31"
+ },
+ "movistarclub:movistar-32p12ccuotas-d": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Movistar",
+   "compra_minima": null,
+   "condiciones": "32% de descuento y hasta 12 cuotas sin interés al pagar con tarjeta. Precio sin impuestos $338.843. Entrega gratis en AMBA y resto del país.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 32,
+   "redes": [],
+   "rubro": "electro",
+   "segmentos": [],
+   "sin_tope": null,
+   "tipo": "descuento",
+   "tipos_tarjeta": [],
+   "titulo": "Samsung Galaxy A16 4G 128GB",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": null
+  },
+  "fecha": "2026-12-05",
+  "hash": "e19bc3f0913d5837"
+ },
+ "movistarclub:movistar-37p12ccuotas-d": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Movistar",
+   "compra_minima": null,
+   "condiciones": "Hasta 12 cuotas sin interés. 37% de descuento aplicado sobre el precio de lista ($685.495 a $429.999).",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 37,
+   "redes": [],
+   "rubro": "electro",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "NUBIA Air 5G 256GB",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "396a7af18cc14e28"
+ }
+}

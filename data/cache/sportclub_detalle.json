@@ -1,4 +1,129 @@
 {
+ "sportclub:cafe-martinez-10pcdescuento-d": {
+  "campos": {
+   "acumulable": null,
+   "canales": null,
+   "comercio": "Café Martinez",
+   "compra_minima": null,
+   "condiciones": "Descuento del 10% al pagar con tarjeta o efectivo en Café Martinez. Canje vía App SportClub.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": null,
+   "porcentaje": 10,
+   "redes": null,
+   "rubro": "gastronomia",
+   "segmentos": null,
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": null,
+   "titulo": "10% OFF CAFÉ MARTINEZ",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": null
+  },
+  "fecha": "2026-12-05",
+  "hash": "4ee9ad348017d9f0"
+ },
+ "sportclub:che-bonche-20pcotro-d": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Che Bonche",
+   "compra_minima": null,
+   "condiciones": "20% de reintegro en Crédito SportClub abonando con dinero en cuenta en QR SportClub.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 20,
+   "redes": [],
+   "rubro": "gastronomia",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "prepaga"
+   ],
+   "titulo": "20% en creditos CHE BONCHE",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "98d8f63127d0d70f"
+ },
+ "sportclub:cinepolis-50pcdescuento-d": {
+  "campos": {
+   "acumulable": false,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Cinepolis",
+   "compra_minima": null,
+   "condiciones": "50% de descuento y 2x1 en entradas de cine pagando por la web, válido todos los días y funciones 2D/3D/Monster Screen, no acumulable, excluye salas 4D y funciones privadas.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 50,
+   "redes": [],
+   "rubro": "entretenimiento",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [],
+   "titulo": "50% OFF CINEPOLIS",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "779e2547a94a29df"
+ },
+ "sportclub:grido-20pcdescuento-d": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Grido",
+   "compra_minima": null,
+   "condiciones": "20% de descuento de Mar a Dom y 25% de descuento los dias Lunes en productos seleccionados de Grido.",
+   "cuotas_sin_interes": null,
+   "dias": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "emisores": [],
+   "porcentaje": 20,
+   "redes": [],
+   "rubro": "gastronomia",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [],
+   "titulo": "20% OFF GRIDO",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "0ba8b9fea79d0b42"
+ },
  "sportclub:havanna-15pcdescuento-d": {
   "campos": {
    "acumulable": true,
@@ -30,6 +155,104 @@
   },
   "fecha": "2026-12-05",
   "hash": "44c7aa2246a3f5b5"
+ },
+ "sportclub:kansas-10pcotro-d": {
+  "campos": {
+   "acumulable": false,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Kansas",
+   "compra_minima": null,
+   "condiciones": "10% de reintegro abonando con dinero en cuenta en QR SportClub. Válido en locales Las Lomitas y Leloir (con restricciones horarias). No acumulable. Aplica cada 4 comensales por socio presente.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 10,
+   "redes": [],
+   "rubro": "gastronomia",
+   "segmentos": [
+    "socios"
+   ],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "prepaga"
+   ],
+   "titulo": "10% en creditos KANSAS",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "651a38edc79ec30e"
+ },
+ "sportclub:macchiato-15pcdescuento-d": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online",
+    "presencial"
+   ],
+   "comercio": "Macchiato",
+   "compra_minima": null,
+   "condiciones": "15% de descuento abonando con tarjeta.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 15,
+   "redes": [],
+   "rubro": "gastronomia",
+   "segmentos": [
+    "socio"
+   ],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito",
+    "debito",
+    "prepaga"
+   ],
+   "titulo": "15% OFF MACCHIATO",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "a534778d7ef384ed"
+ },
+ "sportclub:mc-donald-s-20pcdescuento-d": {
+  "campos": {
+   "acumulable": false,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Mc Donald´s",
+   "compra_minima": 10000,
+   "condiciones": "Aplica pidiendo por la App de MC Donald´s con código MCSPORT20. Compra mínima: $10.000. No acumulable.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 20,
+   "redes": [],
+   "rubro": "gastronomia",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [],
+   "titulo": "20% descuento en Mc Donald´s",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "8acbad43779e44b9"
  },
  "sportclub:menu-box-20pcdescuento-d": {
   "campos": {
@@ -67,6 +290,95 @@
   "fecha": "2026-12-05",
   "hash": "0b6a5bf95a9991b6"
  },
+ "sportclub:reebok-20pcdescuento-d": {
+  "campos": {
+   "acumulable": false,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Reebok",
+   "compra_minima": null,
+   "condiciones": "Exclusivo para Socios Activos de SportClub. Válido para dos artículos por mes y solo un uso por Socio por mes. No acumulable con otras promociones.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 20,
+   "redes": [],
+   "rubro": "deportes",
+   "segmentos": [
+    "socios activos de sportclub"
+   ],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [],
+   "titulo": "20% Off en total de la compra en Reebok",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "808d606e4f058913"
+ },
+ "sportclub:sedes-sportclub-30pcotro-d": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Sedes SportClub",
+   "compra_minima": null,
+   "condiciones": "30% de reintegro en Créditos SportClub al pagar con dinero en cuenta mediante QR SportClub en productos seleccionados. Disponible todos los días.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 30,
+   "redes": [],
+   "rubro": "deportes",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [],
+   "titulo": "30% Reintegro en Créditos SportClub",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "4f5872d054286100"
+ },
+ "sportclub:selvia-15pcotro-d": {
+  "campos": {
+   "acumulable": false,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Selvia",
+   "compra_minima": null,
+   "condiciones": "15% de reintegro en tratamientos no invasivos. Un tratamiento por visita. No acumulable.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 15,
+   "redes": [],
+   "rubro": "salud_belleza",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [],
+   "titulo": "15% en creditos SELVIA",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "e9530d946577d6cd"
+ },
  "sportclub:star-nutrition-ecommerce-15pcdescuento-d": {
   "campos": {
    "acumulable": null,
@@ -98,5 +410,107 @@
   },
   "fecha": "2026-12-05",
   "hash": "30570126d2f63eec"
+ },
+ "sportclub:sushiclub-50pcdescuento-d": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Sushiclub",
+   "compra_minima": null,
+   "condiciones": "Exclusivo socios activos SportClub presentando Carnet Digital. Acumulable únicamente con 25% de Galicia Éminent Visa Signature.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [
+    "galicia"
+   ],
+   "porcentaje": 50,
+   "redes": [
+    "visa"
+   ],
+   "rubro": "gastronomia",
+   "segmentos": [
+    "eminent"
+   ],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "50% OFF SUSHICLUB",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-11-19",
+   "vigencia_hasta": "2026-12-31",
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "82a7ad37077dc63c"
+ },
+ "sportclub:tostado-20pcdescuento-d": {
+  "campos": {
+   "acumulable": false,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Tostado",
+   "compra_minima": null,
+   "condiciones": "Tope de reintegro $ 2500. No acumulable. No aplica en Puerto Nizuk y Aeropuertos. Elvira Rawson de Dellepiane I: 15% en efectivo (solo SportClub).",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 20,
+   "redes": [],
+   "rubro": "gastronomia",
+   "segmentos": [
+    "socios"
+   ],
+   "sin_tope": false,
+   "tipo": "descuento",
+   "tipos_tarjeta": [],
+   "titulo": "20% OFF TOSTADO",
+   "tope_monto": 2500,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "9f6251a34c8d351d"
+ },
+ "sportclub:universal-assistance-40pcdescuento-d": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Universal Assistance",
+   "compra_minima": null,
+   "condiciones": "Hasta un 40% de descuento y valores preferenciales abonando con tarjeta de débito o crédito.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 40,
+   "redes": [],
+   "rubro": "salud_belleza",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "40% OFF UNIVERSAL ASSISTANCE",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "0dc74a3944f018ea"
  }
 }

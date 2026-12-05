@@ -1,4 +1,159 @@
 {
+ "clublanacion:aldos-wine-bar-20pcdescuento-d": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Aldo's Wine Bar",
+   "compra_minima": null,
+   "condiciones": "20% de descuento en la compra online en Aldo's Wine Bar con Club LA NACION. Todos los días.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 20,
+   "redes": [],
+   "rubro": "gastronomia",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [],
+   "titulo": "20% de descuento en Aldo's Wine Bar",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "ada438164c475164"
+ },
+ "clublanacion:always-rent-a-car-10pcdescuento-d": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Always Rent a Car",
+   "compra_minima": null,
+   "condiciones": "10% de descuento adicional en el alquiler online de autos por ser socio de Club LA NACION.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 10,
+   "redes": [],
+   "rubro": "turismo",
+   "segmentos": [
+    "black",
+    "premium",
+    "classic"
+   ],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [],
+   "titulo": "10% de descuento adicional en el alquiler online de autos",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-01-21",
+   "vigencia_hasta": "2027-01-31",
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "1c1e2104d425bda6"
+ },
+ "clublanacion:andreani-30pcdescuento-d": {
+  "campos": {
+   "acumulable": false,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Andreani",
+   "compra_minima": null,
+   "condiciones": "30% de descuento en todos los servicios postales ofrecidos por ANDREANI en la web. No acumulable. Exclusivo socios Club LA NACION.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 30,
+   "redes": [],
+   "rubro": "otros",
+   "segmentos": [
+    "black",
+    "premium",
+    "classic"
+   ],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [],
+   "titulo": "30% de descuento en servicios postales",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-07-01",
+   "vigencia_hasta": "2026-12-31",
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "340b732b6b35e63a"
+ },
+ "clublanacion:arcor-en-casa-15pcdescuento-d": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Arcor en Casa",
+   "compra_minima": null,
+   "condiciones": "Descuento en la compra online todos los días con Club LA NACION.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 20,
+   "redes": [],
+   "rubro": "supermercados",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [],
+   "titulo": "20% y 15% de descuento en Arcor en Casa",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "21e062fd8d688f0a"
+ },
+ "clublanacion:arcor-en-casa-20pcdescuento-d": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Arcor en Casa",
+   "compra_minima": null,
+   "condiciones": "20% de descuento en la compra online en Arcor en Casa. Válido todos los días.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 20,
+   "redes": [],
+   "rubro": "supermercados",
+   "segmentos": [
+    "black"
+   ],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [],
+   "titulo": "20% de descuento en Arcor en Casa",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "21e062fd8d688f0a"
+ },
  "clublanacion:army-30pcdescuento-d": {
   "campos": {
    "acumulable": null,
@@ -24,6 +179,163 @@
   },
   "fecha": "2026-12-04",
   "hash": "091788d04be752ba"
+ },
+ "clublanacion:arredo-20pcdescuento-d": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Arredo",
+   "compra_minima": null,
+   "condiciones": "Aplica sobre el total de la factura en tienda online y sucursales con Club LA NACION.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 25,
+   "redes": [],
+   "rubro": "hogar",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [],
+   "titulo": "25% y 20% de descuento en Arredo",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "dbcda0a4994afee0"
+ },
+ "clublanacion:arredo-25pcdescuento-d": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Arredo",
+   "compra_minima": null,
+   "condiciones": "25% de descuento sobre el total de la factura en tienda online y sucursales con Club LA NACION Black.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 25,
+   "redes": null,
+   "rubro": "hogar",
+   "segmentos": [
+    "black"
+   ],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": null,
+   "titulo": "25% de descuento en Arredo (Black)",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "dbcda0a4994afee0"
+ },
+ "clublanacion:assist-365-20pcdescuento-d": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Assist 365",
+   "compra_minima": null,
+   "condiciones": "Ingresando el cupón promocional por ser socio Club LA NACION en la web de Assist 365.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 20,
+   "redes": [],
+   "rubro": "turismo",
+   "segmentos": [
+    "black",
+    "premium",
+    "classic"
+   ],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [],
+   "titulo": "20% de descuento en Assist 365",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2025-09-09",
+   "vigencia_hasta": "2027-09-09",
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "60ac6512734bd388"
+ },
+ "clublanacion:assist-card-internacional-15pcdescuento-d": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Assist Card Internacional",
+   "compra_minima": null,
+   "condiciones": "Sobre el total de la factura, acumulable con promociones. Ingresando el cupón de descuento por ser socio Club LA NACION en la tienda online.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 15,
+   "redes": null,
+   "rubro": "turismo",
+   "segmentos": [
+    "black",
+    "premium",
+    "classic"
+   ],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [],
+   "titulo": "15% de descuento en Assist Card Internacional",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-08-31",
+   "vigencia_hasta": "2027-09-01",
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "d8fe8911e5b479f1"
+ },
+ "clublanacion:avon-15pcdescuento-d": {
+  "campos": {
+   "acumulable": true,
+   "canales": null,
+   "comercio": "Avon",
+   "compra_minima": null,
+   "condiciones": "Acumulable con promociones.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 15,
+   "redes": null,
+   "rubro": "salud_belleza",
+   "segmentos": [
+    "black"
+   ],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [],
+   "titulo": "15% de descuento en Avon (Black)",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "b1563662624d894c"
  },
  "clublanacion:beauty-web-20pcdescuento-d": {
   "campos": {
@@ -114,6 +426,39 @@
   "fecha": "2026-12-04",
   "hash": "7f5386a3be345ec5"
  },
+ "clublanacion:bukito-20pcdescuento-d": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Bukito",
+   "compra_minima": null,
+   "condiciones": "2% de descuento sobre el total de la factura validando Credencial Virtual Club LA NACION y DNI en el local.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 20,
+   "redes": [],
+   "rubro": "jugueterias_librerias",
+   "segmentos": [
+    "black",
+    "premium",
+    "classic"
+   ],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [],
+   "titulo": "20% en Bukito",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2025-05-19",
+   "vigencia_hasta": "2027-06-30",
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "2f12c618b4b683f8"
+ },
  "clublanacion:cabana-las-lilas-20pcdescuento-d": {
   "campos": {
    "acumulable": null,
@@ -177,6 +522,64 @@
   },
   "fecha": "2026-12-04",
   "hash": "dce9130320207667"
+ },
+ "clublanacion:cyan-hotel-de-las-americas-20pcdescuento-d": {
+  "campos": {
+   "acumulable": null,
+   "canales": null,
+   "comercio": "Cyan Hotel de las Américas",
+   "compra_minima": null,
+   "condiciones": "20% y 15% OFF en la tarifa de alojamiento todos los días con Club LA NACION.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 20,
+   "redes": [],
+   "rubro": "turismo",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [],
+   "titulo": "Hasta 20% en Cyan Hotel de las Américas",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": [
+    "Buenos Aires"
+   ]
+  },
+  "fecha": "2026-12-05",
+  "hash": "4ef618ef17a2fe3f"
+ },
+ "clublanacion:cyan-soho-neuquen-20pcdescuento-d": {
+  "campos": {
+   "acumulable": null,
+   "canales": [],
+   "comercio": "Cyan Soho Neuquén",
+   "compra_minima": null,
+   "condiciones": "20% y 15% OFF en la tarifa de alojamiento todos los días con Club LA NACION.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 20,
+   "redes": [],
+   "rubro": "turismo",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [],
+   "titulo": "Hasta 20% en Cyan Soho Neuquén",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": [
+    "Neuquén"
+   ]
+  },
+  "fecha": "2026-12-05",
+  "hash": "61758b755a06fb59"
  },
  "clublanacion:de-vera-grill-20pcdescuento-d": {
   "campos": {
@@ -576,6 +979,35 @@
   "fecha": "2026-12-04",
   "hash": "a861b3d5048b2d9c"
  },
+ "clublanacion:nh-collection-20pcdescuento-d": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "NH Collection",
+   "compra_minima": null,
+   "condiciones": "20% y 15% OFF sobre el total de la factura en el restaurante.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 20,
+   "redes": [],
+   "rubro": "gastronomia",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [],
+   "titulo": "Hasta 20% en NH Collection",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "e03e7b49b4995f64"
+ },
  "clublanacion:on-fit-25pcdescuento-d": {
   "campos": {
    "acumulable": null,
@@ -607,6 +1039,66 @@
   },
   "fecha": "2026-12-04",
   "hash": "99b553bb255cb160"
+ },
+ "clublanacion:osaka-20pcdescuento-d": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Osaka",
+   "compra_minima": null,
+   "condiciones": "Descuento sobre el total de la factura.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 20,
+   "redes": [],
+   "rubro": "gastronomia",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [],
+   "titulo": "20% y 15% OFF sobre el total de la factura",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "06f890f44a659503"
+ },
+ "clublanacion:parador-maria-del-mar-10pcdescuento-d": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Parador María del Mar",
+   "compra_minima": null,
+   "condiciones": "10% de descuento en el alquiler de carpas y sombrillas todos los días y 10% de descuento en gastronomía.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 10,
+   "redes": [],
+   "rubro": "turismo",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [],
+   "titulo": "10% en Parador María del Mar",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": [
+    "Buenos Aires"
+   ]
+  },
+  "fecha": "2026-12-05",
+  "hash": "f962c9e42e84688e"
  },
  "clublanacion:pinata-15pcdescuento-d": {
   "campos": {
@@ -767,6 +1259,35 @@
   },
   "fecha": "2026-12-04",
   "hash": "6a7d767b3baba155"
+ },
+ "clublanacion:susana-balbo-25pcdescuento-d": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Susana Balbo",
+   "compra_minima": null,
+   "condiciones": "25% de descuento en la compra online todos los días con Club LA NACION.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 25,
+   "redes": [],
+   "rubro": "gastronomia",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [],
+   "titulo": "Hasta 25% en Susana Balbo",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "db3da4beb4ecdaec"
  },
  "clublanacion:vr-parque-15pcdescuento-d": {
   "campos": {

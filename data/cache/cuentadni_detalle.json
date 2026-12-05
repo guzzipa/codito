@@ -1,0 +1,38 @@
+{
+ "cuentadni:comercios-adheridos-30pcreintegro-d0123456-cuentadni-provincia": {
+  "campos": {
+   "acumulable": false,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": "Válido pagando con Cuenta DNI (QR, Clave DNI, Link de Pago, Cuenta DNI Comercios) con dinero en cuenta. Tope unificado de $15.000 por mes y por persona. No acumulable.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [
+    "provincia"
+   ],
+   "porcentaje": 30,
+   "redes": [],
+   "rubro": "otros",
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "debito",
+    "prepaga"
+   ],
+   "titulo": "Especial de Temporada - Marcas Destacadas",
+   "tope_monto": 15000,
+   "tope_periodo": "mes",
+   "vigencia_desde": "2026-12-01",
+   "vigencia_hasta": "2026-12-31",
+   "zonas": [
+    "Buenos Aires"
+   ]
+  },
+  "fecha": "2026-12-05",
+  "hash": "9d92ac3b5e3d1cd9"
+ }
+}

@@ -231,7 +231,7 @@
   "fecha": "2026-12-04",
   "hash": "7c6f6251e0398e65"
  },
- "clarin365:comic-con-argentina-pc2x1-d": {
+ "clarin365:comic-con-argentina-2026-pc2x1-d": {
   "campos": {
    "acumulable": null,
    "canales": [
@@ -239,25 +239,28 @@
    ],
    "comercio": "Comic Con Argentina",
    "compra_minima": null,
-   "condiciones": "El beneficio aplica solo para los tickets generales de día viernes.",
+   "condiciones": "Beneficio aplica solo para los tickets generales de día viernes con tarjeta 365.",
    "cuotas_sin_interes": null,
-   "dias": [],
+   "dias": [
+    4
+   ],
    "emisores": [],
    "porcentaje": null,
    "redes": [],
    "rubro": "entretenimiento",
    "segmentos": [],
+   "sin_tope": true,
    "tipo": "2x1",
    "tipos_tarjeta": [],
-   "titulo": "Comic Con Argentina 2026",
+   "titulo": "Comic Con Argentina 2026 2x1",
    "tope_monto": null,
    "tope_periodo": null,
    "vigencia_desde": null,
    "vigencia_hasta": "2026-12-06",
    "zonas": []
   },
-  "fecha": "2026-12-04",
-  "hash": "bb0a15332d91f0d9"
+  "fecha": "2026-12-05",
+  "hash": "152d616b0fe81471"
  },
  "clarin365:estilo-pilar-25pcdescuento-d": {
   "campos": {

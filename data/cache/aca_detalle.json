@@ -26,5 +26,34 @@
   },
   "fecha": "2026-12-04",
   "hash": "95b3c9133ba1cece"
+ },
+ "aca:automovil-club-argentino-10pcdescuento-d": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Tiendas ACA",
+   "compra_minima": null,
+   "condiciones": "10% de descuento presentando carnet de socio ACA. Todos los días. Sin tope mensual. En tiendas adheridas.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 10,
+   "redes": [],
+   "rubro": "otros",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [],
+   "titulo": "10% de Descuento en Tiendas ACA",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "005dcc3beea556d5"
  }
 }

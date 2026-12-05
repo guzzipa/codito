@@ -1,1 +1,319 @@
-{}
+{
+ "clubpersonal:personal-14p12cdescuento-d": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Tienda Personal",
+   "compra_minima": null,
+   "condiciones": "Hasta 12 cuotas sin interés abonando con tarjetas de crédito Visa, Mastercard, American Express y Cabal.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 14,
+   "redes": [
+    "visa",
+    "mastercard",
+    "amex",
+    "cabal"
+   ],
+   "rubro": "electro",
+   "segmentos": [
+    "individuos"
+   ],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Samsung Galaxy A37 5G 256 GB",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-01",
+   "vigencia_hasta": "2026-12-09",
+   "zonas": [
+    "Nacional (excepto Tierra del Fuego)"
+   ]
+  },
+  "fecha": "2026-12-05",
+  "hash": "3885faa9bc5ccddd"
+ },
+ "clubpersonal:personal-21p12cdescuento-d": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online",
+    "presencial"
+   ],
+   "comercio": "Personal",
+   "compra_minima": null,
+   "condiciones": "Hasta 18 cuotas sin interés con tarjetas seleccionadas o hasta 12 sin interés con Visa, Mastercard, AMEX, Naranja X, Cabal.",
+   "cuotas_sin_interes": 18,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": null,
+   "redes": [
+    "visa",
+    "mastercard",
+    "amex",
+    "cabal"
+   ],
+   "rubro": "electro",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Motorola Moto G17 128 GB",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "71959bcbdec1dec6"
+ },
+ "clubpersonal:personal-22p12cdescuento-d": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online",
+    "presencial"
+   ],
+   "comercio": "Personal",
+   "compra_minima": null,
+   "condiciones": "Hasta 18 cuotas sin interés en productos seleccionados.",
+   "cuotas_sin_interes": 18,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": null,
+   "redes": [],
+   "rubro": "electro",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Motorola Moto G06 64 GB NFC",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "398333238802513f"
+ },
+ "clubpersonal:personal-36p12cdescuento-d": {
+  "campos": {
+   "acumulable": null,
+   "canales": null,
+   "comercio": "Personal",
+   "compra_minima": null,
+   "condiciones": "Hasta 18 cuotas sin interés con tarjeta de crédito.",
+   "cuotas_sin_interes": 18,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": null,
+   "redes": [],
+   "rubro": "electro",
+   "segmentos": [],
+   "sin_tope": null,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Motorola Razr 70 256 GB",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "d4a02d3af453f43b"
+ },
+ "clubpersonal:personal-39p12cdescuento-d": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Tienda Personal",
+   "compra_minima": null,
+   "condiciones": "Hasta 12 cuotas sin interés en productos seleccionados con tarjetas de crédito Visa, Mastercard, American Express y Cabal.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": null,
+   "redes": [
+    "visa",
+    "mastercard",
+    "amex",
+    "cabal"
+   ],
+   "rubro": "electro",
+   "segmentos": [
+    "individuos"
+   ],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "TCL K70 5G 128 GB",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-03",
+   "vigencia_hasta": "2026-12-10",
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "e1a9cd1c82c6cf25"
+ },
+ "clubpersonal:personal-50p18cdescuento-d-personal-pay": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Personal",
+   "compra_minima": null,
+   "condiciones": "Hasta 50% off en celulares, tablets y accesorios seleccionados. Hasta 18 cuotas sin interés con bancos seleccionados o 12 cuotas sin interés a contra factura.",
+   "cuotas_sin_interes": 18,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 50,
+   "redes": [],
+   "rubro": "electro",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Promociones Fin de Año - Celulares y Tecnología",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "6c8a8eaa10891070"
+ },
+ "clubpersonal:personal-72pcdescuento-d": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Personal",
+   "compra_minima": null,
+   "condiciones": "Descuento exclusivo por tener Personal en el celu.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": null,
+   "redes": [],
+   "rubro": "hogar",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [],
+   "titulo": "Internet 300 MB",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "b27725c499308c0d"
+ },
+ "clubpersonal:tienda-personal-19p12cdescuento-d": {
+  "campos": {
+   "acumulable": null,
+   "canales": null,
+   "comercio": "Tienda Personal",
+   "compra_minima": null,
+   "condiciones": "19% OFF, precio de promoción $1.199.999, hasta 12 cuotas sin interés con tarjetas Visa, Mastercard, Amex y Cabal, válida para individuos del 01/12/2026 al 15/12/2026, excluye Tierra del Fuego.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [
+    "visa",
+    "mastercard",
+    "amex",
+    "cabal"
+   ],
+   "porcentaje": 19,
+   "redes": [
+    "visa",
+    "mastercard",
+    "amex",
+    "cabal"
+   ],
+   "rubro": "electro",
+   "segmentos": [
+    "individuos"
+   ],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Nubia Neo 5 GT 512 GB",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-01",
+   "vigencia_hasta": "2026-12-15",
+   "zonas": null
+  },
+  "fecha": "2026-12-05",
+  "hash": "fb50888ebff7181c"
+ },
+ "clubpersonal:tienda-personal-p9ccuotas-d": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Personal",
+   "compra_minima": null,
+   "condiciones": "Hasta 3 cuotas sin interés abonando con tarjetas de crédito Visa, Mastercard, American Express y Cabal emitidas en Argentina. Válido para Tienda Personal.",
+   "cuotas_sin_interes": 3,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": null,
+   "redes": [
+    "visa",
+    "mastercard",
+    "amex",
+    "cabal"
+   ],
+   "rubro": "electro",
+   "segmentos": [
+    "individuos"
+   ],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "iPhone 18 Pro 256 GB",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-08-21",
+   "vigencia_hasta": "2026-12-20",
+   "zonas": [
+    "Argentina (excepto Tierra del Fuego)"
+   ]
+  },
+  "fecha": "2026-12-05",
+  "hash": "377d547d081d5ac9"
+ }
+}

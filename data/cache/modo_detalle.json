@@ -31,6 +31,214 @@
   "fecha": "2026-12-05",
   "hash": "061e1986346055cd"
  },
+ "modo:100off-bbvaseguros-bbva-nov26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": "Tope de reintegro $400.000 por usuario por promo. Válido todos los días.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 100,
+   "redes": [],
+   "rubro": "otros",
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito",
+    "prepaga"
+   ],
+   "titulo": "100% de reintegro",
+   "tope_monto": 400000,
+   "tope_periodo": "vigencia",
+   "vigencia_desde": "2026-11-16",
+   "vigencia_hasta": "2027-01-31",
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "6d5e974885ee6b1b"
+ },
+ "modo:10off-12csi-shop-gallery-bbva-nov26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Shop Gallery",
+   "compra_minima": null,
+   "condiciones": "Pagando con tarjetas de crédito Visa y/o Mastercard del Banco BBVA a través de MODO.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [
+    "bbva"
+   ],
+   "porcentaje": 10,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": "otros",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Shop Gallery con BBVA",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-11-02",
+   "vigencia_hasta": "2026-11-04",
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "717703f5e60510cc"
+ },
+ "modo:10off-9csi-shop-gallery-bbva-nov26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Shop Gallery",
+   "compra_minima": null,
+   "condiciones": "10% de reintegro y hasta 9 cuotas sin interés pagando con tarjetas de crédito Visa y/o Mastercard del Banco BBVA a través de MODO.",
+   "cuotas_sin_interes": 9,
+   "dias": [],
+   "emisores": [
+    "bbva"
+   ],
+   "porcentaje": 10,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": "otros",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Shop Gallery con BBVA",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-11-01",
+   "vigencia_hasta": "2026-11-30",
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "15ad1129c47608ba"
+ },
+ "modo:10off-farmacity-macro-nov26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Farmacity",
+   "compra_minima": null,
+   "condiciones": "Aplica pagando con tarjetas de crédito Visa, Mastercard y/o American Express Macro a través de MODO.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [
+    "macro"
+   ],
+   "porcentaje": 10,
+   "redes": [
+    "visa",
+    "mastercard",
+    "amex"
+   ],
+   "rubro": "farmacias",
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "10% de reintegro",
+   "tope_monto": 15000,
+   "tope_periodo": "mes",
+   "vigencia_desde": "2026-11-09",
+   "vigencia_hasta": "2027-03-31",
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "5965cef5d4a5dcae"
+ },
+ "modo:12-motorola-bbva-nov26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": null,
+   "compra_minima": null,
+   "condiciones": "Aplica todos los días. Modalidad online. Tarjetas de crédito y dinero en cuenta.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": null,
+   "redes": [],
+   "rubro": "otros",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "12 cuotas sin interés",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-11-01",
+   "vigencia_hasta": "2026-12-31",
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "f631c4dbfd7d00e8"
+ },
+ "modo:12-sony-bbva-nov26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": null,
+   "compra_minima": null,
+   "condiciones": "12 cuotas sin interés. Todos los días. Online.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [
+    "bbva"
+   ],
+   "porcentaje": null,
+   "redes": [],
+   "rubro": "electro",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "12 cuotas sin interés",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-11-01",
+   "vigencia_hasta": "2026-12-31",
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "f631c4dbfd7d00e8"
+ },
  "modo:12csi-essen-bbva-online-nov26": {
   "campos": {
    "acumulable": null,
@@ -95,6 +303,41 @@
   },
   "hash": "df0fc296c9105fa8"
  },
+ "modo:20-dexter-bbva-nov26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Dexter",
+   "compra_minima": null,
+   "condiciones": "20% de reintegro, hasta $50.000 por usuario por promo, aplica todos los días, 1‑6 cuotas sin interés, uso presencial y online con tarjetas Visa o Mastercard del BBVA.",
+   "cuotas_sin_interes": 6,
+   "dias": [],
+   "emisores": [
+    "bbva"
+   ],
+   "porcentaje": 20,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": "credito",
+   "titulo": "Dexter con BBVA 20% de reintegro",
+   "tope_monto": 50000,
+   "tope_periodo": "vigencia",
+   "vigencia_desde": "2026-11-10",
+   "vigencia_hasta": "2026-12-29",
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "92e1495a02a0a522"
+ },
  "modo:20-mercado-municipal-rm-supervielle-dic26": {
   "campos": {
    "acumulable": null,
@@ -124,6 +367,79 @@
   },
   "fecha": "2026-12-05",
   "hash": "7114c4bc193c3206"
+ },
+ "modo:20-moov-bbva-nov26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": "20% de reintegro, 1‑6 cuotas sin interés, tope $50.000 por usuario, válido del 10/11/26 al 29/12/26, aplica todos los días, uso presencial y online con tarjetas Visa/Mastercard BBVA.",
+   "cuotas_sin_interes": 6,
+   "dias": [],
+   "emisores": [
+    "bbva"
+   ],
+   "porcentaje": 20,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": null,
+   "segmentos": null,
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Moov con BBVA 20% de reintegro",
+   "tope_monto": 50000,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-11-10",
+   "vigencia_hasta": "2026-12-29",
+   "zonas": null
+  },
+  "fecha": "2026-12-05",
+  "hash": "ad3fe82fbefe2641"
+ },
+ "modo:20-stockcenter-bbva-nov26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Stock Center",
+   "compra_minima": null,
+   "condiciones": "20% de reintegro pagando con tarjetas de crédito Visa y/o Mastercard del BBVA a través de MODO. Tope de reintegro: $50.000 por usuario por promo.",
+   "cuotas_sin_interes": 6,
+   "dias": [],
+   "emisores": [
+    "bbva"
+   ],
+   "porcentaje": 20,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": "deportes",
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Stock Center con BBVA",
+   "tope_monto": 50000,
+   "tope_periodo": "vigencia",
+   "vigencia_desde": "2026-11-10",
+   "vigencia_hasta": "2026-12-29",
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "ea7792900b7a9fb0"
  },
  "modo:20-transportevqr-macro-jun26": {
   "campos": {
@@ -184,6 +500,45 @@
   "fecha": "2026-12-05",
   "hash": "5b7d8d07d70eb3e3"
  },
+ "modo:20off-6csi-bbva-paruolo-martesdemoda-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Paruolo",
+   "compra_minima": null,
+   "condiciones": "20% de reintegro y hasta 6 cuotas sin interés con BBVA a través de MODO. Tope $100.000 por usuario por mes.",
+   "cuotas_sin_interes": 6,
+   "dias": [
+    1
+   ],
+   "emisores": [
+    "bbva"
+   ],
+   "porcentaje": 20,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": "indumentaria",
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Paruolo Martes de Moda con BBVA",
+   "tope_monto": 100000,
+   "tope_periodo": "mes",
+   "vigencia_desde": "2026-12-08",
+   "vigencia_hasta": "2026-12-29",
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "9865a9dbc4418c06"
+ },
  "modo:25-mercado-municipal-idt-supervielle-dic26": {
   "campos": {
    "acumulable": null,
@@ -217,6 +572,434 @@
   "fecha": "2026-12-05",
   "hash": "c739810226c3ad0e"
  },
+ "modo:2611-bbva-cyber-grupofarmacity-30off": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Grupo farmacity",
+   "compra_minima": null,
+   "condiciones": "3% de reintegro con TC Mastercard BBVA a través de MODO. Tope $15.000 por usuario/mes.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [
+    "bbva"
+   ],
+   "porcentaje": 30,
+   "redes": [
+    "mastercard"
+   ],
+   "rubro": "farmacias",
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Cyber Grupo farmacity - 30% de reintegro",
+   "tope_monto": 15000,
+   "tope_periodo": "mes",
+   "vigencia_desde": "2026-11-03",
+   "vigencia_hasta": "2026-11-04",
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "87fdf69edc97e086"
+ },
+ "modo:2611-bbva-cyber-thefoodmarket-30off": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "The Food Market",
+   "compra_minima": null,
+   "condiciones": "30% de reintegro con tarjetas de crédito Mastercard BBVA a través de MODO. Tope $15.000 por usuario por mes.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [
+    "bbva"
+   ],
+   "porcentaje": 30,
+   "redes": [
+    "mastercard"
+   ],
+   "rubro": "supermercados",
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "30% de reintegro en The Food Market",
+   "tope_monto": 15000,
+   "tope_periodo": "mes",
+   "vigencia_desde": "2026-11-02",
+   "vigencia_hasta": "2026-11-02",
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "8254f1fe71173b07"
+ },
+ "modo:2611-bbva-cyberweek-grupofarmacity-15off": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Grupo Farmacity",
+   "compra_minima": null,
+   "condiciones": "15% de reintegro pagando con tarjetas de crédito Mastercard BBVA a través de MODO en tiendas online adheridas. Tope $10.000 por usuario por mes.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [
+    "bbva"
+   ],
+   "porcentaje": 15,
+   "redes": [
+    "mastercard"
+   ],
+   "rubro": "farmacias",
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Grupo Farmacity 15% de reintegro",
+   "tope_monto": 10000,
+   "tope_periodo": "mes",
+   "vigencia_desde": "2026-11-05",
+   "vigencia_hasta": "2026-11-07",
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "6fcae1bb5f9b4be3"
+ },
+ "modo:2611-bbva-dikter-6csi": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Dikter",
+   "compra_minima": 250000,
+   "condiciones": "6 cuotas sin interés pagando con tarjetas de crédito Visa y/o Mastercard de BBVA a través de MODO. Monto mínimo de compra: $250.000.",
+   "cuotas_sin_interes": 6,
+   "dias": [],
+   "emisores": [
+    "bbva"
+   ],
+   "porcentaje": null,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": "indumentaria",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Dikter con BBVA - 6 cuotas sin interés",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-11-03",
+   "vigencia_hasta": "2026-11-24",
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "bb1b08bf3a06c59e"
+ },
+ "modo:2611-bbva-farmaonline-30off": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Farmaonline",
+   "compra_minima": null,
+   "condiciones": "Tope de reintegro $15.000 por usuario por mes. Aplica todos los días. Pago con tarjetas Mastercard BBVA a través de MODO.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [
+    "bbva"
+   ],
+   "porcentaje": 30,
+   "redes": [
+    "mastercard"
+   ],
+   "rubro": "farmacias",
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "30% de reintegro",
+   "tope_monto": 15000,
+   "tope_periodo": "mes",
+   "vigencia_desde": "2026-11-09",
+   "vigencia_hasta": "2026-11-30",
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "20e522223e57919c"
+ },
+ "modo:2611-bbva-farmaplus-30off": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Farmaplus",
+   "compra_minima": null,
+   "condiciones": "Realizando una compra con tus tarjetas de crédito Mastercard emitidas por BBVA, a través de MODO.",
+   "cuotas_sin_interes": 3,
+   "dias": [],
+   "emisores": [
+    "bbva"
+   ],
+   "porcentaje": 30,
+   "redes": [
+    "mastercard"
+   ],
+   "rubro": "farmacias",
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "30% de reintegro",
+   "tope_monto": 15000,
+   "tope_periodo": "mes",
+   "vigencia_desde": "2026-11-09",
+   "vigencia_hasta": "2026-11-30",
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "3af4ab909168566a"
+ },
+ "modo:2611-bbva-macowens-devre-20off-3csi": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Macowens",
+   "compra_minima": null,
+   "condiciones": "20% y hasta 3 cuotas sin interés pagando con tarjetas de crédito Visa y/o Mastercard de BBVA a través de MODO. Tope $50.000 por usuario por mes.",
+   "cuotas_sin_interes": 3,
+   "dias": [],
+   "emisores": [
+    "bbva"
+   ],
+   "porcentaje": 20,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": "indumentaria",
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Macowens con BBVA",
+   "tope_monto": 50000,
+   "tope_periodo": "mes",
+   "vigencia_desde": "2026-11-03",
+   "vigencia_hasta": "2026-11-24",
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "cf462901d32fd531"
+ },
+ "modo:2611-bbva-popstar-6csi": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Popstar",
+   "compra_minima": null,
+   "condiciones": "Promoción válida todos los días en modalidad online. Aplica tarjetas de crédito y dinero en cuenta. Vigencia del 04/11/26 al 21/01/27.",
+   "cuotas_sin_interes": 6,
+   "dias": [],
+   "emisores": [
+    "bbva"
+   ],
+   "porcentaje": null,
+   "redes": [],
+   "rubro": "otros",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Hasta 6 cuotas sin int...",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-11-04",
+   "vigencia_hasta": "2027-01-21",
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "ae46e9c192b734f6"
+ },
+ "modo:2611-bbva-primavera-sound-20off-9csi": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Primavera Sound",
+   "compra_minima": null,
+   "condiciones": "Válido todos los días del 17/11/26 al 23/11/26 pagando con tarjetas de crédito Visa y/o Mastercard BBVA a través de MODO. 20% de reintegro sin tope y 9 cuotas sin interés.",
+   "cuotas_sin_interes": 9,
+   "dias": [],
+   "emisores": [
+    "bbva"
+   ],
+   "porcentaje": 20,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": "entretenimiento",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Especial Primavera Sound 20% y 9 cuotas sin int...",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-11-17",
+   "vigencia_hasta": "2026-11-23",
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "386fa7fb4969ee17"
+ },
+ "modo:2611-bbva-simplicity-gtl-farmacity-3csi": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Farmacity, Simplicity y Get the look",
+   "compra_minima": null,
+   "condiciones": "Pagando con tarjetas de crédito Visa y/o Mastercard de BBVA a través de MODO.",
+   "cuotas_sin_interes": 3,
+   "dias": [],
+   "emisores": [
+    "bbva"
+   ],
+   "porcentaje": null,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": "farmacias",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Hasta 3 cuotas sin interés en Farmacity, Simplicity y Get the look",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-11-01",
+   "vigencia_hasta": "2026-11-30",
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "a136b19e1e56d8ba"
+ },
+ "modo:2611-bbva-tiendamimo-6csi": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Tienda Mimo",
+   "compra_minima": null,
+   "condiciones": "Válido pagando con tarjetas de crédito Visa y/o Mastercard de BBVA a través de MODO en tienda online.",
+   "cuotas_sin_interes": 6,
+   "dias": [],
+   "emisores": [
+    "bbva"
+   ],
+   "porcentaje": null,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": "indumentaria",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Hasta 6 cuotas sin interés en Tienda Mimo",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-11-03",
+   "vigencia_hasta": "2026-11-24",
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "9089bf03f1746c87"
+ },
+ "modo:2612-bbva-getthelook-10off-6csi": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Get the look",
+   "compra_minima": null,
+   "condiciones": "10% y 6 cuotas sin interés pagando con tarjetas de crédito Visa y/o Mastercard BBVA a través de MODO. Tope $20.000 por usuario por mes.",
+   "cuotas_sin_interes": 6,
+   "dias": [],
+   "emisores": [
+    "bbva"
+   ],
+   "porcentaje": 10,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": "indumentaria",
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Get the look con BBVA",
+   "tope_monto": 20000,
+   "tope_periodo": "mes",
+   "vigencia_desde": "2026-12-01",
+   "vigencia_hasta": "2026-12-31",
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "7f588fdc1cae773e"
+ },
  "modo:3-farmacity-bna-dic26": {
   "campos": {
    "acumulable": null,
@@ -243,7 +1026,37 @@
    "vigencia_hasta": "2026-12-31",
    "zonas": []
   },
+  "fecha": "2026-12-05",
   "hash": "eeba534edaa276a5"
+ },
+ "modo:3-samsung-bbva-nov26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": "3 cuotas sin interés, aplica todos los días, modalidad online, vigencia del 01/11/26 al 31/12/26.",
+   "cuotas_sin_interes": 3,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": null,
+   "redes": [],
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": null,
+   "titulo": "3 cuotas sin interés",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-11-01",
+   "vigencia_hasta": "2026-12-31",
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "ac951932f2fdea9b"
  },
  "modo:30-corrientes-supermercados-ene26": {
   "campos": {
@@ -277,6 +1090,153 @@
   },
   "fecha": "2026-12-05",
   "hash": "44d235c3fc546d97"
+ },
+ "modo:30off-6csi-dexter-bbva-presencialonline-nov26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Dexter",
+   "compra_minima": null,
+   "condiciones": "30% de reintegro con tope $50.000 por usuario, válido del 02/11/26 al 04/11/26, en compras con tarjetas MasterCard BBVA y caja de ahorro vinculada a MODO, en cuotas 1‑6 sin interés, presencial y online, todos los días.",
+   "cuotas_sin_interes": 6,
+   "dias": [],
+   "emisores": [
+    "bbva"
+   ],
+   "porcentaje": 30,
+   "redes": [
+    "mastercard"
+   ],
+   "rubro": null,
+   "segmentos": null,
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Cyber Dexter con BBVA 30% de reintegro y 6 c...",
+   "tope_monto": 50000,
+   "tope_periodo": "vigencia",
+   "vigencia_desde": "2026-11-02",
+   "vigencia_hasta": "2026-11-04",
+   "zonas": null
+  },
+  "fecha": "2026-12-05",
+  "hash": "288ccb0403f08ccd"
+ },
+ "modo:30off-6csi-moov-bbva-presencialonline-nov26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Moov",
+   "compra_minima": null,
+   "condiciones": "Aplica con tarjetas de crédito MasterCard de BBVA a través de app BBVA escaneando QR Modo con caja de ahorro vinculada.",
+   "cuotas_sin_interes": 6,
+   "dias": [],
+   "emisores": [
+    "bbva"
+   ],
+   "porcentaje": 30,
+   "redes": [
+    "mastercard"
+   ],
+   "rubro": "indumentaria",
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Cyber Moov con BBVA",
+   "tope_monto": 50000,
+   "tope_periodo": "vigencia",
+   "vigencia_desde": "2026-11-02",
+   "vigencia_hasta": "2026-11-04",
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "180489385a43639f"
+ },
+ "modo:30off-6csi-stockcenter-bbva-presencialonline-nov26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Stock Center",
+   "compra_minima": null,
+   "condiciones": "Pagando con tarjetas de crédito MasterCard de BBVA a través de app BBVA escaneando QR MODO. Tope $50.000 por usuario por promo.",
+   "cuotas_sin_interes": 6,
+   "dias": [],
+   "emisores": [
+    "bbva"
+   ],
+   "porcentaje": 30,
+   "redes": [
+    "mastercard"
+   ],
+   "rubro": "deportes",
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Cyber Stock Center con BBVA",
+   "tope_monto": 50000,
+   "tope_periodo": "vigencia",
+   "vigencia_desde": "2026-11-02",
+   "vigencia_hasta": "2026-11-04",
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "eb6844e3584b60f9"
+ },
+ "modo:30off-tiendanova-comafi-nov26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Tienda Nova",
+   "compra_minima": null,
+   "condiciones": "30% de reintegro con Banco Comafi a través de MODO. Tope $20.000 por usuario por mes. Todos los días. Presencial.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [
+    "comafi"
+   ],
+   "porcentaje": 30,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": "otros",
+   "segmentos": [
+    "cartera general"
+   ],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "Tienda Nova",
+   "tope_monto": 20000,
+   "tope_periodo": "mes",
+   "vigencia_desde": "2026-11-01",
+   "vigencia_hasta": "2027-01-31",
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "554d7b0aecd0829e"
  },
  "modo:30off-tiendanova-comafi-unico-nov26": {
   "campos": {
@@ -352,6 +1312,115 @@
   },
   "fecha": "2026-12-05",
   "hash": "9fafaabaea4147e6"
+ },
+ "modo:3csi-champion-bbva-nov26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Champion",
+   "compra_minima": null,
+   "condiciones": "Pagando con tarjetas de crédito Visa y/o Mastercard de BBVA a través de MODO.",
+   "cuotas_sin_interes": 6,
+   "dias": [],
+   "emisores": [
+    "bbva"
+   ],
+   "porcentaje": null,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": "indumentaria",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Champion con BBVA",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-11-01",
+   "vigencia_hasta": "2026-12-31",
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "13323c76830d38eb"
+ },
+ "modo:3csi-mizuno-bbva-nov26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Mizuno",
+   "compra_minima": null,
+   "condiciones": "Hasta 6 cuotas sin interés pagando con tarjetas de crédito Visa y/o Mastercard de BBVA a través de MODO.",
+   "cuotas_sin_interes": 6,
+   "dias": [],
+   "emisores": [
+    "bbva"
+   ],
+   "porcentaje": null,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": "deportes",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Mizuno con BBVA",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-11-01",
+   "vigencia_hasta": "2026-12-31",
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "43b2ba2bb84ddfb0"
+ },
+ "modo:3csi-underarmour-bbva-nov26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Under Armour",
+   "compra_minima": null,
+   "condiciones": "Pagando con tarjetas de crédito Visa y/o Mastercard de BBVA a través de MODO.",
+   "cuotas_sin_interes": 6,
+   "dias": [],
+   "emisores": [
+    "bbva"
+   ],
+   "porcentaje": null,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": "indumentaria",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Hasta 6 cuotas sin interés en Under Armour con BBVA",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-11-01",
+   "vigencia_hasta": "2026-12-31",
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "61640da30646d5f3"
  },
  "modo:3csi-vuelos-bna-viajes-jul26": {
   "campos": {
@@ -487,6 +1556,128 @@
   },
   "hash": "615131ce73632765"
  },
+ "modo:6-sony-bbva-nov26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Sony",
+   "compra_minima": null,
+   "condiciones": "6 cuotas sin interés con BBVA. Todos los días. Online. Vigencia del 01/11/26 al 31/12/26.",
+   "cuotas_sin_interes": 6,
+   "dias": [],
+   "emisores": [
+    "bbva"
+   ],
+   "porcentaje": null,
+   "redes": [],
+   "rubro": "electro",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "6 cuotas sin interés Sony",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-11-01",
+   "vigencia_hasta": "2026-12-31",
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "515e12449ad11db5"
+ },
+ "modo:6csi-adiosapache-preventa-bbva-nov26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [],
+   "comercio": null,
+   "compra_minima": null,
+   "condiciones": "Promoción no disponible.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [
+    "bbva"
+   ],
+   "porcentaje": null,
+   "redes": [],
+   "rubro": "otros",
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": null,
+   "tipos_tarjeta": [],
+   "titulo": null,
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "daf49ac07cbdc93a"
+ },
+ "modo:6csi-attaque-77-preventa1-bbva-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [],
+   "comercio": null,
+   "compra_minima": null,
+   "condiciones": "Promoción no disponible. Podés explorar las promos activas que tenemos para vos.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [
+    "bbva"
+   ],
+   "porcentaje": null,
+   "redes": [],
+   "rubro": "otros",
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": null,
+   "tipos_tarjeta": [],
+   "titulo": null,
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "daf49ac07cbdc93a"
+ },
+ "modo:6csi-rels-b-bbva-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": null,
+   "compra_minima": null,
+   "condiciones": "Hasta 6 cuotas sin interés. Todos los días. Válido online del 03/12/26 al 08/05/27.",
+   "cuotas_sin_interes": 6,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": null,
+   "redes": [],
+   "rubro": "entretenimiento",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Rels B",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-03",
+   "vigencia_hasta": "2027-05-08",
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "f492a260d8a93248"
+ },
  "modo:6csi-vuelos-bna-viajes-jul26": {
   "campos": {
    "acumulable": null,
@@ -548,6 +1739,7 @@
    "vigencia_hasta": "2026-12-31",
    "zonas": []
   },
+  "fecha": "2026-12-05",
   "hash": "c6f9f8149406e5bc"
  },
  "modo:9-fravega-icbc-jul26": {
@@ -576,6 +1768,7 @@
    "vigencia_hasta": "2027-01-31",
    "zonas": []
   },
+  "fecha": "2026-12-05",
   "hash": "b52c24315e273140"
  },
  "modo:9csi-vuelos-viajes-bna-viajes-jul26": {
@@ -599,6 +1792,7 @@
    "vigencia_hasta": "2026-12-31",
    "zonas": []
   },
+  "fecha": "2026-12-05",
   "hash": "ef29454ec3eb522a"
  },
  "modo:almacor-nov26": {
@@ -871,6 +2065,7 @@
    "vigencia_hasta": "2027-02-28",
    "zonas": []
   },
+  "fecha": "2026-12-05",
   "hash": "da3446f168f320ac"
  },
  "modo:diarcomayorista-pdv-nov26": {
@@ -991,6 +2186,39 @@
   },
   "fecha": "2026-12-05",
   "hash": "800809d213432887"
+ },
+ "modo:exty-sep26": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "online"
+   ],
+   "comercio": "EXTY",
+   "compra_minima": null,
+   "condiciones": "Aplica pagando a través de MODO con tarjetas de crédito, débito y prepagas. Tope de $20.000 por banco por semana.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 20,
+   "redes": [],
+   "rubro": "otros",
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito",
+    "prepaga"
+   ],
+   "titulo": "20% en EXTY",
+   "tope_monto": 20000,
+   "tope_periodo": "semana",
+   "vigencia_desde": "2026-09-19",
+   "vigencia_hasta": "2026-12-27",
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "5c8e086a14f0596d"
  },
  "modo:farmacia-vilela-oct26": {
   "campos": {
@@ -1178,6 +2406,7 @@
    "vigencia_hasta": "2026-12-31",
    "zonas": []
   },
+  "fecha": "2026-12-05",
   "hash": "416cc421d5e54394"
  },
  "modo:openfarma-dic26": {
@@ -1237,6 +2466,39 @@
   },
   "fecha": "2026-12-05",
   "hash": "cb7b498af0eee8ea"
+ },
+ "modo:showsport-nov26": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Showsport",
+   "compra_minima": 80000,
+   "condiciones": "20% de reintegro en Showsport pagando con MODO. Mínimo $80.000, tope $20.000 por banco por mes.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 20,
+   "redes": [],
+   "rubro": "deportes",
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito",
+    "prepaga"
+   ],
+   "titulo": "20% de reintegro",
+   "tope_monto": 20000,
+   "tope_periodo": "mes",
+   "vigencia_desde": "2026-11-06",
+   "vigencia_hasta": "2027-01-29",
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "2b4d003476df800e"
  },
  "modo:superdia-noviembre26": {
   "campos": {

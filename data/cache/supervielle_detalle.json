@@ -33,5 +33,38 @@
   },
   "fecha": "2026-12-04",
   "hash": "8d3ba47d25846754"
+ },
+ "supervielle:comercios-adheridos-p3ccuotas-d-supervielle": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Banco Supervielle",
+   "compra_minima": null,
+   "condiciones": "Préstamo personal para cuotificar consumos con tarjeta de débito o QR en hasta 3 cuotas fijas a través de App Supervielle. Con intereses.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [
+    "supervielle"
+   ],
+   "porcentaje": null,
+   "redes": [],
+   "rubro": "otros",
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "debito"
+   ],
+   "titulo": "Cuotificación de consumos en hasta 3 cuotas",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-09-01",
+   "vigencia_hasta": "2026-09-30",
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "2e72c38b34318179"
  }
 }

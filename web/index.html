@@ -124,6 +124,10 @@
   .mt{display:flex;flex-direction:column;gap:8px;margin:4px 0 6px}
   .mtc{display:flex;align-items:center;gap:10px;border:1px solid var(--line);border-radius:14px;padding:8px 10px;background:var(--card)}
   .mtc .q{flex:1;min-width:0}.mtc .q b{display:block;font-size:14px}
+  .prods{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+  .prod{border:1px solid var(--line);background:#fff;border-radius:999px;padding:5px 11px;font-size:13px;cursor:pointer;color:var(--ink)}
+  .prod.on{background:var(--ink);border-color:var(--ink);color:#fff}
+  .prod.mas{border-style:dashed;color:var(--muted)}
   .seg{display:inline-flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;margin-top:4px}
   .seg button{border:none;background:none;padding:3px 9px;font-size:12px;cursor:pointer;color:var(--muted)}
   .seg button.on{background:var(--ink);color:#fff}
@@ -451,19 +455,65 @@ function catalogo(){
     ...Object.entries(SEGMENTOS).map(([id,n])=>({grupo:"Soy… (promos exclusivas)",tipo:"segmentos",id,nombre:n})),
   ];
 }
+// Tarjetas que emite cada banco (red, tipo). La primera es la que se marca al agregarlo.
+// "+ otra" muestra todas las combinaciones por si falta alguna.
+const PRODUCTOS = {
+  galicia:["visa/credito","mastercard/credito","amex/credito","visa/debito"],
+  santander:["visa/credito","amex/credito","mastercard/credito","visa/debito"],
+  bbva:["visa/credito","mastercard/credito","visa/debito"],
+  macro:["visa/credito","mastercard/credito","amex/credito","visa/debito"],
+  nacion:["visa/credito","mastercard/credito","mastercard/debito","visa/debito"],
+  provincia:["visa/credito","mastercard/credito","visa/debito"],
+  icbc:["visa/credito","mastercard/credito","visa/debito","mastercard/debito"],
+  supervielle:["visa/credito","mastercard/credito","visa/debito"],
+  patagonia:["visa/credito","mastercard/credito","amex/credito","visa/debito"],
+  credicoop:["cabal/credito","visa/credito","mastercard/credito","cabal/debito"],
+  ciudad:["visa/credito","mastercard/credito","cabal/credito","visa/debito"],
+  comafi:["visa/credito","mastercard/credito","amex/credito","visa/debito"],
+  hipotecario:["visa/credito","mastercard/credito","visa/debito"],
+  brubank:["visa/debito","visa/credito"],
+  uala:["mastercard/prepaga","mastercard/credito"],
+  naranjax:["visa/credito","mastercard/credito","visa/debito"],
+};
+const RED_CORTA={visa:"Visa",mastercard:"Master",amex:"Amex",cabal:"Cabal"};
+const TIPO_CORTO={credito:"crédito",debito:"débito",prepaga:"prepaga"};
+const etiquetaProd = k => { const [r,t]=k.split("/"); return r==="amex"&&t==="credito" ? "Amex" : `${RED_CORTA[r]} ${TIPO_CORTO[t]}`; };
+const abiertos = new Set();   // bancos con "+ otra" desplegado
+const visibles = new Set();   // bancos agregados en esta sesión: siguen a la vista aunque se desmarquen todas
+function bancosEnPerfil(){ return [...new Set([...perfil.instrumentos.map(x=>x.emisor), ...visibles])]; }
+function tieneProd(b,k){ const [r,t]=k.split("/"); return perfil.instrumentos.some(x=>x.emisor===b&&x.red===r&&x.tipo===t); }
+function toggleProd(b,k){
+  const [r,t]=k.split("/");
+  const i=perfil.instrumentos.findIndex(x=>x.emisor===b&&x.red===r&&x.tipo===t);
+  if(i>=0){
+    perfil.instrumentos.splice(i,1); visibles.add(b);  // el renglón queda; se saca con la ×
+  } else perfil.instrumentos.push({emisor:b,red:r,tipo:t});
+}
+function agregarBanco(b){
+  visibles.add(b);
+  if(!perfil.instrumentos.some(x=>x.emisor===b)){ const [r,t]=(PRODUCTOS[b]||["visa/credito"])[0].split("/"); perfil.instrumentos.push({emisor:b,red:r,tipo:t}); }
+}
 function pintarPerfil(){
-  // mis tarjetas
+  const vistos=new Set(); perfil.instrumentos=perfil.instrumentos.filter(x=>{const k=`${x.emisor}/${x.red}/${x.tipo}`; if(vistos.has(k)) return false; vistos.add(k); return true;});
+  // mis tarjetas: un renglón por banco, con chips de las tarjetas que emite (se marcan varias)
   const mt=$("#misTarjetas"); mt.innerHTML="";
-  if(perfil.instrumentos.length){
-    mt.append(el("h3","","Mis tarjetas"));
+  const bancos=bancosEnPerfil();
+  if(bancos.length){
+    mt.append(el("h3","","Mis tarjetas · tocá las que tenés"));
     const box=el("div","mt");
-    perfil.instrumentos.forEach((ins,i)=>{
-      const c=el("div","mtc"); c.innerHTML=`${mono(ins.emisor)}<div class="q"><b>${esc(lindo(ins.emisor))}</b></div>`;
-      const q=c.querySelector(".q");
-      const segRed=el("div","seg"); REDES.forEach(r=>{ const b=el("button",ins.red===r?"on":"",lindo(r)); b.onclick=()=>{ins.red=r;pintarPerfil()}; segRed.append(b); });
-      const segTipo=el("div","seg"); segTipo.style.marginLeft="6px"; TIPOS.forEach(t=>{ const b=el("button",ins.tipo===t?"on":"",lindo(t)); b.onclick=()=>{ins.tipo=t;pintarPerfil()}; segTipo.append(b); });
-      q.append(segRed,segTipo);
-      const x=el("button","x","×"); x.title="Quitar"; x.onclick=()=>{perfil.instrumentos.splice(i,1);pintarPerfil()}; c.append(x);
+    bancos.forEach(b=>{
+      const c=el("div","mtc"); c.id="mt-"+b; c.innerHTML=`${mono(b)}<div class="q"><b>${esc(lindo(b))}</b></div>`;
+      const q=c.querySelector(".q"), chips=el("div","prods");
+      const base=PRODUCTOS[b]||["visa/credito","mastercard/credito","visa/debito"];
+      const todas=REDES.flatMap(r=>TIPOS.map(t=>`${r}/${t}`));
+      const propias=perfil.instrumentos.filter(x=>x.emisor===b).map(x=>`${x.red}/${x.tipo}`);
+      const lista=abiertos.has(b) ? todas : [...new Set([...base,...propias])];
+      lista.forEach(k=>{ const on=tieneProd(b,k); const ch=el("button","prod"+(on?" on":""),(on?"✓ ":"")+etiquetaProd(k));
+        ch.onclick=()=>{toggleProd(b,k);pintarPerfil()}; chips.append(ch); });
+      const mas=el("button","prod mas",abiertos.has(b)?"menos":"+ otra");
+      mas.onclick=()=>{abiertos.has(b)?abiertos.delete(b):abiertos.add(b);pintarPerfil()}; chips.append(mas);
+      q.append(chips);
+      const x=el("button","x","×"); x.title="Quitar banco"; x.onclick=()=>{perfil.instrumentos=perfil.instrumentos.filter(i=>i.emisor!==b);visibles.delete(b);pintarPerfil()}; c.append(x);
       box.append(c);
     });
     mt.append(box);
@@ -478,10 +528,13 @@ function pintarPerfil(){
     cat.append(el("h3","",g==="Bancos y tarjetas"?"Agregá tus tarjetas":g));
     const grid=el("div","grid-cat");
     items.filter(i=>i.grupo===g).forEach(it=>{
-      const activo = it.tipo==="banco" ? perfil.instrumentos.some(x=>x.emisor===it.id) : perfil[it.tipo].includes(it.id);
-      const t=el("div","tile"+(activo&&it.tipo!=="banco"?" on":""), `${it.tipo==="segmentos"?'<span class="mono" style="background:#e8eaed;color:#5f6368">★</span>':mono(it.id)}<span>${esc(it.nombre)}</span>${it.tipo==="banco"&&activo?'<span class="pie" style="margin:0">+ otra</span>':""}`);
+      const activo = it.tipo==="banco" ? bancosEnPerfil().includes(it.id) : perfil[it.tipo].includes(it.id);
+      const t=el("div","tile"+(activo?" on":""), `${it.tipo==="segmentos"?'<span class="mono" style="background:#e8eaed;color:#5f6368">★</span>':mono(it.id)}<span>${esc(it.nombre)}</span>`);
       t.onclick=()=>{
-        if(it.tipo==="banco"){ perfil.instrumentos.push({emisor:it.id,red:"visa",tipo:"credito"}); }
+        if(it.tipo==="banco"){
+          if(activo){ $("#mt-"+it.id)?.scrollIntoView({behavior:"smooth",block:"center"}); return; }
+          agregarBanco(it.id); pintarPerfil(); $("#mt-"+it.id)?.scrollIntoView({behavior:"smooth",block:"center"}); return;
+        }
         else { perfil[it.tipo]=perfil[it.tipo].includes(it.id)?perfil[it.tipo].filter(x=>x!==it.id):[...perfil[it.tipo],it.id]; }
         pintarPerfil();
       };

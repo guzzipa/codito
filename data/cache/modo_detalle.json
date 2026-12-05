@@ -1,4 +1,71 @@
 {
+ "modo:100-todoslospagos-bbva-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": null,
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 100,
+   "redes": [],
+   "rubro": null,
+   "segmentos": [],
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "100% de reintegro",
+   "tope_monto": 240000,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-07",
+   "vigencia_hasta": "2027-06-30",
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "061e1986346055cd"
+ },
+ "modo:12csi-essen-bbva-online-nov26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Essen",
+   "compra_minima": null,
+   "condiciones": "Pagando con tarjetas de crédito Visa y/o Mastercard del BBVA a través de MODO en la tienda online.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [
+    "bbva"
+   ],
+   "porcentaje": null,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": "hogar",
+   "segmentos": [],
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "12 cuotas sin interés en Essen con BBVA",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-11-01",
+   "vigencia_hasta": "2026-12-31",
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "3615f138627925ab"
+ },
  "modo:18-blackfriday-electro-galicia-nov26": {
   "campos": {
    "acumulable": null,
@@ -55,6 +122,7 @@
    "vigencia_hasta": "2027-03-31",
    "zonas": []
   },
+  "fecha": "2026-12-05",
   "hash": "7114c4bc193c3206"
  },
  "modo:20-transportevqr-macro-jun26": {
@@ -78,7 +146,43 @@
    "vigencia_hasta": "2026-12-31",
    "zonas": null
   },
+  "fecha": "2026-12-05",
   "hash": "460a7df58f4c4192"
+ },
+ "modo:20off-6csi-bbva-mizuno-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Mizuno",
+   "compra_minima": null,
+   "condiciones": "Realizando una compra con tarjetas de crédito Visa y/o Mastercard del Banco BBVA a través de MODO en la tienda online.",
+   "cuotas_sin_interes": 6,
+   "dias": [],
+   "emisores": [
+    "bbva"
+   ],
+   "porcentaje": 20,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": "deportes",
+   "segmentos": [],
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Mizuno con BBVA",
+   "tope_monto": 50000,
+   "tope_periodo": "mes",
+   "vigencia_desde": "2026-12-04",
+   "vigencia_hasta": "2026-12-25",
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "5b7d8d07d70eb3e3"
  },
  "modo:25-mercado-municipal-idt-supervielle-dic26": {
   "campos": {
@@ -110,6 +214,7 @@
    "vigencia_hasta": "2027-03-31",
    "zonas": []
   },
+  "fecha": "2026-12-05",
   "hash": "c739810226c3ad0e"
  },
  "modo:3-farmacity-bna-dic26": {
@@ -170,7 +275,153 @@
     "Corrientes"
    ]
   },
+  "fecha": "2026-12-05",
   "hash": "44d235c3fc546d97"
+ },
+ "modo:30off-tiendanova-comafi-unico-nov26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Tienda Nova",
+   "compra_minima": null,
+   "condiciones": "Válido pagando a través de MODO con tarjetas Visa Signature, Mastercard Black y Visa débito de Banco Comafi (cuenta UNICO).",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [
+    "comafi"
+   ],
+   "porcentaje": 30,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": "otros",
+   "segmentos": [
+    "unico"
+   ],
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "30% de reintegro en Tienda Nova",
+   "tope_monto": 40000,
+   "tope_periodo": "mes",
+   "vigencia_desde": "2026-11-01",
+   "vigencia_hasta": "2027-01-31",
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "c92d0f954ec55b38"
+ },
+ "modo:30off-ypf4-macroselecta-jun26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "YPF",
+   "compra_minima": null,
+   "condiciones": "Válido pagando con tarjetas Visa Signature Macro Selecta a través de MODO en sucursales físicas adheridas.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [
+    "macro"
+   ],
+   "porcentaje": 30,
+   "redes": [
+    "visa"
+   ],
+   "rubro": "combustible",
+   "segmentos": [
+    "selecta"
+   ],
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "YPF con Macro Selecta 30% de reintegro",
+   "tope_monto": 90000,
+   "tope_periodo": "mes",
+   "vigencia_desde": "2026-06-01",
+   "vigencia_hasta": "2027-03-31",
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "9fafaabaea4147e6"
+ },
+ "modo:3csi-vuelos-bna-viajes-jul26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Tienda BNA+ Viajes",
+   "compra_minima": null,
+   "condiciones": "Válido todos los días pagando con tarjetas de crédito Visa y/o Mastercard del Banco Nación a través de MODO en Tienda BNA+.",
+   "cuotas_sin_interes": 3,
+   "dias": [],
+   "emisores": [
+    "nacion"
+   ],
+   "porcentaje": null,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": "turismo",
+   "segmentos": [],
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "3 CSI Vuelos BNA Viajes",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-07-01",
+   "vigencia_hasta": "2026-12-31",
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "def126c83215f1c7"
+ },
+ "modo:3csi-vuelos-viajes-bna-viajes-jul26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Tienda BNA+",
+   "compra_minima": null,
+   "condiciones": "Realizando una compra con tarjetas de crédito Visa y/o Mastercard del Banco Nación a través de MODO en tienda BNA+.",
+   "cuotas_sin_interes": 3,
+   "dias": [],
+   "emisores": [
+    "nacion"
+   ],
+   "porcentaje": null,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": "turismo",
+   "segmentos": [],
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "3 CSI Otros BNA Viajes",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-07-01",
+   "vigencia_hasta": "2026-12-31",
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "def126c83215f1c7"
  },
  "modo:47street-nov26": {
   "campos": {
@@ -197,6 +448,7 @@
    "vigencia_hasta": "2027-03-31",
    "zonas": []
   },
+  "fecha": "2026-12-05",
   "hash": "18d8458debf537dc"
  },
  "modo:6-farmacity-bna-dic26": {
@@ -234,6 +486,41 @@
    "zonas": null
   },
   "hash": "615131ce73632765"
+ },
+ "modo:6csi-vuelos-bna-viajes-jul26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Viajes BNA+",
+   "compra_minima": null,
+   "condiciones": "Realizando una compra con tus tarjetas de crédito Visa y/o Mastercard del Banco Nación, a través de MODO.",
+   "cuotas_sin_interes": 6,
+   "dias": [],
+   "emisores": [
+    "nacion"
+   ],
+   "porcentaje": null,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": "turismo",
+   "segmentos": [],
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "6 CSI Vuelos BNA Viajes",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-07-01",
+   "vigencia_hasta": "2026-12-31",
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "c6f9f8149406e5bc"
  },
  "modo:6csi-vuelos-viajes-bna-viajes-jul26": {
   "campos": {
@@ -337,6 +624,7 @@
    "vigencia_hasta": "2026-12-29",
    "zonas": []
   },
+  "fecha": "2026-12-05",
   "hash": "f3f5c7a643f91e57"
  },
  "modo:almundo-nov26": {
@@ -361,6 +649,7 @@
    "vigencia_hasta": "2026-12-09",
    "zonas": []
   },
+  "fecha": "2026-12-05",
   "hash": "c87b3e4707675ddd"
  },
  "modo:americars-jun26": {
@@ -386,6 +675,7 @@
    "vigencia_hasta": "2026-12-31",
    "zonas": []
   },
+  "fecha": "2026-12-05",
   "hash": "ae32467ed14e9c6e"
  },
  "modo:arredo-usuarios-buenosaires-dic26": {
@@ -415,6 +705,7 @@
     "Buenos Aires"
    ]
   },
+  "fecha": "2026-12-05",
   "hash": "76b07e5d6bfddb84"
  },
  "modo:arredo-usuariosinterior-dic26": {
@@ -445,6 +736,7 @@
     "Córdoba"
    ]
   },
+  "fecha": "2026-12-05",
   "hash": "66cc3cc89bcb4542"
  },
  "modo:bedtime-black-nov26": {
@@ -474,6 +766,7 @@
    "vigencia_hasta": "2026-12-09",
    "zonas": []
   },
+  "fecha": "2026-12-05",
   "hash": "e47253999941b0be"
  },
  "modo:changomas-noviembre26": {
@@ -500,6 +793,7 @@
    "vigencia_hasta": "2026-12-31",
    "zonas": []
   },
+  "fecha": "2026-12-05",
   "hash": "c1cbef98550247ce"
  },
  "modo:combustibles-wico-nov26": {
@@ -525,6 +819,7 @@
    "vigencia_hasta": "2027-03-11",
    "zonas": []
   },
+  "fecha": "2026-12-05",
   "hash": "8648318e6a2f6b87"
  },
  "modo:cooperativaobrera-villamaria-dic26": {
@@ -550,6 +845,7 @@
    "vigencia_hasta": "2026-12-06",
    "zonas": []
   },
+  "fecha": "2026-12-05",
   "hash": "6ffa45cc6bcd7d12"
  },
  "modo:coto-noviembre26": {
@@ -600,7 +896,40 @@
    "vigencia_hasta": "2026-12-27",
    "zonas": []
   },
+  "fecha": "2026-12-05",
   "hash": "490f7519b9a4be1a"
+ },
+ "modo:diarcopueblo-pdv-nov26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Diarco Pueblo",
+   "compra_minima": 35000,
+   "condiciones": "Realizando una compra con tus tarjetas de crédito, débito y prepagas a través de MODO.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 20,
+   "redes": [],
+   "rubro": "supermercados",
+   "segmentos": [],
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito",
+    "prepaga"
+   ],
+   "titulo": "20% en Diarco Pueblo",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-11-07",
+   "vigencia_hasta": "2026-12-27",
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "cfbd9355a55b3a45"
  },
  "modo:disco-noviembre26": {
   "campos": {
@@ -626,7 +955,42 @@
    "vigencia_hasta": "2026-12-31",
    "zonas": []
   },
+  "fecha": "2026-12-05",
   "hash": "a92530cc4fa2077b"
+ },
+ "modo:eltunel-sucursal-esperanza-1-nov26": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "El Tunel",
+   "compra_minima": null,
+   "condiciones": "Exclusivo Sucursal Moreno 2820, Esperanza, Santa Fe. Pagando a través de MODO.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 25,
+   "redes": [],
+   "rubro": "otros",
+   "segmentos": [],
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito",
+    "prepaga"
+   ],
+   "titulo": "25% de reintegro",
+   "tope_monto": 5000,
+   "tope_periodo": "semana",
+   "vigencia_desde": "2026-11-07",
+   "vigencia_hasta": "2026-12-26",
+   "zonas": [
+    "Santa Fe"
+   ]
+  },
+  "fecha": "2026-12-05",
+  "hash": "800809d213432887"
  },
  "modo:farmacia-vilela-oct26": {
   "campos": {
@@ -651,7 +1015,40 @@
    "vigencia_hasta": "2026-12-31",
    "zonas": []
   },
+  "fecha": "2026-12-05",
   "hash": "c1bb37ae88ea54d8"
+ },
+ "modo:granja-benedetti-nov26": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Granja Benedetti",
+   "compra_minima": null,
+   "condiciones": "Aplica pagando a través de MODO. El reintegro se ve acreditado en la cuenta del banco elegido.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 20,
+   "redes": [],
+   "rubro": "otros",
+   "segmentos": [],
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito",
+    "prepaga"
+   ],
+   "titulo": "20% de reintegro en Granja Benedetti",
+   "tope_monto": 5000,
+   "tope_periodo": "semana",
+   "vigencia_desde": "2026-11-12",
+   "vigencia_hasta": "2026-12-31",
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "cd20b0f3b22d5dca"
  },
  "modo:josimar-noviembre-2611": {
   "campos": {
@@ -677,6 +1074,7 @@
    "vigencia_hasta": "2026-12-31",
    "zonas": []
   },
+  "fecha": "2026-12-05",
   "hash": "444fa9cc227829a5"
  },
  "modo:laanonima-noviembre26": {
@@ -702,6 +1100,7 @@
    "vigencia_hasta": "2026-12-31",
    "zonas": []
   },
+  "fecha": "2026-12-05",
   "hash": "df2fc60d3c4f7253"
  },
  "modo:masgo-nov26": {
@@ -727,6 +1126,7 @@
    "vigencia_hasta": "2026-12-31",
    "zonas": []
   },
+  "fecha": "2026-12-05",
   "hash": "79444d0bd9ff5fc1"
  },
  "modo:mayoristanini-nov26": {
@@ -752,6 +1152,7 @@
    "vigencia_hasta": "2026-12-31",
    "zonas": []
   },
+  "fecha": "2026-12-05",
   "hash": "d2c0df3e06cd83d1"
  },
  "modo:mizuno-dic26": {
@@ -834,6 +1235,7 @@
    "vigencia_hasta": "2026-12-31",
    "zonas": []
   },
+  "fecha": "2026-12-05",
   "hash": "cb7b498af0eee8ea"
  },
  "modo:superdia-noviembre26": {
@@ -860,6 +1262,7 @@
    "vigencia_hasta": "2026-12-31",
    "zonas": []
   },
+  "fecha": "2026-12-05",
   "hash": "95d6c798b6912290"
  },
  "modo:telepase-sep26": {
@@ -885,6 +1288,7 @@
    "vigencia_hasta": "2027-02-28",
    "zonas": []
   },
+  "fecha": "2026-12-05",
   "hash": "e78846d1b8bb6e40"
  },
  "modo:transportevqrinterior-nov26": {
@@ -923,6 +1327,7 @@
     "La Pampa"
    ]
   },
+  "fecha": "2026-12-05",
   "hash": "192feb324606c329"
  },
  "modo:underarmour-dic26": {
@@ -982,6 +1387,7 @@
    "vigencia_hasta": "2026-12-31",
    "zonas": []
   },
+  "fecha": "2026-12-05",
   "hash": "93ad9ad1b18bd828"
  }
 }

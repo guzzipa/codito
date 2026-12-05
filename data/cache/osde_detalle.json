@@ -1,0 +1,61 @@
+{
+ "osde:arredo-20pcdescuento-d": {
+  "campos": {
+   "acumulable": false,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Arredo",
+   "compra_minima": 100000,
+   "condiciones": "No acumulable con otras promociones. No aplica a gift card, muebles, cortinas rollers, sillones ni segunda.",
+   "cuotas_sin_interes": 3,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 20,
+   "redes": [],
+   "rubro": "hogar",
+   "segmentos": [],
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "20% de descuento en sucursales",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2024-04-16",
+   "vigencia_hasta": "2027-09-30",
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "e859fbf4cf835214"
+ },
+ "osde:eucerin-30pcdescuento-d": {
+  "campos": {
+   "acumulable": false,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Eucerin",
+   "compra_minima": null,
+   "condiciones": "No acumulable con otras promociones y no aplica a productos en promoción. Cupón válido 7 días.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 30,
+   "redes": [],
+   "rubro": "farmacias",
+   "segmentos": [],
+   "tipo": "descuento",
+   "tipos_tarjeta": [],
+   "titulo": "30% de descuento",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2024-04-18",
+   "vigencia_hasta": "2027-12-31",
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "b91dcce993efbbd8"
+ }
+}

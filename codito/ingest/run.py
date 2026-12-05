@@ -66,6 +66,12 @@ def correr_fuente(f: dict, offline: bool = False) -> list[Promo]:
     promos, errores = extraer(texto, fuente=f["id"], url=f["url"], defaults=f.get("defaults"))
     for e in errores[:10]:
         print(f"  ! {e}", file=sys.stderr)
+    if (patron := f.get("excluir_url")):  # p.ej. la tienda propia de una telco no es un beneficio del club
+        import re
+        antes = len(promos)
+        promos = [p for p in promos if not re.search(patron, p.url or "", re.I)]
+        if antes != len(promos):
+            print(f"  {f['id']}: {antes - len(promos)} descartadas por excluir_url")
     if not promos and errores:
         raise RuntimeError(f"extractor: {errores[0][:140]}")
     if f.get("detalle", True) and promos:  # por defecto todas: solo abre promos con URL propia

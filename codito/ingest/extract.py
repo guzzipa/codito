@@ -40,6 +40,8 @@ Días de la semana en texto: {dias}.
 IMPORTANTE:
 - Solo promociones concretas de ahorro/financiación en un comercio o rubro (descuento, reintegro, cuotas sin interés, 2x1).
   NO incluyas productos del banco (tarjetas gratis, préstamos, inversiones, bonificación de comisiones), sorteos ni canje de puntos.
+  NO incluyas ofertas de la propia empresa sobre sus productos (planes, packs de datos, celulares o equipos de su tienda):
+  solo descuentos en OTROS comercios por ser socio o pagar con ese medio.
 - Si dice "Hasta N cuotas sin interés", poné cuotas_sin_interes=N. Si dice "Hasta X%", porcentaje=X.
 - Devolvé JSON compacto (sin espacios ni saltos de línea extra). Si hay más de 40 promos, devolvé las 40 más relevantes.
 

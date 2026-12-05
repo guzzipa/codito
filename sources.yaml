@@ -251,6 +251,7 @@ fuentes:
     url_verificada: false
     frecuencia: semanal
     detalle: true
+    excluir_url: "/tienda/|/internet|/planes|promocion-personal|modulo_tienda"
     defaults: {membresias: [clubpersonal]}
 
   - id: movistarclub

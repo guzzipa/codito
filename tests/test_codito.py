@@ -529,3 +529,13 @@ def test_cadena_llm_github_models_y_descanso(monkeypatch):
     assert llm.completion(messages=[]) == "ok"
     assert llm.completion(messages=[]) == "ok"
     assert llamadas == ["gemini/a", "openai/openai/gpt-4.1-mini", "openai/openai/gpt-4.1-mini"]  # gemini queda en pausa
+
+
+def test_cerca_con_lugares_del_navegador():
+    from codito import cerca
+    from codito.schema import Perfil
+    from codito.ingest.extract import _es_promo_util  # noqa: F401 (import de humo)
+    osm = {"elements": [{"type": "node", "lat": -34.549, "lon": -58.49, "tags": {"name": "Sin Promo SRL", "shop": "clothes"}}]}
+    lugares = cerca.parsear_osm(osm)
+    assert lugares[0]["nombre"] == "Sin Promo SRL"
+    assert cerca.cerca([], Perfil(), -34.548, -58.492, lugares=lugares) == []

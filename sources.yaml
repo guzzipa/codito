@@ -262,6 +262,7 @@ fuentes:
     url: https://www.movistar.com.ar/
     url_verificada: false
     frecuencia: semanal
+    excluir_url: "tiendaonline\\.|/productos-y-servicios/|ofertas\\.movistar"
     defaults: {membresias: [movistarclub]}
 
   - id: serviclub

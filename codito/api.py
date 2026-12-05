@@ -101,6 +101,7 @@ class CercaReq(BaseModel):
     lat: float
     lon: float
     radio: int = 1500
+    osm: Optional[dict] = None  # respuesta cruda de Overpass consultada por el navegador (plan B)
 
 
 @app.post("/api/cerca")
@@ -110,8 +111,10 @@ def promos_cerca(req: CercaReq):
     if not (-56 < req.lat < -21 and -74 < req.lon < -53):
         raise HTTPException(400, "Por ahora solo funciona en Argentina")
     try:
-        res = cerca.cerca(promos(), req.perfil, req.lat, req.lon, min(max(req.radio, 300), 3000))
-    except Exception:
+        lugares = cerca.parsear_osm(req.osm) if req.osm else None
+        res = cerca.cerca(promos(), req.perfil, req.lat, req.lon, min(max(req.radio, 300), 3000), lugares=lugares)
+    except Exception as e:
+        print(f"cerca: {str(e)[:400]}", flush=True)
         raise HTTPException(503, "No pude consultar el mapa ahora. Probá en un rato.")
     return {"lugares": [{**{k: v for k, v in r.items() if k != "promo"}, "promo": chat.promo_a_dict(r["promo"])}
                         for r in res]}

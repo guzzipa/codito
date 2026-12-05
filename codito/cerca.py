@@ -13,7 +13,11 @@ from typing import Optional
 from . import engine
 from .schema import Perfil, Promo
 
-OVERPASS = "https://overpass-api.de/api/interpreter"
+# Instancias públicas de Overpass: si una está saturada o bloquea la IP del server, probamos la siguiente.
+OVERPASS = ["https://overpass-api.de/api/interpreter",
+            "https://overpass.private.coffee/api/interpreter",
+            "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+            "https://overpass.kumi.systems/api/interpreter"]
 UA = "Codito/0.1 (+https://github.com/guzzipa/codito)"
 _cache: dict[tuple, tuple[float, list[dict]]] = {}
 
@@ -41,10 +45,22 @@ def lugares_osm(lat: float, lon: float, radio: int = 1500, fetch=None) -> list[d
         import httpx
 
         def fetch(q):
-            r = httpx.post(OVERPASS, data={"data": q}, headers={"User-Agent": UA}, timeout=25)
-            r.raise_for_status()
-            return r.json()
+            errores = []
+            for url in OVERPASS:
+                try:
+                    r = httpx.post(url, data={"data": q}, headers={"User-Agent": UA}, timeout=20)
+                    r.raise_for_status()
+                    return r.json()
+                except Exception as e:
+                    errores.append(f"{url.split('/')[2]}: {str(e)[:80]}")
+            raise RuntimeError("Overpass no respondió: " + " | ".join(errores))
     data = fetch(QUERY.format(r=radio, lat=lat, lon=lon))
+    out = parsear_osm(data)
+    _cache[clave] = (time.time(), out)
+    return out
+
+
+def parsear_osm(data: dict) -> list[dict]:
     out = []
     for e in data.get("elements", []):
         tags = e.get("tags", {})
@@ -55,17 +71,17 @@ def lugares_osm(lat: float, lon: float, radio: int = 1500, fetch=None) -> list[d
         out.append({"nombre": tags["name"], "marca": tags.get("brand") or "", "lat": la, "lon": lo,
                     "tipo": tags.get("shop") or tags.get("amenity"),
                     "direccion": " ".join(x for x in [tags.get("addr:street"), tags.get("addr:housenumber")] if x)})
-    _cache[clave] = (time.time(), out)
     return out
 
 
 def cerca(promos: list[Promo], perfil: Perfil, lat: float, lon: float, radio: int = 1500,
-          fecha: Optional[date] = None, fetch=None, limite: int = 25) -> list[dict]:
+          fecha: Optional[date] = None, fetch=None, limite: int = 25,
+          lugares: Optional[list[dict]] = None) -> list[dict]:
     fecha = fecha or date.today()
     tiene_algo = bool(perfil.instrumentos or perfil.billeteras or perfil.membresias)
     res = []
     vistos = set()
-    for l in lugares_osm(lat, lon, radio, fetch):
+    for l in (lugares if lugares is not None else lugares_osm(lat, lon, radio, fetch)):
         mejor = None
         for nombre in filter(None, [l["marca"], l["nombre"]]):
             candidatas = engine.buscar(promos, comercio=nombre, fecha=fecha, perfil=perfil,

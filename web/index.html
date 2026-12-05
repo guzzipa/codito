@@ -37,6 +37,11 @@
   .carrusel::-webkit-scrollbar{display:none}
   .carrusel .promo{min-width:236px;max-width:236px;scroll-snap-align:start}
   .chips{display:flex;gap:8px;flex-wrap:wrap}
+  .desl{position:relative}
+  .flecha{position:absolute;top:50%;transform:translateY(-50%);z-index:2;width:34px;height:34px;border-radius:50%;border:1px solid var(--line);background:#fff;box-shadow:0 2px 8px rgba(0,0,0,.12);font-size:22px;line-height:1;cursor:pointer;display:none;color:var(--ink)}
+  .flecha.izq{left:-20px}.flecha.der{right:-20px}
+  @media (hover:hover) and (pointer:fine){ .flecha{display:grid;place-items:center} .flecha[hidden]{display:none} .carrusel,.chips.scroll{cursor:grab} }
+  .enque{font-size:12.5px;color:var(--muted);margin:-2px 0 6px;line-height:1.3}
   .chips.scroll{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin:0 -18px;padding:0 18px}
   .chips.scroll::-webkit-scrollbar{display:none}
   .preg{display:flex;flex-direction:column;gap:8px}
@@ -299,12 +304,47 @@ function metaDiasTope(p,tope){
   if(sinDias && !p.tope && !p.verificada) return `<span>📄 Días y tope en las condiciones</span>`;
   return `<span>📅 ${esc(sinDias?"ver condiciones":p.dias)}</span>` + (cuotas&&!p.tope ? "" : `<span>${p.tope?"🎯":"ℹ️"} ${tope}</span>`);
 }
+const OVERPASS_NAV=["https://overpass-api.de/api/interpreter","https://overpass.private.coffee/api/interpreter","https://maps.mail.ru/osm/tools/overpass/api/interpreter"];
+async function overpassDesdeNavegador(lat,lon,r){
+  const q=`[out:json][timeout:20];(nwr(around:${r},${lat},${lon})["shop"~"^(supermarket|convenience|chemist|clothes|shoes|electronics|sports|department_store|mall|cosmetics|books|toys|pet|hardware|optician)$"]["name"];nwr(around:${r},${lat},${lon})["amenity"~"^(fuel|pharmacy|restaurant|fast_food|cafe|cinema|ice_cream|bar)$"]["name"];);out center 250;`;
+  for(const u of OVERPASS_NAV){
+    try{ const r2=await fetch(u,{method:"POST",body:new URLSearchParams({data:q})}); if(r2.ok) return await r2.json(); }catch(e){}
+  }
+  throw new Error("overpass");
+}
+// "En qué": si el título dice algo que el nombre del comercio no dice, lo mostramos chiquito.
+function enQue(p){
+  const t=(p.titulo||"").trim(), c=nombreCom(p.comercio||"");
+  if(!t) return "";
+  const nt=norm(t), nc=norm(c);
+  if(nt===nc || (nc && nt.replace(nc,"").replace(/\d+ ?%|off|descuento|reintegro|de|en|con|y|hasta|cuotas|sin interes|modo|\s/g,"").length<4)) return "";
+  return `<div class="enque">${esc(t.length>70?t.slice(0,68)+"…":t)}</div>`;
+}
+// Carruseles y filas de chips: flechas en compu, rueda del mouse en horizontal y arrastrar con el mouse.
+function deslizable(box){
+  const w=el("div","desl"); box.parentNode.insertBefore(w,box); w.append(box);
+  const izq=el("button","flecha izq","‹"), der=el("button","flecha der","›");
+  izq.setAttribute("aria-label","Anterior"); der.setAttribute("aria-label","Siguiente");
+  w.append(izq,der);
+  const paso=()=>Math.max(box.clientWidth*0.8,160);
+  izq.onclick=()=>box.scrollBy({left:-paso(),behavior:"smooth"});
+  der.onclick=()=>box.scrollBy({left:paso(),behavior:"smooth"});
+  const act=()=>{ izq.hidden=box.scrollLeft<=4; der.hidden=box.scrollLeft+box.clientWidth>=box.scrollWidth-4; };
+  box.addEventListener("scroll",act,{passive:true}); new ResizeObserver(act).observe(box); new MutationObserver(act).observe(box,{childList:true});
+  box.addEventListener("wheel",e=>{ if(Math.abs(e.deltaY)>Math.abs(e.deltaX) && box.scrollWidth>box.clientWidth){ const antes=box.scrollLeft; box.scrollLeft+=e.deltaY; if(box.scrollLeft!==antes) e.preventDefault(); } },{passive:false});
+  let x0=null,s0=0,movio=false;
+  box.addEventListener("pointerdown",e=>{ if(e.pointerType!=="mouse") return; x0=e.clientX; s0=box.scrollLeft; movio=false; });
+  window.addEventListener("pointermove",e=>{ if(x0===null) return; const dx=e.clientX-x0; if(Math.abs(dx)>5){ movio=true; box.style.scrollSnapType="none"; box.scrollLeft=s0-dx; } });
+  window.addEventListener("pointerup",()=>{ if(x0===null) return; x0=null; box.style.scrollSnapType=""; });
+  box.addEventListener("click",e=>{ if(movio){ e.preventDefault(); e.stopPropagation(); movio=false; } },true);
+  act();
+}
 function tarjetaPromo(p){
   const c=el("div","promo");
   const tope = p.tope ? `Tope ${pesos(p.tope)}${p.tope_periodo?" por "+esc(p.tope_periodo):""}${p.rinde_hasta?` · rinde hasta ${pesos(p.rinde_hasta)}`:""}` : (p.verificada ? "Sin tope" : "Tope en condiciones");
   c.innerHTML = `
     <div class="top"><div class="ben">${beneficio(p)}</div><div class="rub">${ICONO[p.rubro]||"🏷️"}</div></div>
-    <div class="com">${esc(nombreCom(p.comercio))}</div>
+    <div class="com">${esc(nombreCom(p.comercio))}</div>${enQue(p)}
     <div class="tags">${quien(p)}</div>
     <div class="meta">${metaDiasTope(p,tope)}
       ${p.vigencia_hasta?`<span>Hasta el ${new Date(p.vigencia_hasta+"T12:00").toLocaleDateString("es-AR",{day:"numeric",month:"short"})}</span>`:""}</div>
@@ -618,13 +658,19 @@ $("#cercaBtn").onclick=()=>{
   box.innerHTML='<div class="vacio">Buscando comercios cerca…</div>';
   navigator.geolocation.getCurrentPosition(async pos=>{
     try{
-      const j=await api("/api/cerca",{perfil,lat:pos.coords.latitude,lon:pos.coords.longitude,radio:1500});
+      const lat=pos.coords.latitude, lon=pos.coords.longitude;
+      let j;
+      try{ j=await api("/api/cerca",{perfil,lat,lon,radio:1500}); }
+      catch(e){ // el server no llegó a OpenStreetMap: consultamos desde el navegador y el server solo cruza con las promos
+        const osm=await overpassDesdeNavegador(lat,lon,1500);
+        j=await api("/api/cerca",{perfil,lat,lon,radio:1500,osm});
+      }
       box.innerHTML="";
       if(!j.lugares.length){ box.innerHTML='<div class="vacio">No encontré comercios con promo para tu billetera a menos de 1,5 km. Probá en Explorar.</div>'; return; }
       const lista=el("div","cerca");
       j.lugares.slice(0,8).forEach(l=>{ const p=l.promo;
         const c=el("a","lug"); c.href=`https://www.google.com/maps/search/?api=1&query=${l.lat},${l.lon}`; c.target="_blank"; c.rel="noopener"; c.style.textDecoration="none"; c.style.color="inherit";
-        c.innerHTML=`<div class="rub">${ICONO[p.rubro]||"📍"}</div><div class="q"><b>${esc(l.lugar)}</b><div class="pie">${esc(l.como_pagar||"")}${p.dias&&p.dias!=="días a confirmar"?" · "+esc(p.dias):""}</div></div>
+        c.innerHTML=`<div class="rub">${ICONO[p.rubro]||"📍"}</div><div class="q"><b>${esc(l.lugar)}</b><div class="pie">${[l.como_pagar, p.dias&&p.dias!=="días a confirmar"?p.dias:""].filter(Boolean).map(esc).join(" · ")}</div></div>
           <div><div class="v">${p.porcentaje?Math.round(p.porcentaje)+"%":p.cuotas?p.cuotas+" c.":"2x1"}</div><div class="d">${l.distancia_m<1000?l.distancia_m+" m":(l.distancia_m/1000).toFixed(1)+" km"}</div></div>`;
         lista.append(c); });
       box.append(lista);
@@ -710,6 +756,7 @@ function abrirCuenta(){
 }
 
 save(); pintarHome(); pintarResumen(); iniciarCuentas();
+document.querySelectorAll(".carrusel,.chips.scroll").forEach(deslizable);
 </script>
 </body>
 </html>

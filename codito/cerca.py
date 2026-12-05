@@ -16,8 +16,7 @@ from .schema import Perfil, Promo
 # Instancias públicas de Overpass: si una está saturada o bloquea la IP del server, probamos la siguiente.
 OVERPASS = ["https://overpass-api.de/api/interpreter",
             "https://overpass.private.coffee/api/interpreter",
-            "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
-            "https://overpass.kumi.systems/api/interpreter"]
+            ]  # 2 x 6 s como máximo: si no, el navegador consulta por su cuenta
 UA = "Codito/0.1 (+https://github.com/guzzipa/codito)"
 _cache: dict[tuple, tuple[float, list[dict]]] = {}
 
@@ -48,7 +47,7 @@ def lugares_osm(lat: float, lon: float, radio: int = 1500, fetch=None) -> list[d
             errores = []
             for url in OVERPASS:
                 try:
-                    r = httpx.post(url, data={"data": q}, headers={"User-Agent": UA}, timeout=20)
+                    r = httpx.post(url, data={"data": q}, headers={"User-Agent": UA}, timeout=6)
                     r.raise_for_status()
                     return r.json()
                 except Exception as e:

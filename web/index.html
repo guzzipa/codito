@@ -306,11 +306,11 @@ function metaDiasTope(p,tope){
 }
 const OVERPASS_NAV=["https://overpass-api.de/api/interpreter","https://overpass.private.coffee/api/interpreter","https://maps.mail.ru/osm/tools/overpass/api/interpreter"];
 async function overpassDesdeNavegador(lat,lon,r){
-  const q=`[out:json][timeout:20];(nwr(around:${r},${lat},${lon})["shop"~"^(supermarket|convenience|chemist|clothes|shoes|electronics|sports|department_store|mall|cosmetics|books|toys|pet|hardware|optician)$"]["name"];nwr(around:${r},${lat},${lon})["amenity"~"^(fuel|pharmacy|restaurant|fast_food|cafe|cinema|ice_cream|bar)$"]["name"];);out center 250;`;
-  for(const u of OVERPASS_NAV){
-    try{ const r2=await fetch(u,{method:"POST",body:new URLSearchParams({data:q})}); if(r2.ok) return await r2.json(); }catch(e){}
-  }
-  throw new Error("overpass");
+  const q=`[out:json][timeout:12];(nwr(around:${r},${lat},${lon})["shop"~"^(supermarket|convenience|chemist|clothes|shoes|electronics|sports|department_store|mall|cosmetics|books|toys|pet|hardware|optician)$"]["name"];nwr(around:${r},${lat},${lon})["amenity"~"^(fuel|pharmacy|restaurant|fast_food|cafe|cinema|ice_cream|bar)$"]["name"];);out center 250;`;
+  // carrera entre instancias: gana la primera que responde bien
+  const ctl=new AbortController();
+  const j=await Promise.any(OVERPASS_NAV.map(async u=>{ const r2=await fetch(u,{method:"POST",body:new URLSearchParams({data:q}),signal:ctl.signal}); if(!r2.ok) throw new Error(r2.status); return r2.json(); }));
+  ctl.abort(); return j;
 }
 // "En qué": si el título dice algo que el nombre del comercio no dice, lo mostramos chiquito.
 function enQue(p){
@@ -660,11 +660,11 @@ $("#cercaBtn").onclick=()=>{
     try{
       const lat=pos.coords.latitude, lon=pos.coords.longitude;
       let j;
-      try{ j=await api("/api/cerca",{perfil,lat,lon,radio:1500}); }
-      catch(e){ // el server no llegó a OpenStreetMap: consultamos desde el navegador y el server solo cruza con las promos
-        const osm=await overpassDesdeNavegador(lat,lon,1500);
-        j=await api("/api/cerca",{perfil,lat,lon,radio:1500,osm});
-      }
+      // carrera: el server (con su caché) y el navegador consultando OpenStreetMap a la vez
+      const porNavegador=overpassDesdeNavegador(lat,lon,1500).then(osm=>api("/api/cerca",{perfil,lat,lon,radio:1500,osm}));
+      porNavegador.catch(()=>{});
+      try{ j=await Promise.any([api("/api/cerca",{perfil,lat,lon,radio:1500}), porNavegador]); }
+      catch(e){ throw e; }
       box.innerHTML="";
       if(!j.lugares.length){ box.innerHTML='<div class="vacio">No encontré comercios con promo para tu billetera a menos de 1,5 km. Probá en Explorar.</div>'; return; }
       const lista=el("div","cerca");

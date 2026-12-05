@@ -142,7 +142,10 @@
 <div class="app">
   <header>
     <div class="logo">codito <span class="dots4"><i style="background:var(--blue)"></i><i style="background:var(--red)"></i><i style="background:var(--yellow)"></i><i style="background:var(--green)"></i></span></div>
-    <button class="pill perfil-btn" id="abrirPerfil">Mi billetera <b id="nPerfil">0</b></button>
+    <div style="display:flex;gap:6px;align-items:center">
+      <button class="pill" id="cuentaBtn" style="display:none">Ingresar</button>
+      <button class="pill perfil-btn" id="abrirPerfil">Mi billetera <b id="nPerfil">0</b></button>
+    </div>
   </header>
   <nav class="tabs"><button class="on" data-v="preguntar">Preguntar</button><button data-v="explorar">Explorar</button><button data-v="resumen">Mi resumen</button></nav>
 
@@ -192,6 +195,8 @@
 
   <form id="f"><input id="q" autocomplete="off" placeholder="Preguntá algo… ej: ¿qué hay hoy en Jumbo?"><button id="enviar" aria-label="Enviar">↑</button></form>
 </div>
+
+<dialog id="cuenta"><div class="dlg" id="cuentaDlg"></div></dialog>
 
 <dialog id="perfil"><div class="dlg">
   <h2>Tu billetera</h2>
@@ -461,8 +466,9 @@ function pintarPerfil(){
   save();
 }
 $("#catQ").oninput=()=>pintarPerfil();
-function save(){
+function save(sync=true){
   guardar("codito.perfil",perfil);
+  if(sync && typeof guardarEnCuenta==="function") guardarEnCuenta();
   const n=perfil.instrumentos.length+perfil.billeteras.length+perfil.membresias.length;
   $("#nPerfil").textContent=n;
   $("#resumen").textContent=`${perfil.instrumentos.length} tarjetas · ${perfil.billeteras.length} billeteras · ${perfil.membresias.length} clubes`;
@@ -568,7 +574,63 @@ function importarDesdeLink(){
 importarDesdeLink();
 window.addEventListener("hashchange", importarDesdeLink);
 
-save(); pintarHome(); pintarResumen();
+/* ---------------- cuentas (Supabase: mail verificado con link mágico, Google opcional) ---------------- */
+let sb=null, usuario=null, tGuardar=null;
+async function iniciarCuentas(){
+  let cfg; try{ cfg=await api("/api/config"); }catch(e){ return; }
+  if(!cfg.login) return;                                   // sin Supabase configurado: todo sigue local
+  try{ const m=await import("https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm");
+       sb=m.createClient(cfg.supabase_url, cfg.supabase_anon_key); }catch(e){ return; }
+  window.__codito_google=cfg.google;
+  $("#cuentaBtn").style.display="";
+  $("#cuentaBtn").onclick=abrirCuenta;
+  const {data}=await sb.auth.getSession(); await alCambiarSesion(data.session);
+  sb.auth.onAuthStateChange((_e,ses)=>alCambiarSesion(ses));
+}
+async function alCambiarSesion(ses){
+  usuario=ses?.user||null;
+  $("#cuentaBtn").textContent = usuario ? "👤 "+(usuario.email||"Mi cuenta").split("@")[0] : "Ingresar";
+  if(!usuario) return;
+  const {data,error}=await sb.from("perfiles").select("perfil").eq("user_id",usuario.id).maybeSingle();
+  if(error) return;
+  const local=perfil.instrumentos.length+perfil.billeteras.length+perfil.membresias.length;
+  if(data?.perfil && (data.perfil.instrumentos||[]).length+(data.perfil.billeteras||[]).length+(data.perfil.membresias||[]).length){
+    perfil=Object.assign({},DEFAULT,data.perfil); save(false); cargarHoy(); pintarResumen();
+  }else if(local){ guardarEnCuenta(); }                    // primera vez: sube lo que ya tenía en el navegador
+}
+function guardarEnCuenta(){
+  if(!sb||!usuario) return;
+  clearTimeout(tGuardar);
+  tGuardar=setTimeout(()=>sb.from("perfiles").upsert({user_id:usuario.id,perfil}),600);
+}
+function abrirCuenta(){
+  const d=$("#cuentaDlg");
+  if(usuario){
+    d.innerHTML=`<h2>Tu cuenta</h2><div class="sub">${esc(usuario.email||"")}</div>
+      <p class="sub" style="font-size:14px">Tu billetera se guarda en tu cuenta y la ves en cualquier dispositivo.</p>
+      <div class="acciones" style="position:static"><button class="pill" id="salir">Cerrar sesión</button><button class="pill on" id="cerrarC">Listo</button></div>`;
+    d.querySelector("#salir").onclick=async()=>{ await sb.auth.signOut(); $("#cuenta").close(); };
+  }else{
+    d.innerHTML=`<h2>Ingresá o creá tu cuenta</h2>
+      <div class="sub" style="font-size:14px">Te mandamos un link a tu mail para verificarlo. Sin contraseñas.</div>
+      <input class="buscar" id="mail" type="email" placeholder="tu@mail.com" autocomplete="email" style="margin-top:14px">
+      <button class="pill on grande" id="enviarMail" style="width:100%">Mandame el link</button>
+      ${window.__codito_google?'<button class="pill grande" id="google" style="width:100%;margin-top:8px">Continuar con Google</button>':""}
+      <div class="pie" id="cuentaMsg" style="margin-top:10px"></div>
+      <div class="acciones" style="position:static"><span></span><button class="pill" id="cerrarC">Cerrar</button></div>`;
+    d.querySelector("#enviarMail").onclick=async()=>{
+      const email=d.querySelector("#mail").value.trim(); const msg=d.querySelector("#cuentaMsg");
+      if(!/^\S+@\S+\.\S+$/.test(email)){ msg.textContent="Revisá el mail."; return; }
+      const {error}=await sb.auth.signInWithOtp({email,options:{emailRedirectTo:location.origin}});
+      msg.textContent = error ? "No pude mandar el mail: "+error.message : "¡Listo! Revisá tu mail y tocá el link para entrar.";
+    };
+    const g=d.querySelector("#google"); if(g) g.onclick=()=>sb.auth.signInWithOAuth({provider:"google",options:{redirectTo:location.origin}});
+  }
+  d.querySelector("#cerrarC").onclick=()=>$("#cuenta").close();
+  $("#cuenta").showModal();
+}
+
+save(); pintarHome(); pintarResumen(); iniciarCuentas();
 </script>
 </body>
 </html>

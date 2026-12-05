@@ -44,6 +44,15 @@ def listar(comercio: str = "", rubro: Optional[str] = None, fecha: Optional[str]
     return chat.tool_buscar_promos(promos(), Perfil(), comercio=comercio, rubro=rubro, fecha=fecha)
 
 
+@app.get("/api/config")
+def config():
+    """Config pública para el front. La anon key de Supabase es pública por diseño (la seguridad la da RLS)."""
+    import os
+    url, key = os.environ.get("SUPABASE_URL", ""), os.environ.get("SUPABASE_ANON_KEY", "")
+    return {"login": bool(url and key), "supabase_url": url, "supabase_anon_key": key,
+            "google": os.environ.get("CODITO_LOGIN_GOOGLE", "0") == "1"}
+
+
 @app.get("/api/meta")
 def meta():
     """Para el pie de la UI: cuántas promos, de qué fuentes y de cuándo son."""

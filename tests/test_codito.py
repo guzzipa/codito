@@ -485,3 +485,15 @@ def test_sugerencias_de_que_sumar(demo):
     ids = [s["id"] for s in out["sumar"]]
     assert ids[0] == "galicia" and "modo" in ids
     assert next(s for s in out["sumar"] if s["id"] == "modo")["costo"] == "gratis"
+
+
+def test_config_login(monkeypatch):
+    from fastapi.testclient import TestClient
+    from codito.api import app
+    c = TestClient(app)
+    monkeypatch.delenv("SUPABASE_URL", raising=False)
+    assert c.get("/api/config").json()["login"] is False
+    monkeypatch.setenv("SUPABASE_URL", "https://x.supabase.co")
+    monkeypatch.setenv("SUPABASE_ANON_KEY", "anon")
+    j = c.get("/api/config").json()
+    assert j["login"] is True and j["supabase_url"] == "https://x.supabase.co"

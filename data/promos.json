@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-05T18:23:05+00:00",
+ "generado": "2026-12-05T19:27:43+00:00",
  "promos": [
   {
    "id": "aca:aca-10pcdescuento-d",
@@ -151,28 +151,6 @@
    ],
    "url": "https://www.aca.org.ar/aca-te-cuida/",
    "condiciones": "50% de descuento en Plan Local en sedes específicas de SportClub, válido todo el año, presentando carnet de socio.",
-   "_faltas": 1
-  },
-  {
-   "id": "clarin365:avon-10pcdescuento-d",
-   "fuente": "clarin365",
-   "titulo": "Avon 10%",
-   "comercio": "Avon",
-   "rubro": "farmacias",
-   "porcentaje": 10.0,
-   "vigencia_hasta": "2026-12-31",
-   "tope_monto": 8000.0,
-   "membresias": [
-    "clarin365"
-   ],
-   "canales": [
-    "online",
-    "presencial"
-   ],
-   "acumulable": true,
-   "url": "https://365.clarin.com/cuidado-personal/farmacias-y-perfumerias/avon",
-   "condiciones": "15% o 10% de descuento en el total de la compra. Acumulable con otras promociones. Tope de $8.000. Todos los días.",
-   "verificada": true,
    "_faltas": 1
   },
   {
@@ -385,15 +363,19 @@
    ],
    "url": "https://365.clarin.com/espectaculos/espectaculos-y-eventos/comic-con-argentina-2026",
    "condiciones": "2x1 con tarjeta 365, aplica solo para los tickets generales de día viernes.",
-   "verificada": true
+   "verificada": true,
+   "_faltas": 1
   },
   {
    "id": "clarin365:comic-con-argentina-pc2x1-d",
    "fuente": "clarin365",
-   "titulo": "Comic Con Argentina 2026 2x1",
+   "titulo": "Comic Con Argentina 2026",
    "comercio": "Comic Con Argentina",
    "rubro": "entretenimiento",
    "tipo": "2x1",
+   "dias": [
+    4
+   ],
    "vigencia_hasta": "2026-12-06",
    "membresias": [
     "clarin365"
@@ -403,38 +385,25 @@
     "presencial"
    ],
    "url": "https://365.clarin.com/espectaculos/espectaculos-y-eventos/comic-con-argentina-2026",
-   "condiciones": "Aplica solo para los tickets generales de día viernes con tarjeta 365.",
-   "verificada": true,
-   "_faltas": 1
+   "condiciones": "2x1 con tarjeta 365 para tickets generales del viernes. Válido hasta 06/12/2026. Aplicable en tienda online.",
+   "verificada": true
   },
   {
    "id": "clarin365:days-inn-15pcdescuento-d",
    "fuente": "clarin365",
-   "titulo": "Days Inn 15%",
+   "titulo": "Days Inn",
    "comercio": "Days Inn",
    "rubro": "turismo",
    "porcentaje": 15.0,
-   "vigencia_hasta": "2027-12-31",
    "membresias": [
     "clarin365"
-   ],
-   "segmentos": [
-    "365",
-    "365 plus"
    ],
    "canales": [
     "presencial",
     "online"
    ],
-   "zonas": [
-    "buenos aires",
-    "capital federal"
-   ],
-   "acumulable": false,
    "url": "https://365.clarin.com/viajes-y-turismo/hoteles/days-inn",
-   "condiciones": "Válido sobre tarifa rack en temporada baja. No válido para fines de semana largos, temporada alta ni fechas especiales.",
-   "verificada": true,
-   "_faltas": 1
+   "condiciones": "Hasta 15% de descuento"
   },
   {
    "id": "clarin365:estilo-pilar-25pcdescuento-d",
@@ -512,12 +481,13 @@
     "online"
    ],
    "url": "https://365.clarin.com/",
-   "condiciones": "Miércoles y Domingos. Válido en sucursales y tienda online. ¡Pedí tu cupón!"
+   "condiciones": "Miércoles y Domingos. Válido en sucursales y tienda online. ¡Pedí tu cupón!",
+   "_faltas": 1
   },
   {
    "id": "clarin365:farmacity-10pcdescuento-d26",
    "fuente": "clarin365",
-   "titulo": "Farmacity 10%",
+   "titulo": "Farmacity",
    "comercio": "Farmacity",
    "rubro": "farmacias",
    "porcentaje": 10.0,
@@ -533,33 +503,7 @@
     "online"
    ],
    "url": "https://365.clarin.com/",
-   "condiciones": "Miércoles y Domingos 10% de descuento. Válido en sucursales y tienda online.",
-   "_faltas": 1
-  },
-  {
-   "id": "clarin365:farmaonline-10pcdescuento-d",
-   "fuente": "clarin365",
-   "titulo": "Farmaonline 10%",
-   "comercio": "Farmaonline",
-   "rubro": "farmacias",
-   "porcentaje": 10.0,
-   "vigencia_hasta": "2026-12-08",
-   "tope_monto": 10000.0,
-   "membresias": [
-    "clarin365"
-   ],
-   "segmentos": [
-    "365",
-    "365 plus"
-   ],
-   "canales": [
-    "online"
-   ],
-   "acumulable": true,
-   "url": "https://365.clarin.com/cuidado-personal/farmacias-y-perfumerias/farmaonline",
-   "condiciones": "10% de descuento, con tope de $10.000, acumulable a todas las promociones del sitio.",
-   "verificada": true,
-   "_faltas": 1
+   "condiciones": "Miércoles y Domingos 10% de descuento. Válido en sucursales y tienda online."
   },
   {
    "id": "clarin365:farmaonline-15pcdescuento-d",
@@ -667,41 +611,6 @@
    "verificada": true
   },
   {
-   "id": "clarin365:howard-johnson-15pcdescuento-d",
-   "fuente": "clarin365",
-   "titulo": "Howard Johnson 15%",
-   "comercio": "Howard Johnson",
-   "rubro": "turismo",
-   "porcentaje": 15.0,
-   "vigencia_hasta": "2027-12-31",
-   "membresias": [
-    "clarin365"
-   ],
-   "canales": [
-    "presencial",
-    "online"
-   ],
-   "zonas": [
-    "buenos aires",
-    "capital federal",
-    "chaco",
-    "cordoba",
-    "entre rios",
-    "formosa",
-    "jujuy",
-    "neuquen",
-    "salta",
-    "san luis",
-    "santa fe",
-    "tucuman"
-   ],
-   "acumulable": false,
-   "url": "https://365.clarin.com/viajes-y-turismo/hoteles/howard-johnson",
-   "condiciones": "15% de descuento en alojamiento sobre tarifa rack, válido para temporada baja. No válido para fines de semana largos, temporada alta ni fechas especiales. No acumulable.",
-   "verificada": true,
-   "_faltas": 1
-  },
-  {
    "id": "clarin365:howard-johnson-20pcdescuento-d",
    "fuente": "clarin365",
    "titulo": "Howard Johnson",
@@ -757,34 +666,6 @@
    "url": "https://365.clarin.com/compras/regalos/isadora",
    "condiciones": "Aprovechá un 15% de descuento en el total de la compra en la web de ISADORA.",
    "verificada": true
-  },
-  {
-   "id": "clarin365:jetsmart-20pcdescuento-d",
-   "fuente": "clarin365",
-   "titulo": "JetSmart 20%",
-   "comercio": "JetSmart",
-   "rubro": "turismo",
-   "porcentaje": 20.0,
-   "dias": [
-    4,
-    5,
-    6
-   ],
-   "vigencia_hasta": "2027-06-30",
-   "membresias": [
-    "clarin365"
-   ],
-   "segmentos": [
-    "365"
-   ],
-   "canales": [
-    "online",
-    "presencial"
-   ],
-   "url": "https://365.clarin.com/viajes-y-turismo/transporte/jetsmart",
-   "condiciones": "Del viernes al domingo hasta un 20% de descuento en vuelos nacionales e internacionales para socios 365 Clásicos. Anticipación 14 días.",
-   "verificada": true,
-   "_faltas": 1
   },
   {
    "id": "clarin365:jetsmart-30pcdescuento-d",
@@ -946,32 +827,6 @@
    "verificada": true
   },
   {
-   "id": "clarin365:munchi-s-20pcdescuento-d",
-   "fuente": "clarin365",
-   "titulo": "Munchi´s 20%",
-   "comercio": "Munchi´s",
-   "rubro": "gastronomia",
-   "porcentaje": 20.0,
-   "vigencia_hasta": "2027-12-31",
-   "membresias": [
-    "clarin365"
-   ],
-   "segmentos": [
-    "365 plus"
-   ],
-   "canales": [
-    "online",
-    "presencial"
-   ],
-   "zonas": [
-    "buenos aires"
-   ],
-   "url": "https://365.clarin.com/heladerias/heladerias/munchis",
-   "condiciones": "25% de descuento con 365 Plus en presentaciones de cucuruchos, 1/2 y 1/4 con todos los medios de pago. Válido en salón y take away.",
-   "verificada": true,
-   "_faltas": 1
-  },
-  {
    "id": "clarin365:munchi-s-25pcdescuento-d",
    "fuente": "clarin365",
    "titulo": "Munchi´s",
@@ -997,36 +852,6 @@
    "url": "https://365.clarin.com/heladerias/heladerias/munchis",
    "condiciones": "25% de descuento con 365 Plus en cucuruchos, 1/2 y 1/4 con todos los medios de pago. Válido en salón y take away.",
    "verificada": true
-  },
-  {
-   "id": "clarin365:natura-20pcdescuento-d",
-   "fuente": "clarin365",
-   "titulo": "Natura 20%",
-   "comercio": "Natura",
-   "rubro": "farmacias",
-   "porcentaje": 20.0,
-   "vigencia_hasta": "2026-12-31",
-   "tope_monto": 10000.0,
-   "compra_minima": 35000.0,
-   "membresias": [
-    "clarin365"
-   ],
-   "segmentos": [
-    "365 plus"
-   ],
-   "canales": [
-    "online",
-    "presencial"
-   ],
-   "zonas": [
-    "buenos aires",
-    "capital federal"
-   ],
-   "acumulable": false,
-   "url": "https://365.clarin.com/cuidado-personal/farmacias-y-perfumerias/natura",
-   "condiciones": "15% a 25% de desc. Mínimo de compra $35000. Tope de $10000 en Tienda Online. No acumulable.",
-   "verificada": true,
-   "_faltas": 1
   },
   {
    "id": "clarin365:natura-25pcdescuento-d",
@@ -1061,30 +886,6 @@
    "url": "https://365.clarin.com/cuidado-personal/farmacias-y-perfumerias/natura",
    "condiciones": "Descuento válido según categoría de tarjeta 365 (Clásica o Plus). Mínimo de compra $35.000 en algunos beneficios. Tope de $10.000 en Tienda Online. No acumulable.",
    "verificada": true
-  },
-  {
-   "id": "clarin365:nescafe-dolce-gusto-10pcdescuento-d",
-   "fuente": "clarin365",
-   "titulo": "Nescafé Dolce Gusto 10%",
-   "comercio": "Nescafé Dolce Gusto",
-   "rubro": "gastronomia",
-   "porcentaje": 10.0,
-   "vigencia_hasta": "2026-12-31",
-   "membresias": [
-    "clarin365"
-   ],
-   "segmentos": [
-    "365",
-    "365 plus"
-   ],
-   "canales": [
-    "online"
-   ],
-   "acumulable": true,
-   "url": "https://365.clarin.com/gastronomia/compras-gastronomicas/nescafe-dolce-gusto",
-   "condiciones": "15% de descuento en máquinas y 10% en cápsulas con 365 clásica y 365 plus en Tienda Online. Acumulable con otras promos sin superar 40%/60% total.",
-   "verificada": true,
-   "_faltas": 1
   },
   {
    "id": "clarin365:nescafe-dolce-gusto-15pcdescuento-d",
@@ -1280,7 +1081,7 @@
     "online"
    ],
    "url": "https://365.clarin.com/",
-   "condiciones": "¡Todos los días! Disfrutá 20% de descuento con Clarin 365"
+   "condiciones": "Todos los días 20% de descuento"
   },
   {
    "id": "clarin365:shopee-60pcdescuento-d",
@@ -2647,7 +2448,7 @@
   {
    "id": "cuentadni:comercios-adheridos-10pcreintegro-d23-cuentadni-provincia",
    "fuente": "cuentadni",
-   "titulo": "Ahorro Especial Cuenta DNI (Miércoles y Jueves)",
+   "titulo": "Descuento Especial Localidades Miércoles y Jueves",
    "comercio": "Comercios adheridos",
    "tipo": "reintegro",
    "porcentaje": 10.0,
@@ -2657,7 +2458,6 @@
    ],
    "vigencia_desde": "2026-09-01",
    "vigencia_hasta": "2026-12-31",
-   "tope_periodo": "vigencia",
    "emisores": [
     "provincia"
    ],
@@ -2672,12 +2472,12 @@
    ],
    "acumulable": true,
    "url": "https://www.bancoprovincia.com.ar/web/CDNI_especial_localidades",
-   "condiciones": "10% de ahorro miércoles y jueves con Cuenta DNI. Sin tope. Válido del 01/09/2026 al 31/12/2026."
+   "condiciones": "Válido miércoles y jueves del 01/09/2026 al 31/12/2026 con Cuenta DNI. Sin tope de reintegro."
   },
   {
    "id": "cuentadni:comercios-adheridos-15pcreintegro-d01-cuentadni-provincia",
    "fuente": "cuentadni",
-   "titulo": "Ahorro Especial Cuenta DNI (Lunes y Martes)",
+   "titulo": "Descuento Especial Localidades Lunes y Martes",
    "comercio": "Comercios adheridos",
    "tipo": "reintegro",
    "porcentaje": 15.0,
@@ -2703,12 +2503,12 @@
    ],
    "acumulable": true,
    "url": "https://www.bancoprovincia.com.ar/web/CDNI_especial_localidades",
-   "condiciones": "15% de ahorro lunes y martes con Cuenta DNI. Tope $7.000 por semana y por persona. Válido del 01/09/2026 al 29/12/2026."
+   "condiciones": "Válido lunes y martes del 01/09/2026 al 29/12/2026 con Cuenta DNI (pagar QR, link de pago, clave DNI). Tope $7.000 por CUIT, semana y persona."
   },
   {
    "id": "cuentadni:comercios-adheridos-20pcreintegro-d-cuentadni-provincia",
    "fuente": "cuentadni",
-   "titulo": "Comercios de cercanía Cuenta DNI",
+   "titulo": "Descuento en Comercios de Cercanía",
    "comercio": "Comercios adheridos",
    "tipo": "reintegro",
    "porcentaje": 20.0,
@@ -2728,14 +2528,14 @@
    ],
    "acumulable": true,
    "url": "https://www.bancoprovincia.com.ar/web/CDNI_especial_localidades",
-   "condiciones": "Ahorro del 20% en comercios de cercanía. Tope de reintegro: $6.000 por semana y por persona.",
-   "_faltas": 1
+   "condiciones": "Aplica a comercios de cercanía. Tope de reintegro: $6.000 por semana y por persona. Se suma a otras promociones."
   },
   {
    "id": "cuentadni:comercios-adheridos-30pcreintegro-d0123456-cuentadni-provincia",
    "fuente": "cuentadni",
-   "titulo": "Especial de Temporada - Marcas Destacadas",
+   "titulo": "Marcas Destacadas Cuenta DNI",
    "comercio": "Comercios adheridos",
+   "rubro": "indumentaria",
    "tipo": "reintegro",
    "porcentaje": 30.0,
    "dias": [
@@ -2776,7 +2576,8 @@
    "id": "galicia:bridgestone-p12ccuotas-d0123456-galicia",
    "fuente": "galicia",
    "titulo": "BRIDGESTONE",
-   "comercio": "BRIDGESTONE",
+   "comercio": "Bridgestone",
+   "rubro": "transporte",
    "tipo": "cuotas",
    "cuotas_sin_interes": 12,
    "dias": [
@@ -2792,16 +2593,17 @@
     "galicia"
    ],
    "canales": [
-    "presencial"
+    "presencial",
+    "online"
    ],
    "url": "https://www.galicia.ar/personas/promociones",
-   "condiciones": "Hasta 12 cuotas sin interés. Todos los días"
+   "condiciones": "Hasta 12 cuotas sin interés. Todos los días."
   },
   {
    "id": "galicia:cckonex-20pcdescuento-d0123456-galicia",
    "fuente": "galicia",
    "titulo": "CCKONEX",
-   "comercio": "CCKONEX",
+   "comercio": "CCKonex",
    "rubro": "entretenimiento",
    "porcentaje": 20.0,
    "dias": [
@@ -2817,16 +2619,17 @@
     "galicia"
    ],
    "canales": [
-    "presencial"
+    "presencial",
+    "online"
    ],
    "url": "https://www.galicia.ar/personas/promociones",
-   "condiciones": "Hasta 20% de ahorro. Todos los días"
+   "condiciones": "Hasta 20% de ahorro. Todos los días."
   },
   {
    "id": "galicia:coto-p18ccuotas-d0123456-galicia",
    "fuente": "galicia",
    "titulo": "COTO",
-   "comercio": "COTO",
+   "comercio": "Coto",
    "rubro": "supermercados",
    "tipo": "cuotas",
    "cuotas_sin_interes": 18,
@@ -2843,16 +2646,17 @@
     "galicia"
    ],
    "canales": [
-    "presencial"
+    "presencial",
+    "online"
    ],
    "url": "https://www.galicia.ar/personas/promociones",
-   "condiciones": "Hasta 18 cuotas sin interés. Todos los días"
+   "condiciones": "Hasta 18 cuotas sin interés. Todos los días."
   },
   {
    "id": "galicia:mimo-co-25p3cdescuento-d4-galicia",
    "fuente": "galicia",
    "titulo": "MIMO & CO.",
-   "comercio": "MIMO & CO.",
+   "comercio": "Mimo & Co.",
    "rubro": "indumentaria",
    "porcentaje": 25.0,
    "cuotas_sin_interes": 3,
@@ -2863,16 +2667,17 @@
     "galicia"
    ],
    "canales": [
-    "presencial"
+    "presencial",
+    "online"
    ],
    "url": "https://www.galicia.ar/personas/promociones",
-   "condiciones": "Hasta 25% de ahorro y 3 cuotas sin interés. Viernes"
+   "condiciones": "Hasta 25% de ahorro y 3 cuotas sin interés. Viernes."
   },
   {
    "id": "galicia:rex-p18ccuotas-d0123456-galicia",
    "fuente": "galicia",
    "titulo": "REX",
-   "comercio": "REX",
+   "comercio": "Rex",
    "rubro": "hogar",
    "tipo": "cuotas",
    "cuotas_sin_interes": 18,
@@ -2889,16 +2694,17 @@
     "galicia"
    ],
    "canales": [
-    "presencial"
+    "presencial",
+    "online"
    ],
    "url": "https://www.galicia.ar/personas/promociones",
-   "condiciones": "Hasta 18 cuotas sin interés. Todos los días"
+   "condiciones": "Hasta 18 cuotas sin interés. Todos los días."
   },
   {
    "id": "galicia:starbucks-25pcdescuento-d0123456-galicia",
    "fuente": "galicia",
    "titulo": "STARBUCKS",
-   "comercio": "STARBUCKS",
+   "comercio": "Starbucks",
    "rubro": "gastronomia",
    "porcentaje": 25.0,
    "dias": [
@@ -2914,10 +2720,11 @@
     "galicia"
    ],
    "canales": [
-    "presencial"
+    "presencial",
+    "online"
    ],
    "url": "https://www.galicia.ar/personas/promociones",
-   "condiciones": "Hasta 25% de ahorro. Todos los días"
+   "condiciones": "Hasta 25% de ahorro. Todos los días."
   },
   {
    "id": "galicia:ypf-puma-shell-y-axion-15pcdescuento-d-galicia-modo",
@@ -2939,12 +2746,12 @@
     "presencial"
    ],
    "url": "https://www.galicia.ar/personas/promociones",
-   "condiciones": "Los días 10 de cada mes, en YPF, Puma, Shell y Axion, pagando con MODO desde la App Galicia, con tu tarjeta Mastercard."
+   "condiciones": "Hasta 15% de ahorro en combustible los días 10 de cada mes pagando con MODO desde la App Galicia con tarjeta Mastercard."
   },
   {
    "id": "icbc:icbc-mall-50pcdescuento-d-icbc",
    "fuente": "icbc",
-   "titulo": "50% de ahorro en ICBC Mall",
+   "titulo": "50% de ahorro en primera compra en ICBC Mall",
    "comercio": "ICBC Mall",
    "porcentaje": 50.0,
    "emisores": [
@@ -2953,13 +2760,14 @@
    "canales": [
     "online"
    ],
-   "url": "https://www.icbc.com.ar/",
-   "condiciones": "Válido en la primera compra en ICBC Mall."
+   "url": "https://mall.icbc.com.ar/",
+   "condiciones": "Error 403 The request could not be satisfied.",
+   "verificada": true
   },
   {
    "id": "icbc:malba-20pcdescuento-d0123456-icbc",
    "fuente": "icbc",
-   "titulo": "20% de ahorro en entradas a Malba",
+   "titulo": "20% de ahorro en entradas al Malba",
    "comercio": "Malba",
    "rubro": "entretenimiento",
    "porcentaje": 20.0,
@@ -2974,10 +2782,6 @@
    ],
    "emisores": [
     "icbc"
-   ],
-   "redes": [
-    "visa",
-    "mastercard"
    ],
    "canales": [
     "presencial"
@@ -3002,10 +2806,6 @@
    ],
    "emisores": [
     "icbc"
-   ],
-   "redes": [
-    "visa",
-    "mastercard"
    ],
    "canales": [
     "presencial",
@@ -4668,6 +4468,37 @@
    "verificada": true
   },
   {
+   "id": "modo:20off-icbc-uaa-dic26",
+   "fuente": "modo",
+   "titulo": "UAA con ICBC",
+   "comercio": "Super Unión Agrícola de Avellaneda",
+   "rubro": "supermercados",
+   "tipo": "reintegro",
+   "porcentaje": 20.0,
+   "vigencia_desde": "2026-12-03",
+   "vigencia_hasta": "2026-12-31",
+   "tope_monto": 10000.0,
+   "tope_periodo": "semana",
+   "emisores": [
+    "icbc"
+   ],
+   "redes": [
+    "visa"
+   ],
+   "tipos_tarjeta": [
+    "debito"
+   ],
+   "billeteras": [
+    "modo"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "url": "https://www.modo.com.ar/promos/20off-icbc-uaa-dic26",
+   "condiciones": "20% de reintegro pagando con tarjeta de débito Visa del Banco ICBC a través de MODO. Tope de $10.000 por usuario por semana.",
+   "verificada": true
+  },
+  {
    "id": "modo:25-mercado-municipal-idt-supervielle-dic26",
    "fuente": "modo",
    "titulo": "Mercado Municipal IDT",
@@ -4737,6 +4568,43 @@
    ],
    "url": "https://www.modo.com.ar/promos/25off-farmaplus-galicia-nov26",
    "condiciones": "Pagando con MODO con tarjetas de crédito Visa, Mastercard y/o Amex o débito Visa del Banco Galicia. Tienda online adherida.",
+   "verificada": true
+  },
+  {
+   "id": "modo:25off-icbc-uaa-dic26",
+   "fuente": "modo",
+   "titulo": "UAA con ICBC",
+   "comercio": "Super Unión Agrícola de Avellaneda",
+   "rubro": "supermercados",
+   "tipo": "reintegro",
+   "porcentaje": 25.0,
+   "vigencia_desde": "2026-12-03",
+   "vigencia_hasta": "2026-12-31",
+   "tope_monto": 15000.0,
+   "tope_periodo": "semana",
+   "emisores": [
+    "icbc"
+   ],
+   "redes": [
+    "mastercard",
+    "visa"
+   ],
+   "tipos_tarjeta": [
+    "credito",
+    "debito",
+    "prepaga"
+   ],
+   "billeteras": [
+    "modo"
+   ],
+   "segmentos": [
+    "payroll"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "url": "https://www.modo.com.ar/promos/25off-icbc-uaa-dic26",
+   "condiciones": "Exclusivo cartera Payroll. Pagando a través de MODO con tarjetas de débito o crédito ICBC.",
    "verificada": true
   },
   {
@@ -4940,7 +4808,7 @@
   {
    "id": "modo:2612-coto-supervielle-25off",
    "fuente": "modo",
-   "titulo": "Coto",
+   "titulo": "25% de reintegro en Coto con Supervielle",
    "comercio": "Coto",
    "rubro": "supermercados",
    "tipo": "reintegro",
@@ -5123,6 +4991,39 @@
    ],
    "url": "https://www.modo.com.ar/promos/2612-galicia-rex-18csi",
    "condiciones": "3, 6, 9, 12 y 18 cuotas sin interés",
+   "verificada": true
+  },
+  {
+   "id": "modo:2612-icbc-gastronomia-20off",
+   "fuente": "modo",
+   "titulo": "Gastronomía con ICBC",
+   "comercio": "Comercios adheridos",
+   "rubro": "gastronomia",
+   "tipo": "reintegro",
+   "porcentaje": 20.0,
+   "vigencia_desde": "2026-12-01",
+   "vigencia_hasta": "2027-02-28",
+   "tope_monto": 20000.0,
+   "tope_periodo": "semana",
+   "emisores": [
+    "icbc"
+   ],
+   "redes": [
+    "mastercard",
+    "visa"
+   ],
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "billeteras": [
+    "modo"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "url": "https://www.modo.com.ar/promos/2612-icbc-gastronomia-20off",
+   "condiciones": "Aplica pagando a través de MODO con tarjetas de crédito Visa/Mastercard o débito Visa de ICBC. Tope $20.000 por usuario por semana.",
    "verificada": true
   },
   {
@@ -6307,8 +6208,7 @@
    "acumulable": true,
    "url": "https://www.modo.com.ar/promos/arredo-usuarios-buenosaires-dic26",
    "condiciones": "Exclusivo para usuarios nuevos de Buenos Aires pagando a través de MODO.",
-   "verificada": true,
-   "_faltas": 1
+   "verificada": true
   },
   {
    "id": "modo:arredo-usuariosinterior-dic26",

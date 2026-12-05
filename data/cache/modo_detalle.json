@@ -168,6 +168,42 @@
   "fecha": "2026-12-05",
   "hash": "85ef25f17da808af"
  },
+ "modo:100-cumplebna-bna-nov26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Comercios adheridos",
+   "compra_minima": 5000,
+   "condiciones": "Monto mínimo de compra $5.000. Tope de reintegro $5.000 por usuario por pago. Válido todos los días.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [
+    "nacion"
+   ],
+   "porcentaje": 100,
+   "redes": [],
+   "rubro": "otros",
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito",
+    "prepaga"
+   ],
+   "titulo": "100% de reintegro",
+   "tope_monto": 5000,
+   "tope_periodo": "pago",
+   "vigencia_desde": "2026-11-06",
+   "vigencia_hasta": "2026-11-30",
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "d350de1c0565b241"
+ },
  "modo:100-todoslospagos-bbva-dic26": {
   "campos": {
    "acumulable": null,
@@ -199,6 +235,40 @@
   },
   "fecha": "2026-12-05",
   "hash": "061e1986346055cd"
+ },
+ "modo:100-todoslospagos-bna-nov26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": "100% de reintegro. Tope de reintegro $5.000 por usuario por pago. Todos los días. Válido del 01/11/26 al 30/11/26.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 100,
+   "redes": [],
+   "rubro": "otros",
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito",
+    "prepaga"
+   ],
+   "titulo": "100% de reintegro",
+   "tope_monto": 5000,
+   "tope_periodo": "compra",
+   "vigencia_desde": "2026-11-01",
+   "vigencia_hasta": "2026-11-30",
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "2bcc92e5813043c6"
  },
  "modo:100off-bbvaseguros-bbva-nov26": {
   "campos": {
@@ -650,6 +720,41 @@
   },
   "fecha": "2026-12-05",
   "hash": "989220c23d2742e4"
+ },
+ "modo:12-hoteles-bnaviajes-bna-nov26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "BNA Viajes",
+   "compra_minima": null,
+   "condiciones": "Aplica pagando con tarjetas de crédito Mastercard del Banco Nación a través de MODO en Tienda BNA+.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [
+    "nacion"
+   ],
+   "porcentaje": null,
+   "redes": [
+    "mastercard"
+   ],
+   "rubro": "turismo",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "12 cuotas sin interés BNA Viajes",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-11-24",
+   "vigencia_hasta": "2026-11-29",
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "9350a9a66bb8cdd0"
  },
  "modo:12-indumentaria-deportiva-galicia-oct26": {
   "campos": {
@@ -1464,6 +1569,35 @@
   },
   "fecha": "2026-12-05",
   "hash": "d6d030ba00f3ffea"
+ },
+ "modo:15-combustible-galicia-oct26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [],
+   "comercio": null,
+   "compra_minima": null,
+   "condiciones": "Promoción no disponible",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [
+    "galicia"
+   ],
+   "porcentaje": null,
+   "redes": [],
+   "rubro": "combustible",
+   "segmentos": [],
+   "sin_tope": null,
+   "tipo": null,
+   "tipos_tarjeta": [],
+   "titulo": null,
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "daf49ac07cbdc93a"
  },
  "modo:15-farmacias-galicia-dic26": {
   "campos": {
@@ -2648,6 +2782,41 @@
   "fecha": "2026-12-05",
   "hash": "8e404816558bef04"
  },
+ "modo:20off-icbc-uaa-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Super Unión Agrícola de Avellaneda",
+   "compra_minima": null,
+   "condiciones": "20% de reintegro pagando con tarjeta de débito Visa del Banco ICBC a través de MODO. Tope de $10.000 por usuario por semana.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [
+    "icbc"
+   ],
+   "porcentaje": 20,
+   "redes": [
+    "visa"
+   ],
+   "rubro": "supermercados",
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "debito"
+   ],
+   "titulo": "UAA con ICBC",
+   "tope_monto": 10000,
+   "tope_periodo": "semana",
+   "vigencia_desde": "2026-12-03",
+   "vigencia_hasta": "2026-12-31",
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "fafad81e34449ab1"
+ },
  "modo:25-mercado-municipal-idt-supervielle-dic26": {
   "campos": {
    "acumulable": null,
@@ -2796,6 +2965,46 @@
   },
   "fecha": "2026-12-05",
   "hash": "4e78a954df175368"
+ },
+ "modo:25off-icbc-uaa-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Super Unión Agrícola de Avellaneda",
+   "compra_minima": null,
+   "condiciones": "Exclusivo cartera Payroll. Pagando a través de MODO con tarjetas de débito o crédito ICBC.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [
+    "icbc"
+   ],
+   "porcentaje": 25,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": "supermercados",
+   "segmentos": [
+    "payroll"
+   ],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito",
+    "prepaga"
+   ],
+   "titulo": "UAA con ICBC",
+   "tope_monto": 15000,
+   "tope_periodo": "semana",
+   "vigencia_desde": "2026-12-03",
+   "vigencia_hasta": "2026-12-31",
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "aad53240fdd33071"
  },
  "modo:2610-adidas-bbva-30off-6csi": {
   "campos": {
@@ -4353,6 +4562,43 @@
   "fecha": "2026-12-05",
   "hash": "62ba9453aa06be6f"
  },
+ "modo:2612-icbc-gastronomia-20off": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": "Aplica pagando a través de MODO con tarjetas de crédito Visa/Mastercard o débito Visa de ICBC. Tope $20.000 por usuario por semana.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [
+    "icbc"
+   ],
+   "porcentaje": 20,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": "gastronomia",
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "Gastronomía con ICBC",
+   "tope_monto": 20000,
+   "tope_periodo": "semana",
+   "vigencia_desde": "2026-12-01",
+   "vigencia_hasta": "2027-02-28",
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "23307985bc02d3ac"
+ },
  "modo:2612-santander-fravega-3-6y12csi": {
   "campos": {
    "acumulable": null,
@@ -5688,6 +5934,69 @@
   "fecha": "2026-12-05",
   "hash": "18d8458debf537dc"
  },
+ "modo:50-indumentaria-misanluis-bna-nov26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": "50% de reintegro y 3 cuotas. Tope: $60.000 por usuario por promo. Válido del 09/11/26 al 11/11/26.",
+   "cuotas_sin_interes": 3,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 50,
+   "redes": [],
+   "rubro": "indumentaria",
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "50% de reintegro",
+   "tope_monto": 60000,
+   "tope_periodo": "vigencia",
+   "vigencia_desde": "2026-11-09",
+   "vigencia_hasta": "2026-11-11",
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "6e6dd981494ed835"
+ },
+ "modo:50-reactiva-master-bna-nov26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": null,
+   "compra_minima": null,
+   "condiciones": "Tope de reintegro $7.500 por usuario por pago. Aplica todos los días. Modalidad presencial y online.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 50,
+   "redes": [],
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "50% de reintegro",
+   "tope_monto": 7500,
+   "tope_periodo": "compra",
+   "vigencia_desde": "2026-11-24",
+   "vigencia_hasta": "2026-11-30",
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "a43b97c0afa7c54d"
+ },
  "modo:6-almundo-hoteles-galicia-nov26": {
   "campos": {
    "acumulable": null,
@@ -6069,6 +6378,33 @@
    "tipo": "otro",
    "tipos_tarjeta": [],
    "titulo": "Promoción no disponible",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "daf49ac07cbdc93a"
+ },
+ "modo:6csi-galicia-farmacity-oct26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [],
+   "comercio": null,
+   "compra_minima": null,
+   "condiciones": null,
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": null,
+   "redes": [],
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": null,
+   "tipo": null,
+   "tipos_tarjeta": [],
+   "titulo": null,
    "tope_monto": null,
    "tope_periodo": null,
    "vigencia_desde": null,
@@ -6673,6 +7009,33 @@
   "fecha": "2026-12-05",
   "hash": "daf49ac07cbdc93a"
  },
+ "modo:9csi-fravega-santander-cyber-nov26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [],
+   "comercio": null,
+   "compra_minima": null,
+   "condiciones": "Promoción no disponible.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": null,
+   "redes": [],
+   "rubro": "otros",
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": null,
+   "tipos_tarjeta": [],
+   "titulo": null,
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "daf49ac07cbdc93a"
+ },
  "modo:9csi-gola-santander-oct26": {
   "campos": {
    "acumulable": null,
@@ -6691,6 +7054,64 @@
    "tipo": "otro",
    "tipos_tarjeta": [],
    "titulo": "Promoción no disponible",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "daf49ac07cbdc93a"
+ },
+ "modo:9csi-lacasadelaudio-santander-cyber-nov26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [],
+   "comercio": null,
+   "compra_minima": null,
+   "condiciones": "Promoción no disponible",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [
+    "santander"
+   ],
+   "porcentaje": null,
+   "redes": [],
+   "rubro": "otros",
+   "segmentos": [],
+   "sin_tope": null,
+   "tipo": null,
+   "tipos_tarjeta": [],
+   "titulo": null,
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "daf49ac07cbdc93a"
+ },
+ "modo:9csi-multipoint-santander-cyber-nov26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [],
+   "comercio": null,
+   "compra_minima": null,
+   "condiciones": "Promoción no disponible",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [
+    "santander"
+   ],
+   "porcentaje": null,
+   "redes": [],
+   "rubro": "otros",
+   "segmentos": [],
+   "sin_tope": null,
+   "tipo": null,
+   "tipos_tarjeta": [],
+   "titulo": null,
    "tope_monto": null,
    "tope_periodo": null,
    "vigencia_desde": null,
@@ -6790,6 +7211,35 @@
    "tipo": null,
    "tipos_tarjeta": [],
    "titulo": null,
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-05",
+  "hash": "daf49ac07cbdc93a"
+ },
+ "modo:9csi-sony-santander-cyber-nov26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [],
+   "comercio": null,
+   "compra_minima": null,
+   "condiciones": "Promoción no disponible",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [
+    "santander"
+   ],
+   "porcentaje": null,
+   "redes": [],
+   "rubro": "otros",
+   "segmentos": [],
+   "sin_tope": null,
+   "tipo": null,
+   "tipos_tarjeta": [],
+   "titulo": "Promoción no disponible",
    "tope_monto": null,
    "tope_periodo": null,
    "vigencia_desde": null,

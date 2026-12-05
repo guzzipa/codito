@@ -232,15 +232,15 @@
   "fecha": "2026-12-04",
   "hash": "7c6f6251e0398e65"
  },
- "clarin365:comic-con-argentina-2026-pc2x1-d": {
+ "clarin365:comic-con-argentina-pc2x1-d": {
   "campos": {
    "acumulable": null,
    "canales": [
     "online"
    ],
-   "comercio": "Comic Con Argentina",
+   "comercio": "365",
    "compra_minima": null,
-   "condiciones": "2x1 con tarjeta 365, aplica solo para los tickets generales de día viernes.",
+   "condiciones": "2x1 con tarjeta 365 para tickets generales del viernes. Válido hasta 06/12/2026. Aplicable en tienda online.",
    "cuotas_sin_interes": null,
    "dias": [
     4
@@ -249,10 +249,7 @@
    "porcentaje": null,
    "redes": [],
    "rubro": "entretenimiento",
-   "segmentos": [
-    "365",
-    "365 plus"
-   ],
+   "segmentos": [],
    "sin_tope": true,
    "tipo": "2x1",
    "tipos_tarjeta": [],

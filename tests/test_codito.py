@@ -635,3 +635,16 @@ def test_verificacion_google(monkeypatch):
     assert "__VERIFICACION__" not in c.get("/").text
     monkeypatch.setenv("CODITO_GOOGLE_VERIFICACION", "abc123")
     assert '<meta name="google-site-verification" content="abc123">' in c.get("/").text
+
+
+def test_dominio_propio(monkeypatch):
+    from fastapi.testclient import TestClient
+    from codito.api import app
+    c = TestClient(app)
+    monkeypatch.setenv("CODITO_DOMINIO", "codito.ar")
+    r = c.get("/c/coto?x=1", headers={"host": "codito.onrender.com"}, follow_redirects=False)
+    assert r.status_code == 301 and r.headers["location"] == "https://codito.ar/c/coto?x=1"
+    assert c.get("/api/salud", headers={"host": "codito.onrender.com"}).status_code == 200
+    assert "https://codito.ar/sitemap.xml" in c.get("/robots.txt", headers={"host": "codito.ar"}).text
+    monkeypatch.delenv("CODITO_DOMINIO")
+    assert c.get("/robots.txt", headers={"host": "codito.onrender.com"}, follow_redirects=False).status_code == 200

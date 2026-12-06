@@ -242,7 +242,8 @@ def sitemap():
 @app.get("/robots.txt")
 def robots():
     from fastapi.responses import PlainTextResponse
-    return PlainTextResponse(f"User-agent: *\nAllow: /\nDisallow: /api/\nSitemap: https://codito.onrender.com/sitemap.xml\n")
+    from .paginas import base
+    return PlainTextResponse(f"User-agent: *\nAllow: /\nDisallow: /api/\nSitemap: {base()}/sitemap.xml\n")
 
 
 @app.get("/privacidad")

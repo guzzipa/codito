@@ -4,6 +4,7 @@ En memoria (un solo proceso en Render free). Si algún día hay varias réplicas
 """
 from __future__ import annotations
 
+import os
 import time
 from collections import defaultdict, deque
 
@@ -67,6 +68,14 @@ def permitido(ip: str, ruta: str, ahora: float | None = None) -> tuple[bool, int
 class Seguridad(BaseHTTPMiddleware):
     async def dispatch(self, request: Request, call_next):
         ruta = request.url.path
+        # con dominio propio configurado, las páginas de *.onrender.com redirigen (301) al dominio: un solo sitio para
+        # Google y para los links compartidos. La API no se redirige (apps abiertas siguen funcionando).
+        dominio = os.environ.get("CODITO_DOMINIO", "").strip().rstrip("/")
+        host = request.headers.get("host", "")
+        if dominio and host.endswith(".onrender.com") and not ruta.startswith("/api/") and request.method == "GET":
+            from starlette.responses import RedirectResponse
+            destino = f"https://{dominio}{ruta}" + (f"?{request.url.query}" if request.url.query else "")
+            return RedirectResponse(destino, status_code=301)
         if ruta.startswith("/api/"):
             largo = int(request.headers.get("content-length") or 0)
             if largo > MAX_BYTES.get(ruta, MAX_BYTES_DEFAULT):

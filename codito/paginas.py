@@ -14,7 +14,11 @@ from . import engine
 from .ingest.normalize import slugify
 from .schema import Promo
 
-BASE = "https://codito.onrender.com"
+def base() -> str:
+    """URL pública canónica: CODITO_DOMINIO (ej. codito.ar) cuando está configurado; si no, la de Render."""
+    import os
+    d = os.environ.get("CODITO_DOMINIO", "").strip().rstrip("/")
+    return f"https://{d}" if d else "https://codito.onrender.com"
 NOMBRE_FUENTE = {**engine.NOMBRES}
 
 
@@ -103,9 +107,9 @@ def _pagina(titulo: str, descripcion: str, canonico: str, cuerpo: str) -> str:
     return f"""<!doctype html><html lang="es-AR"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{e(titulo)}</title><meta name="description" content="{e(descripcion)}">
-<link rel="canonical" href="{BASE}{canonico}"><link rel="icon" type="image/png" href="/static/favicon.png">
+<link rel="canonical" href="{base()}{canonico}"><link rel="icon" type="image/png" href="/static/favicon.png">
 <meta property="og:title" content="{e(titulo)}"><meta property="og:description" content="{e(descripcion)}">
-<meta property="og:image" content="{BASE}/static/icon-512.png"><meta property="og:url" content="{BASE}{canonico}">
+<meta property="og:image" content="{base()}/static/icon-512.png"><meta property="og:url" content="{base()}{canonico}">
 <meta name="theme-color" content="#fbfaf7"><style>{CSS}</style></head><body>
 <header><a href="/">codito</a></header>{cuerpo}
 <p class="legal">Info orientativa: cada promo la define su emisor y puede cambiar; manda lo que diga su página oficial.
@@ -152,5 +156,5 @@ def pagina_indice(promos: list[Promo], hoy: Optional[date] = None) -> str:
 def sitemap(promos: list[Promo], hoy: Optional[date] = None) -> str:
     hoy = hoy or date.today()
     urls = ["/", "/comercios"] + [f"/c/{s}" for s in sorted(comercios(promos, hoy))]
-    items = "".join(f"<url><loc>{BASE}{u}</loc><lastmod>{hoy}</lastmod><changefreq>daily</changefreq></url>" for u in urls)
+    items = "".join(f"<url><loc>{base()}{u}</loc><lastmod>{hoy}</lastmod><changefreq>daily</changefreq></url>" for u in urls)
     return f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{items}</urlset>'

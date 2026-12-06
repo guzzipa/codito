@@ -31,7 +31,8 @@ jobs:
         with: {python-version: "3.12"}
       - run: pip install pyyaml pydantic
       - id: ids
-        run: echo "fuentes=$(python -m codito.ingest.run --listar-ids --prioridad $PRIORIDAD)" >> "$GITHUB_OUTPUT"
+        # el cron diario solo corre las fuentes diarias (semanales los lunes): ahorra minutos de Actions
+        run: echo "fuentes=$(python -m codito.ingest.run --listar-ids --prioridad $PRIORIDAD ${{ github.event_name == 'schedule' && '--segun-frecuencia' || '' }})" >> "$GITHUB_OUTPUT"
 
   fuente:
     needs: plan

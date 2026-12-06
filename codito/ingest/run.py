@@ -20,7 +20,8 @@ import argparse
 import json
 import os
 import sys
-from datetime import date, datetime, timezone
+from datetime import date, datetime, timedelta, timezone
+from typing import Optional
 from pathlib import Path
 
 import yaml
@@ -32,6 +33,12 @@ from .adapters.modo import JSONLD_URL, parse_jsonld, parse_llms_txt
 ROOT = Path(__file__).resolve().parents[2]
 SNAPSHOTS = ROOT / "data" / "snapshots"
 CAIDA_MAXIMA = float(os.environ.get("CODITO_CAIDA_MAXIMA", "0.5"))
+
+
+def toca_hoy(f: dict, hoy: Optional[date] = None) -> bool:
+    hoy = hoy or (datetime.now(timezone.utc) - timedelta(hours=3)).date()  # hora argentina
+    frec = f.get("frecuencia", "diaria")
+    return frec == "diaria" or (frec == "semanal" and hoy.weekday() == 0) or (frec == "mensual" and hoy.day == 1)
 
 
 def fuentes() -> list[dict]:
@@ -250,13 +257,16 @@ def main(argv=None):
     ap.add_argument("--parte", type=Path, help="Con --fuente: guarda el resultado crudo en este JSON (crawl paralelo)")
     ap.add_argument("--combinar", type=Path, help="Carpeta con partes del crawl paralelo a combinar")
     ap.add_argument("--listar-ids", action="store_true", help="Imprime los ids de --prioridad como JSON (para la matrix)")
+    ap.add_argument("--segun-frecuencia", action="store_true",
+                    help="Con --listar-ids: diarias siempre, semanales los lunes, mensuales el día 1 (ahorra minutos de CI)")
     a = ap.parse_args(argv)
     con = store.connect()
 
     if a.importar:
         print(f"importadas {importar(con, a.importar)} promos de {a.importar}")
     if a.listar_ids:
-        print(json.dumps([f["id"] for f in fuentes() if not a.prioridad or f["prioridad"] == a.prioridad]))
+        print(json.dumps([f["id"] for f in fuentes() if (not a.prioridad or f["prioridad"] == a.prioridad)
+                          and (not a.segun_frecuencia or toca_hoy(f))]))
         return
     if a.parte and a.fuente:
         f = next(f for f in fuentes() if f["id"] == a.fuente)

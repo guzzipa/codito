@@ -553,3 +553,12 @@ def test_cerca_usa_sucursales_precalculadas(monkeypatch):
     res = cerca.cerca([p], Perfil(), -34.548, -58.492, radio=1500, fecha=date(2026, 12, 7),
                       fetch=lambda q: (_ for _ in ()).throw(AssertionError("no debe ir al mapa en vivo")))
     assert [r["lugar"] for r in res] == ["Coto"] and res[0]["distancia_m"] < 400
+
+
+def test_toca_hoy_por_frecuencia():
+    from datetime import date
+    from codito.ingest.run import toca_hoy
+    lunes, martes, primero = date(2026, 12, 7), date(2026, 12, 8), date(2027, 1, 1)
+    assert toca_hoy({"frecuencia": "diaria"}, martes)
+    assert toca_hoy({"frecuencia": "semanal"}, lunes) and not toca_hoy({"frecuencia": "semanal"}, martes)
+    assert toca_hoy({"frecuencia": "mensual"}, primero) and not toca_hoy({"frecuencia": "mensual"}, lunes)

@@ -245,7 +245,7 @@ fuentes:
   - id: clubpersonal
     nombre: Club Personal
     tipo: club
-    prioridad: P0
+    prioridad: P2   # dic-2026: la web solo trae la tienda propia; los beneficios del club están en la app
     metodo: render_llm
     url: https://www.personal.com.ar/
     url_verificada: false
@@ -257,7 +257,7 @@ fuentes:
   - id: movistarclub
     nombre: Movistar Club
     tipo: club
-    prioridad: P0
+    prioridad: P2   # dic-2026: la web solo trae la tienda propia; los beneficios del club están en la app
     metodo: render_llm
     url: https://www.movistar.com.ar/
     url_verificada: false

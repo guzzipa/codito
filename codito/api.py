@@ -16,7 +16,9 @@ from . import chat, engine, store
 from .schema import Perfil
 
 WEB = Path(__file__).resolve().parent.parent / "web"
-app = FastAPI(title="Codito", version="0.1.0")
+app = FastAPI(title="Codito", version="0.1.0", docs_url=None, redoc_url=None, openapi_url=None)
+from .seguridad import Seguridad  # noqa: E402
+app.add_middleware(Seguridad)
 
 _cache: dict = {}
 
@@ -175,6 +177,9 @@ class ChatReq(BaseModel):
 
 @app.post("/api/chat")
 def chatear(req: ChatReq):
+    req.mensajes = req.mensajes[-20:]  # alcanza para el contexto y acota el costo
+    if any(len(str(m.get("content", ""))) > 2000 for m in req.mensajes):
+        raise HTTPException(413, "El mensaje es demasiado largo.")
     if not req.mensajes:
         raise HTTPException(400, "mensajes vacío")
     hoy = date.fromisoformat(req.hoy) if req.hoy else None

@@ -562,3 +562,19 @@ def test_toca_hoy_por_frecuencia():
     assert toca_hoy({"frecuencia": "diaria"}, martes)
     assert toca_hoy({"frecuencia": "semanal"}, lunes) and not toca_hoy({"frecuencia": "semanal"}, martes)
     assert toca_hoy({"frecuencia": "mensual"}, primero) and not toca_hoy({"frecuencia": "mensual"}, lunes)
+
+
+def test_seguridad_limites_y_headers():
+    from fastapi.testclient import TestClient
+    from codito import seguridad
+    from codito.api import app
+    seguridad._hits.clear()
+    ok = [seguridad.permitido("1.2.3.4", "/api/resumen", 1000.0 + i)[0] for i in range(6)]
+    assert ok == [True, True, True, True, False, False]
+    assert seguridad.permitido("5.6.7.8", "/api/resumen", 1003.0)[0]  # otra IP no se ve afectada
+    seguridad._hits.clear()
+    c = TestClient(app)
+    r = c.get("/api/salud")
+    assert "frame-ancestors 'none'" in r.headers["content-security-policy"]
+    assert c.post("/api/chat", content=b"x" * 300_000, headers={"content-type": "application/json"}).status_code == 413
+    assert c.get("/docs").status_code == 404

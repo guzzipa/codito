@@ -141,7 +141,7 @@ def cerca(promos: list[Promo], perfil: Perfil, lat: float, lon: float, radio: in
         for nombre in filter(None, [l["marca"], l["nombre"]]):
             candidatas = candidatas_para(nombre)
             # solo matches por nombre (no "supermercados adheridos" genérico): queremos certeza en el mapa
-            candidatas = [p for p in candidatas if not engine.match_comercio(p, nombre)[1]]
+            candidatas = [p for p in candidatas if engine.coincide_lugar(p.comercio, nombre)]
             if candidatas:
                 mejor = candidatas[0]
                 break

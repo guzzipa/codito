@@ -464,7 +464,9 @@ def test_match_comercio_con_sucursal():
 
 
 # ------------------------------------------------------------ cerca tuyo / sugerencias
-def test_cerca_con_overpass_simulado(demo):
+def test_cerca_con_overpass_simulado(demo, monkeypatch):
+    from codito import cerca as _c
+    monkeypatch.setattr(_c, "_SUC", [])
     from codito import cerca
     cerca._cache.clear()
     osm = {"elements": [

@@ -104,7 +104,7 @@ def filtro(nombres: list[str]):
             cands = list(por_inicio.get(cc[:3], []))
             for w in engine.norm(nombre).split():
                 cands += palabras.get(w, [])
-            memo[cc] = any(engine.match_comercio(p, nombre) == (True, False) for p in cands)
+            memo[cc] = any(engine.coincide_lugar(p.comercio, nombre) for p in cands)
         return memo[cc]
     return f
 

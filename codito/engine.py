@@ -68,6 +68,38 @@ def rubro_de_comercio(comercio: str) -> Optional[Rubro]:
     return COMERCIO_RUBRO.get(norm(comercio))
 
 
+PALABRAS_GENERICAS = {"farmacia", "supermercado", "heladeria", "kiosco", "panaderia", "almacen", "perfumeria",
+                      "libreria", "express", "shop", "market", "cafe", "bar", "restaurante", "estacion", "servicio",
+                      "argentina", "norte", "sur", "centro", "oil", "parrilla", "pizzeria", "optica", "farmacias"}
+
+
+def coincide_lugar(promo_comercio: str, lugar: str) -> bool:
+    """Match estricto para el mapa: el nombre del local tiene que SER el comercio de la promo (o el comercio + sucursal).
+    Evita que un local llamado "Perfumería" o "Express" se tome por "Perfumerías Rouge" / "Carrefour Express"."""
+    pc, c = norm(promo_comercio), norm(lugar)
+    if pc in GENERICOS:
+        return False
+    # "Supermercados Almacor" ~ "Almacor": sacar el rubro de adelante
+    pal = pc.split()
+    while len(pal) > 1 and (pal[0] in PALABRAS_GENERICAS or pal[0] in {"supermercados", "la", "el", "los", "las"}):
+        pal = pal[1:]
+    pc = " ".join(pal)
+    pcc, cc = pc.replace(" ", ""), c.replace(" ", "")
+    if len(pcc) < 3:
+        return False
+    if pcc == cc:
+        return True
+    if re.search(rf"(^| ){re.escape(pc)}( |$)", c) or cc.startswith(pcc):   # "Jumbo Unicenter", "Coto 123"
+        return True
+    palabras = pc.split()
+    if c not in PALABRAS_GENERICAS and len(cc) >= 4:
+        if palabras and c == palabras[0]:                          # "Yenny" ~ "Yenny El Ateneo"
+            return True
+        if pc.endswith(" " + c) and len(cc) >= 0.6 * len(pcc):    # "Cooperativa Obrera" ~ "La Cooperativa Obrera"
+            return True
+    return len(cc) >= 5 and SequenceMatcher(None, cc, pcc).ratio() >= 0.9
+
+
 def match_comercio(p: Promo, comercio: str) -> tuple[bool, bool]:
     """Devuelve (matchea, es_generica)."""
     c, pc = norm(comercio), norm(p.comercio)

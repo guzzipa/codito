@@ -44,16 +44,27 @@ def nombres_con_promo(promos: list[dict]) -> list[str]:
     return sorted(out)
 
 
-def consulta() -> str:
-    # Todo lo que tenga nombre en esos rubros; el cruce con los comercios con promo se hace acá, con el mismo
-    # matcher del motor (acentos, "Mc Donald's", sucursales "Jumbo Unicenter"...).
-    return f"""[out:json][timeout:900][maxsize:1073741824];
-area["ISO3166-1"="AR"][admin_level=2]->.ar;
+def consulta(bbox: tuple[float, float, float, float] = (-55.1, -73.6, -21.7, -53.6)) -> str:
+    # Todo lo que tenga nombre en esos rubros dentro del recuadro; el cruce con los comercios con promo se hace
+    # acá, con el mismo matcher del motor (acentos, "Mc Donald's", sucursales "Jumbo Unicenter"...).
+    s, w, n, e = bbox
+    return f"""[out:json][timeout:180][bbox:{s},{w},{n},{e}];
 (
-  nwr(area.ar)["shop"~"^({SHOP})$"]["name"];
-  nwr(area.ar)["amenity"~"^({AMENITY})$"]["name"];
+  nwr["shop"~"^({SHOP})$"]["name"];
+  nwr["amenity"~"^({AMENITY})$"]["name"];
 );
 out center tags;"""
+
+
+def recuadros(paso: float = 1.5):
+    """Grilla sobre Argentina continental (las consultas de todo el país dan timeout en Overpass)."""
+    lat = -55.1
+    while lat < -21.7:
+        lon = -73.6
+        while lon < -53.6:
+            yield (round(lat, 3), round(lon, 3), round(min(lat + paso, -21.7), 3), round(min(lon + paso, -53.6), 3))
+            lon += paso
+        lat += paso
 
 
 def filtro(nombres: list[str]):
@@ -80,18 +91,36 @@ def filtro(nombres: list[str]):
     return f
 
 
-def bajar(q: str) -> dict:
+def bajar(q: str, intentos: int = 2) -> dict:
     errores = []
-    for intento in range(2):
+    for i in range(intentos):
         for url in OVERPASS:
             try:
-                r = httpx.post(url, data={"data": q}, headers={"User-Agent": UA}, timeout=700)
+                r = httpx.post(url, data={"data": q}, headers={"User-Agent": UA}, timeout=200)
                 r.raise_for_status()
                 return r.json()
             except Exception as e:
-                errores.append(f"{url.split('/')[2]}: {str(e)[:120]}")
-        time.sleep(60)
+                errores.append(f"{url.split('/')[2]}: {str(e)[:100]}")
+        time.sleep(10 * (i + 1))
     raise RuntimeError(" | ".join(errores))
+
+
+def bajar_recuadro(bbox, profundidad: int = 0) -> tuple[list[dict], int]:
+    """Si un recuadro denso falla, se parte en 4 (hasta 2 niveles). Devuelve (elementos, recuadros_fallidos)."""
+    try:
+        return bajar(consulta(bbox)).get("elements", []), 0
+    except Exception as e:
+        if profundidad >= 2:
+            print(f"  ! {bbox}: {str(e)[:200]}", file=sys.stderr)
+            return [], 1
+        s, w, n, e2 = bbox
+        ml, mo = (s + n) / 2, (w + e2) / 2
+        out, fallas = [], 0
+        for sub in [(s, w, ml, mo), (s, mo, ml, e2), (ml, w, n, mo), (ml, mo, n, e2)]:
+            el, f = bajar_recuadro(sub, profundidad + 1)
+            out += el
+            fallas += f
+        return out, fallas
 
 
 def compactar(data: dict, coincide=lambda n: True) -> list[dict]:
@@ -122,14 +151,21 @@ def main(argv=None) -> int:
     d = json.loads(Path(a.promos).read_text())
     promos = d if isinstance(d, list) else d.get("promos", [])
     nombres = nombres_con_promo(promos)
-    q = consulta()
-    print(f"{len(nombres)} comercios con promo; consulta de {len(q)} caracteres")
+    tiles = list(recuadros())
+    print(f"{len(nombres)} comercios con promo; {len(tiles)} recuadros")
     if a.dry_run:
-        print(q)
+        print(consulta(tiles[0]))
         return 0
-    data = bajar(q)
-    print(f"{len(data.get('elements', []))} lugares con nombre en OSM")
-    lugares = compactar(data, filtro(nombres))
+    elementos, fallas = [], 0
+    for i, t in enumerate(tiles):
+        el, f = bajar_recuadro(t)
+        elementos += el
+        fallas += f
+        if el:
+            print(f"  {t}: {len(el)}")
+        time.sleep(1)
+    print(f"{len(elementos)} lugares con nombre en OSM; {fallas} recuadros fallidos")
+    lugares = compactar({"elements": elementos}, filtro(nombres))
     previas = json.loads(SALIDA.read_text()).get("lugares", []) if SALIDA.exists() else []
     if previas and len(lugares) < len(previas) * 0.5:
         print(f"Solo {len(lugares)} sucursales (antes {len(previas)}): conservo las anteriores", file=sys.stderr)

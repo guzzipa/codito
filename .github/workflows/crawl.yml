@@ -115,13 +115,22 @@ jobs:
           { echo; echo '```'; python tools/auditoria.py; echo '```'; } >> reporte.md || true
           cat reporte.md >> "$GITHUB_STEP_SUMMARY"
       - run: pytest -q
+      - name: Alertas (fallas seguidas por fuente, total bajo)
+        id: alertas
+        continue-on-error: true
+        run: python tools/alertas.py --partes partes --promos data/promos.json
       - name: Commit de datos
         run: |
-          if git diff --quiet data/promos.json && git diff --quiet data/cache 2>/dev/null && [ -z "$(git ls-files --others data/cache)" ]; then echo "Sin cambios"; exit 0; fi
+          if git diff --quiet data/promos.json && git diff --quiet data/cache 2>/dev/null && [ -z "$(git ls-files --others data/cache data/alertas_estado.json)" ] && git diff --quiet data/alertas_estado.json 2>/dev/null; then echo "Sin cambios"; exit 0; fi
           git config user.name "codito-bot"
           git config user.email "codito-bot@users.noreply.github.com"
-          git add data/promos.json data/cache || true
+          git add data/promos.json data/cache data/alertas_estado.json || true
           git commit -m "datos: crawl $(date -u +%F)"
           # si mientras tanto entró otro commit de datos, gana el de esta corrida (es el más nuevo)
           git pull --rebase -X theirs || { git rebase --abort; git pull --no-rebase -X ours; }
           git push
+      - name: Avisar si hubo alertas (el workflow queda en rojo y GitHub manda mail)
+        if: steps.alertas.outcome == 'failure'
+        run: |
+          echo "Hubo alertas, ver el paso Alertas"
+          exit 1

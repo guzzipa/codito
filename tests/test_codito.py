@@ -588,3 +588,19 @@ def test_privacidad(monkeypatch):
     monkeypatch.setenv("CODITO_CONTACTO", "x@y.com")
     r = TestClient(app).get("/privacidad")
     assert r.status_code == 200 and "Ley 25.326" in r.text and "mailto:x@y.com" in r.text and "__CONTACTO__" not in r.text
+
+
+def test_alertas_fallas_seguidas():
+    import importlib.util, pathlib
+    spec = importlib.util.spec_from_file_location("alertas", pathlib.Path(__file__).parents[1] / "tools" / "alertas.py")
+    al = importlib.util.module_from_spec(spec); spec.loader.exec_module(al)
+    promos = [{"fuente": "x"}] * 300
+    partes = {"a": {"ok": False, "error": "timeout", "promos": []}, "b": {"ok": True, "promos": [{}]}}
+    est = {}
+    for _ in range(2):
+        alertas, est = al.evaluar(partes, promos, est)
+        assert alertas == []
+    alertas, est = al.evaluar(partes, promos, est)
+    assert len(alertas) == 1 and alertas[0].startswith("a: 3 corridas")
+    alertas, _ = al.evaluar({"b": {"ok": True, "promos": [{}]}}, promos[:10], {})
+    assert "Solo 10 promos" in alertas[0]

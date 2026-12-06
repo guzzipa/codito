@@ -393,6 +393,8 @@ async function preguntar(texto){
   const espera=burbuja('<span class="typing"><i style="background:var(--blue)"></i><i style="background:var(--red)"></i><i style="background:var(--yellow)"></i><i style="background:var(--green)"></i></span>',"codito");
   try{
     const j=await api("/api/chat",{mensajes:historial.slice(-8),perfil});
+    ev("pregunta",{con_billetera:perfil.instrumentos.length+perfil.billeteras.length+perfil.membresias.length>0,
+                   tipo:j.datos?.tipo||null, resultados:(j.datos?.opciones||j.datos?.promos||[]).length});
     espera.innerHTML=md(j.respuesta);
     const a=anexo(j.datos); if(a){ espera.after(a); a.scrollIntoView({block:"end"}); }
     historial.push({role:"assistant",content:j.respuesta});
@@ -446,6 +448,7 @@ async function cargarExplorar(){
     const j=await api("/api/explorar",{perfil,fecha,rubro:ex.rubro,q:ex.q,solo_mias:ex.mias&&tiene,limite:60});
     lista.innerHTML=""; j.promos.forEach(p=>lista.append(tarjetaPromo(p)));
     $("#exCuenta").textContent=`${j.promos.length} promos el ${j.dia}`;
+    ev("explorar",{q:(ex.q||"").slice(0,40)||null,rubro:ex.rubro||null,dia:ex.dia,mias:!!ex.mias,resultados:j.promos.length},1500);
     if(!j.promos.length) lista.innerHTML=`<div class="vacio">Nada por acá. ${ex.mias?"Probá apagar “Solo las mías”.":"Probá otro día o rubro."}</div>`;
   }catch(e){ lista.innerHTML='<div class="vacio">No pude cargar las promos.</div>'; }
 }
@@ -464,6 +467,7 @@ function reportar(p){
     $("#repSi").disabled=true;
     const {error}=await sb.from("reportes").insert({promo_id:p.id,motivo,detalle});
     $("#repMsg").textContent = error ? "No pude enviarlo ahora. Probá más tarde." : "¡Gracias! Lo revisamos.";
+    if(!error) ev("reporte",{motivo});
     if(!error) setTimeout(()=>$("#reporte").close(),1200); else $("#repSi").disabled=false;
   };
   $("#reporte").showModal();
@@ -614,6 +618,8 @@ function save(sync=true){
   if(sync && typeof guardarEnCuenta==="function") guardarEnCuenta();
   const n=perfil.instrumentos.length+perfil.billeteras.length+perfil.membresias.length;
   $("#nPerfil").textContent=n;
+  if(sync) ev("billetera",{tarjetas:perfil.instrumentos.length,emisores:[...new Set(perfil.instrumentos.map(x=>x.emisor))],
+                            billeteras:perfil.billeteras,clubes:perfil.membresias},8000);
   $("#resumen").textContent=`${perfil.instrumentos.length} tarjetas · ${perfil.billeteras.length} billeteras · ${perfil.membresias.length} clubes`;
 }
 function abrirPerfil(){ $("#catQ").value=""; pintarPerfil(); $("#perfil").showModal(); }
@@ -642,6 +648,7 @@ $("#resIr").onclick=async()=>{
   try{
     const j=await api("/api/resumen",{perfil,texto:texto||null,archivo_b64:resArchivo?.b64||null,nombre:resArchivo?.nombre||"resumen.txt",tarjeta:t===""?null:+t});
     mostrarResumen(j); out.scrollIntoView({behavior:"smooth"});
+    ev("resumen",{consumos:j.consumos,porcentaje_posible:j.porcentaje_posible,pdf:!!resArchivo});
   }catch(e){ out.innerHTML=`<div class="vacio">No pude leer el resumen. Si es un PDF escaneado, pegá el texto. (${esc(e.message)})</div>`; }
 };
 function mostrarResumen(j){
@@ -690,6 +697,7 @@ $("#cercaBtn").onclick=()=>{
         j=await api("/api/cerca",{perfil,lat,lon,radio:1500,osm});
       }
       box.innerHTML="";
+      ev("cerca",{resultados:j.lugares.length});
       if(!j.lugares.length){ box.innerHTML='<div class="vacio">No encontré comercios con promo para tu billetera a menos de 1,5 km. Probá en Explorar.</div>'; return; }
       const lista=el("div","cerca");
       j.lugares.slice(0,8).forEach(l=>{ const p=l.promo;
@@ -723,10 +731,23 @@ function importarDesdeLink(){
 importarDesdeLink();
 window.addEventListener("hashchange", importarDesdeLink);
 
+/* ---------------- métricas anónimas: sin cookies, sin usuario, sin IP (tabla eventos en Supabase) ---------------- */
+const CFG = api("/api/config").catch(()=>({}));
+const SESION = (()=>{ try{ let x=sessionStorage.getItem("codito.s"); if(!x){ x=Math.random().toString(36).slice(2,12); sessionStorage.setItem("codito.s",x); } return x; }catch(e){ return "anon"; } })();
+const _tEv={};
+function ev(evento, datos={}, demora=0){
+  const ir=async()=>{ try{
+    const c=await CFG; if(!c.login) return;
+    await fetch(`${c.supabase_url}/rest/v1/eventos`,{method:"POST",keepalive:true,
+      headers:{apikey:c.supabase_anon_key,Authorization:`Bearer ${c.supabase_anon_key}`,"Content-Type":"application/json",Prefer:"return=minimal"},
+      body:JSON.stringify({evento,sesion:SESION,datos})});
+  }catch(e){} };
+  if(demora){ clearTimeout(_tEv[evento]); _tEv[evento]=setTimeout(ir,demora); } else ir();
+}
 /* ---------------- cuentas (Supabase: mail verificado con link mágico, Google opcional) ---------------- */
 let sb=null, usuario=null, tGuardar=null;
 async function iniciarCuentas(){
-  let cfg; try{ cfg=await api("/api/config"); }catch(e){ return; }
+  const cfg=await CFG;
   if(!cfg.login) return;                                   // sin Supabase configurado: todo sigue local
   try{ const m=await import("https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm");
        sb=m.createClient(cfg.supabase_url, cfg.supabase_anon_key); }catch(e){ return; }
@@ -737,6 +758,7 @@ async function iniciarCuentas(){
   sb.auth.onAuthStateChange((_e,ses)=>alCambiarSesion(ses));
 }
 async function alCambiarSesion(ses){
+  if(ses?.user && !usuario) ev("login",{google:ses.user.app_metadata?.provider==="google"});
   usuario=ses?.user||null;
   $("#cuentaBtn").textContent = usuario ? "👤 "+(usuario.email||"Mi cuenta").split("@")[0] : "Ingresar";
   if(!usuario) return;
@@ -779,7 +801,9 @@ function abrirCuenta(){
   $("#cuenta").showModal();
 }
 
-save(); pintarHome(); pintarResumen(); iniciarCuentas();
+save(false); pintarHome(); pintarResumen(); iniciarCuentas();
+ev("visita",{ref:(()=>{try{return document.referrer?new URL(document.referrer).hostname:null}catch(e){return null}})(),
+             app:matchMedia("(display-mode: standalone)").matches, movil:matchMedia("(pointer:coarse)").matches});
 document.querySelectorAll(".carrusel,.chips.scroll").forEach(deslizable);
 </script>
 </body>

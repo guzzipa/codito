@@ -578,3 +578,11 @@ def test_seguridad_limites_y_headers():
     assert "frame-ancestors 'none'" in r.headers["content-security-policy"]
     assert c.post("/api/chat", content=b"x" * 300_000, headers={"content-type": "application/json"}).status_code == 413
     assert c.get("/docs").status_code == 404
+
+
+def test_privacidad(monkeypatch):
+    from fastapi.testclient import TestClient
+    from codito.api import app
+    monkeypatch.setenv("CODITO_CONTACTO", "x@y.com")
+    r = TestClient(app).get("/privacidad")
+    assert r.status_code == 200 and "Ley 25.326" in r.text and "mailto:x@y.com" in r.text and "__CONTACTO__" not in r.text

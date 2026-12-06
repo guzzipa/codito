@@ -189,3 +189,13 @@ def chatear(req: ChatReq):
 @app.get("/")
 def index():
     return FileResponse(WEB / "index.html")
+
+
+@app.get("/privacidad")
+def privacidad():
+    import os
+    from fastapi.responses import HTMLResponse
+    mail = os.environ.get("CODITO_CONTACTO", "").strip()
+    contacto = (f'Escribinos a <a href="mailto:{mail}">{mail}</a>.' if mail
+                else "Usá el link “Esta promo está mal” de cualquier promo o escribinos al contacto que figure en la app.")
+    return HTMLResponse((WEB / "privacidad.html").read_text(encoding="utf-8").replace("__CONTACTO__", contacto))

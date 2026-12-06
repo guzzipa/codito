@@ -606,10 +606,13 @@ def test_alertas_fallas_seguidas():
     assert "Solo 10 promos" in alertas[0]
 
 
-def test_paginas_seo(demo):
+def test_paginas_seo():
     from fastapi.testclient import TestClient
     from codito.api import app, _cache
+    from codito.schema import Promo
     _cache.clear()
+    _cache["promos"] = [Promo(id="t:coto", fuente="galicia", titulo="20% en Coto", comercio="Coto", porcentaje=20,
+                              emisores=["galicia"], url="https://x/1")]
     c = TestClient(app)
     sm = c.get("/sitemap.xml")
     assert sm.status_code == 200 and "/comercios" in sm.text
@@ -621,3 +624,4 @@ def test_paginas_seo(demo):
     assert c.get("/c/no-existe-xyz").status_code == 404
     assert "Sitemap:" in c.get("/robots.txt").text
     assert c.get("/manifest.webmanifest").json()["short_name"] == "Codito"
+    _cache.clear()

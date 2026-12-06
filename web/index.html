@@ -660,11 +660,11 @@ $("#cercaBtn").onclick=()=>{
     try{
       const lat=pos.coords.latitude, lon=pos.coords.longitude;
       let j;
-      // carrera: el server (con su caché) y el navegador consultando OpenStreetMap a la vez
-      const porNavegador=overpassDesdeNavegador(lat,lon,1500).then(osm=>api("/api/cerca",{perfil,lat,lon,radio:1500,osm}));
-      porNavegador.catch(()=>{});
-      try{ j=await Promise.any([api("/api/cerca",{perfil,lat,lon,radio:1500}), porNavegador]); }
-      catch(e){ throw e; }
+      try{ j=await api("/api/cerca",{perfil,lat,lon,radio:1500}); }
+      catch(e){ // plan B: el navegador consulta OpenStreetMap y el server solo cruza con las promos
+        const osm=await overpassDesdeNavegador(lat,lon,1500);
+        j=await api("/api/cerca",{perfil,lat,lon,radio:1500,osm});
+      }
       box.innerHTML="";
       if(!j.lugares.length){ box.innerHTML='<div class="vacio">No encontré comercios con promo para tu billetera a menos de 1,5 km. Probá en Explorar.</div>'; return; }
       const lista=el("div","cerca");

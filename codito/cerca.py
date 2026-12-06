@@ -59,6 +59,34 @@ def lugares_osm(lat: float, lon: float, radio: int = 1500, fetch=None) -> list[d
     return out
 
 
+_SUC: Optional[list[dict]] = None
+
+
+def sucursales() -> list[dict]:
+    """Sucursales precalculadas (tools/sucursales.py, semanal). Vacío si todavía no se generaron."""
+    global _SUC
+    if _SUC is None:
+        from pathlib import Path
+        import json
+        f = Path(__file__).resolve().parents[1] / "data" / "sucursales.json"
+        try:
+            _SUC = json.loads(f.read_text()).get("lugares", []) if f.exists() else []
+        except Exception:
+            _SUC = []
+    return _SUC
+
+
+def lugares_locales(lat: float, lon: float, radio: int) -> list[dict]:
+    dlat = radio / 111_000
+    dlon = radio / (111_000 * max(math.cos(math.radians(lat)), 0.2))
+    out = []
+    for s in sucursales():
+        if abs(s["la"] - lat) <= dlat and abs(s["lo"] - lon) <= dlon and distancia_m(lat, lon, s["la"], s["lo"]) <= radio:
+            out.append({"nombre": s["n"], "marca": s.get("b", ""), "lat": s["la"], "lon": s["lo"],
+                        "tipo": s.get("t", ""), "direccion": s.get("d", "")})
+    return out
+
+
 def parsear_osm(data: dict) -> list[dict]:
     out = []
     for e in data.get("elements", []):
@@ -105,7 +133,10 @@ def cerca(promos: list[Promo], perfil: Perfil, lat: float, lon: float, radio: in
                                      solo_mias=tiene_algo, limite=3) if sub else []
         return memo[cc]
 
-    for l in (lugares if lugares is not None else lugares_osm(lat, lon, radio, fetch)):
+    if lugares is None:
+        # primero lo precalculado (instantáneo); el mapa en vivo solo si todavía no hay archivo de sucursales
+        lugares = lugares_locales(lat, lon, radio) if sucursales() else lugares_osm(lat, lon, radio, fetch)
+    for l in lugares:
         mejor = None
         for nombre in filter(None, [l["marca"], l["nombre"]]):
             candidatas = candidatas_para(nombre)

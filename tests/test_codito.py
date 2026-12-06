@@ -539,3 +539,17 @@ def test_cerca_con_lugares_del_navegador():
     lugares = cerca.parsear_osm(osm)
     assert lugares[0]["nombre"] == "Sin Promo SRL"
     assert cerca.cerca([], Perfil(), -34.548, -58.492, lugares=lugares) == []
+
+
+def test_cerca_usa_sucursales_precalculadas(monkeypatch):
+    from datetime import date
+    from codito import cerca
+    from codito.schema import Perfil, Promo
+    monkeypatch.setattr(cerca, "_SUC", [
+        {"n": "Coto", "b": "", "la": -34.549, "lo": -58.490, "t": "supermarket", "d": ""},
+        {"n": "Coto", "b": "", "la": -34.700, "lo": -58.490, "t": "supermarket", "d": ""},  # lejos
+    ])
+    p = Promo(id="t:coto", fuente="t", titulo="20% Coto", comercio="Coto", porcentaje=20)
+    res = cerca.cerca([p], Perfil(), -34.548, -58.492, radio=1500, fecha=date(2026, 12, 7),
+                      fetch=lambda q: (_ for _ in ()).throw(AssertionError("no debe ir al mapa en vivo")))
+    assert [r["lugar"] for r in res] == ["Coto"] and res[0]["distancia_m"] < 400

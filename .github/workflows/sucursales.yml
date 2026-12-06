@@ -1,0 +1,27 @@
+name: sucursales
+# Semanal: baja de OpenStreetMap las sucursales de los comercios con promo (para "Cerca tuyo").
+on:
+  schedule:
+    - cron: "43 7 * * 1"   # lunes 04:43 ART
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: crawl
+jobs:
+  sucursales:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install httpx pydantic pyyaml
+      - run: python -m tools.sucursales
+      - name: Commit
+        run: |
+          git config user.name "codito-bot"; git config user.email "bot@codito.local"
+          git add data/sucursales.json
+          git diff --cached --quiet && exit 0
+          git commit -m "datos: sucursales $(date +%F)"
+          git pull --rebase -X theirs || { git rebase --abort; git pull --no-rebase -X ours; }
+          git push

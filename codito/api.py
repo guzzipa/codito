@@ -190,7 +190,8 @@ def chatear(req: ChatReq):
 
 @app.get("/")
 def index():
-    return FileResponse(WEB / "index.html")
+    # no-cache: el navegador revalida siempre (si no, por heurística puede mostrar una versión vieja tras un deploy)
+    return FileResponse(WEB / "index.html", headers={"Cache-Control": "no-cache"})
 
 
 from fastapi.staticfiles import StaticFiles  # noqa: E402

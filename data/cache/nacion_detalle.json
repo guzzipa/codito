@@ -1,5 +1,5 @@
 {
- "nacion:juleriaque-p12ccuotas-d56-nacion": {
+ "nacion:juleriaque-p12ccuotas-d45-nacion": {
   "campos": {
    "acumulable": null,
    "canales": [
@@ -8,7 +8,7 @@
    ],
    "comercio": "Juleriaque",
    "compra_minima": null,
-   "condiciones": "12 cuotas sin interés en Juleriaque. Válido viernes y sábado (también menciona 6 CSI todos los días en otra sección, aplicar la principal). TNA 0%.",
+   "condiciones": "Viernes y Sábados 12 CSI. Todos los días 6 CSI. TNA 0,00%, TEA 0,00%, CFTEA 0,00%.",
    "cuotas_sin_interes": 12,
    "dias": [
     4,
@@ -24,14 +24,14 @@
    "tipos_tarjeta": [
     "credito"
    ],
-   "titulo": "12 cuotas sin interés",
+   "titulo": "12 cuotas sin interés en Juleriaque",
    "tope_monto": null,
    "tope_periodo": null,
    "vigencia_desde": "2026-01-01",
    "vigencia_hasta": "2027-01-31",
    "zonas": []
   },
-  "fecha": "2026-12-05",
+  "fecha": "2026-12-06",
   "hash": "28c6cd4e38d44f1b"
  },
  "nacion:rodo-p18ccuotas-d-nacion": {

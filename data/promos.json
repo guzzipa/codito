@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-05T19:54:36+00:00",
+ "generado": "2026-12-06T18:18:28+00:00",
  "promos": [
   {
    "id": "aca:aca-10pcdescuento-d",
@@ -2472,7 +2472,7 @@
    ],
    "acumulable": true,
    "url": "https://www.bancoprovincia.com.ar/web/CDNI_especial_localidades",
-   "condiciones": "Válido miércoles y jueves del 01/09/2026 al 31/12/2026 con Cuenta DNI. Sin tope de reintegro."
+   "condiciones": "Válido miércoles y jueves del 01/09/2026 al 31/12/2026 con Cuenta DNI (Pago QR débito, Link de pago, Clave DNI, Cuenta DNI Comercios). Sin tope."
   },
   {
    "id": "cuentadni:comercios-adheridos-15pcreintegro-d01-cuentadni-provincia",
@@ -2503,12 +2503,12 @@
    ],
    "acumulable": true,
    "url": "https://www.bancoprovincia.com.ar/web/CDNI_especial_localidades",
-   "condiciones": "Válido lunes y martes del 01/09/2026 al 29/12/2026 con Cuenta DNI (pagar QR, link de pago, clave DNI). Tope $7.000 por CUIT, semana y persona."
+   "condiciones": "Válido lunes y martes del 01/09/2026 al 29/12/2026 con Cuenta DNI (Pago QR débito, Link de pago, Clave DNI, Cuenta DNI Comercios). Tope $7000 por semana y por persona."
   },
   {
    "id": "cuentadni:comercios-adheridos-20pcreintegro-d-cuentadni-provincia",
    "fuente": "cuentadni",
-   "titulo": "Descuento en Comercios de Cercanía",
+   "titulo": "Comercios de Cercanía Cuenta DNI",
    "comercio": "Comercios adheridos",
    "tipo": "reintegro",
    "porcentaje": 20.0,
@@ -2528,14 +2528,13 @@
    ],
    "acumulable": true,
    "url": "https://www.bancoprovincia.com.ar/web/CDNI_especial_localidades",
-   "condiciones": "Aplica a comercios de cercanía. Tope de reintegro: $6.000 por semana y por persona. Se suma a otras promociones."
+   "condiciones": "Ahorro del 20% en comercios de cercanía. Tope de reintegro: $6.000 por semana y por persona."
   },
   {
    "id": "cuentadni:comercios-adheridos-30pcreintegro-d0123456-cuentadni-provincia",
    "fuente": "cuentadni",
-   "titulo": "Marcas Destacadas Cuenta DNI",
+   "titulo": "Marcas destacadas con Cuenta DNI",
    "comercio": "Comercios adheridos",
-   "rubro": "indumentaria",
    "tipo": "reintegro",
    "porcentaje": 30.0,
    "dias": [
@@ -2575,7 +2574,7 @@
   {
    "id": "galicia:bridgestone-p12ccuotas-d0123456-galicia",
    "fuente": "galicia",
-   "titulo": "BRIDGESTONE",
+   "titulo": "Bridgestone",
    "comercio": "Bridgestone",
    "rubro": "transporte",
    "tipo": "cuotas",
@@ -2602,7 +2601,7 @@
   {
    "id": "galicia:cckonex-20pcdescuento-d0123456-galicia",
    "fuente": "galicia",
-   "titulo": "CCKONEX",
+   "titulo": "CCKonex",
    "comercio": "CCKonex",
    "rubro": "entretenimiento",
    "porcentaje": 20.0,
@@ -2628,7 +2627,7 @@
   {
    "id": "galicia:coto-p18ccuotas-d0123456-galicia",
    "fuente": "galicia",
-   "titulo": "COTO",
+   "titulo": "Coto",
    "comercio": "Coto",
    "rubro": "supermercados",
    "tipo": "cuotas",
@@ -2655,7 +2654,7 @@
   {
    "id": "galicia:mimo-co-25p3cdescuento-d4-galicia",
    "fuente": "galicia",
-   "titulo": "MIMO & CO.",
+   "titulo": "Mimo & Co.",
    "comercio": "Mimo & Co.",
    "rubro": "indumentaria",
    "porcentaje": 25.0,
@@ -2676,7 +2675,7 @@
   {
    "id": "galicia:rex-p18ccuotas-d0123456-galicia",
    "fuente": "galicia",
-   "titulo": "REX",
+   "titulo": "Rex",
    "comercio": "Rex",
    "rubro": "hogar",
    "tipo": "cuotas",
@@ -2703,7 +2702,7 @@
   {
    "id": "galicia:starbucks-25pcdescuento-d0123456-galicia",
    "fuente": "galicia",
-   "titulo": "STARBUCKS",
+   "titulo": "Starbucks",
    "comercio": "Starbucks",
    "rubro": "gastronomia",
    "porcentaje": 25.0,
@@ -2746,14 +2745,14 @@
     "presencial"
    ],
    "url": "https://www.galicia.ar/personas/promociones",
-   "condiciones": "Hasta 15% de ahorro en combustible los días 10 de cada mes pagando con MODO desde la App Galicia con tarjeta Mastercard."
+   "condiciones": "Hasta 15% de ahorro en combustible los días 10 de cada mes pagando con MODO desde la App Galicia con tarjeta Mastercard.",
+   "_faltas": 1
   },
   {
    "id": "icbc:icbc-mall-50pcdescuento-d-icbc",
    "fuente": "icbc",
    "titulo": "50% de ahorro en primera compra en ICBC Mall",
    "comercio": "ICBC Mall",
-   "rubro": "hogar",
    "porcentaje": 50.0,
    "emisores": [
     "icbc"
@@ -2762,12 +2761,13 @@
     "online"
    ],
    "url": "https://mall.icbc.com.ar/",
-   "condiciones": "Válido para la primera compra en ICBC Mall."
+   "condiciones": "Error 403 The request could not be satisfied.",
+   "verificada": true
   },
   {
    "id": "icbc:malba-20pcdescuento-d0123456-icbc",
    "fuente": "icbc",
-   "titulo": "20% de ahorro en entradas al Malba",
+   "titulo": "20% de ahorro en entradas a Malba",
    "comercio": "Malba",
    "rubro": "entretenimiento",
    "porcentaje": 20.0,
@@ -3214,25 +3214,6 @@
    "verificada": true
   },
   {
-   "id": "mercadopago:comercios-adheridos-p24ccuotas-d-mercadopago",
-   "fuente": "mercadopago",
-   "titulo": "Compras y pagos en hasta 24 cuotas con Mercado Crédito",
-   "comercio": "Comercios adheridos",
-   "tipo": "cuotas",
-   "cuotas_sin_interes": 24,
-   "billeteras": [
-    "mercadopago"
-   ],
-   "canales": [
-    "online",
-    "presencial"
-   ],
-   "url": "https://www.mercadopago.com.ar/mercado-credito/comprar-cuotas-sin-tarjeta",
-   "condiciones": "Compras y pagos en hasta 24 cuotas con Mercado Crédito.",
-   "verificada": true,
-   "_faltas": 1
-  },
-  {
    "id": "mercadopago:comercios-adheridos-p3ccuotas-d-mercadopago",
    "fuente": "mercadopago",
    "titulo": "3 cuotas sin interés con QR",
@@ -3247,8 +3228,7 @@
     "presencial"
    ],
    "url": "https://www.mercadopago.com.ar/",
-   "condiciones": "Válido para compras desde $ 150.000 con QR de Mercado Pago.",
-   "_faltas": 1
+   "condiciones": "Válido para compras desde $ 150.000 con QR de Mercado Pago."
   },
   {
    "id": "mercadopago:mercado-libre-p3ccuotas-d-mercadopago",
@@ -3257,6 +3237,7 @@
    "comercio": "Mercado Libre",
    "tipo": "cuotas",
    "cuotas_sin_interes": 3,
+   "compra_minima": 150000.0,
    "billeteras": [
     "mercadopago"
    ],
@@ -3281,7 +3262,90 @@
     "presencial"
    ],
    "url": "https://www.mercadopago.com.ar/",
-   "condiciones": "Válido para compras desde $ 150.000 con QR de Mercado Pago."
+   "condiciones": "Válido para compras desde $ 150.000 con QR de Mercado Pago.",
+   "_faltas": 1
+  },
+  {
+   "id": "modo:10-farmacias-jubilados-bna-dic26",
+   "fuente": "modo",
+   "titulo": "10% de reintegro en farmacias para jubilados",
+   "comercio": "Farmacias adheridas",
+   "rubro": "farmacias",
+   "tipo": "reintegro",
+   "porcentaje": 10.0,
+   "dias": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "vigencia_desde": "2026-12-01",
+   "vigencia_hasta": "2027-01-31",
+   "tope_monto": 10000.0,
+   "tope_periodo": "mes",
+   "emisores": [
+    "nacion"
+   ],
+   "tipos_tarjeta": [
+    "credito",
+    "debito",
+    "prepaga"
+   ],
+   "billeteras": [
+    "modo"
+   ],
+   "segmentos": [
+    "jubilados"
+   ],
+   "canales": [
+    "online",
+    "presencial"
+   ],
+   "url": "https://www.modo.com.ar/promos/10-farmacias-jubilados-bna-dic26",
+   "condiciones": "10% de reintegro en farmacias adheridas. Tope de reintegro: $10.000 por usuario por mes. Válido del 01/12/26 al 31/01/27.",
+   "verificada": true
+  },
+  {
+   "id": "modo:10-supermercados-bna-dic26",
+   "fuente": "modo",
+   "titulo": "10% de reintegro en Supermercados",
+   "comercio": "Supermercados que acepten MODO",
+   "rubro": "supermercados",
+   "tipo": "reintegro",
+   "porcentaje": 10.0,
+   "dias": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "vigencia_desde": "2026-12-11",
+   "vigencia_hasta": "2026-12-11",
+   "tope_monto": 20000.0,
+   "tope_periodo": "vigencia",
+   "emisores": [
+    "nacion"
+   ],
+   "tipos_tarjeta": [
+    "credito",
+    "debito",
+    "prepaga"
+   ],
+   "billeteras": [
+    "modo"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "url": "https://www.modo.com.ar/promos/10-supermercados-bna-dic26",
+   "condiciones": "10% de reintegro. Tope de reintegro: $20.000 por usuario por promo.",
+   "verificada": true
   },
   {
    "id": "modo:10-tiendasdecercania-luzazul-bbva-oct26",
@@ -3403,6 +3467,37 @@
    ],
    "url": "https://www.modo.com.ar/promos/10off-3csi-bbva-farmaonline-dic26",
    "condiciones": "10% de reintegro y hasta 3 cuotas sin interés pagando con tarjetas de crédito Visa y/o Mastercard de BBVA a través de MODO en la tienda online.",
+   "verificada": true
+  },
+  {
+   "id": "modo:10off-adicional-havanna-bna-oct26",
+   "fuente": "modo",
+   "titulo": "Havanna 10% de reintegro",
+   "comercio": "Havanna",
+   "rubro": "gastronomia",
+   "tipo": "reintegro",
+   "porcentaje": 10.0,
+   "vigencia_desde": "2026-10-16",
+   "vigencia_hasta": "2026-12-31",
+   "tope_monto": 15000.0,
+   "tope_periodo": "mes",
+   "emisores": [
+    "nacion"
+   ],
+   "redes": [
+    "mastercard"
+   ],
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "billeteras": [
+    "modo"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "url": "https://www.modo.com.ar/promos/10off-adicional-havanna-bna-oct26",
+   "condiciones": "Aplica pagando con tarjetas de crédito Mastercard del Banco Nación a través de MODO.",
    "verificada": true
   },
   {
@@ -3648,6 +3743,60 @@
    "verificada": true
   },
   {
+   "id": "modo:12csi-balnearios-bna-oct26",
+   "fuente": "modo",
+   "titulo": "Balnearios con BNA",
+   "comercio": "Comercios adheridos",
+   "rubro": "turismo",
+   "tipo": "cuotas",
+   "cuotas_sin_interes": 12,
+   "vigencia_desde": "2026-10-01",
+   "vigencia_hasta": "2027-04-30",
+   "emisores": [
+    "nacion"
+   ],
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "billeteras": [
+    "modo"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "url": "https://www.modo.com.ar/promos/12csi-balnearios-bna-oct26",
+   "condiciones": "Promoción 12 cuotas sin interés en balnearios con BNA.",
+   "verificada": true
+  },
+  {
+   "id": "modo:12csi-eiffeiluminacion-macro-dic26",
+   "fuente": "modo",
+   "titulo": "Hasta 12 cuotas sin interés",
+   "comercio": "Eiffel iluminacion",
+   "rubro": "hogar",
+   "tipo": "cuotas",
+   "cuotas_sin_interes": 12,
+   "vigencia_desde": "2026-12-02",
+   "vigencia_hasta": "2027-02-28",
+   "emisores": [
+    "macro",
+    "nacion"
+   ],
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "billeteras": [
+    "modo"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "acumulable": true,
+   "url": "https://www.modo.com.ar/promos/12csi-eiffeiluminacion-macro-dic26",
+   "condiciones": "Acumulable con otras promos vigentes de MODO si el pago se realiza con QR y/o MODO NFC.",
+   "verificada": true
+  },
+  {
    "id": "modo:12csi-essen-bbva-online-nov26",
    "fuente": "modo",
    "titulo": "12 cuotas sin interés en Essen con BBVA",
@@ -3676,6 +3825,94 @@
    ],
    "url": "https://www.modo.com.ar/promos/12csi-essen-bbva-online-nov26",
    "condiciones": "Pagando con tarjetas de crédito Visa y/o Mastercard del BBVA a través de MODO en la tienda online.",
+   "verificada": true
+  },
+  {
+   "id": "modo:12csi-essen-galicia-oct26",
+   "fuente": "modo",
+   "titulo": "Essen con Galicia",
+   "comercio": "Essen",
+   "tipo": "cuotas",
+   "cuotas_sin_interes": 12,
+   "vigencia_desde": "2026-10-01",
+   "vigencia_hasta": "2026-12-31",
+   "emisores": [
+    "galicia"
+   ],
+   "redes": [
+    "amex",
+    "mastercard",
+    "visa"
+   ],
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "billeteras": [
+    "modo"
+   ],
+   "canales": [
+    "online",
+    "presencial"
+   ],
+   "url": "https://www.modo.com.ar/promos/12csi-essen-galicia-oct26",
+   "condiciones": "Realizando una compra con tus tarjetas de crédito Visa, Mastercard y/o American Express del Banco Galicia, a través de MODO.",
+   "verificada": true
+  },
+  {
+   "id": "modo:12csi-essen-galiciaeminent-oct26",
+   "fuente": "modo",
+   "titulo": "Essen con Galicia Éminent",
+   "comercio": "Essen",
+   "tipo": "cuotas",
+   "cuotas_sin_interes": 12,
+   "vigencia_desde": "2026-10-01",
+   "vigencia_hasta": "2026-12-31",
+   "emisores": [
+    "galicia"
+   ],
+   "redes": [
+    "amex",
+    "mastercard",
+    "visa"
+   ],
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "billeteras": [
+    "modo"
+   ],
+   "canales": [
+    "online",
+    "presencial"
+   ],
+   "url": "https://www.modo.com.ar/promos/12csi-essen-galiciaeminent-oct26",
+   "condiciones": "Hasta 12 cuotas sin interés con tarjetas Visa, Mastercard o Amex del Banco Galicia en compras online en https://www.essen.com.ar/ entre 01/10/26 y 31/12/26.",
+   "verificada": true
+  },
+  {
+   "id": "modo:12csi-macstation-masivo-galicia-oct26",
+   "fuente": "modo",
+   "titulo": "MacStation con Galicia",
+   "comercio": "MacStation",
+   "tipo": "cuotas",
+   "cuotas_sin_interes": 12,
+   "vigencia_desde": "2026-10-09",
+   "vigencia_hasta": "2026-12-31",
+   "emisores": [
+    "galicia"
+   ],
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "billeteras": [
+    "modo"
+   ],
+   "canales": [
+    "online",
+    "presencial"
+   ],
+   "url": "https://www.modo.com.ar/promos/12csi-macstation-masivo-galicia-oct26",
+   "condiciones": "1,2,3,4,5,6,8,9,10 y 12 cuotas sin interés, todos los días, modalidad online, vigencia del 09/10/26 al 31/12/26.",
    "verificada": true
   },
   {
@@ -3837,6 +4074,40 @@
    "verificada": true
   },
   {
+   "id": "modo:20-6csi-farmaciadurand-icbc-nov26",
+   "fuente": "modo",
+   "titulo": "Farmacia Durand con ICBC",
+   "comercio": "Farmacia Durand",
+   "rubro": "farmacias",
+   "tipo": "reintegro",
+   "porcentaje": 20.0,
+   "cuotas_sin_interes": 6,
+   "vigencia_desde": "2026-11-06",
+   "vigencia_hasta": "2027-03-26",
+   "tope_monto": 6000.0,
+   "tope_periodo": "semana",
+   "emisores": [
+    "icbc"
+   ],
+   "redes": [
+    "mastercard",
+    "visa"
+   ],
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "billeteras": [
+    "modo"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "url": "https://www.modo.com.ar/promos/20-6csi-farmaciadurand-icbc-nov26",
+   "condiciones": "20% de reintegro con ICBC a través de MODO. Tope de $6.000 por usuario por semana. Válido con tarjetas de crédito Visa/Mastercard y débito Visa.",
+   "verificada": true
+  },
+  {
    "id": "modo:20-activacion-0-30-bna-dic26",
    "fuente": "modo",
    "titulo": "20% de reintegro",
@@ -3939,6 +4210,301 @@
    "verificada": true
   },
   {
+   "id": "modo:20-farmacias-catamarca-bna-oct26",
+   "fuente": "modo",
+   "titulo": "20% de reintegro",
+   "comercio": "Farmacias Catamarca",
+   "rubro": "farmacias",
+   "tipo": "reintegro",
+   "porcentaje": 20.0,
+   "cuotas_sin_interes": 6,
+   "vigencia_desde": "2026-10-01",
+   "vigencia_hasta": "2026-12-31",
+   "tope_monto": 80000.0,
+   "tope_periodo": "mes",
+   "emisores": [
+    "nacion"
+   ],
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "billeteras": [
+    "modo"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "zonas": [
+    "catamarca"
+   ],
+   "url": "https://www.modo.com.ar/promos/20-farmacias-catamarca-bna-oct26",
+   "condiciones": "20% de reintegro. Tope de reintegro $80.000 por usuario por mes. 1, 2, 3, 4, 5 y 6 cuotas sin interés.",
+   "verificada": true
+  },
+  {
+   "id": "modo:20-farmaciascatamarca-bna-oct26",
+   "fuente": "modo",
+   "titulo": "20% de reintegro",
+   "comercio": "Farmacias adheridas",
+   "rubro": "farmacias",
+   "tipo": "reintegro",
+   "porcentaje": 20.0,
+   "cuotas_sin_interes": 6,
+   "vigencia_desde": "2026-10-20",
+   "vigencia_hasta": "2026-12-31",
+   "tope_monto": 80000.0,
+   "tope_periodo": "mes",
+   "emisores": [
+    "nacion"
+   ],
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "billeteras": [
+    "modo"
+   ],
+   "canales": [
+    "online",
+    "presencial"
+   ],
+   "url": "https://www.modo.com.ar/promos/20-farmaciascatamarca-bna-oct26",
+   "condiciones": "20% de reintegro. Tope de reintegro $80.000 por usuario por mes. 1, 2, 3, 4, 5 y 6 cuotas sin interés. Válido todos los días.",
+   "verificada": true
+  },
+  {
+   "id": "modo:20-farmacity-bna-dic26",
+   "fuente": "modo",
+   "titulo": "Farmacity con BNA 20% de reintegro",
+   "comercio": "Farmacity",
+   "rubro": "farmacias",
+   "tipo": "reintegro",
+   "porcentaje": 20.0,
+   "vigencia_desde": "2026-12-01",
+   "vigencia_hasta": "2026-12-31",
+   "tope_monto": 20000.0,
+   "tope_periodo": "vigencia",
+   "compra_minima": 60000.0,
+   "emisores": [
+    "nacion"
+   ],
+   "redes": [
+    "mastercard"
+   ],
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "billeteras": [
+    "modo"
+   ],
+   "canales": [
+    "online",
+    "presencial"
+   ],
+   "url": "https://www.modo.com.ar/promos/20-farmacity-bna-dic26",
+   "condiciones": "Pagando con tarjetas de crédito Mastercard del Banco Nación a través de MODO.",
+   "verificada": true
+  },
+  {
+   "id": "modo:20-gastronomia-laslenas-bna-dic26",
+   "fuente": "modo",
+   "titulo": "Gastronomía con BNA",
+   "comercio": "Comercios adheridos",
+   "rubro": "gastronomia",
+   "tipo": "reintegro",
+   "porcentaje": 20.0,
+   "vigencia_desde": "2026-12-01",
+   "vigencia_hasta": "2027-02-28",
+   "tope_monto": 20000.0,
+   "tope_periodo": "vigencia",
+   "emisores": [
+    "nacion"
+   ],
+   "redes": [
+    "mastercard"
+   ],
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "billeteras": [
+    "modo"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "url": "https://www.modo.com.ar/promos/20-gastronomia-laslenas-bna-dic26",
+   "condiciones": "20% de reintegro en gastronomía con BNA. Tope $20.000 por usuario por promo. Válido con tarjetas de crédito Mastercard del Banco Nación a través de MODO.",
+   "verificada": true
+  },
+  {
+   "id": "modo:20-hosterias-catamarca-bna-oct26",
+   "fuente": "modo",
+   "titulo": "20% de reintegro",
+   "comercio": "Marcatón Hosterías",
+   "rubro": "gastronomia",
+   "tipo": "reintegro",
+   "porcentaje": 20.0,
+   "cuotas_sin_interes": 6,
+   "vigencia_desde": "2026-10-01",
+   "vigencia_hasta": "2026-12-31",
+   "tope_monto": 80000.0,
+   "tope_periodo": "mes",
+   "emisores": [
+    "nacion"
+   ],
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "billeteras": [
+    "modo"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "zonas": [
+    "catamarca"
+   ],
+   "url": "https://www.modo.com.ar/promos/20-hosterias-catamarca-bna-oct26",
+   "condiciones": "20% de reintegro, hasta $80.000 por mes, 1‑6 cuotas sin interés, válido todos los días, uso presencial, del 01/10/26 al 31/12/26.",
+   "verificada": true
+  },
+  {
+   "id": "modo:20-hoteles-catamarca-bna-oct26",
+   "fuente": "modo",
+   "titulo": "20% de reintegro",
+   "comercio": "Marcatón Hoteles",
+   "rubro": "turismo",
+   "tipo": "reintegro",
+   "porcentaje": 20.0,
+   "cuotas_sin_interes": 6,
+   "vigencia_desde": "2026-10-01",
+   "vigencia_hasta": "2026-12-31",
+   "tope_monto": 80000.0,
+   "tope_periodo": "mes",
+   "emisores": [
+    "nacion"
+   ],
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "billeteras": [
+    "modo"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "zonas": [
+    "catamarca"
+   ],
+   "url": "https://www.modo.com.ar/promos/20-hoteles-catamarca-bna-oct26",
+   "condiciones": "20% de reintegro, 1‑6 cuotas sin interés, tope $80.000 por usuario por mes, válido todos los días, modalidad presencial, del 01/10/26 al 31/12/26.",
+   "verificada": true
+  },
+  {
+   "id": "modo:20-icbc-mall-icbc-dic26",
+   "fuente": "modo",
+   "titulo": "ICBC Mall con ICBC",
+   "comercio": "ICBC Mall",
+   "rubro": "hogar",
+   "tipo": "reintegro",
+   "porcentaje": 20.0,
+   "cuotas_sin_interes": 3,
+   "vigencia_desde": "2026-12-01",
+   "vigencia_hasta": "2026-12-06",
+   "tope_monto": 30000.0,
+   "tope_periodo": "compra",
+   "emisores": [
+    "icbc"
+   ],
+   "redes": [
+    "mastercard",
+    "visa"
+   ],
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "billeteras": [
+    "modo"
+   ],
+   "canales": [
+    "online",
+    "presencial"
+   ],
+   "url": "https://www.modo.com.ar/promos/20-icbc-mall-icbc-dic26",
+   "condiciones": "20% de reintegro en ICBC Mall pagando con tarjetas de crédito Visa/Mastercard y débito Visa de ICBC a través de MODO. Tope $30.000 por pago.",
+   "verificada": true
+  },
+  {
+   "id": "modo:20-inactivos-d-61-90-bna-dic26",
+   "fuente": "modo",
+   "titulo": "Volvé a comprar con BNA",
+   "comercio": "Comercios adheridos",
+   "tipo": "reintegro",
+   "porcentaje": 20.0,
+   "vigencia_desde": "2026-12-01",
+   "vigencia_hasta": "2026-12-31",
+   "tope_monto": 2000.0,
+   "tope_periodo": "compra",
+   "emisores": [
+    "nacion"
+   ],
+   "redes": [
+    "mastercard",
+    "visa"
+   ],
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "billeteras": [
+    "modo"
+   ],
+   "segmentos": [
+    "clientes seleccionados"
+   ],
+   "canales": [
+    "online",
+    "presencial"
+   ],
+   "url": "https://www.modo.com.ar/promos/20-inactivos-d-61-90-bna-dic26",
+   "condiciones": "Exclusivo clientes seleccionados. Pagando con tarjetas de crédito Visa y/o Mastercard del Banco Nación a través de MODO.",
+   "verificada": true
+  },
+  {
+   "id": "modo:20-inactivos-lct-30-60-bna-dic26",
+   "fuente": "modo",
+   "titulo": "Volvé a comprar con BNA",
+   "comercio": "Comercios adheridos",
+   "tipo": "reintegro",
+   "porcentaje": 20.0,
+   "vigencia_desde": "2026-12-01",
+   "vigencia_hasta": "2026-12-31",
+   "tope_monto": 2000.0,
+   "tope_periodo": "compra",
+   "emisores": [
+    "nacion"
+   ],
+   "redes": [
+    "mastercard",
+    "visa"
+   ],
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "billeteras": [
+    "modo"
+   ],
+   "segmentos": [
+    "clientes seleccionados"
+   ],
+   "canales": [
+    "online",
+    "presencial"
+   ],
+   "url": "https://www.modo.com.ar/promos/20-inactivos-lct-30-60-bna-dic26",
+   "condiciones": "20% de reintegro con BNA a través de MODO. Tope $2.000 por pago. Exclusivo clientes seleccionados.",
+   "verificada": true
+  },
+  {
    "id": "modo:20-mercado-municipal-rm-supervielle-dic26",
    "fuente": "modo",
    "titulo": "Mercado Municipal RM",
@@ -4004,6 +4570,41 @@
    "verificada": true
   },
   {
+   "id": "modo:20-renovacion-91-180-bna-dic26",
+   "fuente": "modo",
+   "titulo": "Disfruta de comprar con BNA",
+   "comercio": "Comercios adheridos",
+   "tipo": "reintegro",
+   "porcentaje": 20.0,
+   "vigencia_desde": "2026-12-01",
+   "vigencia_hasta": "2026-12-31",
+   "tope_monto": 2000.0,
+   "tope_periodo": "compra",
+   "emisores": [
+    "nacion"
+   ],
+   "redes": [
+    "mastercard",
+    "visa"
+   ],
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "billeteras": [
+    "modo"
+   ],
+   "segmentos": [
+    "clientes seleccionados"
+   ],
+   "canales": [
+    "online",
+    "presencial"
+   ],
+   "url": "https://www.modo.com.ar/promos/20-renovacion-91-180-bna-dic26",
+   "condiciones": "Exclusivo tarjetas de crédito Visa y/o Mastercard del Banco Nación a través de MODO. Clientes seleccionados.",
+   "verificada": true
+  },
+  {
    "id": "modo:20-stockcenter-bbva-nov26",
    "fuente": "modo",
    "titulo": "Stock Center con BBVA",
@@ -4060,6 +4661,77 @@
    ],
    "url": "https://www.modo.com.ar/promos/20-transportevqr-macro-jun26",
    "condiciones": "Tope de reintegro $10.000 por usuario por mes. Saldo mínimo $1.200 en cuenta. Aplicable todos los días en colectivos y subtes adheridos.",
+   "verificada": true
+  },
+  {
+   "id": "modo:20ff-2y3csi-simplicity-getthelook-farmacity-icbc-yoy-nov26",
+   "fuente": "modo",
+   "titulo": "20% de reintegro y 2 a 3 cuotas sin interés en Simplicity, Getthelook y Farmacity Web",
+   "comercio": "Simplicity, Getthelook y Farmacity",
+   "rubro": "farmacias",
+   "tipo": "reintegro",
+   "porcentaje": 20.0,
+   "cuotas_sin_interes": 3,
+   "vigencia_desde": "2026-11-06",
+   "vigencia_hasta": "2027-03-26",
+   "tope_monto": 6000.0,
+   "tope_periodo": "semana",
+   "emisores": [
+    "icbc",
+    "yoy"
+   ],
+   "redes": [
+    "mastercard",
+    "visa"
+   ],
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "billeteras": [
+    "modo"
+   ],
+   "canales": [
+    "online",
+    "presencial"
+   ],
+   "url": "https://www.modo.com.ar/promos/20ff-2y3csi-simplicity-getthelook-farmacity-icbc-yoy-nov26",
+   "condiciones": "20% de reintegro y 1, 2 y 3 cuotas sin interés pagando a través de MODO con tarjetas ICBC y YOY. Tope $6.000 por usuario por semana.",
+   "verificada": true
+  },
+  {
+   "id": "modo:20ff-2y3csi-simplicity-getthelook-icbc-yoy-nov26",
+   "fuente": "modo",
+   "titulo": "Simplicity y Getthelook con ICBC y YOY",
+   "comercio": "Simplicity y Getthelook",
+   "rubro": "farmacias",
+   "tipo": "reintegro",
+   "porcentaje": 20.0,
+   "cuotas_sin_interes": 3,
+   "vigencia_desde": "2026-11-06",
+   "vigencia_hasta": "2027-03-26",
+   "tope_monto": 6000.0,
+   "tope_periodo": "semana",
+   "emisores": [
+    "icbc",
+    "yoy"
+   ],
+   "redes": [
+    "mastercard",
+    "visa"
+   ],
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "billeteras": [
+    "modo"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "url": "https://www.modo.com.ar/promos/20ff-2y3csi-simplicity-getthelook-icbc-yoy-nov26",
+   "condiciones": "Pagando a través de MODO con tarjetas de débito/crédito ICBC y YOY.",
    "verificada": true
   },
   {
@@ -4231,6 +4903,65 @@
    ],
    "url": "https://www.modo.com.ar/promos/20off-bbva-gastronomia-oct26",
    "condiciones": "Aplica todos los días pagando con tarjetas de crédito Visa y/o Mastercard del BBVA a través de MODO. Tope $25.000 por usuario por mes.",
+   "verificada": true
+  },
+  {
+   "id": "modo:20off-comidas-al-paso-catamarca-bna-oct26",
+   "fuente": "modo",
+   "titulo": "20% de reintegro",
+   "comercio": "Marcatón Comidas al Paso",
+   "rubro": "gastronomia",
+   "tipo": "reintegro",
+   "porcentaje": 20.0,
+   "vigencia_desde": "2026-10-01",
+   "vigencia_hasta": "2026-12-31",
+   "tope_monto": 20000.0,
+   "tope_periodo": "mes",
+   "emisores": [
+    "nacion"
+   ],
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "billeteras": [
+    "modo"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "zonas": [
+    "catamarca"
+   ],
+   "url": "https://www.modo.com.ar/promos/20off-comidas-al-paso-catamarca-bna-oct26",
+   "condiciones": "Tope de reintegro $20.000 por usuario por mes. Días que aplica TODOS LOS DÍAS. Modalidad de uso Presencial.",
+   "verificada": true
+  },
+  {
+   "id": "modo:20off-construccion-bna-oct26",
+   "fuente": "modo",
+   "titulo": "20% de reintegro",
+   "comercio": "Marcatón Construcción",
+   "tipo": "reintegro",
+   "porcentaje": 20.0,
+   "cuotas_sin_interes": 6,
+   "vigencia_desde": "2026-10-01",
+   "vigencia_hasta": "2026-12-31",
+   "tope_monto": 120000.0,
+   "tope_periodo": "mes",
+   "emisores": [
+    "nacion"
+   ],
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "billeteras": [
+    "modo"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "url": "https://www.modo.com.ar/promos/20off-construccion-bna-oct26",
+   "condiciones": "20% de reintegro, 1‑6 cuotas sin interés, tope $120.000 por usuario por mes, aplica todos los días, uso presencial, vigencia del 01/10/26 al 31/12/26.",
    "verificada": true
   },
   {
@@ -4467,6 +5198,40 @@
    "verificada": true
   },
   {
+   "id": "modo:20off-icbc-changomas-dic26",
+   "fuente": "modo",
+   "titulo": "ChangoMás con ICBC",
+   "comercio": "ChangoMás",
+   "rubro": "supermercados",
+   "tipo": "reintegro",
+   "porcentaje": 20.0,
+   "vigencia_desde": "2026-12-03",
+   "vigencia_hasta": "2026-12-31",
+   "tope_monto": 10000.0,
+   "tope_periodo": "semana",
+   "emisores": [
+    "icbc"
+   ],
+   "redes": [
+    "mastercard",
+    "visa"
+   ],
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "billeteras": [
+    "modo"
+   ],
+   "canales": [
+    "online",
+    "presencial"
+   ],
+   "url": "https://www.modo.com.ar/promos/20off-icbc-changomas-dic26",
+   "condiciones": "Aplica pagando con tarjetas de débito Visa o crédito Visa y/o Mastercard del Banco ICBC a través de MODO. Tope de $10.000 por usuario por semana.",
+   "verificada": true
+  },
+  {
    "id": "modo:20off-icbc-uaa-dic26",
    "fuente": "modo",
    "titulo": "UAA con ICBC",
@@ -4495,6 +5260,37 @@
    ],
    "url": "https://www.modo.com.ar/promos/20off-icbc-uaa-dic26",
    "condiciones": "20% de reintegro pagando con tarjeta de débito Visa del Banco ICBC a través de MODO. Tope de $10.000 por usuario por semana.",
+   "verificada": true
+  },
+  {
+   "id": "modo:24-tiendabna-navidad-bna-dic26",
+   "fuente": "modo",
+   "titulo": "Tienda BNA+ Navidad",
+   "comercio": "Tienda BNA+",
+   "rubro": "electro",
+   "tipo": "cuotas",
+   "cuotas_sin_interes": 24,
+   "vigencia_desde": "2026-12-01",
+   "vigencia_hasta": "2026-12-06",
+   "emisores": [
+    "nacion"
+   ],
+   "redes": [
+    "mastercard",
+    "visa"
+   ],
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "billeteras": [
+    "modo"
+   ],
+   "canales": [
+    "online",
+    "presencial"
+   ],
+   "url": "https://www.modo.com.ar/promos/24-tiendabna-navidad-bna-dic26",
+   "condiciones": "Válido pagando con tarjetas de crédito Visa y/o Mastercard del Banco Nación a través de MODO en Tienda BNA+.",
    "verificada": true
   },
   {
@@ -4570,6 +5366,39 @@
    "verificada": true
   },
   {
+   "id": "modo:25off-icbc-presencial-online-instore-nfc-34688a5f-nov26",
+   "fuente": "modo",
+   "titulo": "25% de reintegro",
+   "comercio": "Toledo",
+   "rubro": "supermercados",
+   "tipo": "reintegro",
+   "porcentaje": 25.0,
+   "vigencia_desde": "2026-12-01",
+   "vigencia_hasta": "2026-12-29",
+   "tope_monto": 15000.0,
+   "tope_periodo": "semana",
+   "emisores": [
+    "icbc"
+   ],
+   "redes": [
+    "mastercard",
+    "visa"
+   ],
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "billeteras": [
+    "modo"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "url": "https://www.modo.com.ar/promos/25off-icbc-presencial-online-instore-nfc-34688a5f-nov26",
+   "condiciones": "Toledo con ICBC. 25% de reintegro. Tope de reintegro $15.000 por usuario por semana. Pagando a través de MODO.",
+   "verificada": true
+  },
+  {
    "id": "modo:25off-icbc-uaa-dic26",
    "fuente": "modo",
    "titulo": "UAA con ICBC",
@@ -4604,6 +5433,33 @@
    ],
    "url": "https://www.modo.com.ar/promos/25off-icbc-uaa-dic26",
    "condiciones": "Exclusivo cartera Payroll. Pagando a través de MODO con tarjetas de débito o crédito ICBC.",
+   "verificada": true
+  },
+  {
+   "id": "modo:2610-santander-sony-9csi",
+   "fuente": "modo",
+   "titulo": "SONY con Santander",
+   "comercio": "Sony",
+   "rubro": "electro",
+   "tipo": "cuotas",
+   "cuotas_sin_interes": 9,
+   "vigencia_desde": "2026-10-02",
+   "vigencia_hasta": "2027-01-05",
+   "emisores": [
+    "santander"
+   ],
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "billeteras": [
+    "modo"
+   ],
+   "canales": [
+    "online",
+    "presencial"
+   ],
+   "url": "https://www.modo.com.ar/promos/2610-santander-sony-9csi",
+   "condiciones": "9 cuotas sin interés pagando con tarjetas de crédito Santander a través de MODO.",
    "verificada": true
   },
   {
@@ -4805,9 +5661,42 @@
    "verificada": true
   },
   {
+   "id": "modo:2612-bna-oneshot-50off-3csi",
+   "fuente": "modo",
+   "titulo": "Indumentaria con el BNA",
+   "comercio": "Comercios adheridos",
+   "rubro": "indumentaria",
+   "tipo": "reintegro",
+   "porcentaje": 50.0,
+   "cuotas_sin_interes": 3,
+   "vigencia_desde": "2026-12-10",
+   "vigencia_hasta": "2026-12-12",
+   "tope_monto": 60000.0,
+   "tope_periodo": "vigencia",
+   "emisores": [
+    "nacion"
+   ],
+   "redes": [
+    "mastercard",
+    "visa"
+   ],
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "billeteras": [
+    "modo"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "url": "https://www.modo.com.ar/promos/2612-bna-oneshot-50off-3csi",
+   "condiciones": "Válido pagando con MODO con tarjetas de crédito Visa y/o Mastercard del BNA.",
+   "verificada": true
+  },
+  {
    "id": "modo:2612-coto-supervielle-25off",
    "fuente": "modo",
-   "titulo": "25% de reintegro en Coto con Supervielle",
+   "titulo": "Coto",
    "comercio": "Coto",
    "rubro": "supermercados",
    "tipo": "reintegro",
@@ -5023,6 +5912,239 @@
    ],
    "url": "https://www.modo.com.ar/promos/2612-icbc-gastronomia-20off",
    "condiciones": "Aplica pagando a través de MODO con tarjetas de crédito Visa/Mastercard o débito Visa de ICBC. Tope $20.000 por usuario por semana.",
+   "verificada": true
+  },
+  {
+   "id": "modo:2612-icbc-gastronomia-exclusive-30off",
+   "fuente": "modo",
+   "titulo": "Gastronomía con ICBC 30% de reintegro",
+   "comercio": "Comercios adheridos",
+   "rubro": "gastronomia",
+   "tipo": "reintegro",
+   "porcentaje": 30.0,
+   "vigencia_desde": "2026-12-01",
+   "vigencia_hasta": "2027-02-28",
+   "tope_monto": 30000.0,
+   "tope_periodo": "semana",
+   "emisores": [
+    "icbc"
+   ],
+   "redes": [
+    "mastercard",
+    "visa"
+   ],
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "billeteras": [
+    "modo"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "url": "https://www.modo.com.ar/promos/2612-icbc-gastronomia-exclusive-30off",
+   "condiciones": "Aplica pagando a través de MODO con tarjetas de crédito Visa y/o Mastercard o débito Visa emitidas por ICBC.",
+   "verificada": true
+  },
+  {
+   "id": "modo:2612-icbc-gastronomia-gralpay-20off",
+   "fuente": "modo",
+   "titulo": "Gastronomía con ICBC",
+   "comercio": "Comercios adheridos",
+   "rubro": "gastronomia",
+   "tipo": "reintegro",
+   "porcentaje": 20.0,
+   "vigencia_desde": "2026-12-01",
+   "vigencia_hasta": "2027-02-28",
+   "tope_monto": 20000.0,
+   "tope_periodo": "semana",
+   "emisores": [
+    "icbc"
+   ],
+   "redes": [
+    "mastercard",
+    "visa"
+   ],
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "billeteras": [
+    "modo"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "url": "https://www.modo.com.ar/promos/2612-icbc-gastronomia-gralpay-20off",
+   "condiciones": "Beneficio válido pagando a través de MODO con tarjetas de crédito Visa y/o Mastercard o débito Visa emitidas por ICBC. Tope: $20.000 por usuario por semana.",
+   "verificada": true
+  },
+  {
+   "id": "modo:2612-icbc-hemingway-20off",
+   "fuente": "modo",
+   "titulo": "Hemingway con ICBC",
+   "comercio": "Hemingway",
+   "rubro": "gastronomia",
+   "tipo": "reintegro",
+   "porcentaje": 20.0,
+   "vigencia_desde": "2026-12-01",
+   "vigencia_hasta": "2027-12-31",
+   "tope_monto": 20000.0,
+   "tope_periodo": "semana",
+   "emisores": [
+    "icbc"
+   ],
+   "redes": [
+    "mastercard",
+    "visa"
+   ],
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "billeteras": [
+    "modo"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "url": "https://www.modo.com.ar/promos/2612-icbc-hemingway-20off",
+   "condiciones": "20% de reintegro pagando con tarjetas de crédito Visa y/o Mastercard o débito Visa de ICBC a través de MODO. Tope $20.000 por usuario por semana.",
+   "verificada": true
+  },
+  {
+   "id": "modo:2612-icbc-hemingway-exclusive-30off",
+   "fuente": "modo",
+   "titulo": "Hemingway con ICBC 30% de reintegro",
+   "comercio": "Hemingway",
+   "rubro": "gastronomia",
+   "tipo": "reintegro",
+   "porcentaje": 30.0,
+   "vigencia_desde": "2026-12-01",
+   "vigencia_hasta": "2027-12-31",
+   "tope_monto": 30000.0,
+   "tope_periodo": "semana",
+   "emisores": [
+    "icbc"
+   ],
+   "redes": [
+    "mastercard",
+    "visa"
+   ],
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "billeteras": [
+    "modo"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "url": "https://www.modo.com.ar/promos/2612-icbc-hemingway-exclusive-30off",
+   "condiciones": "Aplica pagando a través de MODO con tarjetas de crédito Visa/Mastercard y débito Visa de ICBC.",
+   "verificada": true
+  },
+  {
+   "id": "modo:2612-icbc-hemingway-gral-20off",
+   "fuente": "modo",
+   "titulo": "Hemingway con ICBC",
+   "comercio": "Hemingway",
+   "rubro": "gastronomia",
+   "tipo": "reintegro",
+   "porcentaje": 20.0,
+   "vigencia_desde": "2026-12-01",
+   "vigencia_hasta": "2027-12-31",
+   "tope_monto": 20000.0,
+   "tope_periodo": "semana",
+   "emisores": [
+    "icbc"
+   ],
+   "redes": [
+    "mastercard",
+    "visa"
+   ],
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "billeteras": [
+    "modo"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "url": "https://www.modo.com.ar/promos/2612-icbc-hemingway-gral-20off",
+   "condiciones": "Aplica pagando a través de MODO con tarjetas de crédito Visa y/o Mastercard o débito Visa emitidas por ICBC. Tope de reintegro $20.000 por usuario por semana.",
+   "verificada": true
+  },
+  {
+   "id": "modo:2612-icbc-mallgift-20off-3csi",
+   "fuente": "modo",
+   "titulo": "ICBC Mall - 20% y hasta 3 cuotas sin interés",
+   "comercio": "ICBC Mall",
+   "tipo": "reintegro",
+   "porcentaje": 20.0,
+   "cuotas_sin_interes": 3,
+   "vigencia_desde": "2026-12-01",
+   "vigencia_hasta": "2026-12-31",
+   "tope_monto": 30000.0,
+   "tope_periodo": "compra",
+   "emisores": [
+    "icbc"
+   ],
+   "redes": [
+    "mastercard",
+    "visa"
+   ],
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "billeteras": [
+    "modo"
+   ],
+   "canales": [
+    "online",
+    "presencial"
+   ],
+   "url": "https://www.modo.com.ar/promos/2612-icbc-mallgift-20off-3csi",
+   "condiciones": "20% de descuento y hasta 3 cuotas sin interés pagando con MODO con tarjetas de crédito y débito ICBC. Tope de reintegro: $30.000 por usuario por pago.",
+   "verificada": true
+  },
+  {
+   "id": "modo:2612-icbc-mallmes-10off-3csi",
+   "fuente": "modo",
+   "titulo": "10% y hasta 3 cuotas s...",
+   "comercio": "ICBC Mall",
+   "tipo": "reintegro",
+   "porcentaje": 10.0,
+   "cuotas_sin_interes": 3,
+   "vigencia_desde": "2026-12-01",
+   "vigencia_hasta": "2026-12-07",
+   "tope_monto": 5000.0,
+   "tope_periodo": "compra",
+   "emisores": [
+    "icbc"
+   ],
+   "redes": [
+    "mastercard",
+    "visa"
+   ],
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "billeteras": [
+    "modo"
+   ],
+   "canales": [
+    "online",
+    "presencial"
+   ],
+   "url": "https://www.modo.com.ar/promos/2612-icbc-mallmes-10off-3csi",
+   "condiciones": "10% y hasta 3 cuotas sin interés. Tope de reintegro $5.000 por pago. Válido todos los días pagando con MODO con tarjetas ICBC.",
    "verificada": true
   },
   {
@@ -5260,6 +6382,37 @@
    "verificada": true
   },
   {
+   "id": "modo:30-tiendabna-navidad-bna-dic26",
+   "fuente": "modo",
+   "titulo": "Tienda BNA+ Navidad 30 cuotas sin interés",
+   "comercio": "Tienda BNA+",
+   "rubro": "electro",
+   "tipo": "cuotas",
+   "cuotas_sin_interes": 30,
+   "vigencia_desde": "2026-12-01",
+   "vigencia_hasta": "2026-12-06",
+   "emisores": [
+    "nacion"
+   ],
+   "redes": [
+    "mastercard",
+    "visa"
+   ],
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "billeteras": [
+    "modo"
+   ],
+   "canales": [
+    "online",
+    "presencial"
+   ],
+   "url": "https://www.modo.com.ar/promos/30-tiendabna-navidad-bna-dic26",
+   "condiciones": "Realizando una compra con tus tarjetas de crédito Visa y/o Mastercard del Banco Nación a través de MODO en Tienda BNA+.",
+   "verificada": true
+  },
+  {
    "id": "modo:30off-6csi-bbva-paruolo-dic26",
    "fuente": "modo",
    "titulo": "Paruolo con BBVA",
@@ -5289,6 +6442,43 @@
    ],
    "url": "https://www.modo.com.ar/promos/30off-6csi-bbva-paruolo-dic26",
    "condiciones": "Aplica pagando con tarjetas de crédito Visa y/o Mastercard del Banco BBVA a través de MODO.",
+   "verificada": true
+  },
+  {
+   "id": "modo:30off-icbc-changomas-dic26",
+   "fuente": "modo",
+   "titulo": "ChangoMás con ICBC",
+   "comercio": "ChangoMás",
+   "rubro": "supermercados",
+   "tipo": "reintegro",
+   "porcentaje": 30.0,
+   "vigencia_desde": "2026-12-03",
+   "vigencia_hasta": "2026-12-31",
+   "tope_monto": 15000.0,
+   "tope_periodo": "semana",
+   "emisores": [
+    "icbc"
+   ],
+   "redes": [
+    "mastercard",
+    "visa"
+   ],
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "billeteras": [
+    "modo"
+   ],
+   "segmentos": [
+    "payroll"
+   ],
+   "canales": [
+    "online",
+    "presencial"
+   ],
+   "url": "https://www.modo.com.ar/promos/30off-icbc-changomas-dic26",
+   "condiciones": "Exclusivo cartera Payroll. Pagando a través de MODO con tarjetas de débito Visa o crédito Visa y/o Mastercard de ICBC.",
    "verificada": true
   },
   {
@@ -5397,6 +6587,31 @@
    "verificada": true
   },
   {
+   "id": "modo:3csi-bodegas-y-vinedos-bna-oct26",
+   "fuente": "modo",
+   "titulo": "Bodegas y Viñedos con BNA",
+   "comercio": "Comercios adheridos",
+   "tipo": "cuotas",
+   "cuotas_sin_interes": 3,
+   "vigencia_desde": "2026-10-01",
+   "vigencia_hasta": "2027-04-30",
+   "emisores": [
+    "nacion"
+   ],
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "billeteras": [
+    "modo"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "url": "https://www.modo.com.ar/promos/3csi-bodegas-y-vinedos-bna-oct26",
+   "condiciones": "Aplica todos los días en comercios adheridos.",
+   "verificada": true
+  },
+  {
    "id": "modo:3csi-champion-bbva-nov26",
    "fuente": "modo",
    "titulo": "Champion con BBVA",
@@ -5459,6 +6674,32 @@
    "verificada": true
   },
   {
+   "id": "modo:3csi-parques-acuaticos-bna-oct26",
+   "fuente": "modo",
+   "titulo": "Parques acuáticos con BNA",
+   "comercio": "Comercios adheridos",
+   "rubro": "turismo",
+   "tipo": "cuotas",
+   "cuotas_sin_interes": 3,
+   "vigencia_desde": "2026-10-01",
+   "vigencia_hasta": "2027-04-30",
+   "emisores": [
+    "nacion"
+   ],
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "billeteras": [
+    "modo"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "url": "https://www.modo.com.ar/promos/3csi-parques-acuaticos-bna-oct26",
+   "condiciones": "3 cuotas sin interés en parques acuáticos con BNA. Todos los días. Modalidad presencial.",
+   "verificada": true
+  },
+  {
    "id": "modo:3csi-puppis-bbva-nov26",
    "fuente": "modo",
    "titulo": "Hasta 3 cuotas sin interés en Puppis con BBVA",
@@ -5487,6 +6728,32 @@
    ],
    "url": "https://www.modo.com.ar/promos/3csi-puppis-bbva-nov26",
    "condiciones": "1, 2 y 3 cuotas sin interés pagando con tarjetas de crédito Visa y/o Mastercard del BBVA a través de MODO.",
+   "verificada": true
+  },
+  {
+   "id": "modo:3csi-termas-bna-oct26",
+   "fuente": "modo",
+   "titulo": "Termas con BNA",
+   "comercio": "Comercios adheridos",
+   "rubro": "turismo",
+   "tipo": "cuotas",
+   "cuotas_sin_interes": 3,
+   "vigencia_desde": "2026-10-01",
+   "vigencia_hasta": "2027-04-30",
+   "emisores": [
+    "nacion"
+   ],
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "billeteras": [
+    "modo"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "url": "https://www.modo.com.ar/promos/3csi-termas-bna-oct26",
+   "condiciones": "3 cuotas sin interés. Todos los días. Presencial.",
    "verificada": true
   },
   {
@@ -5615,6 +6882,82 @@
    "verificada": true
   },
   {
+   "id": "modo:5-extra-superanses-jubilados-bna-dic26",
+   "fuente": "modo",
+   "titulo": "5% de reintegro",
+   "comercio": "Supermercados adheridos",
+   "rubro": "supermercados",
+   "tipo": "reintegro",
+   "porcentaje": 5.0,
+   "dias": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "vigencia_desde": "2026-12-01",
+   "vigencia_hasta": "2027-03-31",
+   "tope_monto": 5000.0,
+   "tope_periodo": "semana",
+   "emisores": [
+    "nacion"
+   ],
+   "tipos_tarjeta": [
+    "credito",
+    "debito",
+    "prepaga"
+   ],
+   "billeteras": [
+    "modo"
+   ],
+   "segmentos": [
+    "jubilados"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "url": "https://www.modo.com.ar/promos/5-extra-superanses-jubilados-bna-dic26",
+   "condiciones": "5% de reintegro. Tope de reintegro $5.000 por usuario por semana.",
+   "verificada": true
+  },
+  {
+   "id": "modo:50off-primera-compra-internacional-bancor-nov26",
+   "fuente": "modo",
+   "titulo": "50% de reintegro - Alta de Tarjeta Cordobesa Internacional",
+   "comercio": "Comercios adheridos",
+   "tipo": "reintegro",
+   "porcentaje": 50.0,
+   "vigencia_desde": "2026-11-06",
+   "vigencia_hasta": "2027-02-27",
+   "tope_monto": 50000.0,
+   "tope_periodo": "vigencia",
+   "emisores": [
+    "bancor",
+    "macro",
+    "nacion"
+   ],
+   "redes": [
+    "mastercard",
+    "visa"
+   ],
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "billeteras": [
+    "modo"
+   ],
+   "canales": [
+    "online",
+    "presencial"
+   ],
+   "url": "https://www.modo.com.ar/promos/50off-primera-compra-internacional-bancor-nov26",
+   "condiciones": "Válido pagando con tarjetas de crédito Cordobesa Visa y/o Mastercard a través de MODO. Reintegro acreditado en cuenta dentro de los 30 días.",
+   "verificada": true
+  },
+  {
    "id": "modo:6-almundo-hoteles-galicia-nov26",
    "fuente": "modo",
    "titulo": "Almundo con Galicia - Hasta 6 cuotas sin interés",
@@ -5666,6 +7009,61 @@
    ],
    "url": "https://www.modo.com.ar/promos/6-almundo-vuelos-galicia-nov26",
    "condiciones": "3 y 6 cuotas sin interés en Almundo con Galicia. Todos los días. Online. Válido del 30/11/26 al 31/12/26.",
+   "verificada": true
+  },
+  {
+   "id": "modo:6-arcana-galicia-oct26",
+   "fuente": "modo",
+   "titulo": "Arcana 6 cuotas sin interés",
+   "comercio": "Arcana",
+   "tipo": "cuotas",
+   "cuotas_sin_interes": 6,
+   "vigencia_desde": "2026-10-09",
+   "vigencia_hasta": "2026-12-07",
+   "emisores": [
+    "galicia"
+   ],
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "billeteras": [
+    "modo"
+   ],
+   "canales": [
+    "online",
+    "presencial"
+   ],
+   "url": "https://www.modo.com.ar/promos/6-arcana-galicia-oct26",
+   "condiciones": "Todos los días. Válido online.",
+   "verificada": true
+  },
+  {
+   "id": "modo:6-disney-celebra-bna-oct26",
+   "fuente": "modo",
+   "titulo": "Disney Celebra con BNA",
+   "comercio": "Comercios adheridos",
+   "tipo": "cuotas",
+   "cuotas_sin_interes": 6,
+   "vigencia_desde": "2026-10-02",
+   "vigencia_hasta": "2026-12-23",
+   "emisores": [
+    "nacion"
+   ],
+   "redes": [
+    "mastercard"
+   ],
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "billeteras": [
+    "modo"
+   ],
+   "canales": [
+    "online",
+    "presencial"
+   ],
+   "url": "https://www.modo.com.ar/promos/6-disney-celebra-bna-oct26",
+   "condiciones": "Realizando una compra con tus tarjetas de crédito Mastercard del Banco Nación, a través de MODO.",
    "verificada": true
   },
   {
@@ -5736,6 +7134,32 @@
    "verificada": true
   },
   {
+   "id": "modo:6-venti-galicia-oct26",
+   "fuente": "modo",
+   "titulo": "6 cuotas sin interés",
+   "comercio": "Venti",
+   "tipo": "cuotas",
+   "cuotas_sin_interes": 6,
+   "vigencia_desde": "2026-10-09",
+   "vigencia_hasta": "2027-01-20",
+   "emisores": [
+    "galicia"
+   ],
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "billeteras": [
+    "modo"
+   ],
+   "canales": [
+    "online",
+    "presencial"
+   ],
+   "url": "https://www.modo.com.ar/promos/6-venti-galicia-oct26",
+   "condiciones": "2, 3, 4, 5 y 6 cuotas sin interés. Válido todos los días.",
+   "verificada": true
+  },
+  {
    "id": "modo:6-vueltaalcole-librerias-galicia-dic26",
    "fuente": "modo",
    "titulo": "6 cuotas sin interés",
@@ -5799,6 +7223,41 @@
    "verificada": true
   },
   {
+   "id": "modo:6csi-20off-icbc-underarmour-mizuno-champion-dic26",
+   "fuente": "modo",
+   "titulo": "UnderArmour, Mizuno y Champion con ICBC",
+   "comercio": "UnderArmour, Mizuno y Champion",
+   "rubro": "deportes",
+   "tipo": "reintegro",
+   "porcentaje": 20.0,
+   "cuotas_sin_interes": 6,
+   "vigencia_desde": "2026-12-05",
+   "vigencia_hasta": "2026-12-20",
+   "tope_monto": 20000.0,
+   "tope_periodo": "compra",
+   "emisores": [
+    "icbc"
+   ],
+   "redes": [
+    "mastercard",
+    "visa"
+   ],
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "billeteras": [
+    "modo"
+   ],
+   "canales": [
+    "online",
+    "presencial"
+   ],
+   "url": "https://www.modo.com.ar/promos/6csi-20off-icbc-underarmour-mizuno-champion-dic26",
+   "condiciones": "20% de reintegro y hasta 6 cuotas sin interés pagando con tarjetas Visa o Mastercard de ICBC a través de MODO en tiendas online adheridas.",
+   "verificada": true
+  },
+  {
    "id": "modo:6csi-adiosapache-ventageneral-bbva-nov26",
    "fuente": "modo",
    "titulo": "Adiós Apache con BBVA",
@@ -5829,6 +7288,38 @@
    "verificada": true
   },
   {
+   "id": "modo:6csi-essen-galicia-oct26",
+   "fuente": "modo",
+   "titulo": "Essen con Galicia - hasta 6 cuotas sin interés",
+   "comercio": "Essen",
+   "rubro": "hogar",
+   "tipo": "cuotas",
+   "cuotas_sin_interes": 6,
+   "vigencia_desde": "2026-10-01",
+   "vigencia_hasta": "2026-12-31",
+   "emisores": [
+    "galicia"
+   ],
+   "redes": [
+    "amex",
+    "mastercard",
+    "visa"
+   ],
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "billeteras": [
+    "modo"
+   ],
+   "canales": [
+    "online",
+    "presencial"
+   ],
+   "url": "https://www.modo.com.ar/promos/6csi-essen-galicia-oct26",
+   "condiciones": "Hasta 6 cuotas sin interés pagando con tarjetas de crédito Visa, Mastercard y/o American Express de Banco Galicia a través de MODO en la tienda online.",
+   "verificada": true
+  },
+  {
    "id": "modo:6csi-galicia-patrick-watson-venti-dic26",
    "fuente": "modo",
    "titulo": "Patrick Watson con Galicia",
@@ -5856,6 +7347,169 @@
    ],
    "url": "https://www.modo.com.ar/promos/6csi-galicia-patrick-watson-venti-dic26",
    "condiciones": "Realizando una compra con tus tarjetas de crédito Visa emitidas por Galicia, a través de MODO.",
+   "verificada": true
+  },
+  {
+   "id": "modo:6csi-icbc-hemingway-carpas-y-sombrillas-dic26",
+   "fuente": "modo",
+   "titulo": "Hemingway Carpas y Sombrillas con ICBC",
+   "comercio": "Hemingway Carpas y Sombrillas",
+   "rubro": "turismo",
+   "tipo": "cuotas",
+   "cuotas_sin_interes": 6,
+   "vigencia_desde": "2026-12-04",
+   "vigencia_hasta": "2027-12-31",
+   "emisores": [
+    "icbc"
+   ],
+   "redes": [
+    "mastercard",
+    "visa"
+   ],
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "billeteras": [
+    "modo"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "url": "https://www.modo.com.ar/promos/6csi-icbc-hemingway-carpas-y-sombrillas-dic26",
+   "condiciones": "Pagando con tarjetas de crédito Visa y/o Mastercard de ICBC a través de MODO.",
+   "verificada": true
+  },
+  {
+   "id": "modo:6csi-indumentaria-galicia-oct26",
+   "fuente": "modo",
+   "titulo": "6 cuotas sin interés",
+   "comercio": "Comercios adheridos",
+   "rubro": "indumentaria",
+   "tipo": "cuotas",
+   "cuotas_sin_interes": 6,
+   "vigencia_desde": "2026-09-01",
+   "vigencia_hasta": "2026-12-31",
+   "emisores": [
+    "galicia"
+   ],
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "billeteras": [
+    "modo"
+   ],
+   "canales": [
+    "online",
+    "presencial"
+   ],
+   "url": "https://www.modo.com.ar/promos/6csi-indumentaria-galicia-oct26",
+   "condiciones": "3 y 6 cuotas sin interés. Válido online.",
+   "verificada": true
+  },
+  {
+   "id": "modo:6csi-laurapausini-bna-oct26",
+   "fuente": "modo",
+   "titulo": "6 cuotas sin interés Laura Pausini",
+   "comercio": "Laura Pausini",
+   "rubro": "entretenimiento",
+   "tipo": "cuotas",
+   "cuotas_sin_interes": 6,
+   "vigencia_desde": "2026-10-19",
+   "vigencia_hasta": "2027-02-17",
+   "emisores": [
+    "nacion"
+   ],
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "billeteras": [
+    "modo"
+   ],
+   "canales": [
+    "online",
+    "presencial"
+   ],
+   "url": "https://www.modo.com.ar/promos/6csi-laurapausini-bna-oct26",
+   "condiciones": "6 cuotas sin interés pagando con MODO. Todos los días.",
+   "verificada": true
+  },
+  {
+   "id": "modo:6csi-parques-acuaticos-bna-oct26",
+   "fuente": "modo",
+   "titulo": "Parques acuáticos con BNA",
+   "comercio": "Comercios adheridos",
+   "rubro": "turismo",
+   "tipo": "cuotas",
+   "cuotas_sin_interes": 6,
+   "vigencia_desde": "2026-10-01",
+   "vigencia_hasta": "2027-04-30",
+   "emisores": [
+    "nacion"
+   ],
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "billeteras": [
+    "modo"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "url": "https://www.modo.com.ar/promos/6csi-parques-acuaticos-bna-oct26",
+   "condiciones": "6 cuotas sin interés en parques acuáticos con BNA. Todos los días. Modalidad presencial.",
+   "verificada": true
+  },
+  {
+   "id": "modo:6csi-rex-santander-oct26",
+   "fuente": "modo",
+   "titulo": "Hasta 6 cuotas sin interés",
+   "comercio": "Rex",
+   "rubro": "hogar",
+   "tipo": "cuotas",
+   "cuotas_sin_interes": 6,
+   "vigencia_desde": "2026-10-01",
+   "vigencia_hasta": "2026-12-31",
+   "emisores": [
+    "santander"
+   ],
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "billeteras": [
+    "modo"
+   ],
+   "canales": [
+    "online",
+    "presencial"
+   ],
+   "url": "https://www.modo.com.ar/promos/6csi-rex-santander-oct26",
+   "condiciones": "Promoción válida todos los días abonando con tarjeta de crédito Santander a través de MODO.",
+   "verificada": true
+  },
+  {
+   "id": "modo:6csi-ruizyroca-santander-oct26",
+   "fuente": "modo",
+   "titulo": "6 cuotas sin interés",
+   "comercio": "Ruiz y Roca",
+   "tipo": "cuotas",
+   "cuotas_sin_interes": 6,
+   "vigencia_desde": "2026-10-16",
+   "vigencia_hasta": "2027-01-31",
+   "emisores": [
+    "santander"
+   ],
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "billeteras": [
+    "modo"
+   ],
+   "canales": [
+    "online",
+    "presencial"
+   ],
+   "url": "https://www.modo.com.ar/promos/6csi-ruizyroca-santander-oct26",
+   "condiciones": "Aplica 2, 3, 4, 5 y 6 cuotas sin interés todos los días online con tarjetas de crédito.",
    "verificada": true
   },
   {
@@ -5918,6 +7572,33 @@
    ],
    "url": "https://www.modo.com.ar/promos/6csi-vuelos-viajes-bna-viajes-jul26",
    "condiciones": "6 cuotas sin interés pagando con tarjetas de crédito Visa y/o Mastercard del Banco Nación a través de MODO en Tienda BNA+.",
+   "verificada": true
+  },
+  {
+   "id": "modo:6csi-yenny-santander-oct26",
+   "fuente": "modo",
+   "titulo": "Yenny - El Ateneo con Santander",
+   "comercio": "Yenny - El Ateneo",
+   "rubro": "jugueterias_librerias",
+   "tipo": "cuotas",
+   "cuotas_sin_interes": 6,
+   "vigencia_desde": "2026-10-01",
+   "vigencia_hasta": "2026-12-31",
+   "emisores": [
+    "santander"
+   ],
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "billeteras": [
+    "modo"
+   ],
+   "canales": [
+    "online",
+    "presencial"
+   ],
+   "url": "https://www.modo.com.ar/promos/6csi-yenny-santander-oct26",
+   "condiciones": "6 cuotas sin interés en Yenny - El Ateneo con Santander a través de MODO. Todos los días.",
    "verificada": true
   },
   {
@@ -6207,7 +7888,8 @@
    "acumulable": true,
    "url": "https://www.modo.com.ar/promos/arredo-usuarios-buenosaires-dic26",
    "condiciones": "Exclusivo para usuarios nuevos de Buenos Aires pagando a través de MODO.",
-   "verificada": true
+   "verificada": true,
+   "_faltas": 1
   },
   {
    "id": "modo:arredo-usuariosinterior-dic26",
@@ -7227,34 +8909,6 @@
    "_faltas": 1
   },
   {
-   "id": "nacion:comercios-adheridos-15p3cdescuento-d-nacion",
-   "fuente": "nacion",
-   "titulo": "VENTA GENERAL -15% o 3 cuotas sin interés",
-   "comercio": "Comercios adheridos",
-   "rubro": "entretenimiento",
-   "porcentaje": 15.0,
-   "cuotas_sin_interes": 3,
-   "vigencia_desde": "2026-08-13",
-   "vigencia_hasta": "2026-12-05",
-   "tope_monto": 10000.0,
-   "tope_periodo": "vigencia",
-   "emisores": [
-    "nacion"
-   ],
-   "tipos_tarjeta": [
-    "credito",
-    "debito"
-   ],
-   "canales": [
-    "online",
-    "presencial"
-   ],
-   "url": "https://semananacion.com.ar/semananacion/popfest2026",
-   "condiciones": "Hasta 3 CSI con tarjeta de crédito. -15% pagando con tarjeta de débito. Tope: $10.000 por tarjeta.",
-   "verificada": true,
-   "_faltas": 1
-  },
-  {
    "id": "nacion:comercios-adheridos-15pcdescuento-d-nacion",
    "fuente": "nacion",
    "titulo": "Farmacias Especial -15%",
@@ -8017,37 +9671,6 @@
    "condiciones": "10% de descuento y hasta 6 cuotas sin interés"
   },
   {
-   "id": "nacion:parense-de-manos-20p6cdescuento-d-nacion",
-   "fuente": "nacion",
-   "titulo": "Párense de Manos IV -20% y 6 cuotas sin interés",
-   "comercio": "Párense de Manos",
-   "rubro": "entretenimiento",
-   "porcentaje": 20.0,
-   "cuotas_sin_interes": 6,
-   "vigencia_desde": "2026-11-29",
-   "vigencia_hasta": "2026-12-05",
-   "tope_monto": 15000.0,
-   "tope_periodo": "vigencia",
-   "emisores": [
-    "nacion"
-   ],
-   "redes": [
-    "mastercard"
-   ],
-   "tipos_tarjeta": [
-    "credito",
-    "debito"
-   ],
-   "canales": [
-    "online",
-    "presencial"
-   ],
-   "url": "https://semananacion.com.ar/semananacion/parensedemanos26",
-   "condiciones": "-20% pagando con tarjeta de débito Mastercard BNA. Tope de reintegro: $15.000. 12 cuotas sin interés con tarjeta de crédito Mastercard BNA.",
-   "verificada": true,
-   "_faltas": 1
-  },
-  {
    "id": "nacion:parques-nacionales-10pcdescuento-d-nacion",
    "fuente": "nacion",
    "titulo": "Parques Nacionales Turismo",
@@ -8395,28 +10018,6 @@
    "_faltas": 1
   },
   {
-   "id": "naranjax:aerolineas-argentinas-p6ccuotas-d-naranjax",
-   "fuente": "naranjax",
-   "titulo": "Hasta 6 cuotas cero interés en Aerolíneas Argentinas",
-   "comercio": "Aerolineas Argentinas",
-   "rubro": "turismo",
-   "tipo": "cuotas",
-   "cuotas_sin_interes": 6,
-   "emisores": [
-    "naranjax"
-   ],
-   "tipos_tarjeta": [
-    "credito"
-   ],
-   "canales": [
-    "presencial",
-    "online"
-   ],
-   "url": "https://www.naranjax.com/promociones",
-   "condiciones": "Especial",
-   "_faltas": 1
-  },
-  {
    "id": "naranjax:aerolineas-argentinas-p6ccuotas-d0123456-naranjax",
    "fuente": "naranjax",
    "titulo": "Hasta 6 cuotas cero interés en Aerolíneas Argentinas",
@@ -8443,29 +10044,7 @@
     "presencial",
     "online"
    ],
-   "url": "https://www.naranjax.com/promociones",
-   "condiciones": "Especial"
-  },
-  {
-   "id": "naranjax:andesmar-10p6cdescuento-d-naranjax",
-   "fuente": "naranjax",
-   "titulo": "Hasta 10% off y 6 cuotas cero interés en Andesmar",
-   "comercio": "Andesmar",
-   "rubro": "transporte",
-   "porcentaje": 10.0,
-   "cuotas_sin_interes": 6,
-   "emisores": [
-    "naranjax"
-   ],
-   "tipos_tarjeta": [
-    "credito"
-   ],
-   "canales": [
-    "presencial",
-    "online"
-   ],
-   "url": "https://www.naranjax.com/promociones",
-   "_faltas": 1
+   "url": "https://www.naranjax.com/promociones"
   },
   {
    "id": "naranjax:andesmar-10p6cdescuento-d0123456-naranjax",
@@ -8526,28 +10105,6 @@
    "url": "https://www.naranjax.com/promociones"
   },
   {
-   "id": "naranjax:casa-del-audio-p14ccuotas-d-naranjax",
-   "fuente": "naranjax",
-   "titulo": "Hasta 14 cuotas cero interés en Casa del Audio",
-   "comercio": "Casa del Audio",
-   "rubro": "electro",
-   "tipo": "cuotas",
-   "cuotas_sin_interes": 14,
-   "emisores": [
-    "naranjax"
-   ],
-   "tipos_tarjeta": [
-    "credito"
-   ],
-   "canales": [
-    "presencial",
-    "online"
-   ],
-   "url": "https://www.naranjax.com/promociones",
-   "condiciones": "Black friday",
-   "_faltas": 1
-  },
-  {
    "id": "naranjax:casa-del-audio-p14ccuotas-d0123456-naranjax",
    "fuente": "naranjax",
    "titulo": "Hasta 14 cuotas cero interés en Casa del Audio",
@@ -8574,35 +10131,14 @@
     "presencial",
     "online"
    ],
-   "url": "https://www.naranjax.com/promociones",
-   "condiciones": "Black friday"
-  },
-  {
-   "id": "naranjax:cata-10p6cdescuento-d-naranjax",
-   "fuente": "naranjax",
-   "titulo": "10% off y 6 cuotas cero interés",
-   "comercio": "Cata",
-   "rubro": "supermercados",
-   "porcentaje": 10.0,
-   "cuotas_sin_interes": 6,
-   "emisores": [
-    "naranjax"
-   ],
-   "tipos_tarjeta": [
-    "credito"
-   ],
-   "canales": [
-    "presencial",
-    "online"
-   ],
-   "url": "https://www.naranjax.com/promociones",
-   "_faltas": 1
+   "url": "https://www.naranjax.com/promociones"
   },
   {
    "id": "naranjax:cata-10p6cdescuento-d0123456-naranjax",
    "fuente": "naranjax",
    "titulo": "10% off y 6 cuotas cero interés en Cata",
    "comercio": "Cata",
+   "rubro": "transporte",
    "porcentaje": 10.0,
    "cuotas_sin_interes": 6,
    "dias": [
@@ -8625,28 +10161,6 @@
     "online"
    ],
    "url": "https://www.naranjax.com/promociones"
-  },
-  {
-   "id": "naranjax:cetrogar-p18ccuotas-d-naranjax",
-   "fuente": "naranjax",
-   "titulo": "Hasta 18 cuotas cero interés en Cetrogar",
-   "comercio": "Cetrogar",
-   "rubro": "electro",
-   "tipo": "cuotas",
-   "cuotas_sin_interes": 18,
-   "emisores": [
-    "naranjax"
-   ],
-   "tipos_tarjeta": [
-    "credito"
-   ],
-   "canales": [
-    "presencial",
-    "online"
-   ],
-   "url": "https://www.naranjax.com/promociones",
-   "condiciones": "Black friday",
-   "_faltas": 1
   },
   {
    "id": "naranjax:cetrogar-p18ccuotas-d0123456-naranjax",
@@ -8675,29 +10189,7 @@
     "presencial",
     "online"
    ],
-   "url": "https://www.naranjax.com/promociones",
-   "condiciones": "Black friday"
-  },
-  {
-   "id": "naranjax:chevallier-10p6cdescuento-d-naranjax",
-   "fuente": "naranjax",
-   "titulo": "10% off y 6 cuotas cero interés en Chevallier",
-   "comercio": "Chevallier",
-   "rubro": "transporte",
-   "porcentaje": 10.0,
-   "cuotas_sin_interes": 6,
-   "emisores": [
-    "naranjax"
-   ],
-   "tipos_tarjeta": [
-    "credito"
-   ],
-   "canales": [
-    "presencial",
-    "online"
-   ],
-   "url": "https://www.naranjax.com/promociones",
-   "_faltas": 1
+   "url": "https://www.naranjax.com/promociones"
   },
   {
    "id": "naranjax:chevallier-10p6cdescuento-d0123456-naranjax",
@@ -8731,7 +10223,7 @@
   {
    "id": "naranjax:cinemark-pc2x1-d0123456-naranjax",
    "fuente": "naranjax",
-   "titulo": "2x1 en Cinemark",
+   "titulo": "2x1 en Cinemark todos los días",
    "comercio": "Cinemark",
    "rubro": "entretenimiento",
    "tipo": "2x1",
@@ -8789,9 +10281,8 @@
   {
    "id": "naranjax:comercios-adheridos-p3ccuotas-d-naranjax",
    "fuente": "naranjax",
-   "titulo": "3 cuotas cero interés en supermercados",
+   "titulo": "Plan Z - Compras en hasta 3 cuotas cero interés",
    "comercio": "Comercios adheridos",
-   "rubro": "supermercados",
    "tipo": "cuotas",
    "cuotas_sin_interes": 3,
    "emisores": [
@@ -8801,12 +10292,12 @@
     "credito"
    ],
    "canales": [
-    "presencial",
-    "online"
+    "online",
+    "presencial"
    ],
-   "url": "https://www.naranjax.com/promociones",
-   "condiciones": "Plan Z",
-   "_faltas": 1
+   "url": "https://www.naranjax.com/plan-z",
+   "condiciones": "Exclusivo con tarjeta de crédito Naranja X en comercios adheridos. Elegís pagar en 1, 2 o 3 cuotas cero interés al cierre del resumen.",
+   "verificada": true
   },
   {
    "id": "naranjax:comercios-adheridos-p3ccuotas-d0123456-naranjax",
@@ -8835,8 +10326,7 @@
     "presencial",
     "online"
    ],
-   "url": "https://www.naranjax.com/promociones",
-   "condiciones": "Plan Z"
+   "url": "https://www.naranjax.com/promociones"
   },
   {
    "id": "naranjax:el-norte-10p6cdescuento-d0123456-naranjax",
@@ -8884,26 +10374,6 @@
     5,
     6
    ],
-   "emisores": [
-    "naranjax"
-   ],
-   "tipos_tarjeta": [
-    "credito"
-   ],
-   "canales": [
-    "presencial",
-    "online"
-   ],
-   "url": "https://www.naranjax.com/promociones"
-  },
-  {
-   "id": "naranjax:essen-p18ccuotas-d-naranjax",
-   "fuente": "naranjax",
-   "titulo": "Hasta 18 cuotas cero interés en Essen",
-   "comercio": "Essen",
-   "rubro": "hogar",
-   "tipo": "cuotas",
-   "cuotas_sin_interes": 18,
    "emisores": [
     "naranjax"
    ],
@@ -8964,17 +10434,25 @@
     "presencial",
     "online"
    ],
-   "url": "https://www.naranjax.com/promociones",
-   "condiciones": "Días seleccionados, Especial"
+   "url": "https://www.naranjax.com/promociones"
   },
   {
-   "id": "naranjax:flecha-bus-10p6cdescuento-d-naranjax",
+   "id": "naranjax:flecha-bus-10p6cdescuento-d0123456-naranjax",
    "fuente": "naranjax",
    "titulo": "10% off y 6 cuotas cero interés en Flecha Bus",
    "comercio": "Flecha Bus",
    "rubro": "transporte",
    "porcentaje": 10.0,
    "cuotas_sin_interes": 6,
+   "dias": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
    "emisores": [
     "naranjax"
    ],
@@ -8985,30 +10463,7 @@
     "presencial",
     "online"
    ],
-   "url": "https://www.naranjax.com/promociones",
-   "_faltas": 1
-  },
-  {
-   "id": "naranjax:fravega-p18ccuotas-d-naranjax",
-   "fuente": "naranjax",
-   "titulo": "Hasta 18 cuotas cero interés en Frávega",
-   "comercio": "Fravega",
-   "rubro": "electro",
-   "tipo": "cuotas",
-   "cuotas_sin_interes": 18,
-   "emisores": [
-    "naranjax"
-   ],
-   "tipos_tarjeta": [
-    "credito"
-   ],
-   "canales": [
-    "presencial",
-    "online"
-   ],
-   "url": "https://www.naranjax.com/promociones",
-   "condiciones": "Black friday",
-   "_faltas": 1
+   "url": "https://www.naranjax.com/promociones"
   },
   {
    "id": "naranjax:fravega-p18ccuotas-d0123456-naranjax",
@@ -9037,17 +10492,25 @@
     "presencial",
     "online"
    ],
-   "url": "https://www.naranjax.com/promociones",
-   "condiciones": "Black friday"
+   "url": "https://www.naranjax.com/promociones"
   },
   {
-   "id": "naranjax:general-urquiza-transportes-10p6cdescuento-d-naranjax",
+   "id": "naranjax:general-urquiza-transportes-10p6cdescuento-d0123456-naranjax",
    "fuente": "naranjax",
-   "titulo": "10% off y 6 cuotas cero interés en General Urquiza",
+   "titulo": "10% off y 6 cuotas cero interés en General Urquiza Transportes",
    "comercio": "General Urquiza Transportes",
    "rubro": "transporte",
    "porcentaje": 10.0,
    "cuotas_sin_interes": 6,
+   "dias": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
    "emisores": [
     "naranjax"
    ],
@@ -9058,29 +10521,7 @@
     "presencial",
     "online"
    ],
-   "url": "https://www.naranjax.com/promociones",
-   "_faltas": 1
-  },
-  {
-   "id": "naranjax:la-cardeuse-p12ccuotas-d-naranjax",
-   "fuente": "naranjax",
-   "titulo": "Hasta 12 cuotas cero interés en La Cardeuse",
-   "comercio": "La Cardeuse",
-   "rubro": "hogar",
-   "tipo": "cuotas",
-   "cuotas_sin_interes": 12,
-   "emisores": [
-    "naranjax"
-   ],
-   "tipos_tarjeta": [
-    "credito"
-   ],
-   "canales": [
-    "presencial",
-    "online"
-   ],
-   "url": "https://www.naranjax.com/promociones",
-   "_faltas": 1
+   "url": "https://www.naranjax.com/promociones"
   },
   {
    "id": "naranjax:la-cardeuse-p12ccuotas-d0123456-naranjax",
@@ -9128,29 +10569,7 @@
     "presencial",
     "online"
    ],
-   "url": "https://www.naranjax.com/promociones",
-   "condiciones": "Días seleccionados"
-  },
-  {
-   "id": "naranjax:la-veloz-del-norte-10p6cdescuento-d-naranjax",
-   "fuente": "naranjax",
-   "titulo": "10% off y 6 cuotas cero interés en La Veloz del Norte",
-   "comercio": "La Veloz del Norte",
-   "rubro": "transporte",
-   "porcentaje": 10.0,
-   "cuotas_sin_interes": 6,
-   "emisores": [
-    "naranjax"
-   ],
-   "tipos_tarjeta": [
-    "credito"
-   ],
-   "canales": [
-    "presencial",
-    "online"
-   ],
-   "url": "https://www.naranjax.com/promociones",
-   "_faltas": 1
+   "url": "https://www.naranjax.com/promociones"
   },
   {
    "id": "naranjax:la-veloz-del-norte-10p6cdescuento-d0123456-naranjax",
@@ -9182,28 +10601,9 @@
    "url": "https://www.naranjax.com/promociones"
   },
   {
-   "id": "naranjax:masonline-20pcdescuento-d-naranjax",
-   "fuente": "naranjax",
-   "titulo": "20% off y Plan Zeta cero interés",
-   "comercio": "Masonline",
-   "rubro": "supermercados",
-   "porcentaje": 20.0,
-   "emisores": [
-    "naranjax"
-   ],
-   "tipos_tarjeta": [
-    "credito"
-   ],
-   "canales": [
-    "online"
-   ],
-   "url": "https://www.naranjax.com/promociones",
-   "_faltas": 1
-  },
-  {
    "id": "naranjax:masonline-20pcdescuento-d0123456-naranjax",
    "fuente": "naranjax",
-   "titulo": "20% off y Plan Zeta cero interés en Masonline",
+   "titulo": "20% off y Plan Zeta cero interés en Masonline.com",
    "comercio": "Masonline",
    "rubro": "supermercados",
    "porcentaje": 20.0,
@@ -9244,49 +10644,6 @@
    "url": "https://www.naranjax.com/"
   },
   {
-   "id": "naranjax:megatone-online-p18ccuotas-d-naranjax",
-   "fuente": "naranjax",
-   "titulo": "Hasta 18 cuotas cero interés en Megatone Online",
-   "comercio": "Megatone Online",
-   "rubro": "electro",
-   "tipo": "cuotas",
-   "cuotas_sin_interes": 18,
-   "emisores": [
-    "naranjax"
-   ],
-   "tipos_tarjeta": [
-    "credito"
-   ],
-   "canales": [
-    "online"
-   ],
-   "url": "https://www.naranjax.com/promociones",
-   "condiciones": "Black friday",
-   "_faltas": 1
-  },
-  {
-   "id": "naranjax:megatone-p18ccuotas-d-naranjax",
-   "fuente": "naranjax",
-   "titulo": "Hasta 18 cuotas cero interés en Megatone",
-   "comercio": "Megatone",
-   "rubro": "electro",
-   "tipo": "cuotas",
-   "cuotas_sin_interes": 18,
-   "emisores": [
-    "naranjax"
-   ],
-   "tipos_tarjeta": [
-    "credito"
-   ],
-   "canales": [
-    "presencial",
-    "online"
-   ],
-   "url": "https://www.naranjax.com/promociones",
-   "condiciones": "Black friday",
-   "_faltas": 1
-  },
-  {
    "id": "naranjax:megatone-p18ccuotas-d0123456-naranjax",
    "fuente": "naranjax",
    "titulo": "Hasta 18 cuotas cero interés en Megatone",
@@ -9313,51 +10670,7 @@
     "presencial",
     "online"
    ],
-   "url": "https://www.naranjax.com/promociones",
-   "condiciones": "Black friday"
-  },
-  {
-   "id": "naranjax:naldo-online-p18ccuotas-d-naranjax",
-   "fuente": "naranjax",
-   "titulo": "Hasta 18 cuotas cero interés en Naldo Online",
-   "comercio": "Naldo Online",
-   "rubro": "electro",
-   "tipo": "cuotas",
-   "cuotas_sin_interes": 18,
-   "emisores": [
-    "naranjax"
-   ],
-   "tipos_tarjeta": [
-    "credito"
-   ],
-   "canales": [
-    "online"
-   ],
-   "url": "https://www.naranjax.com/promociones",
-   "condiciones": "Black friday",
-   "_faltas": 1
-  },
-  {
-   "id": "naranjax:naldo-p18ccuotas-d-naranjax",
-   "fuente": "naranjax",
-   "titulo": "Hasta 18 cuotas cero interés en Naldo",
-   "comercio": "Naldo",
-   "rubro": "electro",
-   "tipo": "cuotas",
-   "cuotas_sin_interes": 18,
-   "emisores": [
-    "naranjax"
-   ],
-   "tipos_tarjeta": [
-    "credito"
-   ],
-   "canales": [
-    "presencial",
-    "online"
-   ],
-   "url": "https://www.naranjax.com/promociones",
-   "condiciones": "Black friday",
-   "_faltas": 1
+   "url": "https://www.naranjax.com/promociones"
   },
   {
    "id": "naranjax:naldo-p18ccuotas-d0123456-naranjax",
@@ -9386,30 +10699,7 @@
     "presencial",
     "online"
    ],
-   "url": "https://www.naranjax.com/promociones",
-   "condiciones": "Black friday"
-  },
-  {
-   "id": "naranjax:on-city-p18ccuotas-d-naranjax",
-   "fuente": "naranjax",
-   "titulo": "Hasta 18 cuotas cero interés en On City",
-   "comercio": "On City",
-   "rubro": "electro",
-   "tipo": "cuotas",
-   "cuotas_sin_interes": 18,
-   "emisores": [
-    "naranjax"
-   ],
-   "tipos_tarjeta": [
-    "credito"
-   ],
-   "canales": [
-    "presencial",
-    "online"
-   ],
-   "url": "https://www.naranjax.com/promociones",
-   "condiciones": "Black friday",
-   "_faltas": 1
+   "url": "https://www.naranjax.com/promociones"
   },
   {
    "id": "naranjax:on-city-p18ccuotas-d0123456-naranjax",
@@ -9438,17 +10728,25 @@
     "presencial",
     "online"
    ],
-   "url": "https://www.naranjax.com/promociones",
-   "condiciones": "Black friday"
+   "url": "https://www.naranjax.com/promociones"
   },
   {
-   "id": "naranjax:piero-p14ccuotas-d-naranjax",
+   "id": "naranjax:oscar-barbieri-p14ccuotas-d0123456-naranjax",
    "fuente": "naranjax",
-   "titulo": "Hasta 14 cuotas cero interés en Piero",
-   "comercio": "Piero",
-   "rubro": "hogar",
+   "titulo": "Hasta 14 cuotas cero interés en Oscar Barbieri",
+   "comercio": "Oscar Barbieri",
+   "rubro": "electro",
    "tipo": "cuotas",
    "cuotas_sin_interes": 14,
+   "dias": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
    "emisores": [
     "naranjax"
    ],
@@ -9459,8 +10757,7 @@
     "presencial",
     "online"
    ],
-   "url": "https://www.naranjax.com/promociones",
-   "_faltas": 1
+   "url": "https://www.naranjax.com/promociones"
   },
   {
    "id": "naranjax:piero-p14ccuotas-d0123456-naranjax",
@@ -9492,27 +10789,6 @@
    "url": "https://www.naranjax.com/promociones"
   },
   {
-   "id": "naranjax:plusmar-10p6cdescuento-d-naranjax",
-   "fuente": "naranjax",
-   "titulo": "Hasta 10% off y 6 cuotas cero interés en Plusmar",
-   "comercio": "Plusmar",
-   "rubro": "transporte",
-   "porcentaje": 10.0,
-   "cuotas_sin_interes": 6,
-   "emisores": [
-    "naranjax"
-   ],
-   "tipos_tarjeta": [
-    "credito"
-   ],
-   "canales": [
-    "presencial",
-    "online"
-   ],
-   "url": "https://www.naranjax.com/promociones",
-   "_faltas": 1
-  },
-  {
    "id": "naranjax:plusmar-10p6cdescuento-d0123456-naranjax",
    "fuente": "naranjax",
    "titulo": "Hasta 10% off y 6 cuotas cero interés en Plusmar",
@@ -9529,26 +10805,6 @@
     5,
     6
    ],
-   "emisores": [
-    "naranjax"
-   ],
-   "tipos_tarjeta": [
-    "credito"
-   ],
-   "canales": [
-    "presencial",
-    "online"
-   ],
-   "url": "https://www.naranjax.com/promociones"
-  },
-  {
-   "id": "naranjax:punto-deportivo-p8ccuotas-d-naranjax",
-   "fuente": "naranjax",
-   "titulo": "8 cuotas cero interés en Punto Deportivo",
-   "comercio": "Punto Deportivo",
-   "rubro": "deportes",
-   "tipo": "cuotas",
-   "cuotas_sin_interes": 8,
    "emisores": [
     "naranjax"
    ],
@@ -9592,27 +10848,6 @@
    "url": "https://www.naranjax.com/promociones"
   },
   {
-   "id": "naranjax:rosen-p14ccuotas-d-naranjax",
-   "fuente": "naranjax",
-   "titulo": "Hasta 14 cuotas cero interés en Rosen",
-   "comercio": "Rosen",
-   "rubro": "hogar",
-   "tipo": "cuotas",
-   "cuotas_sin_interes": 14,
-   "emisores": [
-    "naranjax"
-   ],
-   "tipos_tarjeta": [
-    "credito"
-   ],
-   "canales": [
-    "presencial",
-    "online"
-   ],
-   "url": "https://www.naranjax.com/promociones",
-   "_faltas": 1
-  },
-  {
    "id": "naranjax:rosen-p14ccuotas-d0123456-naranjax",
    "fuente": "naranjax",
    "titulo": "Hasta 14 cuotas cero interés en Rosen",
@@ -9642,13 +10877,22 @@
    "url": "https://www.naranjax.com/promociones"
   },
   {
-   "id": "naranjax:selu-len-sa-p5ccuotas-d-naranjax",
+   "id": "naranjax:selu-len-sa-p5ccuotas-d0123456-naranjax",
    "fuente": "naranjax",
-   "titulo": "Hasta 5 cuotas cero interés en Selú",
+   "titulo": "Hasta 5 cuotas cero interés en Selu",
    "comercio": "Selu Len Sa.",
    "rubro": "indumentaria",
    "tipo": "cuotas",
    "cuotas_sin_interes": 5,
+   "dias": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
    "emisores": [
     "naranjax"
    ],
@@ -9659,9 +10903,7 @@
     "presencial",
     "online"
    ],
-   "url": "https://www.naranjax.com/promociones",
-   "condiciones": "Black friday",
-   "_faltas": 1
+   "url": "https://www.naranjax.com/promociones"
   },
   {
    "id": "naranjax:selu-p5ccuotas-d0123456-naranjax",
@@ -9691,7 +10933,8 @@
     "online"
    ],
    "url": "https://www.naranjax.com/promociones",
-   "condiciones": "Black friday"
+   "condiciones": "Black friday",
+   "_faltas": 1
   },
   {
    "id": "naranjax:seven-sport-20p6cdescuento-d-naranjax",
@@ -9711,8 +10954,7 @@
     "presencial",
     "online"
    ],
-   "url": "https://www.naranjax.com/promociones",
-   "condiciones": "Días seleccionados, Especial"
+   "url": "https://www.naranjax.com/promociones"
   },
   {
    "id": "naranjax:shopgallery-10p9cdescuento-d1-naranjax",
@@ -9756,28 +10998,7 @@
     "online"
    ],
    "url": "https://www.naranjax.com/promociones",
-   "condiciones": "Días seleccionados"
-  },
-  {
-   "id": "naranjax:simmons-p18ccuotas-d-naranjax",
-   "fuente": "naranjax",
-   "titulo": "Hasta 18 cuotas cero interés en Simmons",
-   "comercio": "Simmons",
-   "rubro": "hogar",
-   "tipo": "cuotas",
-   "cuotas_sin_interes": 18,
-   "emisores": [
-    "naranjax"
-   ],
-   "tipos_tarjeta": [
-    "credito"
-   ],
-   "canales": [
-    "presencial",
-    "online"
-   ],
-   "url": "https://www.naranjax.com/promociones",
-   "condiciones": "Black friday",
+   "condiciones": "Días seleccionados",
    "_faltas": 1
   },
   {
@@ -9807,29 +11028,7 @@
     "presencial",
     "online"
    ],
-   "url": "https://www.naranjax.com/promociones",
-   "condiciones": "Black friday"
-  },
-  {
-   "id": "naranjax:suavegom-p14ccuotas-d-naranjax",
-   "fuente": "naranjax",
-   "titulo": "Hasta 14 cuotas cero interés en Suavegom",
-   "comercio": "Suavegom",
-   "rubro": "hogar",
-   "tipo": "cuotas",
-   "cuotas_sin_interes": 14,
-   "emisores": [
-    "naranjax"
-   ],
-   "tipos_tarjeta": [
-    "credito"
-   ],
-   "canales": [
-    "presencial",
-    "online"
-   ],
-   "url": "https://www.naranjax.com/promociones",
-   "_faltas": 1
+   "url": "https://www.naranjax.com/promociones"
   },
   {
    "id": "naranjax:suavegom-p14ccuotas-d0123456-naranjax",
@@ -9861,13 +11060,13 @@
    "url": "https://www.naranjax.com/promociones"
   },
   {
-   "id": "naranjax:suavestar-p14ccuotas-d-naranjax",
+   "id": "naranjax:sweet-p5ccuotas-d-naranjax",
    "fuente": "naranjax",
-   "titulo": "Hasta 14 cuotas cero interés en Suavestar",
-   "comercio": "Suavestar",
-   "rubro": "hogar",
+   "titulo": "Hasta 5 cuotas cero interés en Sweet",
+   "comercio": "Sweet",
+   "rubro": "indumentaria",
    "tipo": "cuotas",
-   "cuotas_sin_interes": 14,
+   "cuotas_sin_interes": 5,
    "emisores": [
     "naranjax"
    ],
@@ -9878,8 +11077,7 @@
     "presencial",
     "online"
    ],
-   "url": "https://www.naranjax.com/promociones",
-   "_faltas": 1
+   "url": "https://www.naranjax.com/promociones"
   },
   {
    "id": "naranjax:tecno-compro-p14ccuotas-d0123456-naranjax",
@@ -9909,52 +11107,13 @@
     "online"
    ],
    "url": "https://www.naranjax.com/promociones",
-   "condiciones": "Black friday"
-  },
-  {
-   "id": "naranjax:vaypol-p5ccuotas-d-naranjax",
-   "fuente": "naranjax",
-   "titulo": "Hasta 5 cuotas cero interés en Vaypol",
-   "comercio": "Vaypol",
-   "rubro": "deportes",
-   "tipo": "cuotas",
-   "cuotas_sin_interes": 5,
-   "emisores": [
-    "naranjax"
-   ],
-   "tipos_tarjeta": [
-    "credito"
-   ],
-   "canales": [
-    "presencial",
-    "online"
-   ],
-   "url": "https://www.naranjax.com/promociones",
-   "_faltas": 1
-  },
-  {
-   "id": "naranjax:vea-20pcdescuento-d-naranjax",
-   "fuente": "naranjax",
-   "titulo": "20% off y Plan Zeta cero interés",
-   "comercio": "Vea",
-   "rubro": "supermercados",
-   "porcentaje": 20.0,
-   "emisores": [
-    "naranjax"
-   ],
-   "tipos_tarjeta": [
-    "credito"
-   ],
-   "canales": [
-    "online"
-   ],
-   "url": "https://www.naranjax.com/promociones",
+   "condiciones": "Black friday",
    "_faltas": 1
   },
   {
    "id": "naranjax:vea-20pcdescuento-d0123456-naranjax",
    "fuente": "naranjax",
-   "titulo": "20% off y Plan Zeta cero interés en Vea",
+   "titulo": "20% off y Plan Zeta cero interés en Vea.com.ar",
    "comercio": "Vea",
    "rubro": "supermercados",
    "porcentaje": 20.0,
@@ -10006,48 +11165,6 @@
     "online"
    ],
    "url": "https://www.naranjax.com/promociones"
-  },
-  {
-   "id": "naranjax:viajes-naranjax-p12ccuotas-d-naranjax",
-   "fuente": "naranjax",
-   "titulo": "Hasta 12 cuotas cero interés en Viajes Naranja X",
-   "comercio": "Viajes Naranjax",
-   "rubro": "turismo",
-   "tipo": "cuotas",
-   "cuotas_sin_interes": 12,
-   "emisores": [
-    "naranjax"
-   ],
-   "tipos_tarjeta": [
-    "credito"
-   ],
-   "canales": [
-    "presencial",
-    "online"
-   ],
-   "url": "https://www.naranjax.com/promociones",
-   "_faltas": 1
-  },
-  {
-   "id": "naranjax:zenit-10p6cdescuento-d-naranjax",
-   "fuente": "naranjax",
-   "titulo": "10% off y 6 cuotas cero interés en Zenit",
-   "comercio": "Zenit",
-   "rubro": "indumentaria",
-   "porcentaje": 10.0,
-   "cuotas_sin_interes": 6,
-   "emisores": [
-    "naranjax"
-   ],
-   "tipos_tarjeta": [
-    "credito"
-   ],
-   "canales": [
-    "presencial",
-    "online"
-   ],
-   "url": "https://www.naranjax.com/promociones",
-   "_faltas": 1
   },
   {
    "id": "osde:arredo-20p3cdescuento-d-mercadopago-modo",
@@ -10964,9 +12081,49 @@
    "verificada": true
   },
   {
+   "id": "supervielle:adidas-factory-p6ccuotas-d-supervielle",
+   "fuente": "supervielle",
+   "titulo": "6 cuotas sin interés en Adidas Factory",
+   "comercio": "Adidas Factory",
+   "rubro": "deportes",
+   "tipo": "cuotas",
+   "cuotas_sin_interes": 6,
+   "emisores": [
+    "supervielle"
+   ],
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "url": "https://www.supervielle.com.ar/",
+   "condiciones": "Con tarjeta de crédito Supervielle."
+  },
+  {
+   "id": "supervielle:aerolineas-argentinas-p12ccuotas-d-supervielle",
+   "fuente": "supervielle",
+   "titulo": "12 cuotas sin interés en Aerolíneas Argentinas",
+   "comercio": "Aerolíneas Argentinas",
+   "rubro": "turismo",
+   "tipo": "cuotas",
+   "cuotas_sin_interes": 12,
+   "emisores": [
+    "supervielle"
+   ],
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "canales": [
+    "online"
+   ],
+   "url": "https://www.supervielle.com.ar/",
+   "condiciones": "Viajá con Aerolíneas Argentinas en cuotas sin interés."
+  },
+  {
    "id": "supervielle:aerolineas-argentinas-p6ccuotas-d-supervielle",
    "fuente": "supervielle",
-   "titulo": "Aerolíneas Argentinas - 6 cuotas sin interés",
+   "titulo": "6 Cuotas sin interés en Aerolíneas Argentinas",
    "comercio": "Aerolíneas Argentinas",
    "rubro": "turismo",
    "tipo": "cuotas",
@@ -10986,13 +12143,13 @@
     "presencial"
    ],
    "url": "https://www.supervielle.com.ar/personas/beneficios/aerolineas-argentinas-plus",
-   "condiciones": "Aplica a pagos con tarjetas de crédito Supervielle Visa y Mastercard.",
+   "condiciones": "6 cuotas sin interés con Tarjetas Supervielle de Crédito Visa y Mastercard en Aerolíneas Argentinas.",
    "verificada": true
   },
   {
    "id": "supervielle:alta-vista-wines-30p3cdescuento-d0123456-modo-supervielle",
    "fuente": "supervielle",
-   "titulo": "Alta Vista Wines con MODO",
+   "titulo": "Alta Vista Wines con MODO 30% y 3 cuotas",
    "comercio": "Alta Vista Wines",
    "rubro": "gastronomia",
    "porcentaje": 30.0,
@@ -11009,6 +12166,7 @@
    "vigencia_desde": "2026-12-01",
    "vigencia_hasta": "2027-03-31",
    "tope_monto": 30000.0,
+   "tope_periodo": "vigencia",
    "emisores": [
     "supervielle"
    ],
@@ -11021,13 +12179,16 @@
    "segmentos": [
     "identité"
    ],
+   "canales": [
+    "presencial"
+   ],
    "url": "https://www.supervielle.com.ar/personas/beneficios",
    "condiciones": "Exclusivo Identité"
   },
   {
    "id": "supervielle:altocedro-30p3cdescuento-d0123456-modo-supervielle",
    "fuente": "supervielle",
-   "titulo": "Altocedro con MODO",
+   "titulo": "Altocedro con MODO 30% y 3 cuotas",
    "comercio": "Altocedro",
    "rubro": "gastronomia",
    "porcentaje": 30.0,
@@ -11044,6 +12205,7 @@
    "vigencia_desde": "2026-12-01",
    "vigencia_hasta": "2027-03-31",
    "tope_monto": 30000.0,
+   "tope_periodo": "vigencia",
    "emisores": [
     "supervielle"
    ],
@@ -11056,13 +12218,16 @@
    "segmentos": [
     "identité"
    ],
+   "canales": [
+    "presencial"
+   ],
    "url": "https://www.supervielle.com.ar/personas/beneficios",
    "condiciones": "Exclusivo Identité"
   },
   {
    "id": "supervielle:anaia-wines-30p3cdescuento-d0123456-modo-supervielle",
    "fuente": "supervielle",
-   "titulo": "Anaia Wines con MODO",
+   "titulo": "Anaia Wines con MODO 30% y 3 cuotas",
    "comercio": "Anaia Wines",
    "rubro": "gastronomia",
    "porcentaje": 30.0,
@@ -11079,6 +12244,7 @@
    "vigencia_desde": "2026-12-01",
    "vigencia_hasta": "2027-03-31",
    "tope_monto": 30000.0,
+   "tope_periodo": "vigencia",
    "emisores": [
     "supervielle"
    ],
@@ -11091,13 +12257,16 @@
    "segmentos": [
     "identité"
    ],
+   "canales": [
+    "presencial"
+   ],
    "url": "https://www.supervielle.com.ar/personas/beneficios",
    "condiciones": "Exclusivo Identité"
   },
   {
    "id": "supervielle:angelica-cocina-maestra-30p3cdescuento-d0123456-modo-supervielle",
    "fuente": "supervielle",
-   "titulo": "Angélica Cocina Maestra con MODO",
+   "titulo": "Angélica Cocina Maestra con MODO 30% y 3 cuotas",
    "comercio": "Angélica Cocina Maestra",
    "rubro": "gastronomia",
    "porcentaje": 30.0,
@@ -11114,6 +12283,7 @@
    "vigencia_desde": "2026-12-01",
    "vigencia_hasta": "2027-03-31",
    "tope_monto": 30000.0,
+   "tope_periodo": "vigencia",
    "emisores": [
     "supervielle"
    ],
@@ -11126,14 +12296,18 @@
    "segmentos": [
     "identité"
    ],
+   "canales": [
+    "presencial"
+   ],
    "url": "https://www.supervielle.com.ar/personas/beneficios",
    "condiciones": "Exclusivo Identité"
   },
   {
    "id": "supervielle:autoshop-15pcdescuento-d345-modo-supervielle",
    "fuente": "supervielle",
-   "titulo": "Autoshop con MODO",
+   "titulo": "Autoshop con MODO 15% de ahorro",
    "comercio": "Autoshop",
+   "rubro": "transporte",
    "porcentaje": 15.0,
    "dias": [
     3,
@@ -11143,6 +12317,7 @@
    "vigencia_desde": "2026-11-05",
    "vigencia_hasta": "2026-12-31",
    "tope_monto": 15000.0,
+   "tope_periodo": "vigencia",
    "emisores": [
     "supervielle"
    ],
@@ -11153,13 +12328,17 @@
    "billeteras": [
     "modo"
    ],
+   "canales": [
+    "presencial"
+   ],
    "url": "https://www.supervielle.com.ar/personas/beneficios"
   },
   {
    "id": "supervielle:autoshop-p12ccuotas-d0123456-supervielle",
    "fuente": "supervielle",
-   "titulo": "Autoshop",
+   "titulo": "Autoshop 12 cuotas sin interés",
    "comercio": "Autoshop",
+   "rubro": "transporte",
    "tipo": "cuotas",
    "cuotas_sin_interes": 12,
    "dias": [
@@ -11178,14 +12357,38 @@
    ],
    "tipos_tarjeta": [
     "credito"
+   ],
+   "canales": [
+    "presencial"
    ],
    "url": "https://www.supervielle.com.ar/personas/beneficios"
   },
   {
+   "id": "supervielle:blaisten-p6ccuotas-d-supervielle",
+   "fuente": "supervielle",
+   "titulo": "Hasta 6 cuotas sin interés en Blaisten",
+   "comercio": "Blaisten",
+   "rubro": "hogar",
+   "tipo": "cuotas",
+   "cuotas_sin_interes": 6,
+   "emisores": [
+    "supervielle"
+   ],
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "url": "https://www.supervielle.com.ar/",
+   "condiciones": "Remodelá tu casa con Blaisten."
+  },
+  {
    "id": "supervielle:bridgestone-p12ccuotas-d0123456-supervielle",
    "fuente": "supervielle",
-   "titulo": "Bridgestone",
+   "titulo": "Bridgestone 12 cuotas sin interés",
    "comercio": "Bridgestone",
+   "rubro": "transporte",
    "tipo": "cuotas",
    "cuotas_sin_interes": 12,
    "dias": [
@@ -11204,13 +12407,16 @@
    ],
    "tipos_tarjeta": [
     "credito"
+   ],
+   "canales": [
+    "presencial"
    ],
    "url": "https://www.supervielle.com.ar/personas/beneficios"
   },
   {
    "id": "supervielle:casa-vigil-30p3cdescuento-d0123456-modo-supervielle",
    "fuente": "supervielle",
-   "titulo": "Casa Vigil con MODO",
+   "titulo": "Casa Vigil con MODO 30% y 3 cuotas",
    "comercio": "Casa Vigil",
    "rubro": "gastronomia",
    "porcentaje": 30.0,
@@ -11227,6 +12433,7 @@
    "vigencia_desde": "2026-12-01",
    "vigencia_hasta": "2027-03-31",
    "tope_monto": 30000.0,
+   "tope_periodo": "vigencia",
    "emisores": [
     "supervielle"
    ],
@@ -11239,13 +12446,16 @@
    "segmentos": [
     "identité"
    ],
+   "canales": [
+    "presencial"
+   ],
    "url": "https://www.supervielle.com.ar/personas/beneficios",
    "condiciones": "Exclusivo Identité"
   },
   {
    "id": "supervielle:casa-vigil-wine-club-30p3cdescuento-d0123456-modo-supervielle",
    "fuente": "supervielle",
-   "titulo": "Casa Vigil Wine Club con MODO",
+   "titulo": "Casa Vigil Wine Club con MODO 30% y 3 cuotas",
    "comercio": "Casa Vigil Wine Club",
    "rubro": "gastronomia",
    "porcentaje": 30.0,
@@ -11262,6 +12472,7 @@
    "vigencia_desde": "2026-12-01",
    "vigencia_hasta": "2027-03-31",
    "tope_monto": 30000.0,
+   "tope_periodo": "vigencia",
    "emisores": [
     "supervielle"
    ],
@@ -11274,13 +12485,16 @@
    "segmentos": [
     "identité"
    ],
+   "canales": [
+    "presencial"
+   ],
    "url": "https://www.supervielle.com.ar/personas/beneficios",
    "condiciones": "Exclusivo Identité"
   },
   {
    "id": "supervielle:comercios-adheridos-20pcdescuento-d1-supervielle",
    "fuente": "supervielle",
-   "titulo": "20% de descuento los martes en supermercados y farmacias",
+   "titulo": "Descuento en supermercados y farmacias",
    "comercio": "Comercios adheridos",
    "rubro": "supermercados",
    "porcentaje": 20.0,
@@ -11290,30 +12504,65 @@
    "emisores": [
     "supervielle"
    ],
+   "canales": [
+    "presencial"
+   ],
    "url": "https://www.supervielle.com.ar/",
-   "condiciones": "20% de descuento los martes en compras en supermercados y farmacias con tarjetas Supervielle."
+   "condiciones": "20% de descuento los días martes en supermercados y farmacias."
   },
   {
-   "id": "supervielle:comercios-adheridos-p6ccuotas-d-supervielle",
+   "id": "supervielle:comercios-adheridos-30pcdescuento-d3456-supervielle",
    "fuente": "supervielle",
-   "titulo": "Hasta 3 y 6 cuotas en préstamos personales",
+   "titulo": "30% de ahorro en restaurantes adheridos",
    "comercio": "Comercios adheridos",
-   "tipo": "cuotas",
-   "cuotas_sin_interes": 6,
+   "rubro": "gastronomia",
+   "porcentaje": 30.0,
+   "dias": [
+    3,
+    4,
+    5,
+    6
+   ],
    "emisores": [
     "supervielle"
    ],
+   "segmentos": [
+    "identité"
+   ],
    "canales": [
-    "online"
+    "presencial"
    ],
    "url": "https://www.supervielle.com.ar/",
-   "condiciones": "¡Ahora también en 3 y 6 cuotas! Por la App Supervielle u Online Banking",
-   "_faltas": 1
+   "condiciones": "De jueves a domingos. Exclusivo clientes Identité."
+  },
+  {
+   "id": "supervielle:comercios-adheridos-p3ccuotas-d-modo-supervielle",
+   "fuente": "supervielle",
+   "titulo": "3 Cuotas sin interes en Supermercados",
+   "comercio": "Comercios adheridos",
+   "rubro": "supermercados",
+   "tipo": "cuotas",
+   "cuotas_sin_interes": 3,
+   "vigencia_hasta": "2026-12-31",
+   "emisores": [
+    "supervielle"
+   ],
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "billeteras": [
+    "modo"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "url": "https://www.supervielle.com.ar/personas/beneficios",
+   "condiciones": "Pagando con crédito Tarjeta física, NFC o MODO. Sin tope de reintegro."
   },
   {
    "id": "supervielle:corazon-de-lunlunta-30p3cdescuento-d0123456-modo-supervielle",
    "fuente": "supervielle",
-   "titulo": "Corazón de Lunlunta con MODO",
+   "titulo": "Corazón de Lunlunta con MODO 30% y 3 cuotas",
    "comercio": "Corazón de Lunlunta",
    "rubro": "gastronomia",
    "porcentaje": 30.0,
@@ -11330,6 +12579,7 @@
    "vigencia_desde": "2026-12-01",
    "vigencia_hasta": "2027-03-31",
    "tope_monto": 30000.0,
+   "tope_periodo": "vigencia",
    "emisores": [
     "supervielle"
    ],
@@ -11342,13 +12592,16 @@
    "segmentos": [
     "identité"
    ],
+   "canales": [
+    "presencial"
+   ],
    "url": "https://www.supervielle.com.ar/personas/beneficios",
    "condiciones": "Exclusivo Identité"
   },
   {
    "id": "supervielle:cruzat-30p3cdescuento-d0123456-modo-supervielle",
    "fuente": "supervielle",
-   "titulo": "Cruzat con MODO",
+   "titulo": "Cruzat con MODO 30% y 3 cuotas",
    "comercio": "Cruzat",
    "rubro": "gastronomia",
    "porcentaje": 30.0,
@@ -11365,6 +12618,7 @@
    "vigencia_desde": "2026-12-01",
    "vigencia_hasta": "2027-03-31",
    "tope_monto": 30000.0,
+   "tope_periodo": "vigencia",
    "emisores": [
     "supervielle"
    ],
@@ -11377,14 +12631,18 @@
    "segmentos": [
     "identité"
    ],
+   "canales": [
+    "presencial"
+   ],
    "url": "https://www.supervielle.com.ar/personas/beneficios",
    "condiciones": "Exclusivo Identité"
   },
   {
    "id": "supervielle:daytona-p12ccuotas-d0123456-supervielle",
    "fuente": "supervielle",
-   "titulo": "Daytona",
+   "titulo": "Daytona 12 cuotas sin interés",
    "comercio": "Daytona",
+   "rubro": "transporte",
    "tipo": "cuotas",
    "cuotas_sin_interes": 12,
    "dias": [
@@ -11403,6 +12661,9 @@
    ],
    "tipos_tarjeta": [
     "credito"
+   ],
+   "canales": [
+    "presencial"
    ],
    "url": "https://www.supervielle.com.ar/personas/beneficios"
   },
@@ -11424,13 +12685,12 @@
     "presencial"
    ],
    "url": "https://www.supervielle.com.ar/",
-   "condiciones": "Con tu Tarjeta Supervielle de crédito",
-   "_faltas": 1
+   "condiciones": "Con tarjeta de crédito Supervielle."
   },
   {
    "id": "supervielle:domaine-bousquet-30p3cdescuento-d0123456-modo-supervielle",
    "fuente": "supervielle",
-   "titulo": "Domaine Bousquet con MODO",
+   "titulo": "Domaine Bousquet con MODO 30% y 3 cuotas",
    "comercio": "Domaine Bousquet",
    "rubro": "gastronomia",
    "porcentaje": 30.0,
@@ -11447,6 +12707,7 @@
    "vigencia_desde": "2026-12-01",
    "vigencia_hasta": "2027-03-31",
    "tope_monto": 30000.0,
+   "tope_periodo": "vigencia",
    "emisores": [
     "supervielle"
    ],
@@ -11459,13 +12720,16 @@
    "segmentos": [
     "identité"
    ],
+   "canales": [
+    "presencial"
+   ],
    "url": "https://www.supervielle.com.ar/personas/beneficios",
    "condiciones": "Exclusivo Identité"
   },
   {
    "id": "supervielle:durigutti-30p3cdescuento-d0123456-modo-supervielle",
    "fuente": "supervielle",
-   "titulo": "Durigutti con MODO",
+   "titulo": "Durigutti con MODO 30% y 3 cuotas",
    "comercio": "Durigutti",
    "rubro": "gastronomia",
    "porcentaje": 30.0,
@@ -11482,6 +12746,7 @@
    "vigencia_desde": "2026-12-01",
    "vigencia_hasta": "2027-03-31",
    "tope_monto": 30000.0,
+   "tope_periodo": "vigencia",
    "emisores": [
     "supervielle"
    ],
@@ -11494,13 +12759,16 @@
    "segmentos": [
     "identité"
    ],
+   "canales": [
+    "presencial"
+   ],
    "url": "https://www.supervielle.com.ar/personas/beneficios",
    "condiciones": "Exclusivo Identité"
   },
   {
    "id": "supervielle:finca-el-paraiso-luigi-bosca-30p3cdescuento-d0123456-modo-supervielle",
    "fuente": "supervielle",
-   "titulo": "Finca El Paraíso (Luigi Bosca) con MODO",
+   "titulo": "Finca El Paraíso (Luigi Bosca) con MODO 30% y 3 cuotas",
    "comercio": "Finca El Paraíso (Luigi Bosca)",
    "rubro": "gastronomia",
    "porcentaje": 30.0,
@@ -11517,6 +12785,7 @@
    "vigencia_desde": "2026-12-01",
    "vigencia_hasta": "2027-03-31",
    "tope_monto": 30000.0,
+   "tope_periodo": "vigencia",
    "emisores": [
     "supervielle"
    ],
@@ -11529,13 +12798,16 @@
    "segmentos": [
     "identité"
    ],
+   "canales": [
+    "presencial"
+   ],
    "url": "https://www.supervielle.com.ar/personas/beneficios",
    "condiciones": "Exclusivo Identité"
   },
   {
    "id": "supervielle:finca-savina-30p3cdescuento-d0123456-modo-supervielle",
    "fuente": "supervielle",
-   "titulo": "Finca Savina con MODO",
+   "titulo": "Finca Savina con MODO 30% y 3 cuotas",
    "comercio": "Finca Savina",
    "rubro": "gastronomia",
    "porcentaje": 30.0,
@@ -11552,6 +12824,7 @@
    "vigencia_desde": "2026-12-01",
    "vigencia_hasta": "2027-03-31",
    "tope_monto": 30000.0,
+   "tope_periodo": "vigencia",
    "emisores": [
     "supervielle"
    ],
@@ -11564,14 +12837,18 @@
    "segmentos": [
     "identité"
    ],
+   "canales": [
+    "presencial"
+   ],
    "url": "https://www.supervielle.com.ar/personas/beneficios",
    "condiciones": "Exclusivo Identité"
   },
   {
    "id": "supervielle:goldstein-p6ccuotas-d0123456-supervielle",
    "fuente": "supervielle",
-   "titulo": "Goldstein",
+   "titulo": "Goldstein 6 cuotas sin interés",
    "comercio": "Goldstein",
+   "rubro": "transporte",
    "tipo": "cuotas",
    "cuotas_sin_interes": 6,
    "dias": [
@@ -11591,13 +12868,17 @@
    "tipos_tarjeta": [
     "credito"
    ],
+   "canales": [
+    "presencial"
+   ],
    "url": "https://www.supervielle.com.ar/personas/beneficios"
   },
   {
    "id": "supervielle:goodyear-p12ccuotas-d0123456-supervielle",
    "fuente": "supervielle",
-   "titulo": "Goodyear",
+   "titulo": "Goodyear 12 cuotas sin interés",
    "comercio": "Goodyear",
+   "rubro": "transporte",
    "tipo": "cuotas",
    "cuotas_sin_interes": 12,
    "dias": [
@@ -11617,12 +12898,15 @@
    "tipos_tarjeta": [
     "credito"
    ],
+   "canales": [
+    "presencial"
+   ],
    "url": "https://www.supervielle.com.ar/personas/beneficios"
   },
   {
    "id": "supervielle:huentala-hotel-wine-shop-30p3cdescuento-d0123456-modo-supervielle",
    "fuente": "supervielle",
-   "titulo": "Huentala Hotel Wine Shop con MODO",
+   "titulo": "Huentala Hotel Wine Shop con MODO 30% y 3 cuotas",
    "comercio": "Huentala Hotel Wine Shop",
    "rubro": "gastronomia",
    "porcentaje": 30.0,
@@ -11639,6 +12923,7 @@
    "vigencia_desde": "2026-12-01",
    "vigencia_hasta": "2027-03-31",
    "tope_monto": 30000.0,
+   "tope_periodo": "vigencia",
    "emisores": [
     "supervielle"
    ],
@@ -11651,13 +12936,16 @@
    "segmentos": [
     "identité"
    ],
+   "canales": [
+    "presencial"
+   ],
    "url": "https://www.supervielle.com.ar/personas/beneficios",
    "condiciones": "Exclusivo Identité"
   },
   {
    "id": "supervielle:huentala-wines-30p3cdescuento-d0123456-modo-supervielle",
    "fuente": "supervielle",
-   "titulo": "Huentala Wines con MODO",
+   "titulo": "Huentala Wines con MODO 30% y 3 cuotas",
    "comercio": "Huentala Wines",
    "rubro": "gastronomia",
    "porcentaje": 30.0,
@@ -11674,6 +12962,7 @@
    "vigencia_desde": "2026-12-01",
    "vigencia_hasta": "2027-03-31",
    "tope_monto": 30000.0,
+   "tope_periodo": "vigencia",
    "emisores": [
     "supervielle"
    ],
@@ -11686,13 +12975,16 @@
    "segmentos": [
     "identité"
    ],
+   "canales": [
+    "presencial"
+   ],
    "url": "https://www.supervielle.com.ar/personas/beneficios",
    "condiciones": "Exclusivo Identité"
   },
   {
    "id": "supervielle:kiehls-p9ccuotas-d0123456-supervielle",
    "fuente": "supervielle",
-   "titulo": "Kiehl's",
+   "titulo": "Kiehl's 9 cuotas sin interés",
    "comercio": "Kiehl's",
    "rubro": "salud_belleza",
    "tipo": "cuotas",
@@ -11714,12 +13006,15 @@
    "tipos_tarjeta": [
     "credito"
    ],
+   "canales": [
+    "presencial"
+   ],
    "url": "https://www.supervielle.com.ar/personas/beneficios"
   },
   {
    "id": "supervielle:la-azul-casa-de-huespedes-30p3cdescuento-d0123456-modo-supervielle",
    "fuente": "supervielle",
-   "titulo": "La Azul Casa de Huéspedes con MODO",
+   "titulo": "La Azul Casa de Huéspedes con MODO 30% y 3 cuotas",
    "comercio": "La Azul Casa de Huéspedes",
    "rubro": "gastronomia",
    "porcentaje": 30.0,
@@ -11736,6 +13031,7 @@
    "vigencia_desde": "2026-12-01",
    "vigencia_hasta": "2027-03-31",
    "tope_monto": 30000.0,
+   "tope_periodo": "vigencia",
    "emisores": [
     "supervielle"
    ],
@@ -11748,13 +13044,16 @@
    "segmentos": [
     "identité"
    ],
+   "canales": [
+    "presencial"
+   ],
    "url": "https://www.supervielle.com.ar/personas/beneficios",
    "condiciones": "Exclusivo Identité"
   },
   {
    "id": "supervielle:lancome-p9ccuotas-d0123456-supervielle",
    "fuente": "supervielle",
-   "titulo": "Lancome",
+   "titulo": "Lancome 9 cuotas sin interés",
    "comercio": "Lancome",
    "rubro": "salud_belleza",
    "tipo": "cuotas",
@@ -11776,6 +13075,9 @@
    "tipos_tarjeta": [
     "credito"
    ],
+   "canales": [
+    "presencial"
+   ],
    "url": "https://www.supervielle.com.ar/personas/beneficios"
   },
   {
@@ -11789,7 +13091,8 @@
     "supervielle"
    ],
    "url": "https://www.supervielle.com.ar/",
-   "condiciones": "Hasta 12 cuotas sin interés en la Tienda Supervielle de Mercado Libre."
+   "condiciones": "Hasta 12 cuotas sin interés en la Tienda Supervielle de Mercado Libre.",
+   "_faltas": 1
   },
   {
    "id": "supervielle:mercado-libre-p12ccuotas-d3-supervielle",
@@ -11805,10 +13108,6 @@
    "emisores": [
     "supervielle"
    ],
-   "redes": [
-    "visa",
-    "mastercard"
-   ],
    "tipos_tarjeta": [
     "credito"
    ],
@@ -11816,28 +13115,7 @@
     "online"
    ],
    "url": "https://www.supervielle.com.ar/",
-   "condiciones": "Hasta 12 cuotas sin interés en Tienda Oficial Supervielle de Mercado Libre los jueves con tarjetas Visa y Mastercard."
-  },
-  {
-   "id": "supervielle:outlet-adidas-factory-p6ccuotas-d-supervielle",
-   "fuente": "supervielle",
-   "titulo": "6 cuotas en Outlet Adidas Factory",
-   "comercio": "Outlet Adidas Factory",
-   "rubro": "indumentaria",
-   "tipo": "cuotas",
-   "cuotas_sin_interes": 6,
-   "emisores": [
-    "supervielle"
-   ],
-   "tipos_tarjeta": [
-    "credito"
-   ],
-   "canales": [
-    "presencial"
-   ],
-   "url": "https://www.supervielle.com.ar/",
-   "condiciones": "Con tu Tarjeta Supervielle de crédito",
-   "_faltas": 1
+   "condiciones": "Los jueves en Tienda Oficial Supervielle con tarjetas Visa y Mastercard."
   },
   {
    "id": "supervielle:shell-10pcdescuento-d6-modo-supervielle",
@@ -11865,13 +13143,31 @@
     "presencial"
    ],
    "url": "https://www.supervielle.com.ar/",
-   "condiciones": "10% de ahorro en Shell los domingos pagando con débito con MODO. Exclusivo organizadores SuperFamilia."
+   "condiciones": "Los domingos con débito y MODO. Exclusivo organizadores SuperFamilia."
+  },
+  {
+   "id": "supervielle:tienda-supervielle-de-mercado-libre-p12ccuotas-d-supervielle",
+   "fuente": "supervielle",
+   "titulo": "Hasta 12 Cuotas en Tienda Supervielle de Mercado Libre",
+   "comercio": "Tienda Supervielle de Mercado Libre",
+   "rubro": "electro",
+   "tipo": "cuotas",
+   "cuotas_sin_interes": 12,
+   "emisores": [
+    "supervielle"
+   ],
+   "canales": [
+    "online"
+   ],
+   "url": "https://www.supervielle.com.ar/",
+   "condiciones": "Hasta 12 cuotas sin interés en Tienda Supervielle de Mercado Libre."
   },
   {
    "id": "supervielle:yudica-neumaticos-p12ccuotas-d0123456-supervielle",
    "fuente": "supervielle",
-   "titulo": "Yúdica Neumáticos",
+   "titulo": "Yúdica Neumáticos 12 cuotas sin interés",
    "comercio": "Yúdica Neumáticos",
+   "rubro": "transporte",
    "tipo": "cuotas",
    "cuotas_sin_interes": 12,
    "dias": [
@@ -11890,6 +13186,9 @@
    ],
    "tipos_tarjeta": [
     "credito"
+   ],
+   "canales": [
+    "presencial"
    ],
    "url": "https://www.supervielle.com.ar/personas/beneficios"
   },
@@ -11929,8 +13228,7 @@
     "prepaga"
    ],
    "canales": [
-    "online",
-    "presencial"
+    "online"
    ],
    "acumulable": true,
    "url": "https://www.uala.com.ar/promociones/civitatis",
@@ -11986,6 +13284,30 @@
    "acumulable": false,
    "url": "https://www.uala.com.ar/promociones/gravl",
    "condiciones": "Válido todos los días con tarjeta prepaga y/o crédito Ualá ingresando el código UALA en el sitio web de Gravl. Único para nuevos usuarios. No acumulable.",
+   "verificada": true,
+   "_faltas": 1
+  },
+  {
+   "id": "uala:gravl-20pcdescuento-d-uala",
+   "fuente": "uala",
+   "titulo": "20% de descuento en el Plan Anual",
+   "comercio": "Gravl",
+   "porcentaje": 20.0,
+   "vigencia_desde": "2026-07-24",
+   "vigencia_hasta": "2027-07-30",
+   "emisores": [
+    "uala"
+   ],
+   "tipos_tarjeta": [
+    "credito",
+    "prepaga"
+   ],
+   "canales": [
+    "online"
+   ],
+   "acumulable": false,
+   "url": "https://www.uala.com.ar/promociones/gravl",
+   "condiciones": "Válido todos los días del 24/07/2026 al 30/07/2027 en plan anual de Gravl con tarjeta prepaga y/o crédito Ualá. Aplicar cupón UALA. Única vez por usuario nuevo.",
    "verificada": true
   },
   {
@@ -12031,6 +13353,7 @@
    "fuente": "uala",
    "titulo": "90% de descuento en tus primeros 3 meses de RappiPro",
    "comercio": "Rappi",
+   "rubro": "gastronomia",
    "porcentaje": 90.0,
    "vigencia_desde": "2026-08-03",
    "vigencia_hasta": "2026-12-31",
@@ -12053,37 +13376,10 @@
    "verificada": true
   },
   {
-   "id": "uala:rappipro-90pcdescuento-d-uala",
-   "fuente": "uala",
-   "titulo": "90% de descuento en tus primeros 3 meses de RappiPro",
-   "comercio": "RappiPro",
-   "porcentaje": 90.0,
-   "vigencia_desde": "2026-08-03",
-   "vigencia_hasta": "2026-12-31",
-   "emisores": [
-    "uala"
-   ],
-   "redes": [
-    "mastercard"
-   ],
-   "tipos_tarjeta": [
-    "credito",
-    "prepaga"
-   ],
-   "canales": [
-    "online"
-   ],
-   "acumulable": false,
-   "url": "https://www.uala.com.ar/promociones/rappipro",
-   "condiciones": "Válido para usuarios nuevos de Rappi Pro o sin suscripción en los últimos 3 meses. Ingresando cupón RappiProUala. Sin tope de descuento.",
-   "verificada": true,
-   "_faltas": 1
-  },
-  {
    "id": "uala:sportclub-20pcdescuento-d-uala",
    "fuente": "uala",
    "titulo": "20% de descuento en los planes Total y Plus mensual",
-   "comercio": "SportClub",
+   "comercio": "Sportclub",
    "rubro": "deportes",
    "porcentaje": 20.0,
    "vigencia_desde": "2026-04-01",

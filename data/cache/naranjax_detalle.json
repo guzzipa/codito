@@ -1,1 +1,35 @@
-{}
+{
+ "naranjax:comercios-adheridos-p3ccuotas-d-naranjax": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": "Exclusivo con tarjeta de crédito Naranja X en comercios adheridos. Elegís pagar en 1, 2 o 3 cuotas cero interés al cierre del resumen.",
+   "cuotas_sin_interes": 3,
+   "dias": [],
+   "emisores": [
+    "naranjax"
+   ],
+   "porcentaje": null,
+   "redes": null,
+   "rubro": "otros",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Plan Z - Compras en hasta 3 cuotas cero interés",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-06",
+  "hash": "5f470608eb3fe63a"
+ }
+}

@@ -24,8 +24,8 @@ MAX_BYTES_DEFAULT = 200_000
 CSP = "; ".join([
     "default-src 'self'",
     "script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net",
-    "style-src 'self' 'unsafe-inline'",
-    "img-src 'self' data: https://www.google.com https://*.gstatic.com",
+    "style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net",
+    "img-src 'self' data: https://www.google.com https://*.gstatic.com https://*.basemaps.cartocdn.com https://cdn.jsdelivr.net",
     "connect-src 'self' https://*.supabase.co wss://*.supabase.co https://cdn.jsdelivr.net "
     "https://overpass-api.de https://overpass.private.coffee https://maps.mail.ru",
     "frame-ancestors 'none'",

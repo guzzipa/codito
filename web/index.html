@@ -73,6 +73,12 @@
   .promo .acc{display:flex;gap:12px;align-items:center;margin-top:2px}
   .promo .acc .rep+.rep{margin-left:0}
   .promo .acc .rep{margin-left:auto;border:0;background:none;color:var(--muted);font-size:12px;cursor:pointer;padding:0;text-decoration:none}
+  .cercaBar{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:4px 0 10px}
+  .mapa{height:360px;border-radius:16px;overflow:hidden;border:1px solid var(--line);margin-bottom:12px;z-index:0}
+  .pin{background:#fff;border:1px solid var(--line);border-radius:999px;padding:1px 6px;font-weight:700;font-size:11.5px;cursor:pointer;white-space:nowrap;box-shadow:0 1px 4px rgba(0,0,0,.18)}
+  .pin.alto{background:#1e8e3e;color:#fff;border-color:#1e8e3e}.pin.medio{background:#fef7e0;border-color:#f9d36b}
+  .yo{width:16px;height:16px;border-radius:50%;background:#1a73e8;border:3px solid #fff;box-shadow:0 0 0 2px rgba(26,115,232,.35)}
+  .pv{font-size:15px;font-weight:700}
   .instalar{display:flex;gap:10px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:14px;padding:10px 12px;margin:0 0 14px;font-size:14px}
   .instalar span{flex:1}.instalar .x{border:0;background:none;font-size:20px;color:var(--muted);cursor:pointer}
   .legal{font-size:12px;color:var(--muted);margin:18px 0 6px;line-height:1.4}.legal a{color:inherit}
@@ -713,14 +719,23 @@ $("#cercaBtn").onclick=()=>{
     try{
       const lat=pos.coords.latitude, lon=pos.coords.longitude;
       let j;
-      try{ j=await api("/api/cerca",{perfil,lat,lon,radio:1500}); }
+      try{ j=await api("/api/cerca",{perfil,lat,lon,radio:2000,limite:120}); }
       catch(e){ // plan B: el navegador consulta OpenStreetMap y el server solo cruza con las promos
         const osm=await overpassDesdeNavegador(lat,lon,1500);
-        j=await api("/api/cerca",{perfil,lat,lon,radio:1500,osm});
+        j=await api("/api/cerca",{perfil,lat,lon,radio:1500,limite:120,osm});
       }
       box.innerHTML="";
       ev("cerca",{resultados:j.lugares.length});
-      if(!j.lugares.length){ box.innerHTML='<div class="vacio">No encontré comercios con promo para tu billetera a menos de 1,5 km. Probá en Explorar.</div>'; return; }
+      if(!j.lugares.length){ box.innerHTML='<div class="vacio">No encontré comercios con promo para tu billetera a menos de 2 km. Probá en Explorar.</div>'; return; }
+      const tieneBilletera = perfil.instrumentos.length+perfil.billeteras.length+perfil.membresias.length>0;
+      const barra=el("div","cercaBar");
+      barra.innerHTML=`<span class="pie">${j.lugares.length} comercios con promo${tieneBilletera?" para tu billetera":""} a menos de 2 km</span><button class="pill" id="mapaBtn">🗺️ Ver mapa</button>`;
+      box.append(barra);
+      const mapa=el("div","mapa"); mapa.id="mapa"; mapa.hidden=true; box.append(mapa);
+      $("#mapaBtn").onclick=async()=>{
+        mapa.hidden=!mapa.hidden; $("#mapaBtn").textContent=mapa.hidden?"🗺️ Ver mapa":"📋 Ocultar mapa";
+        if(!mapa.hidden){ await pintarMapa(mapa,lat,lon,j.lugares); ev("mapa",{puntos:j.lugares.length}); }
+      };
       const lista=el("div","cerca");
       j.lugares.slice(0,8).forEach(l=>{ const p=l.promo;
         const c=el("a","lug"); c.href=`https://www.google.com/maps/search/?api=1&query=${l.lat},${l.lon}`; c.target="_blank"; c.rel="noopener"; c.style.textDecoration="none"; c.style.color="inherit";
@@ -732,6 +747,39 @@ $("#cercaBtn").onclick=()=>{
   }, ()=>{ box.innerHTML='<div class="vacio">Sin permiso de ubicación no puedo buscar cerca. Lo podés activar en el candado de la barra de direcciones.</div>'; },
   {enableHighAccuracy:false,timeout:10000,maximumAge:300000});
 };
+
+/* ---------------- mapa de promos cerca (Leaflet + mapa base CARTO, cargados solo si se abre) ---------------- */
+let _leaflet=null, _mapa=null;
+function cargarLeaflet(){
+  if(_leaflet) return _leaflet;
+  _leaflet=new Promise((ok,mal)=>{
+    const css=document.createElement("link"); css.rel="stylesheet"; css.href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css"; document.head.append(css);
+    const js=document.createElement("script"); js.src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js"; js.onload=()=>ok(window.L); js.onerror=mal; document.head.append(js);
+  });
+  return _leaflet;
+}
+async function pintarMapa(div,lat,lon,lugares){
+  let L; try{ L=await cargarLeaflet(); }catch(e){ div.innerHTML='<div class="vacio">No pude cargar el mapa.</div>'; return; }
+  if(_mapa){ _mapa.remove(); _mapa=null; }
+  _mapa=L.map(div,{zoomControl:true,attributionControl:true}).setView([lat,lon],15);
+  L.tileLayer("https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png",{maxZoom:19,subdomains:"abcd",
+    attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> &copy; <a href="https://carto.com/attributions">CARTO</a>'}).addTo(_mapa);
+  L.marker([lat,lon],{icon:L.divIcon({className:"",html:'<div class="yo"></div>',iconSize:[16,16],iconAnchor:[8,8]})}).addTo(_mapa).bindTooltip("Vos");
+  const puntos=[[lat,lon]];
+  lugares.forEach(l=>{ const p=l.promo;
+    const val=p.porcentaje?Math.round(p.porcentaje)+"%":p.cuotas?p.cuotas+"c":"2x1";
+    const nivel=(p.porcentaje||0)>=30?"alto":(p.porcentaje||0)>=15?"medio":"bajo";
+    const m=L.marker([l.lat,l.lon],{icon:L.divIcon({className:"",html:`<div class="pin ${nivel}" title="${esc(l.lugar)}">${val}</div>`,iconSize:null,iconAnchor:[16,11]}),
+      zIndexOffset:Math.round((p.porcentaje||0)*10)}).addTo(_mapa);  // las mejores promos quedan arriba
+    const det=[l.como_pagar||quienTexto(p), p.dias&&p.dias!=="días a confirmar"?p.dias:"", p.tope?`tope ${pesos(p.tope)}`:""].filter(Boolean).map(esc).join("<br>");
+    m.bindPopup(`<b>${esc(l.lugar)}</b><br><span class="pv">${val} ${p.tipo==="reintegro"?"de reintegro":"off"}</span><br>${det}<br>
+      <a href="https://www.google.com/maps/dir/?api=1&destination=${l.lat},${l.lon}" target="_blank" rel="noopener">Cómo llegar</a>${p.url?` · <a href="${esc(p.url)}" target="_blank" rel="noopener">Ver promo</a>`:""}`);
+    puntos.push([l.lat,l.lon]);
+  });
+  _mapa.fitBounds(puntos,{padding:[24,24],maxZoom:16});
+  setTimeout(()=>_mapa.invalidateSize(),50);
+}
+function quienTexto(p){ const r=p.requiere||{}; return [...(r.bancos||[]),...(r.billetera||[]),...(r.membresia||[])].map(lindo).join(" · "); }
 
 /* ---------------- billetera en otro dispositivo ---------------- */
 const b64u = s => btoa(unescape(encodeURIComponent(s))).replace(/\+/g,"-").replace(/\//g,"_").replace(/=+$/,"");

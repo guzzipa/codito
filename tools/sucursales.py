@@ -48,7 +48,7 @@ def consulta(bbox: tuple[float, float, float, float] = (-55.1, -73.6, -21.7, -53
     # Todo lo que tenga nombre en esos rubros dentro del recuadro; el cruce con los comercios con promo se hace
     # acá, con el mismo matcher del motor (acentos, "Mc Donald's", sucursales "Jumbo Unicenter"...).
     s, w, n, e = bbox
-    return f"""[out:json][timeout:180][bbox:{s},{w},{n},{e}];
+    return f"""[out:json][timeout:80][bbox:{s},{w},{n},{e}];
 (
   nwr["shop"~"^({SHOP})$"]["name"];
   nwr["amenity"~"^({AMENITY})$"]["name"];
@@ -56,15 +56,33 @@ def consulta(bbox: tuple[float, float, float, float] = (-55.1, -73.6, -21.7, -53
 out center tags;"""
 
 
-def recuadros(paso: float = 1.5):
-    """Grilla sobre Argentina continental (las consultas de todo el país dan timeout en Overpass)."""
-    lat = -55.1
-    while lat < -21.7:
-        lon = -73.6
-        while lon < -53.6:
-            yield (round(lat, 3), round(lon, 3), round(min(lat + paso, -21.7), 3), round(min(lon + paso, -53.6), 3))
-            lon += paso
-        lat += paso
+# Zonas urbanas (s, w, n, e). Todo el país en una grilla tardaba >40 min en Overpass; las ciudades concentran
+# casi todas las sucursales de cadenas. AMBA se parte en recuadros chicos porque es denso.
+CIUDADES = {
+    "cordoba": (-31.55, -64.35, -31.30, -64.05), "rosario": (-33.08, -60.80, -32.85, -60.58),
+    "mendoza": (-33.05, -68.95, -32.80, -68.70), "mardelplata": (-38.10, -57.65, -37.90, -57.50),
+    "tucuman": (-26.90, -65.32, -26.75, -65.15), "salta": (-24.88, -65.50, -24.72, -65.35),
+    "santafe": (-31.70, -60.76, -31.55, -60.65), "parana": (-31.80, -60.58, -31.70, -60.45),
+    "neuquen": (-38.99, -68.20, -38.88, -67.95), "bahiablanca": (-38.78, -62.35, -38.65, -62.18),
+    "corrientes": (-27.52, -58.88, -27.42, -58.75), "resistencia": (-27.50, -59.03, -27.40, -58.92),
+    "posadas": (-27.43, -55.98, -27.33, -55.85), "sanjuan": (-31.60, -68.62, -31.48, -68.45),
+    "jujuy": (-24.23, -65.35, -24.15, -65.25), "santiago": (-27.85, -64.32, -27.73, -64.20),
+    "bariloche": (-41.18, -71.40, -41.10, -71.25), "comodoro": (-45.90, -67.55, -45.78, -67.42),
+    "sanluis": (-33.34, -66.38, -33.26, -66.28), "riocuarto": (-33.16, -64.40, -33.08, -64.30),
+}
+AMBA = (-35.05, -59.10, -34.35, -58.10)
+
+
+def recuadros(paso_amba: float = 0.2):
+    s, w, n, e = AMBA
+    lat = s
+    while lat < n:
+        lon = w
+        while lon < e:
+            yield (round(lat, 3), round(lon, 3), round(min(lat + paso_amba, n), 3), round(min(lon + paso_amba, e), 3))
+            lon += paso_amba
+        lat += paso_amba
+    yield from CIUDADES.values()
 
 
 def filtro(nombres: list[str]):
@@ -91,12 +109,12 @@ def filtro(nombres: list[str]):
     return f
 
 
-def bajar(q: str, intentos: int = 2) -> dict:
+def bajar(q: str, intentos: int = 1) -> dict:
     errores = []
     for i in range(intentos):
         for url in OVERPASS:
             try:
-                r = httpx.post(url, data={"data": q}, headers={"User-Agent": UA}, timeout=200)
+                r = httpx.post(url, data={"data": q}, headers={"User-Agent": UA}, timeout=90)
                 r.raise_for_status()
                 return r.json()
             except Exception as e:
@@ -106,11 +124,11 @@ def bajar(q: str, intentos: int = 2) -> dict:
 
 
 def bajar_recuadro(bbox, profundidad: int = 0) -> tuple[list[dict], int]:
-    """Si un recuadro denso falla, se parte en 4 (hasta 2 niveles). Devuelve (elementos, recuadros_fallidos)."""
+    """Si un recuadro denso falla, se parte en 4 (un nivel). Devuelve (elementos, recuadros_fallidos)."""
     try:
         return bajar(consulta(bbox)).get("elements", []), 0
     except Exception as e:
-        if profundidad >= 2:
+        if profundidad >= 1:
             print(f"  ! {bbox}: {str(e)[:200]}", file=sys.stderr)
             return [], 1
         s, w, n, e2 = bbox

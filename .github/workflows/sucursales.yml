@@ -1,5 +1,6 @@
 name: sucursales
-# Semanal: baja de OpenStreetMap las sucursales de los comercios con promo (para "Cerca tuyo").
+# Semanal: sucursales de los comercios con promo (para "Cerca tuyo"), desde el extracto de OpenStreetMap
+# de Geofabrik (Overpass en vivo es lento e inestable desde CI).
 on:
   schedule:
     - cron: "43 7 * * 1"   # lunes 04:43 ART
@@ -15,8 +16,15 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
-      - run: pip install httpx pydantic pyyaml
-      - run: python -m tools.sucursales
+      - run: pip install httpx pydantic pyyaml && sudo apt-get update -q && sudo apt-get install -y -q osmium-tool
+      - name: Extracto de Argentina (Geofabrik) filtrado a comercios
+        run: |
+          curl -sSfL -o ar.osm.pbf https://download.geofabrik.de/south-america/argentina-latest.osm.pbf
+          ls -lh ar.osm.pbf
+          osmium tags-filter ar.osm.pbf nwr/shop nwr/amenity=fuel,pharmacy,restaurant,fast_food,cafe,cinema,ice_cream,bar,pub,theatre,car_wash,parking -o comercios.osm.pbf
+          osmium export comercios.osm.pbf -f geojsonseq -o comercios.geojsonseq --overwrite
+          wc -l comercios.geojsonseq
+      - run: python -m tools.sucursales --geojsonseq comercios.geojsonseq
       - name: Commit
         run: |
           git config user.name "codito-bot"; git config user.email "bot@codito.local"

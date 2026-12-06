@@ -161,14 +161,56 @@ def compactar(data: dict, coincide=lambda n: True) -> list[dict]:
     return out
 
 
+def desde_geojsonseq(ruta: str) -> list[dict]:
+    """Lee la salida de `osmium export -f geojsonseq` (extracto de Geofabrik) en el formato de Overpass."""
+    tipos_shop, tipos_amenity = set(SHOP.split("|")), set(AMENITY.split("|"))
+    out = []
+    with open(ruta, encoding="utf-8") as f:
+        for linea in f:
+            linea = linea.strip().lstrip("\x1e")
+            if not linea:
+                continue
+            try:
+                feat = json.loads(linea)
+            except ValueError:
+                continue
+            t = feat.get("properties") or {}
+            if not t.get("name") or not (t.get("shop") in tipos_shop or t.get("amenity") in tipos_amenity):
+                continue
+            g = feat.get("geometry") or {}
+            pts = _puntos(g.get("coordinates"))
+            if not pts:
+                continue
+            lo = sum(p[0] for p in pts) / len(pts)
+            la = sum(p[1] for p in pts) / len(pts)
+            out.append({"lat": la, "lon": lo, "tags": t})
+    return out
+
+
+def _puntos(c):
+    if not c:
+        return []
+    if isinstance(c[0], (int, float)):
+        return [c]
+    pts = []
+    for x in c:
+        pts += _puntos(x)
+    return pts
+
+
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--promos", default=str(RAIZ / "data" / "promos.json"))
     ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--geojsonseq", help="Usar un extracto local (osmium export) en vez de Overpass")
     a = ap.parse_args(argv)
     d = json.loads(Path(a.promos).read_text())
     promos = d if isinstance(d, list) else d.get("promos", [])
     nombres = nombres_con_promo(promos)
+    if a.geojsonseq:
+        elementos = desde_geojsonseq(a.geojsonseq)
+        print(f"{len(elementos)} lugares con nombre en el extracto")
+        return _guardar(compactar({"elements": elementos}, filtro(nombres)))
     tiles = list(recuadros())
     print(f"{len(nombres)} comercios con promo; {len(tiles)} recuadros")
     if a.dry_run:
@@ -183,7 +225,10 @@ def main(argv=None) -> int:
             print(f"  {t}: {len(el)}")
         time.sleep(1)
     print(f"{len(elementos)} lugares con nombre en OSM; {fallas} recuadros fallidos")
-    lugares = compactar({"elements": elementos}, filtro(nombres))
+    return _guardar(compactar({"elements": elementos}, filtro(nombres)))
+
+
+def _guardar(lugares: list[dict]) -> int:
     previas = json.loads(SALIDA.read_text()).get("lugares", []) if SALIDA.exists() else []
     if previas and len(lugares) < len(previas) * 0.5:
         print(f"Solo {len(lugares)} sucursales (antes {len(previas)}): conservo las anteriores", file=sys.stderr)

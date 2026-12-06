@@ -1,0 +1,20 @@
+{
+  "name": "Codito — con qué pagar para ahorrar",
+  "short_name": "Codito",
+  "description": "Todas las promos de Argentina y con qué tarjeta, billetera o club te conviene pagar.",
+  "lang": "es-AR",
+  "start_url": "/?app=1",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#fbfaf7",
+  "theme_color": "#fbfaf7",
+  "icons": [
+    {"src": "/static/icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "/static/icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "/static/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ],
+  "shortcuts": [
+    {"name": "Explorar promos de hoy", "url": "/?v=explorar", "icons": [{"src": "/static/icon-192.png", "sizes": "192x192"}]},
+    {"name": "Cerca tuyo", "url": "/?v=cerca", "icons": [{"src": "/static/icon-192.png", "sizes": "192x192"}]}
+  ]
+}

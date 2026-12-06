@@ -70,6 +70,12 @@ def _fecha(s: Optional[str]) -> date:
         return date.today()
 
 
+def _slug(comercio: str) -> Optional[str]:
+    from .ingest.normalize import slugify
+    n = engine.norm(comercio or "")
+    return None if (len(n) < 3 or n in engine.GENERICOS or "adherid" in n or len(n) > 40) else (slugify(comercio) or None)
+
+
 def promo_a_dict(p: Promo) -> dict:
     return {"id": p.id, "titulo": p.titulo, "comercio": p.comercio, "rubro": p.rubro.value,
             "tipo": p.tipo.value, "porcentaje": p.porcentaje, "cuotas": p.cuotas_sin_interes,
@@ -79,7 +85,7 @@ def promo_a_dict(p: Promo) -> dict:
                                            "zonas": p.zonas}.items() if v},
             "vigencia_hasta": str(p.vigencia_hasta) if p.vigencia_hasta else None,
             "rinde_hasta": round(engine.rinde_hasta(p)) if engine.rinde_hasta(p) else None,
-            "fuente": p.fuente,
+            "fuente": p.fuente, "slug": _slug(p.comercio),
             "url": p.url, "verificada": p.verificada, "demo": p.demo}
 
 

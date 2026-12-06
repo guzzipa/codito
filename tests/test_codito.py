@@ -604,3 +604,20 @@ def test_alertas_fallas_seguidas():
     assert len(alertas) == 1 and alertas[0].startswith("a: 3 corridas")
     alertas, _ = al.evaluar({"b": {"ok": True, "promos": [{}]}}, promos[:10], {})
     assert "Solo 10 promos" in alertas[0]
+
+
+def test_paginas_seo(demo):
+    from fastapi.testclient import TestClient
+    from codito.api import app, _cache
+    _cache.clear()
+    c = TestClient(app)
+    sm = c.get("/sitemap.xml")
+    assert sm.status_code == 200 and "/comercios" in sm.text
+    import re
+    slugs = re.findall(r"/c/([a-z0-9-]+)<", sm.text)
+    assert slugs, "debería haber páginas por comercio"
+    r = c.get(f"/c/{slugs[0]}")
+    assert r.status_code == 200 and "<h1>Descuentos en" in r.text and 'rel="canonical"' in r.text
+    assert c.get("/c/no-existe-xyz").status_code == 404
+    assert "Sitemap:" in c.get("/robots.txt").text
+    assert c.get("/manifest.webmanifest").json()["short_name"] == "Codito"

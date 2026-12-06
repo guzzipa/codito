@@ -191,6 +191,50 @@ def index():
     return FileResponse(WEB / "index.html")
 
 
+from fastapi.staticfiles import StaticFiles  # noqa: E402
+app.mount("/static", StaticFiles(directory=WEB / "static"), name="static")
+
+
+@app.get("/manifest.webmanifest")
+def manifest():
+    return FileResponse(WEB / "manifest.webmanifest", media_type="application/manifest+json")
+
+
+@app.get("/sw.js")
+def service_worker():
+    return FileResponse(WEB / "sw.js", media_type="text/javascript", headers={"Cache-Control": "no-cache"})
+
+
+@app.get("/c/{slug}")
+def pagina_comercio(slug: str):
+    from fastapi.responses import HTMLResponse
+    from . import paginas
+    h = paginas.pagina_comercio(slug, promos())
+    if h is None:
+        raise HTTPException(404, "No hay promos vigentes para ese comercio.")
+    return HTMLResponse(h, headers={"Cache-Control": "public, max-age=1800"})
+
+
+@app.get("/comercios")
+def pagina_comercios():
+    from fastapi.responses import HTMLResponse
+    from . import paginas
+    return HTMLResponse(paginas.pagina_indice(promos()), headers={"Cache-Control": "public, max-age=1800"})
+
+
+@app.get("/sitemap.xml")
+def sitemap():
+    from fastapi.responses import Response
+    from . import paginas
+    return Response(paginas.sitemap(promos()), media_type="application/xml")
+
+
+@app.get("/robots.txt")
+def robots():
+    from fastapi.responses import PlainTextResponse
+    return PlainTextResponse(f"User-agent: *\nAllow: /\nDisallow: /api/\nSitemap: https://codito.onrender.com/sitemap.xml\n")
+
+
 @app.get("/privacidad")
 def privacidad():
     import os

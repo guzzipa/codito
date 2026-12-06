@@ -625,3 +625,13 @@ def test_paginas_seo():
     assert "Sitemap:" in c.get("/robots.txt").text
     assert c.get("/manifest.webmanifest").json()["short_name"] == "Codito"
     _cache.clear()
+
+
+def test_verificacion_google(monkeypatch):
+    from fastapi.testclient import TestClient
+    from codito.api import app
+    c = TestClient(app)
+    monkeypatch.delenv("CODITO_GOOGLE_VERIFICACION", raising=False)
+    assert "__VERIFICACION__" not in c.get("/").text
+    monkeypatch.setenv("CODITO_GOOGLE_VERIFICACION", "abc123")
+    assert '<meta name="google-site-verification" content="abc123">' in c.get("/").text

@@ -191,7 +191,14 @@ def chatear(req: ChatReq):
 @app.get("/")
 def index():
     # no-cache: el navegador revalida siempre (si no, por heurística puede mostrar una versión vieja tras un deploy)
-    return FileResponse(WEB / "index.html", headers={"Cache-Control": "no-cache"})
+    import os
+    import html as _h
+    from fastapi.responses import HTMLResponse
+    # Google Search Console: verificación por meta tag (el código no es secreto; va en CODITO_GOOGLE_VERIFICACION)
+    cod = os.environ.get("CODITO_GOOGLE_VERIFICACION", "").strip()
+    meta = f'<meta name="google-site-verification" content="{_h.escape(cod)}">' if cod else ""
+    return HTMLResponse((WEB / "index.html").read_text(encoding="utf-8").replace("__VERIFICACION__", meta),
+                        headers={"Cache-Control": "no-cache"})
 
 
 from fastapi.staticfiles import StaticFiles  # noqa: E402

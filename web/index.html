@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#fbfaf7">
+__VERIFICACION__
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" type="image/png" href="/static/favicon.png">
 <link rel="apple-touch-icon" href="/static/apple-touch-icon.png">
@@ -748,7 +749,7 @@ $("#cercaBtn").onclick=()=>{
   {enableHighAccuracy:false,timeout:10000,maximumAge:300000});
 };
 
-/* ---------------- mapa de promos cerca (Leaflet + mapa base CARTO, cargados solo si se abre) ---------------- */
+/* ---------------- mapa de promos cerca (Leaflet + mapa base OpenStreetMap, cargados solo si se abre) ---------------- */
 let _leaflet=null, _mapa=null;
 function cargarLeaflet(){
   if(_leaflet) return _leaflet;
@@ -762,8 +763,9 @@ async function pintarMapa(div,lat,lon,lugares){
   let L; try{ L=await cargarLeaflet(); }catch(e){ div.innerHTML='<div class="vacio">No pude cargar el mapa.</div>'; return; }
   if(_mapa){ _mapa.remove(); _mapa=null; }
   _mapa=L.map(div,{zoomControl:true,attributionControl:true}).setView([lat,lon],15);
-  L.tileLayer("https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png",{maxZoom:19,subdomains:"abcd",
-    attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> &copy; <a href="https://carto.com/attributions">CARTO</a>'}).addTo(_mapa);
+  // Mapa base de OpenStreetMap: sin clave ni costo (uso moderado y con atribución, según su política de tiles)
+  L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:19,
+    attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}).addTo(_mapa);
   L.marker([lat,lon],{icon:L.divIcon({className:"",html:'<div class="yo"></div>',iconSize:[16,16],iconAnchor:[8,8]})}).addTo(_mapa).bindTooltip("Vos");
   const puntos=[[lat,lon]];
   lugares.forEach(l=>{ const p=l.promo;

@@ -26,25 +26,17 @@
   "fecha": "2026-12-05",
   "hash": "4ee9ad348017d9f0"
  },
- "sportclub:che-bonche-pcotro-d": {
+ "sportclub:che-bonche-20pcotro-d": {
   "campos": {
    "acumulable": null,
    "canales": [
-    "online"
+    "presencial"
    ],
-   "comercio": "Comercios adheridos",
+   "comercio": "Che Bonche",
    "compra_minima": null,
-   "condiciones": "20% de reintegro en Crédito SportClub abonando con dinero en cuenta en QR SportClub. Disponible todos los días.",
+   "condiciones": "20% de reintegro en Crédito SportClub abonando con dinero en cuenta en QR SportClub.",
    "cuotas_sin_interes": null,
-   "dias": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
-   ],
+   "dias": [],
    "emisores": [],
    "porcentaje": 20,
    "redes": [],
@@ -52,8 +44,10 @@
    "segmentos": [],
    "sin_tope": true,
    "tipo": "reintegro",
-   "tipos_tarjeta": [],
-   "titulo": "20% de reintegro en Crédito SportClub",
+   "tipos_tarjeta": [
+    "prepaga"
+   ],
+   "titulo": "20% en creditos CHE BONCHE",
    "tope_monto": null,
    "tope_periodo": null,
    "vigencia_desde": null,
@@ -223,15 +217,15 @@
   "fecha": "2026-12-05",
   "hash": "44c7aa2246a3f5b5"
  },
- "sportclub:kansas-pcotro-d": {
+ "sportclub:kansas-10pcotro-d": {
   "campos": {
    "acumulable": false,
    "canales": [
-    "online"
+    "presencial"
    ],
    "comercio": "Kansas",
    "compra_minima": null,
-   "condiciones": "10% de reintegro en Créditos SportClub pagando con dinero en cuenta QR. Válido todos los días en Las Lomitas y lunes‑jueves 12‑16hs en Leloir. No acumulable con otras promociones.",
+   "condiciones": "Abonando con dinero en cuenta en QR SportClub. Las Lomitas todos los días. Leloir lun-jue 12 a 16hs. No acumulable. 4 comensales por socio presente.",
    "cuotas_sin_interes": null,
    "dias": [],
    "emisores": [],
@@ -239,10 +233,12 @@
    "redes": [],
    "rubro": "gastronomia",
    "segmentos": [],
-   "sin_tope": true,
+   "sin_tope": false,
    "tipo": "reintegro",
-   "tipos_tarjeta": [],
-   "titulo": "10% Reintegro en Créditos SportClub",
+   "tipos_tarjeta": [
+    "prepaga"
+   ],
+   "titulo": "10% en creditos KANSAS",
    "tope_monto": null,
    "tope_periodo": null,
    "vigencia_desde": null,
@@ -288,7 +284,7 @@
   "fecha": "2026-12-05",
   "hash": "a534778d7ef384ed"
  },
- "sportclub:mc-donalds-20pcdescuento-d": {
+ "sportclub:mc-donald-s-20pcdescuento-d": {
   "campos": {
    "acumulable": false,
    "canales": [
@@ -296,7 +292,7 @@
    ],
    "comercio": "Mc Donald´s",
    "compra_minima": 10000,
-   "condiciones": "Aplica pidiendo por la App de MC Donald´s con código MCSPORT20. Compra mínima: $10.000. No acumulable.",
+   "condiciones": "20% descuento en el total de la compra haciendo el pedido por la App de MC Donald´s aplicando el código promocional MCSPORT20. Compra mínima: $10.000 por transacción. No acumulable.",
    "cuotas_sin_interes": null,
    "dias": [],
    "emisores": [],
@@ -307,7 +303,7 @@
    "sin_tope": true,
    "tipo": "descuento",
    "tipos_tarjeta": [],
-   "titulo": "20% descuento en Mc Donald´s",
+   "titulo": "20% OFF MC DONALD´S",
    "tope_monto": null,
    "tope_periodo": null,
    "vigencia_desde": null,
@@ -315,7 +311,7 @@
    "zonas": []
   },
   "fecha": "2026-12-07",
-  "hash": "8acbad43779e44b9"
+  "hash": "4935f69d2a392c21"
  },
  "sportclub:menu-box-20pcdescuento-d": {
   "campos": {
@@ -383,6 +379,66 @@
   },
   "fecha": "2026-12-05",
   "hash": "808d606e4f058913"
+ },
+ "sportclub:sedes-sportclub-30pcotro-d": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Sportclub",
+   "compra_minima": null,
+   "condiciones": "Aplica abonando con dinero en cuenta con cualquier medio virtual en QR SportClub. En productos seleccionados.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 30,
+   "redes": [],
+   "rubro": "deportes",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "prepaga"
+   ],
+   "titulo": "30% en creditos SEDES SPORTCLUB",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-07",
+  "hash": "4f5872d054286100"
+ },
+ "sportclub:selvia-15pcotro-d": {
+  "campos": {
+   "acumulable": false,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Selvia",
+   "compra_minima": null,
+   "condiciones": "15% de reintegro en tratamientos no invasivos. Un (1) tratamiento por visita. No acumulable.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 15,
+   "redes": [],
+   "rubro": "salud_belleza",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [],
+   "titulo": "15% en creditos SELVIA",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-07",
+  "hash": "e9530d946577d6cd"
  },
  "sportclub:star-nutrition-ecommerce-15pcdescuento-d": {
   "campos": {

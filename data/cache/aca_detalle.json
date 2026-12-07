@@ -26,34 +26,5 @@
   },
   "fecha": "2026-12-04",
   "hash": "95b3c9133ba1cece"
- },
- "aca:automovil-club-argentino-aca-10pcdescuento-d0123456": {
-  "campos": {
-   "acumulable": null,
-   "canales": [
-    "presencial"
-   ],
-   "comercio": "Automóvil Club Argentino",
-   "compra_minima": null,
-   "condiciones": "Sólo presentando tu carnet de socio. Todos los días del año. Con cualquier modalidad de pago.",
-   "cuotas_sin_interes": null,
-   "dias": [],
-   "emisores": [],
-   "porcentaje": 10,
-   "redes": [],
-   "rubro": "combustible",
-   "segmentos": [],
-   "sin_tope": true,
-   "tipo": "descuento",
-   "tipos_tarjeta": [],
-   "titulo": "10% de Descuento en Lubricantes",
-   "tope_monto": null,
-   "tope_periodo": null,
-   "vigencia_desde": null,
-   "vigencia_hasta": null,
-   "zonas": []
-  },
-  "fecha": "2026-12-07",
-  "hash": "95b3c9133ba1cece"
  }
 }

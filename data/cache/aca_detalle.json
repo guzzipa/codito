@@ -27,7 +27,7 @@
   "fecha": "2026-12-04",
   "hash": "95b3c9133ba1cece"
  },
- "aca:comercios-adheridos-10pcdescuento-d": {
+ "aca:automovil-club-argentino-aca-10pcdescuento-d0123456": {
   "campos": {
    "acumulable": null,
    "canales": [
@@ -35,7 +35,7 @@
    ],
    "comercio": "Automóvil Club Argentino",
    "compra_minima": null,
-   "condiciones": "Sólo presentando tu carnet de socio. Todos los días del año. Con cualquier modalidad de pago. Beneficio con renovación mensual. Disponible en todas las estaciones del país adheridas.",
+   "condiciones": "Sólo presentando tu carnet de socio. Todos los días del año. Con cualquier modalidad de pago.",
    "cuotas_sin_interes": null,
    "dias": [],
    "emisores": [],
@@ -53,7 +53,7 @@
    "vigencia_hasta": null,
    "zonas": []
   },
-  "fecha": "2026-12-05",
+  "fecha": "2026-12-07",
   "hash": "95b3c9133ba1cece"
  }
 }

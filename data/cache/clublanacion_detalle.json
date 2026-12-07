@@ -948,13 +948,13 @@
   "fecha": "2026-12-04",
   "hash": "90b1b91d6171a27f"
  },
- "clublanacion:freddo-35pcdescuento-d": {
+ "clublanacion:freddo-20pcdescuento-d": {
   "campos": {
    "acumulable": null,
    "canales": null,
    "comercio": "Freddo",
    "compra_minima": null,
-   "condiciones": "Beneficios de Club LA NACION en Freddo: 2x1 en cucuruchos, 35% de descuento en kilo de helado y 20% de descuento sobre el total de la factura todos los días.",
+   "condiciones": "Beneficio válido con Club LA NACION. Incluye 2x1 en cucuruchos, 35% de descuento en kilo de helado y 20% de descuento sobre el total de la factura todos los días.",
    "cuotas_sin_interes": null,
    "dias": [],
    "emisores": [],
@@ -963,16 +963,16 @@
    "rubro": "gastronomia",
    "segmentos": [],
    "sin_tope": true,
-   "tipo": "descuento",
-   "tipos_tarjeta": [],
-   "titulo": "2x1 en Cucuruchos / 35% OFF en kilo de helado / 20% OFF sobre el total de la factura",
+   "tipo": "otro",
+   "tipos_tarjeta": null,
+   "titulo": "2x1 en Cucuruchos, 35% OFF en kilo de helado y 20% OFF sobre el total de la factura",
    "tope_monto": null,
    "tope_periodo": null,
    "vigencia_desde": null,
    "vigencia_hasta": null,
    "zonas": []
   },
-  "fecha": "2026-12-05",
+  "fecha": "2026-12-07",
   "hash": "5931ab087fe30c68"
  },
  "clublanacion:hausbrot-15pcdescuento-d": {

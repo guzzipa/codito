@@ -106,7 +106,7 @@
   "fecha": "2026-12-05",
   "hash": "c5592b2bdbfd9ae5"
  },
- "uala:gravl-20pcdescuento-d-uala": {
+ "uala:comercios-adheridos-20pcdescuento-d-uala": {
   "campos": {
    "acumulable": false,
    "canales": [
@@ -114,7 +114,7 @@
    ],
    "comercio": "Gravl",
    "compra_minima": null,
-   "condiciones": "Válido todos los días del 24/07/2026 al 30/07/2027 en plan anual de Gravl con tarjeta prepaga y/o crédito Ualá. Aplicar cupón UALA. Única vez por usuario nuevo.",
+   "condiciones": "Válido todos los días del 24/07/2026 al 30/07/2027 en plan anual de Gravl con tarjeta prepaga o crédito Ualá aplicando cupón UALA. Único por usuario nuevo.",
    "cuotas_sin_interes": null,
    "dias": [],
    "emisores": [
@@ -137,7 +137,7 @@
    "vigencia_hasta": "2027-07-30",
    "zonas": []
   },
-  "fecha": "2026-12-06",
+  "fecha": "2026-12-07",
   "hash": "875f1e8a2bfef1e2"
  },
  "uala:grimoldi-25pcreintegro-d-uala": {

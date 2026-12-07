@@ -20,7 +20,7 @@ _SELECC = re.compile(r"(productos|art[ií]culos|modelos|prendas)\s+seleccionad|e
 _SEGUNDA = re.compile(r"(segunda|2da|2°|2do|segundo)\s+(unidad|producto|art[ií]culo)", re.I)
 _HASTA = re.compile(r"\bhasta (un )?\d+ ?%", re.I)
 # "30% en lubricante BOXES, 15% en YPF Full y 10% en Infinia": el % grande es para un producto puntual
-_TRAMO = re.compile(r"(\d{1,2})\s?%\s*(?:de \w+\s*)?(?:en|sobre)\s+([^,.;]+?)(?=\s+y\s+\d|\s+pagando|[,.;]|$)", re.I)
+_TRAMO = re.compile(r"(\d{1,2})\s?%\s*(?:off\s*|de \w+\s*)?(?:en|sobre)\s+([^,.;]+?)(?=\s+y\s+\d|\s+pagando|[,.;]|$)", re.I)
 _ESTACION = re.compile(r"\b(ypf|shell|axion|puma energy|estaci[oó]n|aca|automóvil club)\b", re.I)
 _PRINCIPAL = re.compile(r"combustible|nafta|infinia|super\b|gasoil|diesel|total de (la )?compra|todos los productos|"
                         r"todo el local|todas las compras|tus compras", re.I)

@@ -773,3 +773,25 @@ def test_ypf_lubricantes_no_es_nafta():
     perfil = Perfil(instrumentos=[Instrumento(emisor="macro", red="visa", tipo="credito")], membresias=["clublanacion"])
     recs = engine.mejor_forma_de_pago([lub, nafta], comercio="YPF", monto=None, perfil=perfil, fecha=date(2026, 12, 9))
     assert recs[0].detalle[0].promo.id == "m:ypf"   # la nafta va primero aunque el 30% de lubricantes "suene" más
+
+
+def test_galicia_api_mapea_listado_y_detalle():
+    from datetime import date
+    from codito.ingest.adapters.galicia import desde_item, dias_de_leyenda
+    item = {"id": 193716, "promocion": "25% de ahorro", "titulo": "SushiClub", "subtitulo": "Gastronomía",
+            "leyendaDiasAplicacion": "Todos los días", "mediosDePago": ["Visa_Black.png"],
+            "modeloAtencion": {"nombre": "Eminent Black", "exclusivo": False}, "proximamente": False,
+            "fechaHasta": "2027-03-31T00:00:00"}
+    det = {"financiero": {"porcentajeAhorro": 25, "topeReintegro": 15000, "tipoTope": "Mensual",
+                          "cuotasSinInteres": {"desde": None, "hasta": None}, "compra": {"minimo": None}},
+           "vigencia": {"fechaDesde": "01/12/2026", "fechaHasta": "31/03/2027", "diasAplicacion": ["Mi"]},
+           "tarjetas": {"debito": [], "credito": ["Visa_Black.png"]}, "leyendas": {"compra": "En <b>locales</b> adheridos."}}
+    p = desde_item(item, det)
+    assert p.id == "galicia:193716" and p.comercio == "SushiClub" and p.porcentaje == 25
+    assert p.rubro.value == "gastronomia" and p.redes == ["visa"] and p.segmentos == ["eminent"]
+    assert p.tope_monto == 15000 and p.tope_periodo.value == "mes" and p.dias == [2] and p.tipos_tarjeta == ["credito"]
+    assert p.vigencia_hasta == date(2027, 3, 31) and "<b>" not in p.condiciones and p.verificada
+    sin = desde_item({**item, "id": 1, "modeloAtencion": {"nombre": "Cross"}, "promocion": "Hasta 9 cuotas sin interés"})
+    assert sin.segmentos == [] and sin.cuotas_sin_interes == 9
+    assert desde_item({**item, "proximamente": True}) is None
+    assert dias_de_leyenda("Lunes a viernes") == [0, 1, 2, 3, 4] and dias_de_leyenda("Miércoles y jueves") == [2, 3]

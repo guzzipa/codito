@@ -75,12 +75,13 @@ fuentes:
     nombre: Banco Galicia
     tipo: banco
     prioridad: P0
-    metodo: render_llm
-    url: https://www.galicia.ar/personas/promociones
+    metodo: galicia_api
+    url: https://beneficios.galicia.ar/
     url_verificada: true
     frecuencia: diaria
+    detalle_max: 600
     defaults: {emisores: [galicia]}
-    notas: SPA (requiere JS). Buscar la API JSON que consume el front con read_network_requests.
+    notas: API JSON del portal beneficios.galicia.ar (catálogo ~3.000 promos + detalle estructurado). Sin LLM. Uso conversado con Galicia (dic-2026).
 
   - id: santander
     nombre: Santander

@@ -74,6 +74,8 @@ __VERIFICACION__
   .promo .top .rub{display:none}  /* arriba a la derecha van las acciones (guardar, compartir, avisar) */
   .promo .ben{padding-right:84px}
   .termina{display:inline-block;font-size:11.5px;font-weight:600;color:#b3261e;background:#fce8e6;border-radius:999px;padding:1px 8px;margin:2px 4px 4px 0}
+  .rank{display:flex;gap:8px;align-items:flex-start;font-size:13px;font-weight:600;margin:-2px 0 4px;padding-right:84px;line-height:1.3}
+  .rank b{flex:none;width:20px;height:20px;border-radius:50%;color:#fff;font-size:12px;display:grid;place-items:center}
   .sobre{display:inline-block;font-size:12px;font-weight:600;color:#8a4b00;background:#fef7e0;border-radius:6px;padding:1px 7px;margin:2px 0 2px}
   small.hasta{font-size:13px;font-weight:500;margin-right:3px;color:var(--muted)}
   .via{font-size:12px;color:var(--muted);margin:0 2px}
@@ -451,20 +453,18 @@ function anexo(datos, respuesta){
   if(!datos) return null;
   const box=el("div","anexo");
   if(datos.tipo==="pago" && datos.opciones?.length){
-    datos.opciones.forEach((o,i)=>{
-      const p=o.promos[0]||{};
-      const valor = datos.monto ? (o.ahorro>0?pesos(o.ahorro):(o.cuotas_sin_interes?`${o.cuotas_sin_interes} cuotas`:"—"))
-                               : (o.porcentaje_efectivo>0?`${o.porcentaje_efectivo}%`:(o.cuotas_sin_interes?`${o.cuotas_sin_interes} cuotas`:"—"));
-      const det=[p.dias!=="días a confirmar"?p.dias:null, p.tope?`tope ${pesos(p.tope)}${p.tope_periodo?"/"+p.tope_periodo:""}`:(p.verificada?"sin tope":null),
-                 p.rinde_hasta&&!datos.monto?`rinde hasta ${pesos(p.rinde_hasta)}`:null,
-                 o.cuotas_sin_interes&&o.porcentaje_efectivo>0?`+ ${o.cuotas_sin_interes} cuotas`:null].filter(Boolean).join(" · ");
-      const c=el("div","op");
-      c.innerHTML=`<div class="n" style="background:${COLORES[i]||"var(--muted)"}">${i+1}</div>
-        <div class="q"><b>${esc(o.pagar_con)}</b><div class="pie">${esc(det)}${p.url?` · <a href="${esc(p.url)}" target="_blank" rel="noopener">ver ↗</a>`:""}</div></div>
-        <div class="v">${valor}</div>`;
-      box.append(c);
-    });
-    return box;
+    // tarjetas verticales (como las de Explorar), con el puesto y "pagá con" arriba; una por promo
+    const porPromo=new Map();
+    datos.opciones.forEach((o,i)=>{ const p=o.promos[0]; if(!p) return;
+      const x=porPromo.get(p.id); if(x){ x.con.push(o.pagar_con); return; }
+      porPromo.set(p.id,{p,o,i,con:[o.pagar_con]}); });
+    const car=el("div","carrusel");
+    [...porPromo.values()].forEach(({p,o,i,con},k)=>{
+      const t=tarjetaPromo(p);
+      const extra = datos.monto && o.ahorro>0 ? ` · ahorrás ${pesos(o.ahorro)}` : (o.cuotas_sin_interes&&!p.porcentaje?` · ${o.cuotas_sin_interes} cuotas sin interés`:"");
+      const cab=el("div","rank",`<b style="background:${COLORES[k]||"var(--muted)"}">${k+1}</b><span>Pagá con ${esc(con.join(" o "))}${extra}</span>`);
+      t.prepend(cab); car.append(t); });
+    box.append(car); return box;
   }
   if(datos.tipo==="lista" && datos.promos?.length){
     // mostrar las promos de las que habla la respuesta; si no nombra ninguna, las 3 mejores

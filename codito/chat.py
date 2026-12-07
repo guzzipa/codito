@@ -152,17 +152,63 @@ def hay_llm() -> bool:
                                            "LITELLM_PROXY_API_BASE", "OPENAI_API_BASE"))
 
 
+_CACHE: dict[str, tuple[float, dict]] = {}
+CACHE_SEG = 600
+
+
 def responder(mensajes: list[dict], promos: list[Promo], perfil: Perfil, hoy: Optional[date] = None) -> dict:
-    """mensajes: historial [{role, content}]. Devuelve {respuesta, herramientas, modo}."""
+    """mensajes: historial [{role, content}]. Devuelve {respuesta, herramientas, modo, datos}.
+
+    Velocidad: si la pregunta es directa (un comercio o un rubro), el motor arma la respuesta sin IA y la IA solo
+    la redacta en UNA llamada (antes eran 2-3). Si la IA falla o tarda, se responde igual con el motor: nunca 500.
+    Las preguntas idénticas (misma billetera, mismo día) se sirven de una caché de 10 minutos.
+    """
+    import hashlib
+    import time
     hoy = hoy or date.today()
+    ultimo = mensajes[-1]["content"]
+    clave = None
+    if len(mensajes) == 1:
+        clave = hashlib.sha1(f"{hoy}|{norm(ultimo)}|{perfil.model_dump_json(exclude={'favoritos', 'aviso_semanal'})}"
+                             .encode()).hexdigest()
+        hit = _CACHE.get(clave)
+        if hit and time.time() - hit[0] < CACHE_SEG:
+            return hit[1]
+    offline = None
+    q = interpretar(ultimo, promos, hoy)
+    if q["comercio"] or q["rubro"]:
+        offline = responder_offline(ultimo, promos, perfil, hoy)
     if not hay_llm():
-        return responder_offline(mensajes[-1]["content"], promos, perfil, hoy)
+        res = offline or responder_offline(ultimo, promos, perfil, hoy)
+    else:
+        try:
+            res = _con_llm(mensajes, promos, perfil, hoy, offline)
+        except Exception as e:  # cuota, red, timeout: la respuesta del motor alcanza
+            print(f"chat: IA no disponible, respondo con el motor ({str(e)[:160]})", flush=True)
+            res = offline or responder_offline(ultimo, promos, perfil, hoy)
+    if clave:
+        if len(_CACHE) > 500:
+            _CACHE.clear()
+        _CACHE[clave] = (time.time(), res)
+    return res
+
+
+def _con_llm(mensajes, promos, perfil, hoy, offline: Optional[dict]) -> dict:
     from .llm import completion
-    msgs = [{"role": "system", "content": SYSTEM.format(hoy=hoy.isoformat(), dia=DIAS[hoy.weekday()],
-                                                       perfil=perfil.model_dump_json())}] + mensajes
+    sistema = {"role": "system", "content": SYSTEM.format(hoy=hoy.isoformat(), dia=DIAS[hoy.weekday()],
+                                                          perfil=perfil.model_dump_json())}
+    if offline and offline.get("datos") is not None and len(mensajes) <= 2:
+        # camino rápido: los datos ya los calculó el motor; la IA solo redacta (1 llamada, sin herramientas)
+        contexto = {"role": "system", "content": "Resultado de la herramienta " + offline["herramientas"][0]["nombre"]
+                    + " (usalo; no inventes nada fuera de esto):\n" + json.dumps(offline["datos"], ensure_ascii=False)[:12000]}
+        r = completion(messages=[sistema] + mensajes + [contexto], temperature=0.2, max_tokens=500, timeout=12)
+        txt = (r.choices[0].message.content or "").strip()
+        if txt:
+            return {"respuesta": txt, "herramientas": offline["herramientas"], "modo": "llm-rapido", "datos": offline["datos"]}
+    msgs = [sistema] + mensajes
     usadas, datos = [], None
     for _ in range(4):
-        r = completion(messages=msgs, tools=TOOLS, temperature=0.2, max_tokens=1200)
+        r = completion(messages=msgs, tools=TOOLS, temperature=0.2, max_tokens=1200, timeout=15)
         m = r.choices[0].message
         if not m.tool_calls:
             return {"respuesta": m.content, "herramientas": usadas, "modo": "llm", "datos": datos}
@@ -174,6 +220,8 @@ def responder(mensajes: list[dict], promos: list[Promo], perfil: Perfil, hoy: Op
                 datos = out
             usadas.append({"nombre": tc.function.name, "args": args})
             msgs.append({"role": "tool", "tool_call_id": tc.id, "content": json.dumps(out, ensure_ascii=False)})
+    if offline:
+        return offline
     return {"respuesta": "No pude cerrar la respuesta, probá reformular.", "herramientas": usadas, "modo": "llm"}
 
 

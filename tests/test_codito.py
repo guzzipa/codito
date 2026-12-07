@@ -156,13 +156,14 @@ def test_extractor_valida_y_mezcla_defaults():
 
 # ------------------------------------------------------------ loop de tool calling (LLM simulado)
 def test_loop_llm_con_herramientas(demo, monkeypatch):
+    """Pregunta abierta (sin comercio ni rubro claros): la IA usa herramientas en el loop."""
     import types
     import litellm
     from codito import chat
-
+    chat._CACHE.clear()
     llamadas = []
 
-    def fake_completion(model, messages, tools, **kw):  # noqa: ARG001
+    def fake_completion(model, messages, tools=None, **kw):  # noqa: ARG001
         llamadas.append(messages)
         if len(llamadas) == 1:
             tc = types.SimpleNamespace(id="t1", function=types.SimpleNamespace(
@@ -177,10 +178,40 @@ def test_loop_llm_con_herramientas(demo, monkeypatch):
     monkeypatch.setenv("ANTHROPIC_API_KEY", "x")
     monkeypatch.setenv("CODITO_MODEL", "anthropic/claude-sonnet-5-5")
     monkeypatch.setattr(litellm, "completion", fake_completion)
-    r = chat.responder([{"role": "user", "content": "Coto el miércoles 100 mil"}], demo,
+    r = chat.responder([{"role": "user", "content": "necesito gastar 100 mil el miércoles, qué me recomendás"}], demo,
                        perfil(("galicia", "visa", "credito")), date(2026, 12, 4))
     assert r["modo"] == "llm" and "Galicia" in r["respuesta"] and r["herramientas"][0]["nombre"] == "mejor_forma_de_pago"
     assert "miércoles" not in llamadas[0][0]["content"] and "viernes" in llamadas[0][0]["content"]
+
+
+def test_camino_rapido_una_sola_llamada_y_fallback(demo, monkeypatch):
+    import types
+    import litellm
+    from codito import chat
+    chat._CACHE.clear()
+    llamadas = []
+
+    def fake_completion(model, messages, tools=None, **kw):  # noqa: ARG001
+        llamadas.append(tools)
+        assert tools is None and '"ahorro": 20000' in messages[-1]["content"]  # datos del motor ya incluidos
+        return types.SimpleNamespace(choices=[types.SimpleNamespace(message=types.SimpleNamespace(
+            tool_calls=None, content="Pagá con Galicia crédito: ahorrás $20.000."))])
+
+    monkeypatch.setenv("ANTHROPIC_API_KEY", "x")
+    monkeypatch.setenv("CODITO_MODEL", "anthropic/claude-sonnet-5-5")
+    monkeypatch.setattr(litellm, "completion", fake_completion)
+    p = perfil(("galicia", "visa", "credito"))
+    r = chat.responder([{"role": "user", "content": "Coto el miércoles 100 mil"}], demo, p, date(2026, 12, 4))
+    assert r["modo"] == "llm-rapido" and len(llamadas) == 1 and r["datos"]["opciones"]
+    chat.responder([{"role": "user", "content": "Coto el miércoles 100 mil"}], demo, p, date(2026, 12, 4))
+    assert len(llamadas) == 1  # la segunda vez sale de la caché
+
+    def roto(*a, **k):
+        raise RuntimeError("Todos los modelos fallaron")
+    monkeypatch.setattr(litellm, "completion", roto)
+    chat._CACHE.clear()
+    r = chat.responder([{"role": "user", "content": "Coto el miércoles 100 mil"}], demo, p, date(2026, 12, 4))
+    assert r["modo"] == "offline" and "Coto" in r["respuesta"] or "COTO" in r["respuesta"]
 
 
 # ------------------------------------------------------------ guardas del crawler

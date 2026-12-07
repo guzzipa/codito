@@ -10,9 +10,9 @@ __VERIFICACION__
 <link rel="apple-touch-icon" href="/static/apple-touch-icon.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Codito">
-<meta name="description" content="Todas las promos de Argentina en un lugar: bancos, billeteras y clubes. Decile dónde vas a comprar y te dice con qué pagar para ahorrar.">
+<meta name="description" content="Todas las promos de Argentina en un solo lugar. Decile a Codito dónde vas a comprar y te dice con qué tarjeta, billetera o club pagar para ahorrar.">
 <meta property="og:title" content="Codito — con qué pagar para ahorrar">
-<meta property="og:description" content="Todas las promos de bancos, billeteras y clubes de Argentina. Te dice con qué tarjeta te conviene pagar.">
+<meta property="og:description" content="Todas las promos de Argentina en un solo lugar. Decile dónde vas a comprar y te dice con qué pagar.">
 <meta property="og:image" content="/static/icon-512.png">
 <meta property="og:type" content="website">
 <title>Codito — con qué pagar para ahorrar</title>
@@ -37,12 +37,26 @@ __VERIFICACION__
   .perfil-btn{display:flex;align-items:center;gap:8px}
   .perfil-btn b{background:var(--blue-soft);color:#1a56c4;border-radius:999px;padding:1px 8px;font-size:12px}
   nav.tabs{display:flex;gap:4px;padding:4px 18px 8px}
-  nav.tabs button{border:none;background:none;padding:8px 12px;border-radius:999px;cursor:pointer;color:var(--muted);font-weight:500}
+  nav.tabs button{border:none;background:none;padding:8px 12px;border-radius:999px;cursor:pointer;color:var(--muted);font-weight:500;white-space:nowrap}
+  @media (max-width:420px){ nav.tabs{gap:0;padding:4px 10px 8px} nav.tabs button{padding:8px 10px;font-size:15px} }
+  form#f.oculto{transform:translateY(120%);opacity:0;pointer-events:none}
+  form#f{transition:transform .2s,opacity .2s}
   nav.tabs button.on{background:var(--ink);color:#fff}
   main{flex:1;overflow-y:auto;scroll-behavior:smooth}
   .vista{display:none;padding:4px 18px 20px}.vista.on{display:block}
   h2.sec{font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--soft);margin:18px 0 10px;font-weight:600}
   .hola{font-size:24px;font-weight:600;margin:8px 0 2px;letter-spacing:-.3px}
+  .hero{margin:6px 0 4px}
+  .hero h1{font-size:27px;line-height:1.15;font-weight:700;letter-spacing:-.5px;margin:6px 0 6px}
+  .hero p{color:var(--muted);font-size:16px;margin:0 0 14px}
+  .busca{display:flex;gap:8px;background:var(--card);border:1.5px solid var(--ink);border-radius:999px;padding:5px 5px 5px 16px;box-shadow:0 2px 10px rgba(0,0,0,.06)}
+  .busca input{flex:1;min-width:0;border:0;outline:0;font:inherit;font-size:16px;background:none}
+  .busca button{border:0;border-radius:999px;background:var(--ink);color:#fff;font-weight:600;padding:9px 16px;cursor:pointer;font:inherit}
+  .prueba{font-size:13px;color:var(--muted);margin:8px 2px 14px}
+  .cta-billetera{display:block;width:100%;text-align:left;border:1px dashed var(--line);background:var(--card);border-radius:16px;padding:12px 14px;font:inherit;font-weight:600;cursor:pointer;color:var(--ink)}
+  .cta-billetera span{color:var(--muted);font-weight:400}.cta-billetera small{display:block;font-weight:400;color:var(--muted);font-size:13px;margin-top:2px}
+  .hero.con-billetera .cta-billetera{display:none}
+  @media (min-width:700px){ .hero h1{font-size:34px} }
   .sub{color:var(--muted);font-size:15px}
   .carrusel{display:flex;align-items:flex-start;gap:10px;overflow-x:auto;padding:2px 18px 6px;margin:0 -18px;scroll-snap-type:x mandatory;scrollbar-width:none}
   .carrusel::-webkit-scrollbar{display:none}
@@ -183,18 +197,23 @@ __VERIFICACION__
       <button class="pill perfil-btn" id="abrirPerfil">Mi billetera <b id="nPerfil">0</b></button>
     </div>
   </header>
-  <nav class="tabs"><button class="on" data-v="preguntar">Preguntar</button><button data-v="explorar">Explorar</button><button data-v="resumen">Mi resumen</button></nav>
+  <nav class="tabs"><button class="on" data-v="preguntar">Preguntar</button><button data-v="explorar">Explorar</button><button data-v="resumen">Analizá tu resumen</button></nav>
 
   <main id="main">
     <section class="vista on" id="v-preguntar">
       <div id="home">
-        <div class="hola" id="hola">¿Dónde vas a comprar?</div>
-        <div class="sub" id="holaSub">Te digo con qué pagar y cuánto te ahorrás.</div>
+        <div class="hero">
+          <h1>Todas las promos de Argentina, en un solo lugar.</h1>
+          <p>Decime dónde vas a comprar y te digo con qué pagar para ahorrar.</p>
+          <form id="heroBusca" class="busca"><input id="heroQ" autocomplete="off" enterkeyhint="search" placeholder="¿Dónde vas a comprar? Ej: Coto, YPF, McDonald's"><button aria-label="Buscar">Buscar</button></form>
+          <div class="prueba" id="prueba">Bancos, billeteras y clubes · actualizado todos los días</div>
+          <button class="cta-billetera" id="heroBilletera">💳 Cargá tus tarjetas <span>· 30 seg</span><small>y te muestro solo las promos que podés usar</small></button>
+        </div>
         <h2 class="sec" id="hoyTit">Hoy para vos</h2>
         <div class="carrusel" id="hoy"></div>
         <h2 class="sec">Cerca tuyo</h2>
         <div id="cerca"><button class="pill" id="cercaBtn">📍 Ver promos a pocas cuadras</button>
-          <div class="pie">Usamos tu ubicación solo para buscar comercios cercanos (OpenStreetMap). No la guardamos.</div></div>
+          <div class="pie">Tu ubicación no se guarda.</div></div>
         <h2 class="sec">¿Qué tenés que comprar?</h2>
         <div class="chips scroll" id="rubros"></div>
         <h2 class="sec">Preguntas frecuentes</h2>
@@ -230,7 +249,7 @@ __VERIFICACION__
     </section>
   </main>
 
-  <form id="f"><input id="q" autocomplete="off" placeholder="Preguntá algo… ej: ¿qué hay hoy en Jumbo?"><button id="enviar" aria-label="Enviar">↑</button></form>
+  <form id="f"><input id="q" autocomplete="off" placeholder="¿Dónde vas a comprar? Ej: Jumbo"><button id="enviar" aria-label="Enviar">↑</button></form>
 </div>
 
 <dialog id="cuenta"><div class="dlg" id="cuentaDlg"></div></dialog>
@@ -424,9 +443,8 @@ async function preguntar(texto){
 $("#f").onsubmit=e=>{e.preventDefault(); const v=$("#q").value.trim(); if(!v) return; $("#q").value=""; irA("preguntar"); preguntar(v);};
 
 function pintarHome(){
-  const hoy=new Date(); const h=hoy.getHours();
-  $("#hola").textContent = (h<13?"Buen día":h<20?"Buenas tardes":"Buenas noches") + ", ¿dónde vas a comprar?";
-  $("#holaSub").textContent = `Hoy es ${hoy.toLocaleDateString("es-AR",{weekday:"long",day:"numeric",month:"long"})}.`;
+  const tiene = perfil.instrumentos.length+perfil.billeteras.length+perfil.membresias.length>0;
+  document.querySelector(".hero")?.classList.toggle("con-billetera", tiene);
   const r=$("#rubros"); r.innerHTML="";
   RUBROS.forEach(([k,ic,nom,preg])=>{ const b=el("button","pill",`${ic} ${nom}`); b.onclick=()=>preguntar(preg); r.append(b); });
   const pq=$("#preguntas"); pq.innerHTML="";
@@ -437,13 +455,12 @@ async function cargarHoy(){
   const tiene = perfil.instrumentos.length+perfil.billeteras.length+perfil.membresias.length>0;
   $("#hoyTit").textContent = tiene ? "Hoy para vos" : "Lo mejor de hoy";
   const box=$("#hoy"); box.innerHTML="";
-  if(!tiene){
-    const c=el("div","promo",`<div class="com">Cargá tu billetera</div><div class="meta">Elegí tus tarjetas, billeteras y clubes y te muestro solo lo que podés usar.</div><div class="acc"><button>Cargar ahora</button></div>`);
-    c.querySelector("button").onclick=abrirPerfil; box.append(c);
-  }
+  document.querySelector(".hero")?.classList.toggle("con-billetera", tiene);
   try{
-    const j=await api("/api/explorar",{perfil,solo_mias:tiene,limite:12});
-    j.promos.forEach(p=>box.append(tarjetaPromo(p)));
+    const j=await api("/api/explorar",{perfil,solo_mias:tiene,limite:40});
+    // destacados: solo comercios con nombre (nada de "comercios adheridos"), uno por comercio
+    const vistos=new Set();
+    j.promos.filter(p=>p.slug && !vistos.has(p.slug) && vistos.add(p.slug)).slice(0,12).forEach(p=>box.append(tarjetaPromo(p)));
     if(!j.promos.length && tiene) box.append(el("div","promo",`<div class="meta">No encontré promos para hoy con tu billetera. Probá sumar clubes o billeteras.</div>`));
   }catch(e){}
 }
@@ -503,6 +520,8 @@ function reportar(p){
 }
 async function cargarMeta(){
   try{ const m=await api("/api/meta"); const g=m.generado?new Date(m.generado):null;
+    const hoyMismo = g && g.toDateString()===new Date().toDateString();
+    if($("#prueba")) $("#prueba").textContent=`${m.promos} promos de ${m.fuentes} bancos, billeteras y clubes · ${hoyMismo?"actualizado hoy":"actualizado todos los días"}`;
     $("#metaPie").innerHTML=`${m.promos} promos de ${m.fuentes} fuentes${g?` · actualizado ${g.toLocaleDateString("es-AR",{day:"numeric",month:"short"})} ${g.toLocaleTimeString("es-AR",{hour:"2-digit",minute:"2-digit"})}`:""} · <a href="/privacidad">Privacidad</a>`;
   }catch(e){}
 }
@@ -873,7 +892,7 @@ function abrirCuenta(){
   $("#cuenta").showModal();
 }
 
-save(false); pintarHome(); pintarResumen(); iniciarCuentas();
+save(false); pintarHome(); pintarResumen(); iniciarCuentas(); cargarMeta();
 // app instalable: service worker + botón "Instalar" cuando el navegador lo permite (iOS: instrucción)
 if("serviceWorker" in navigator) navigator.serviceWorker.register("/sw.js").catch(()=>{});
 let _instalar=null;
@@ -893,6 +912,16 @@ function mostrarInstalar(){
 }
 setTimeout(mostrarInstalar, 4000);
 // atajos del ícono instalado
+$("#heroBusca").onsubmit=e=>{ e.preventDefault(); const v=$("#heroQ").value.trim(); if(!v) return; $("#heroQ").value="";
+  preguntar(/[?¿]/.test(v)||v.split(" ").length>4 ? v : `¿Con qué me conviene pagar en ${v}?`); };
+$("#heroBilletera").onclick=abrirPerfil;
+// mientras se ve el buscador grande de arriba, la barra de chat de abajo se esconde (un solo buscador a la vista)
+if("IntersectionObserver" in window){
+  new IntersectionObserver(([e])=>{
+    const enHome=$("#v-preguntar").classList.contains("on") && $("#home") && !$("#home").hidden && getComputedStyle($("#home")).display!=="none";
+    $("#f").classList.toggle("oculto", e.isIntersecting && enHome);
+  }).observe($("#heroBusca"));
+}
 { const q=new URLSearchParams(location.search).get("q"); if(q && q.length<200){ history.replaceState(null,"","/"); setTimeout(()=>{ irA("preguntar"); preguntar(q); },400); } }
 { const v=new URLSearchParams(location.search).get("v"); if(v==="explorar") irA("explorar"); if(v==="cerca") setTimeout(()=>$("#cercaBtn")?.click(),300); }
 ev("visita",{ref:(()=>{try{return document.referrer?new URL(document.referrer).hostname:null}catch(e){return null}})(),

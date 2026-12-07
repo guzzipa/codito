@@ -934,7 +934,8 @@ async function alCambiarSesion(ses){
 function guardarEnCuenta(){
   if(!sb||!usuario) return;
   clearTimeout(tGuardar);
-  tGuardar=setTimeout(()=>sb.from("perfiles").upsert({user_id:usuario.id,perfil}),600);
+  tGuardar=setTimeout(async()=>{ const {error}=await sb.from("perfiles").upsert({user_id:usuario.id,perfil});
+    if(error) console.warn("codito: no pude guardar la billetera en la cuenta", error.message); },600);
 }
 function abrirCuenta(){
   const d=$("#cuentaDlg");

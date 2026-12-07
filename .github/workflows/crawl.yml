@@ -4,9 +4,6 @@ name: crawl
 on:
   schedule:
     - cron: "17 9 * * *"     # 06:17 ART todos los días
-  push:                      # también corre cuando cambian las fuentes o el código
-    branches: [main]
-    paths: ["sources.yaml", "codito/ingest/**", "codito/schema.py", "requirements.txt", ".github/workflows/crawl.yml"]
   workflow_dispatch:
     inputs:
       prioridad:

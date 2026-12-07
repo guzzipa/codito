@@ -677,3 +677,20 @@ def test_busqueda_tolerante_y_guardadas():
     j = TestClient(app).get("/api/promos/ids?ids=t:a,t:vencida").json()
     assert [p["id"] for p in j["promos"]] == ["t:a"]
     _cache.clear()
+
+
+def test_mail_semanal_arma_promos_de_la_billetera():
+    from datetime import date
+    from tools.mail_semanal import armar_html, mejores_de_la_semana
+    from codito.schema import Instrumento, Perfil, Promo
+    promos = [
+        Promo(id="g:coto", fuente="galicia", titulo="20% Coto", comercio="Coto", porcentaje=20, emisores=["galicia"], dias=[2]),
+        Promo(id="g:dia", fuente="galicia", titulo="10% Dia", comercio="Dia", porcentaje=10, emisores=["galicia"]),
+        Promo(id="b:x", fuente="bbva", titulo="50% X", comercio="Xmarket", porcentaje=50, emisores=["bbva"]),
+    ]
+    perfil = Perfil(instrumentos=[Instrumento(emisor="galicia", red="visa", tipo="credito")])
+    filas = mejores_de_la_semana(promos, perfil, date(2026, 12, 7))
+    assert [f["promo"].comercio for f in filas] == ["Coto", "Dia"]       # nada de BBVA
+    assert filas[0]["dias"] == [2] and len(filas[1]["dias"]) == 7
+    h = armar_html(filas, [promos[0]], "https://codito.ar")
+    assert "20%" in h and "miércoles" in h and "todos los días" in h and "?cuenta=1" in h

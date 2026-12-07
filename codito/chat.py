@@ -278,7 +278,7 @@ def responder_offline(texto: str, promos: list[Promo], perfil: Perfil, hoy: date
         if q.get("membresia"):
             return {"respuesta": f"Todavía no tengo cargadas promos de {engine.NOMBRES.get(q['membresia'], q['membresia'])}.",
                     "herramientas": [tool], "modo": "offline", "datos": out}
-        return {"respuesta": f"No encontré promos para tu perfil el {dia}. Probá con un comercio (\"Coto 80 mil\").",
+        return {"respuesta": f"No encontré promos para eso el {dia}. Probá con el nombre de un comercio, por ejemplo: ¿qué hay en Coto?",
                 "herramientas": [tool], "modo": "offline", "datos": out}
     club = engine.NOMBRES.get(q.get("membresia") or "", "")
     rub = (" en " + q["rubro"].replace("_", " ")) if q["rubro"] else ""

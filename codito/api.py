@@ -18,6 +18,8 @@ from .schema import Perfil
 WEB = Path(__file__).resolve().parent.parent / "web"
 app = FastAPI(title="Codito", version="0.1.0", docs_url=None, redoc_url=None, openapi_url=None)
 from .seguridad import Seguridad  # noqa: E402
+from fastapi.middleware.gzip import GZipMiddleware  # noqa: E402
+app.add_middleware(GZipMiddleware, minimum_size=1000)  # la página principal baja ~4 veces menos en el celular
 app.add_middleware(Seguridad)
 
 _cache: dict = {}

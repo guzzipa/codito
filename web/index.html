@@ -100,7 +100,7 @@ __VERIFICACION__
   .mapa{height:360px;border-radius:16px;overflow:hidden;border:1px solid var(--line);margin-bottom:12px;z-index:0}
   .pin{background:#fff;border:1px solid var(--line);border-radius:999px;padding:1px 6px;font-weight:700;font-size:11.5px;cursor:pointer;white-space:nowrap;box-shadow:0 1px 4px rgba(0,0,0,.18)}
   .pin.alto{background:#1e8e3e;color:#fff;border-color:#1e8e3e}.pin.medio{background:#fef7e0;border-color:#f9d36b}
-  .yo{width:16px;height:16px;border-radius:50%;background:#1a73e8;border:3px solid #fff;box-shadow:0 0 0 2px rgba(26,115,232,.35)}
+  .mapa-yo{width:16px;height:16px;border-radius:50%;background:#1a73e8;border:3px solid #fff;box-shadow:0 0 0 2px rgba(26,115,232,.35)}
   .pv{font-size:15px;font-weight:700}
   .instalar{display:flex;gap:10px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:14px;padding:10px 12px;margin:0 0 14px;font-size:14px}
   .instalar span{flex:1}.instalar .x{border:0;background:none;font-size:20px;color:var(--muted);cursor:pointer}
@@ -229,6 +229,7 @@ __VERIFICACION__
         <div class="preg" id="preguntas"></div>
         <p class="legal">Info orientativa: cada promo la define su emisor y manda lo que diga su página oficial. No es asesoramiento financiero. <a href="/privacidad">Privacidad y condiciones</a></p>
       </div>
+      <button class="pill" id="volverInicio" hidden>← Volver al inicio</button>
       <div id="chat"></div>
     </section>
 
@@ -449,7 +450,7 @@ function anexo(datos){
   return null;
 }
 
-function burbuja(html, quien){ $("#home").style.display="none"; const d=el("div","msg "+quien, html); $("#chat").append(d); d.scrollIntoView({block:"end"}); return d; }
+function burbuja(html, quien){ $("#home").style.display="none"; $("#volverInicio").hidden=false; const d=el("div","msg "+quien, html); $("#chat").append(d); d.scrollIntoView({block:"end"}); return d; }
 async function preguntar(texto){
   burbuja(esc(texto),"yo"); historial.push({role:"user",content:texto});
   const espera=burbuja('<span class="typing"><i style="background:var(--blue)"></i><i style="background:var(--red)"></i><i style="background:var(--yellow)"></i><i style="background:var(--green)"></i></span>',"codito");
@@ -718,7 +719,9 @@ async function bienvenida(){
   box.scrollIntoView({behavior:"smooth",block:"start"});
   try{
     const j=await api("/api/explorar",{perfil,solo_mias:true,limite:60});
-    const vistos=new Set(), top=j.promos.filter(p=>p.slug && !vistos.has(p.slug) && vistos.add(p.slug)).slice(0,5);
+    // ahorro real primero (descuento/reintegro); las cuotas sin interés después
+    const orden=[...j.promos].sort((a,b)=>(b.porcentaje||0)-(a.porcentaje||0) || (b.cuotas||0)-(a.cuotas||0));
+    const vistos=new Set(), top=orden.filter(p=>p.slug && !vistos.has(p.slug) && vistos.add(p.slug)).slice(0,5);
     if(!top.length){ box.innerHTML=`<div class="bt">Listo, guardamos tu billetera.</div><div class="pie">Hoy no encontramos promos con lo que cargaste. Probá sumar billeteras (MODO, Mercado Pago) o clubes (Clarín 365, La Nación).</div>`; return; }
     box.innerHTML=`<div class="bt">🎉 ¡Listo! Con tu billetera, hoy podés ahorrar en:</div>`+
       top.map(p=>{ const r=p.requiere||{}; const con=[...(r.bancos||[]),...(r.billetera||[]),...(r.membresia||[])].map(lindo).join(" + ")||"cualquier medio";
@@ -843,7 +846,7 @@ async function pintarMapa(div,lat,lon,lugares){
   // Mapa base de OpenStreetMap: sin clave ni costo (uso moderado y con atribución, según su política de tiles)
   L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:19,
     attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}).addTo(_mapa);
-  L.marker([lat,lon],{icon:L.divIcon({className:"",html:'<div class="yo"></div>',iconSize:[16,16],iconAnchor:[8,8]})}).addTo(_mapa).bindTooltip("Vos");
+  L.marker([lat,lon],{icon:L.divIcon({className:"",html:'<div class="mapa-yo"></div>',iconSize:[16,16],iconAnchor:[8,8]})}).addTo(_mapa).bindTooltip("Vos");
   const puntos=[[lat,lon]];
   lugares.forEach(l=>{ const p=l.promo;
     const val=p.porcentaje?Math.round(p.porcentaje)+"%":p.cuotas?p.cuotas+"c":"2x1";
@@ -976,6 +979,8 @@ $("#heroBusca").onsubmit=e=>{ e.preventDefault(); const v=$("#heroQ").value.trim
   if(/\b(cerca|cuadras|por ac[aá]|mi barrio)\b/i.test(v)){ $("#cercaBtn").scrollIntoView({behavior:"smooth",block:"center"}); $("#cercaBtn").click(); return; }
   preguntar(/[?¿]/.test(v)||v.split(" ").length>4 ? v : `¿Con qué me conviene pagar en ${v}?`); };
 $("#heroBilletera").onclick=abrirPerfil;
+$("#volverInicio").onclick=()=>{ $("#chat").innerHTML=""; historial.length=0; $("#home").style.display=""; $("#volverInicio").hidden=true; window.scrollTo({top:0}); };
+if(new URLSearchParams(location.search).get("cuenta")) setTimeout(()=>{ if(typeof abrirCuenta==="function" && $("#cuentaBtn").style.display!=="none") abrirCuenta(); },1500);
 // mientras se ve el buscador grande de arriba, la barra de chat de abajo se esconde (un solo buscador a la vista)
 if("IntersectionObserver" in window){
   new IntersectionObserver(([e])=>{

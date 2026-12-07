@@ -1,0 +1,27 @@
+name: mail-semanal
+# Lunes 09:13 ART: las mejores promos de la semana a quienes lo activaron en su cuenta.
+on:
+  schedule:
+    - cron: "13 12 * * 1"
+  workflow_dispatch:
+    inputs:
+      solo:
+        description: "Mandar solo a esta dirección (prueba). Vacío = a todos los suscriptos"
+        required: false
+permissions:
+  contents: read
+jobs:
+  enviar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install httpx pydantic pyyaml
+      - run: python -m tools.mail_semanal ${{ inputs.solo && format('--solo {0}', inputs.solo) || '' }}
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
+          BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
+          CODITO_DOMINIO: codito.ar

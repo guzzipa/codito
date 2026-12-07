@@ -46,6 +46,14 @@ def listar(comercio: str = "", rubro: Optional[str] = None, fecha: Optional[str]
     return chat.tool_buscar_promos(promos(), Perfil(), comercio=comercio, rubro=rubro, fecha=fecha)
 
 
+@app.get("/api/promos/ids")
+def por_ids(ids: str = ""):
+    """Promos guardadas: devuelve las que siguen publicadas (las que ya no están, no vienen)."""
+    pedidos = [x for x in ids.split(",") if x][:100]
+    por_id = {p.id: p for p in promos()}
+    return {"promos": [chat.promo_a_dict(por_id[i]) for i in pedidos if i in por_id]}
+
+
 @app.get("/api/config")
 def config():
     """Config pública para el front. La anon key de Supabase es pública por diseño (la seguridad la da RLS)."""

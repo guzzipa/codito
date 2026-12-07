@@ -192,6 +192,8 @@ def correr(con, elegidas: list[dict], offline: bool = False, obtener=None) -> li
                 raise RuntimeError("devolvió 0 promos")
             if antes and n < antes * (1 - CAIDA_MAXIMA):
                 raise RuntimeError(f"cayó de {antes} a {n} promos (>{CAIDA_MAXIMA:.0%})")
+            hoy_ar = (datetime.now(timezone.utc) - timedelta(hours=3)).date()
+            promos = [p.model_copy(update={"visto": hoy_ar}) for p in promos]  # confirmada hoy en la fuente
             stats = store.upsert_fuente(con, f["id"], promos)
             store.registrar_corrida(con, f["id"], inicio, True, stats)
             fila.update(despues=len(store.cargar_fuente(con, f["id"])), estado="ok",

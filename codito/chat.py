@@ -85,7 +85,7 @@ def promo_a_dict(p: Promo) -> dict:
                                            "zonas": p.zonas}.items() if v},
             "vigencia_hasta": str(p.vigencia_hasta) if p.vigencia_hasta else None,
             "rinde_hasta": round(engine.rinde_hasta(p)) if engine.rinde_hasta(p) else None,
-            "fuente": p.fuente, "slug": _slug(p.comercio),
+            "fuente": p.fuente, "slug": _slug(p.comercio), "visto": str(p.visto) if p.visto else None,
             "url": p.url, "verificada": p.verificada, "demo": p.demo}
 
 
@@ -174,7 +174,18 @@ RUBRO_ALIAS = {"super": "supermercados", "supermercado": "supermercados", "mayor
                "hotel": "turismo", "vuelo": "turismo", "pasaje": "turismo", "electro": "electro", "celular": "electro",
                "heladera": "electro", "tele": "electro", "juguete": "jugueterias_librerias", "libro": "jugueterias_librerias",
                "libreria": "jugueterias_librerias", "mascota": "mascotas", "veterinaria": "mascotas",
-               "colectivo": "transporte", "subte": "transporte", "peaje": "transporte"}
+               "colectivo": "transporte", "subte": "transporte", "peaje": "transporte", "chino": "supermercados", "almacen": "supermercados", "verduleria": "supermercados", "carniceria": "supermercados",
+               "dietetica": "supermercados", "hiper": "supermercados", "changuito": "supermercados", "compras": "supermercados",
+               "estacion": "combustible", "servicio": "combustible", "gnc": "combustible", "ypf": "combustible",
+               "remedios": "farmacias", "medicamentos": "farmacias", "maquillaje": "farmacias",
+               "cena": "gastronomia", "almuerzo": "gastronomia", "pizza": "gastronomia", "hamburguesa": "gastronomia", "birra": "gastronomia",
+               "cerveza": "gastronomia", "bar": "gastronomia", "parrilla": "gastronomia", "sushi": "gastronomia", "merienda": "gastronomia",
+               "pedidosya": "gastronomia", "rappi": "gastronomia", "show": "entretenimiento", "streaming": "entretenimiento",
+               "zapatilla": "deportes", "running": "deportes", "bici": "deportes", "zapato": "indumentaria", "campera": "indumentaria",
+               "vacaciones": "turismo", "hospedaje": "turismo", "micro": "turismo", "auto": "transporte", "uber": "transporte",
+               "cabify": "transporte", "taxi": "transporte", "notebook": "electro", "compu": "electro", "aire": "electro",
+               "lavarropas": "electro", "colegio": "jugueterias_librerias", "utiles": "jugueterias_librerias", "regalo": "jugueterias_librerias",
+               "perro": "mascotas", "gato": "mascotas", "alimento balanceado": "mascotas"}
 MEMBRESIA_ALIAS = {"clarin": "clarin365", "365": "clarin365", "la nacion": "clublanacion", "club lanacion": "clublanacion",
                    "sportclub": "sportclub", "sport club": "sportclub", "osde": "osde", "swiss medical": "swissmedical",
                    "swiss": "swissmedical", "galeno": "galeno", "medife": "medife", "omint": "omint", "aca": "aca",

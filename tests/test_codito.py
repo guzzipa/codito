@@ -648,3 +648,32 @@ def test_dominio_propio(monkeypatch):
     assert "https://codito.ar/sitemap.xml" in c.get("/robots.txt", headers={"host": "codito.ar"}).text
     monkeypatch.delenv("CODITO_DOMINIO")
     assert c.get("/robots.txt", headers={"host": "codito.onrender.com"}, follow_redirects=False).status_code == 200
+
+
+def test_crawl_marca_visto_sin_contar_como_cambio(tmp_path):
+    from codito import store
+    from codito.ingest.run import correr
+    from codito.schema import Promo
+    con = store.connect(tmp_path / "t.db")
+    p = Promo(id="f:x", fuente="f", titulo="10% X", comercio="X", porcentaje=10)
+    fila = correr(con, [{"id": "f"}], obtener=lambda f: [p])[0]
+    assert fila["estado"] == "ok"
+    guardada = [x for x in store.cargar(con) if x.id == "f:x"][0]
+    assert guardada.visto is not None
+    s2 = store.upsert_fuente(con, "f", [p.model_copy(update={"visto": None})])
+    assert s2["cambios"] == 0
+
+
+def test_busqueda_tolerante_y_guardadas():
+    from fastapi.testclient import TestClient
+    from codito.api import app, _cache
+    from codito.chat import interpretar
+    from codito.schema import Promo
+    from datetime import date
+    assert interpretar("qué hay en el chino hoy", [], date(2026, 12, 7))["rubro"] == "supermercados"
+    assert interpretar("donde cargo gnc", [], date(2026, 12, 7))["rubro"] == "combustible"
+    _cache.clear()
+    _cache["promos"] = [Promo(id="t:a", fuente="t", titulo="10% A", comercio="Alfa", porcentaje=10)]
+    j = TestClient(app).get("/api/promos/ids?ids=t:a,t:vencida").json()
+    assert [p["id"] for p in j["promos"]] == ["t:a"]
+    _cache.clear()

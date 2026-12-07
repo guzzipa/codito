@@ -87,6 +87,9 @@ def _fila(p: Promo) -> str:
         det.append("sin tope")
     if p.vigencia_hasta:
         det.append(f"hasta el {p.vigencia_hasta.strftime('%d/%m')}")
+    if p.visto:
+        dias_v = (date.today() - p.visto).days
+        det.append("✓ confirmada hoy" if dias_v <= 0 else "✓ confirmada ayer" if dias_v == 1 else f"confirmada hace {dias_v} días")
     link = f'<a href="{e(p.url)}" rel="nofollow noopener" target="_blank">Ver promo oficial ↗</a>' if p.url else ""
     titulo = f'<div class="t">{e(p.titulo)}</div>' if p.titulo and engine.norm(p.titulo) != engine.norm(p.comercio) else ""
     return (f'<li id="{e(p.id)}"><div class="b">{e(_beneficio(p))}</div><div class="q">{e(_quien(p))}</div>{titulo}'

@@ -91,6 +91,7 @@ class Promo(BaseModel):
     condiciones: Optional[str] = Field(None, description="Resumen breve de letra chica")
     verificada: bool = Field(False, description="True si todos los campos clave vienen de la fuente oficial")
     demo: bool = Field(False, description="Datos sintéticos para desarrollo")
+    visto: Optional[date] = Field(None, description="Último día en que el crawler la encontró en la fuente oficial")
 
     @field_validator("dias")
     @classmethod
@@ -141,3 +142,5 @@ class Perfil(BaseModel):
     membresias: list[str] = Field(default_factory=list)
     segmentos: list[str] = Field(default_factory=list, description="jubilados, plan sueldo, black, eminent, selecta...")
     zona: Optional[str] = None  # provincia; None se asume CABA/AMBA
+    favoritos: list[str] = Field(default_factory=list, description="ids de promos guardadas")
+    aviso_semanal: bool = Field(False, description="Quiere el mail semanal con sus mejores promos")

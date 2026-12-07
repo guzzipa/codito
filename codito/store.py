@@ -56,7 +56,8 @@ def connect(path: Path | str = DB_PATH) -> sqlite3.Connection:
 
 
 def _hash(p: Promo) -> str:
-    return hashlib.sha256(p.model_dump_json().encode()).hexdigest()[:16]
+    # "visto" cambia todos los días: no cuenta como cambio de la promo
+    return hashlib.sha256(p.model_dump_json(exclude={"visto"}).encode()).hexdigest()[:16]
 
 
 def upsert_fuente(con: sqlite3.Connection, fuente: str, promos: Iterable[Promo],

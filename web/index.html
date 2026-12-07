@@ -66,6 +66,14 @@ __VERIFICACION__
   .flecha{position:absolute;top:50%;transform:translateY(-50%);z-index:2;width:34px;height:34px;border-radius:50%;border:1px solid var(--line);background:#fff;box-shadow:0 2px 8px rgba(0,0,0,.12);font-size:22px;line-height:1;cursor:pointer;display:none;color:var(--ink)}
   .flecha.izq{left:-20px}.flecha.der{right:-20px}
   @media (hover:hover) and (pointer:fine){ .flecha{display:grid;place-items:center} .flecha[hidden]{display:none} .carrusel,.chips.scroll{cursor:grab} }
+  .promo .acc .fav.on{color:#b06000}
+  .bienv{background:#fff;border:1.5px solid #1e8e3e;border-radius:18px;padding:14px;margin:4px 0 16px}
+  .bienv .bt{font-weight:700;font-size:16px;margin-bottom:8px}
+  .bienv .bi{display:flex;align-items:baseline;gap:6px;width:100%;text-align:left;background:none;border:0;border-top:1px solid var(--line);padding:10px 2px;font:inherit;cursor:pointer;color:var(--ink)}
+  .bienv .bi b{color:#1e8e3e;min-width:44px}.bienv .bi span{color:var(--muted);font-size:13px;margin-left:auto;text-align:right}
+  .bienv .bi i{font-style:normal;color:var(--muted)}
+  .conf{display:inline-block;font-size:11.5px;color:#137333;background:#e6f4ea;border-radius:999px;padding:1px 8px;margin:2px 0 4px}
+  .conf.vieja{color:#5f6368;background:#f1f3f4}
   .enque{font-size:12.5px;color:var(--muted);margin:-2px 0 6px;line-height:1.3}
   .chips.scroll{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin:0 -18px;padding:0 18px}
   .chips.scroll::-webkit-scrollbar{display:none}
@@ -211,6 +219,7 @@ __VERIFICACION__
         </div>
         <h2 class="sec" id="hoyTit">Hoy para vos</h2>
         <div class="carrusel" id="hoy"></div>
+        <div id="guardadasSec" hidden><h2 class="sec">Tus guardadas</h2><div class="carrusel" id="guardadas"></div></div>
         <h2 class="sec">Cerca tuyo</h2>
         <div id="cerca"><button class="pill" id="cercaBtn">📍 Ver promos a pocas cuadras</button>
           <div class="pie">Tu ubicación no se guarda.</div></div>
@@ -294,8 +303,9 @@ const DIAS = ["Dom","Lun","Mar","Mié","Jue","Vie","Sáb"];
 const mem = {};
 function leer(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return k in mem?mem[k]:d}}
 function guardar(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){mem[k]=v}}
-const DEFAULT = {instrumentos:[],billeteras:[],membresias:[],segmentos:[]};
+const DEFAULT = {instrumentos:[],billeteras:[],membresias:[],segmentos:[],favoritos:[],aviso_semanal:false};
 let perfil = Object.assign({}, DEFAULT, leer("codito.perfil", DEFAULT));
+if(!Array.isArray(perfil.favoritos)) perfil.favoritos=[];
 let historial = [];
 const $ = s => document.querySelector(s);
 const el = (tag, cls, html) => { const e=document.createElement(tag); if(cls) e.className=cls; if(html!==undefined) e.innerHTML=html; return e; };
@@ -344,6 +354,13 @@ function quien(p){
 }
 // Si no sabemos días ni tope, una sola línea discreta en vez de dos "a confirmar".
 // En cuotas sin interés el tope casi nunca aplica: no se muestra.
+// "Confirmada hoy": el crawler la volvió a ver en la página oficial del emisor
+function confirmada(p){
+  if(!p.visto) return "";
+  const d=Math.round((new Date(new Date().toDateString()) - new Date(p.visto+"T00:00:00"))/864e5);
+  const txt = d<=0?"Confirmada hoy":d===1?"Confirmada ayer":`Confirmada hace ${d} días`;
+  return `<span class="conf${d>3?" vieja":""}" title="La última vez que la vimos en la página oficial">✓ ${txt}</span>`;
+}
 function metaDiasTope(p,tope){
   const sinDias = p.dias==="días a confirmar", cuotas = p.tipo==="cuotas" && !p.porcentaje;
   if(sinDias && !p.tope && !p.verificada) return `<span>📄 Días y tope en las condiciones</span>`;
@@ -389,12 +406,17 @@ function tarjetaPromo(p){
   const tope = p.tope ? `Tope ${pesos(p.tope)}${p.tope_periodo?" por "+esc(p.tope_periodo):""}${p.rinde_hasta?` · rinde hasta ${pesos(p.rinde_hasta)}`:""}` : (p.verificada ? "Sin tope" : "Tope en condiciones");
   c.innerHTML = `
     <div class="top"><div class="ben">${beneficio(p)}</div><div class="rub">${ICONO[p.rubro]||"🏷️"}</div></div>
-    <div class="com">${esc(nombreCom(p.comercio))}</div>${enQue(p)}
+    <div class="com">${esc(nombreCom(p.comercio))}</div>${enQue(p)}${confirmada(p)}
     <div class="tags">${quien(p)}</div>
     <div class="meta">${metaDiasTope(p,tope)}
       ${p.vigencia_hasta?`<span>Hasta el ${new Date(p.vigencia_hasta+"T12:00").toLocaleDateString("es-AR",{day:"numeric",month:"short"})}</span>`:""}</div>
     <div class="acc">${p.url?`<a href="${esc(p.url)}" target="_blank" rel="noopener">Ver promo ↗</a>`:""}<button>Preguntar</button></div>`;
   c.querySelector("button").onclick = () => { irA("preguntar"); preguntar(`¿Con qué me conviene pagar en ${nombreCom(p.comercio)}?`); };
+  { const g=el("button","rep fav"+(perfil.favoritos.includes(p.id)?" on":""), perfil.favoritos.includes(p.id)?"★ Guardada":"☆ Guardar");
+    g.onclick=()=>{ const i=perfil.favoritos.indexOf(p.id);
+      if(i>=0) perfil.favoritos.splice(i,1); else { perfil.favoritos.unshift(p.id); perfil.favoritos=perfil.favoritos.slice(0,50); ev("guardar",{fuente:p.fuente}); }
+      const on=perfil.favoritos.includes(p.id); g.classList.toggle("on",on); g.textContent=on?"★ Guardada":"☆ Guardar"; save(); pintarGuardadas(); };
+    c.querySelector(".acc").append(g); }
   if(p.slug){ const sh=el("button","rep","Compartir"); sh.onclick=()=>compartir(p); c.querySelector(".acc").append(sh); }
   if(sb){ const r=el("button","rep","¿Está mal?"); r.title="Avisar que esta promo está mal"; r.onclick=()=>reportar(p); c.querySelector(".acc").append(r); }
   return c;
@@ -670,9 +692,45 @@ function save(sync=true){
                             billeteras:perfil.billeteras,clubes:perfil.membresias},8000);
   $("#resumen").textContent=`${perfil.instrumentos.length} tarjetas · ${perfil.billeteras.length} billeteras · ${perfil.membresias.length} clubes`;
 }
-function abrirPerfil(){ $("#catQ").value=""; pintarPerfil(); $("#perfil").showModal(); }
+let _teniaBilletera=false;
+const cuantos=()=>perfil.instrumentos.length+perfil.billeteras.length+perfil.membresias.length;
+function abrirPerfil(){ _teniaBilletera=cuantos()>0; $("#catQ").value=""; pintarPerfil(); $("#perfil").showModal(); }
 $("#abrirPerfil").onclick=abrirPerfil;
-$("#cerrar").onclick=()=>{ $("#perfil").close(); cargarHoy(); pintarResumen(); if($("#exLista").children.length) cargarExplorar(); };
+$("#cerrar").onclick=()=>{ $("#perfil").close(); cargarHoy(); pintarResumen(); if($("#exLista").children.length) cargarExplorar();
+  if(!_teniaBilletera && cuantos()>0) bienvenida(); };
+
+async function pintarGuardadas(){
+  const sec=$("#guardadasSec"), box=$("#guardadas"); if(!sec) return;
+  if(!perfil.favoritos.length){ sec.hidden=true; return; }
+  try{
+    const j=await (await fetch("/api/promos/ids?ids="+encodeURIComponent(perfil.favoritos.join(",")))).json();
+    const vivas=new Set(j.promos.map(p=>p.id));
+    if(vivas.size!==perfil.favoritos.length){ perfil.favoritos=perfil.favoritos.filter(i=>vivas.has(i)); save(); } // las vencidas se van solas
+    box.innerHTML=""; j.promos.forEach(p=>box.append(tarjetaPromo(p)));
+    sec.hidden=!j.promos.length;
+  }catch(e){}
+}
+// Primer uso: apenas carga la billetera, le mostramos dónde puede ahorrar HOY (el momento "ah, sirve")
+async function bienvenida(){
+  irA("preguntar"); $("#home").style.display="";
+  let box=$("#bienvenida"); if(!box){ box=el("div","bienv"); box.id="bienvenida"; $("#home").prepend(box); }
+  box.innerHTML=`<div class="bt">🎉 ¡Listo! Con tu billetera, hoy podés ahorrar en:</div><div class="vacio">Buscando…</div>`;
+  box.scrollIntoView({behavior:"smooth",block:"start"});
+  try{
+    const j=await api("/api/explorar",{perfil,solo_mias:true,limite:60});
+    const vistos=new Set(), top=j.promos.filter(p=>p.slug && !vistos.has(p.slug) && vistos.add(p.slug)).slice(0,5);
+    if(!top.length){ box.innerHTML=`<div class="bt">Listo, guardamos tu billetera.</div><div class="pie">Hoy no encontramos promos con lo que cargaste. Probá sumar billeteras (MODO, Mercado Pago) o clubes (Clarín 365, La Nación).</div>`; return; }
+    box.innerHTML=`<div class="bt">🎉 ¡Listo! Con tu billetera, hoy podés ahorrar en:</div>`+
+      top.map(p=>{ const r=p.requiere||{}; const con=[...(r.bancos||[]),...(r.billetera||[]),...(r.membresia||[])].map(lindo).join(" + ")||"cualquier medio";
+        const val=p.porcentaje?`${Math.round(p.porcentaje)}%`:p.cuotas?`${p.cuotas} cuotas`:"2x1";
+        return `<button class="bi" data-c="${esc(nombreCom(p.comercio))}"><b>${val}</b> en ${esc(nombreCom(p.comercio))}<span>con ${esc(con)}</span><i>→</i></button>`; }).join("")+
+      `<div class="pie" style="margin-top:8px">Tocá uno para ver con qué te conviene pagar. <a href="#" id="bExp">Ver todas las de hoy</a> · <a href="#" id="bOk">Cerrar</a></div>`;
+    box.querySelectorAll(".bi").forEach(b=>b.onclick=()=>preguntar(`¿Con qué me conviene pagar en ${b.dataset.c}?`));
+    $("#bExp").onclick=e=>{e.preventDefault(); irA("explorar");};
+    $("#bOk").onclick=e=>{e.preventDefault(); box.remove();};
+    ev("bienvenida",{promos:top.length});
+  }catch(e){ box.remove(); }
+}
 
 
 
@@ -857,7 +915,7 @@ async function alCambiarSesion(ses){
   if(error) return;
   const local=perfil.instrumentos.length+perfil.billeteras.length+perfil.membresias.length;
   if(data?.perfil && (data.perfil.instrumentos||[]).length+(data.perfil.billeteras||[]).length+(data.perfil.membresias||[]).length){
-    perfil=Object.assign({},DEFAULT,data.perfil); save(false); cargarHoy(); pintarResumen();
+    perfil=Object.assign({},DEFAULT,data.perfil); save(false); cargarHoy(); pintarResumen(); pintarGuardadas();
   }else if(local){ guardarEnCuenta(); }                    // primera vez: sube lo que ya tenía en el navegador
 }
 function guardarEnCuenta(){
@@ -869,9 +927,11 @@ function abrirCuenta(){
   const d=$("#cuentaDlg");
   if(usuario){
     d.innerHTML=`<h2>Tu cuenta</h2><div class="sub">${esc(usuario.email||"")}</div>
-      <p class="sub" style="font-size:14px">Tu billetera se guarda en tu cuenta y la ves en cualquier dispositivo.</p>
+      <p class="sub" style="font-size:14px">Tu billetera y tus promos guardadas se guardan en tu cuenta y las ves en cualquier dispositivo.</p>
+      <label class="mot" style="margin-top:8px"><input type="checkbox" id="avisoSem" ${perfil.aviso_semanal?"checked":""}> Mandame cada lunes las mejores promos de la semana para mi billetera</label>
       <div class="acciones" style="position:static"><button class="pill" id="salir">Cerrar sesión</button><button class="pill on" id="cerrarC">Listo</button></div>`;
     d.querySelector("#salir").onclick=async()=>{ await sb.auth.signOut(); $("#cuenta").close(); };
+    d.querySelector("#avisoSem").onchange=e=>{ perfil.aviso_semanal=e.target.checked; save(); ev("aviso_semanal",{on:perfil.aviso_semanal}); };
   }else{
     d.innerHTML=`<h2>Ingresá o creá tu cuenta</h2>
       <div class="sub" style="font-size:14px">Te mandamos un link a tu mail para verificarlo. Sin contraseñas.</div>
@@ -892,7 +952,7 @@ function abrirCuenta(){
   $("#cuenta").showModal();
 }
 
-save(false); pintarHome(); pintarResumen(); iniciarCuentas(); cargarMeta();
+save(false); pintarHome(); pintarResumen(); iniciarCuentas(); cargarMeta(); pintarGuardadas();
 // app instalable: service worker + botón "Instalar" cuando el navegador lo permite (iOS: instrucción)
 if("serviceWorker" in navigator) navigator.serviceWorker.register("/sw.js").catch(()=>{});
 let _instalar=null;
@@ -913,6 +973,7 @@ function mostrarInstalar(){
 setTimeout(mostrarInstalar, 4000);
 // atajos del ícono instalado
 $("#heroBusca").onsubmit=e=>{ e.preventDefault(); const v=$("#heroQ").value.trim(); if(!v) return; $("#heroQ").value="";
+  if(/\b(cerca|cuadras|por ac[aá]|mi barrio)\b/i.test(v)){ $("#cercaBtn").scrollIntoView({behavior:"smooth",block:"center"}); $("#cercaBtn").click(); return; }
   preguntar(/[?¿]/.test(v)||v.split(" ").length>4 ? v : `¿Con qué me conviene pagar en ${v}?`); };
 $("#heroBilletera").onclick=abrirPerfil;
 // mientras se ve el buscador grande de arriba, la barra de chat de abajo se esconde (un solo buscador a la vista)

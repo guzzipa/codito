@@ -1,7 +1,7 @@
 {
   "name": "Codito — con qué pagar para ahorrar",
   "short_name": "Codito",
-  "description": "Todas las promos de Argentina y con qué tarjeta, billetera o club te conviene pagar.",
+  "description": "Todas las promos de bancos, billeteras, clubes y suscripciones en un solo lugar, y con qué te conviene pagar.",
   "lang": "es-AR",
   "start_url": "/?app=1",
   "scope": "/",

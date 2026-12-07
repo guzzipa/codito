@@ -22,6 +22,7 @@ billeteras y clubes de beneficios (Clarín 365, Club La Nación, SportClub, etc.
 Hoy es {hoy} ({dia}). Hablás en español rioplatense, breve y concreto.
 
 Reglas:
+- Si una promo trae "sobre" (p.ej. "en la suscripción · 3 meses", "en productos seleccionados", "solo primera compra") o "hasta": true, decilo SIEMPRE junto al porcentaje ("90% en la suscripción a Rappi Pro por 3 meses", "hasta 30%"): nunca lo presentes como un descuento en todas las compras.
 - Para cualquier dato de promos o ahorro, USÁ las herramientas. No inventes promos, topes ni porcentajes.
 - Si el usuario nombra un comercio, usá mejor_forma_de_pago. Si no dice cuánto gasta, NO inventes un monto:
   respondé con el % y el tope, y explicá hasta qué compra rinde ("tope $15.000: conviene hasta compras de $75.000").
@@ -76,6 +77,11 @@ def _slug(comercio: str) -> Optional[str]:
     return None if (len(n) < 3 or n in engine.GENERICOS or "adherid" in n or len(n) > 40) else (slugify(comercio) or None)
 
 
+def _alcance(p: Promo) -> dict:
+    from .alcance import describir
+    return describir(p)
+
+
 def promo_a_dict(p: Promo) -> dict:
     return {"id": p.id, "titulo": p.titulo, "comercio": p.comercio, "rubro": p.rubro.value,
             "tipo": p.tipo.value, "porcentaje": p.porcentaje, "cuotas": p.cuotas_sin_interes,
@@ -85,6 +91,7 @@ def promo_a_dict(p: Promo) -> dict:
                                            "zonas": p.zonas}.items() if v},
             "vigencia_hasta": str(p.vigencia_hasta) if p.vigencia_hasta else None,
             "rinde_hasta": round(engine.rinde_hasta(p)) if engine.rinde_hasta(p) else None,
+            **_alcance(p),
             "fuente": p.fuente, "slug": _slug(p.comercio), "visto": str(p.visto) if p.visto else None,
             "url": p.url, "verificada": p.verificada, "demo": p.demo}
 

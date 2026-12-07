@@ -694,3 +694,19 @@ def test_mail_semanal_arma_promos_de_la_billetera():
     assert filas[0]["dias"] == [2] and len(filas[1]["dias"]) == 7
     h = armar_html(filas, [promos[0]], "https://codito.ar")
     assert "20%" in h and "miércoles" in h and "todos los días" in h and "?cuenta=1" in h
+
+
+def test_alcance_no_vende_humo():
+    from codito.alcance import describir
+    from codito.engine import relevancia
+    from codito.schema import Promo
+    rappi = Promo(id="u:rappi", fuente="uala", titulo="90% de descuento en tus primeros 3 meses de RappiPro",
+                  comercio="Rappi", porcentaje=90)
+    coto = Promo(id="g:coto", fuente="galicia", titulo="20% en Coto", comercio="Coto", porcentaje=20, rubro="supermercados")
+    plan_z = Promo(id="n:dia", fuente="naranjax", titulo="20% off y Plan Zeta cero interés en Día", comercio="Día", porcentaje=20)
+    army = Promo(id="c:army", fuente="clarin365", titulo="Hasta 30% en Army", comercio="Army", porcentaje=30)
+    d = describir(rappi)
+    assert d["sobre"] == "en la suscripción · 3 meses" and d["destacable"] is False
+    assert describir(plan_z)["sobre"] is None          # Plan Z es financiación, no suscripción
+    assert describir(army)["hasta"] is True
+    assert relevancia(coto) > relevancia(rappi)          # 20% en el súper va antes que el 90% de la suscripción

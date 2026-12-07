@@ -178,6 +178,9 @@ def relevancia(p: Promo) -> float:
         r += 8   # datos completos primero: "miércoles, tope $15.000" sirve más que "días a confirmar"
     if p.tope_monto:
         r += 8
+    from .alcance import describir
+    if not describir(p)["destacable"]:
+        r -= 40  # 90% en la suscripción a Rappi Pro no es "90% en Rappi": no la ponemos arriba
     return r
 
 

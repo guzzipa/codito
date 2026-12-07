@@ -67,6 +67,8 @@ __VERIFICACION__
   .flecha.izq{left:-20px}.flecha.der{right:-20px}
   @media (hover:hover) and (pointer:fine){ .flecha{display:grid;place-items:center} .flecha[hidden]{display:none} .carrusel,.chips.scroll{cursor:grab} }
   .promo .acc .fav.on{color:#b06000}
+  .sobre{display:inline-block;font-size:12px;font-weight:600;color:#8a4b00;background:#fef7e0;border-radius:6px;padding:1px 7px;margin:2px 0 2px}
+  small.hasta{font-size:13px;font-weight:500;margin-right:3px;color:var(--muted)}
   .via{font-size:12px;color:var(--muted);margin:0 2px}
   .nolatenes{font-size:12px;color:#b3261e;margin:-2px 0 6px}
   .bienv{background:#fff;border:1.5px solid #1e8e3e;border-radius:18px;padding:14px;margin:4px 0 16px}
@@ -341,7 +343,7 @@ function md(texto){
 }
 
 function beneficio(p){
-  if(p.porcentaje) return `${Math.round(p.porcentaje)}%<small>${p.tipo==="reintegro"?"reintegro":"off"}</small>`;
+  if(p.porcentaje) return `${p.hasta?'<small class="hasta">hasta</small>':""}${Math.round(p.porcentaje)}%<small>${p.tipo==="reintegro"?"reintegro":"off"}</small>`;
   if(p.cuotas) return `${p.cuotas}<small>cuotas s/int.</small>`;
   if(p.tipo==="2x1") return "2x1";
   return "Promo";
@@ -413,7 +415,7 @@ function tarjetaPromo(p){
   const tope = p.tope ? `Tope ${pesos(p.tope)}${p.tope_periodo?" por "+esc(p.tope_periodo):""}${p.rinde_hasta?` · rinde hasta ${pesos(p.rinde_hasta)}`:""}` : (p.verificada ? "Sin tope" : "Tope en condiciones");
   c.innerHTML = `
     <div class="top"><div class="ben">${beneficio(p)}</div><div class="rub">${ICONO[p.rubro]||"🏷️"}</div></div>
-    <div class="com">${esc(nombreCom(p.comercio))}</div>${enQue(p)}${confirmada(p)}
+    ${p.sobre?`<div class="sobre">${esc(p.sobre)}</div>`:""}<div class="com">${esc(nombreCom(p.comercio))}</div>${enQue(p)}${confirmada(p)}
     <div class="tags">${quien(p)}</div>${p.para_vos===false?'<div class="nolatenes">No la podés usar con tu billetera</div>':""}
     <div class="meta">${metaDiasTope(p,tope)}
       ${p.vigencia_hasta?`<span>Hasta el ${new Date(p.vigencia_hasta+"T12:00").toLocaleDateString("es-AR",{day:"numeric",month:"short"})}</span>`:""}</div>
@@ -493,7 +495,7 @@ async function cargarHoy(){
     const j=await api("/api/explorar",{perfil,solo_mias:tiene,limite:40});
     // destacados: solo comercios con nombre (nada de "comercios adheridos"), uno por comercio
     const vistos=new Set();
-    j.promos.filter(p=>p.slug && !vistos.has(p.slug) && vistos.add(p.slug)).slice(0,12).forEach(p=>box.append(tarjetaPromo(p)));
+    j.promos.filter(p=>p.slug && p.destacable!==false && !vistos.has(p.slug) && vistos.add(p.slug)).slice(0,12).forEach(p=>box.append(tarjetaPromo(p)));
     if(!j.promos.length && tiene) box.append(el("div","promo",`<div class="meta">No encontré promos para hoy con tu billetera. Probá sumar clubes o billeteras.</div>`));
   }catch(e){}
 }
@@ -731,11 +733,11 @@ async function bienvenida(){
     const j=await api("/api/explorar",{perfil,solo_mias:true,limite:60});
     // ahorro real primero (descuento/reintegro); las cuotas sin interés después
     const orden=[...j.promos].sort((a,b)=>(b.porcentaje||0)-(a.porcentaje||0) || (b.cuotas||0)-(a.cuotas||0));
-    const vistos=new Set(), top=orden.filter(p=>p.slug && !vistos.has(p.slug) && vistos.add(p.slug)).slice(0,5);
+    const vistos=new Set(), top=orden.filter(p=>p.slug && p.destacable!==false && !vistos.has(p.slug) && vistos.add(p.slug)).slice(0,5);
     if(!top.length){ box.innerHTML=`<div class="bt">Listo, guardamos tu billetera.</div><div class="pie">Hoy no encontramos promos con lo que cargaste. Probá sumar billeteras (MODO, Mercado Pago) o clubes (Clarín 365, La Nación).</div>`; return; }
     box.innerHTML=`<div class="bt">🎉 ¡Listo! Con tu billetera, hoy podés ahorrar en:</div>`+
       top.map(p=>{ const r=p.requiere||{}; const con=[...(r.bancos||[]),...(r.billetera||[]),...(r.membresia||[])].map(lindo).join(" + ")||"cualquier medio";
-        const val=p.porcentaje?`${Math.round(p.porcentaje)}%`:p.cuotas?`${p.cuotas} cuotas`:"2x1";
+        const val=(p.hasta?"hasta ":"")+(p.porcentaje?`${Math.round(p.porcentaje)}%`:p.cuotas?`${p.cuotas} cuotas`:"2x1");
         return `<button class="bi" data-c="${esc(nombreCom(p.comercio))}"><b>${val}</b> en ${esc(nombreCom(p.comercio))}<span>con ${esc(con)}</span><i>→</i></button>`; }).join("")+
       `<div class="pie" style="margin-top:8px">Tocá uno para ver con qué te conviene pagar. <a href="#" id="bExp">Ver todas las de hoy</a> · <a href="#" id="bOk">Cerrar</a></div>`;
     box.querySelectorAll(".bi").forEach(b=>b.onclick=()=>preguntar(`¿Con qué me conviene pagar en ${b.dataset.c}?`));

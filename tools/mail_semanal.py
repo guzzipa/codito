@@ -21,6 +21,7 @@ from pathlib import Path
 import httpx
 
 from codito import engine
+from codito.alcance import describir
 from codito.schema import Perfil, Promo
 
 RAIZ = Path(__file__).resolve().parents[1]
@@ -44,6 +45,8 @@ def mejores_de_la_semana(promos: list[Promo], perfil: Perfil, desde: date, n: in
             if len(c) < 3 or c in engine.GENERICOS or "adherid" in c:
                 continue
             valor = (p.porcentaje or 0) + (p.cuotas_sin_interes or 0) * 0.5
+            if not describir(p)["destacable"]:
+                valor *= 0.3  # suscripciones, primera compra, 2da unidad: no encabezan el mail
             r = por_comercio.get(c)
             if not r or valor > r["valor"]:
                 por_comercio[c] = r = {"promo": p, "valor": valor, "dias": (r or {}).get("dias", [])}
@@ -64,7 +67,12 @@ def armar_html(filas: list[dict], guardadas: list[Promo], base: str) -> str:
     items = ""
     for f in filas:
         p: Promo = f["promo"]
+        al = describir(p)
         val = f"{p.porcentaje:g}%" if p.porcentaje else (f"{p.cuotas_sin_interes} cuotas" if p.cuotas_sin_interes else "2x1")
+        if al["hasta"] and p.porcentaje:
+            val = "hasta " + val
+        if al["sobre"]:
+            val += f" ({al['sobre']})"
         con = " + ".join(engine.NOMBRES.get(x, x) for x in (p.emisores + p.billeteras + p.membresias)) or "cualquier medio"
         tope = f" · tope ${p.tope_monto:,.0f}".replace(",", ".") if p.tope_monto else ""
         items += (f'<tr><td style="padding:10px 0;border-top:1px solid #e8eaed"><b style="color:#1e8e3e">{e(val)}</b> en '
@@ -139,7 +147,7 @@ def main(argv=None) -> int:
         ids = {p.id: p for p in promos}
         guardadas = [ids[i] for i in perfil.favoritos if i in ids]
         mejor = filas[0]["promo"]
-        val = f"{mejor.porcentaje:g}%" if mejor.porcentaje else "promos"
+        val = (("hasta " if describir(mejor)["hasta"] else "") + f"{mejor.porcentaje:g}%") if mejor.porcentaje else "promos"
         asunto = f"Esta semana: {val} en {mejor.comercio} y {len(filas) - 1} más para tu billetera"
         html_txt = armar_html(filas, guardadas, base)
         if a.dry_run:

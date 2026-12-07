@@ -12118,33 +12118,6 @@
   "fecha": "2026-12-05",
   "hash": "a1c92ec3b26813b2"
  },
- "modo:2612-galicia-patrick-watson-venti-6csi": {
-  "campos": {
-   "acumulable": null,
-   "canales": [],
-   "comercio": null,
-   "compra_minima": null,
-   "condiciones": null,
-   "cuotas_sin_interes": null,
-   "dias": [],
-   "emisores": [],
-   "porcentaje": null,
-   "redes": [],
-   "rubro": null,
-   "segmentos": [],
-   "sin_tope": null,
-   "tipo": null,
-   "tipos_tarjeta": [],
-   "titulo": null,
-   "tope_monto": null,
-   "tope_periodo": null,
-   "vigencia_desde": null,
-   "vigencia_hasta": null,
-   "zonas": []
-  },
-  "fecha": "2026-12-07",
-  "hash": "daf49ac07cbdc93a"
- },
  "modo:2612-galicia-quilmes-rock-9csi": {
   "campos": {
    "acumulable": null,
@@ -19146,35 +19119,6 @@
   },
   "fecha": "2026-12-06",
   "hash": "524a616892f6d2ab"
- },
- "modo:raspa-y-gana-santa-fe-santander-dic26": {
-  "campos": {
-   "acumulable": null,
-   "canales": [],
-   "comercio": null,
-   "compra_minima": null,
-   "condiciones": "Promoción no disponible",
-   "cuotas_sin_interes": null,
-   "dias": [],
-   "emisores": [
-    "santander"
-   ],
-   "porcentaje": null,
-   "redes": [],
-   "rubro": null,
-   "segmentos": [],
-   "sin_tope": null,
-   "tipo": null,
-   "tipos_tarjeta": [],
-   "titulo": null,
-   "tope_monto": null,
-   "tope_periodo": null,
-   "vigencia_desde": null,
-   "vigencia_hasta": null,
-   "zonas": []
-  },
-  "fecha": "2026-12-07",
-  "hash": "daf49ac07cbdc93a"
  },
  "modo:raspaygana-carrefour-nov-credicoop-26": {
   "campos": {

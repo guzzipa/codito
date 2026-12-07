@@ -95,7 +95,9 @@ def suscriptos(url: str, clave: str) -> list[tuple[str, Perfil]]:
     h = _headers(clave)
     r = httpx.get(f"{url}/rest/v1/perfiles", params={"select": "user_id,perfil", "perfil->>aviso_semanal": "eq.true"},
                   headers=h, timeout=30)
-    r.raise_for_status()
+    if r.status_code != 200:
+        raise SystemExit(f"Supabase respondió {r.status_code}: {r.text[:300]} "
+                         "(¿SUPABASE_SECRET_KEY es la Secret key? ¿se corrió sql/permisos.sql?)")
     out = []
     for fila in r.json():
         u = httpx.get(f"{url}/auth/v1/admin/users/{fila['user_id']}", headers=h, timeout=30)

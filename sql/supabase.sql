@@ -88,3 +88,5 @@ grant usage on schema public to anon, authenticated;
 grant select, insert, update, delete on public.perfiles to authenticated;
 grant insert on public.reportes to anon, authenticated;
 grant insert on public.eventos to anon, authenticated;
+grant usage on schema public to service_role;
+grant select on public.perfiles to service_role;  -- mail semanal (GitHub Actions)

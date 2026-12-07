@@ -29,9 +29,14 @@ DESCANSO_SEG = 90
 _descansando: dict[str, float] = {}
 
 
+# Para el chat importa la latencia: Groq primero (responde en ~1 s), Gemini de respaldo.
+POR_DEFECTO_CHAT = ",".join(["groq/openai/gpt-oss-120b", "gemini/gemini-3.5-flash-lite", "cerebras/gpt-oss-120b",
+                             "mistral/mistral-small-latest", "openrouter/openai/gpt-oss-120b:free"])
+
+
 def modelos(var: str = "CODITO_MODEL") -> list[str]:
     raw = (os.environ.get(var) or os.environ.get("CODITO_MODEL")
-           or POR_DEFECTO)
+           or (POR_DEFECTO_CHAT if var == "CODITO_CHAT_MODEL" else POR_DEFECTO))
     return [m.strip() for m in raw.split(",") if m.strip()]
 
 

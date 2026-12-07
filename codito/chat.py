@@ -201,14 +201,15 @@ def _con_llm(mensajes, promos, perfil, hoy, offline: Optional[dict]) -> dict:
         # camino rápido: los datos ya los calculó el motor; la IA solo redacta (1 llamada, sin herramientas)
         contexto = {"role": "system", "content": "Resultado de la herramienta " + offline["herramientas"][0]["nombre"]
                     + " (usalo; no inventes nada fuera de esto):\n" + json.dumps(offline["datos"], ensure_ascii=False)[:12000]}
-        r = completion(messages=[sistema] + mensajes + [contexto], temperature=0.2, max_tokens=500, timeout=12)
+        r = completion("CODITO_CHAT_MODEL", messages=[sistema] + mensajes + [contexto], temperature=0.2,
+                       max_tokens=500, timeout=8)
         txt = (r.choices[0].message.content or "").strip()
         if txt:
             return {"respuesta": txt, "herramientas": offline["herramientas"], "modo": "llm-rapido", "datos": offline["datos"]}
     msgs = [sistema] + mensajes
     usadas, datos = [], None
     for _ in range(4):
-        r = completion(messages=msgs, tools=TOOLS, temperature=0.2, max_tokens=1200, timeout=15)
+        r = completion("CODITO_CHAT_MODEL", messages=msgs, tools=TOOLS, temperature=0.2, max_tokens=1200, timeout=15)
         m = r.choices[0].message
         if not m.tool_calls:
             return {"respuesta": m.content, "herramientas": usadas, "modo": "llm", "datos": datos}

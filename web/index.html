@@ -67,6 +67,8 @@ __VERIFICACION__
   .flecha.izq{left:-20px}.flecha.der{right:-20px}
   @media (hover:hover) and (pointer:fine){ .flecha{display:grid;place-items:center} .flecha[hidden]{display:none} .carrusel,.chips.scroll{cursor:grab} }
   .promo .acc .fav.on{color:#b06000}
+  .via{font-size:12px;color:var(--muted);margin:0 2px}
+  .nolatenes{font-size:12px;color:#b3261e;margin:-2px 0 6px}
   .bienv{background:#fff;border:1.5px solid #1e8e3e;border-radius:18px;padding:14px;margin:4px 0 16px}
   .bienv .bt{font-weight:700;font-size:16px;margin-bottom:8px}
   .bienv .bi{display:flex;align-items:baseline;gap:6px;width:100%;text-align:left;background:none;border:0;border-top:1px solid var(--line);padding:10px 2px;font:inherit;cursor:pointer;color:var(--ink)}
@@ -345,13 +347,17 @@ function beneficio(p){
   return "Promo";
 }
 function quien(p){
+  // Una promo de MODO "con Supervielle crédito" exige las tres cosas: se muestra como una sola condición.
   const r=p.requiere||{}; const t=[];
-  (r.bancos||[]).forEach(b=>t.push(`<span class="tag b">${esc(lindo(b))}</span>`));
-  (r.billetera||[]).forEach(b=>t.push(`<span class="tag g">${esc(lindo(b))}</span>`));
+  let tipos=(r.tipo_tarjeta||[]).map(x=>lindo(x).toLowerCase());
+  if(tipos.length>=3) tipos=[];  // crédito, débito y prepaga = cualquier tarjeta
+  const bancos=(r.bancos||[]).map(lindo);
+  if(bancos.length) t.push(`<span class="tag b">${esc((tipos.length?tipos.join("/")+" ":"")+bancos.join(" o "))}</span>`);
+  else if(tipos.length) t.push(`<span class="tag t">${esc("cualquier "+tipos.join("/"))}</span>`);
+  if((r.billetera||[]).length) t.push(`${bancos.length||tipos.length?'<span class="via">vía</span>':""}<span class="tag g">${esc((r.billetera||[]).map(lindo).join(" o "))}</span>`);
   (r.membresia||[]).forEach(b=>t.push(`<span class="tag y">${esc(lindo(b))}</span>`));
-  (r.tipo_tarjeta||[]).forEach(b=>t.push(`<span class="tag t">${esc(lindo(b))}</span>`));
   if(!t.length) t.push(`<span class="tag">Cualquier medio</span>`);
-  return t.join("");
+  return t.join(" ");
 }
 // Si no sabemos días ni tope, una sola línea discreta en vez de dos "a confirmar".
 // En cuotas sin interés el tope casi nunca aplica: no se muestra.
@@ -408,7 +414,7 @@ function tarjetaPromo(p){
   c.innerHTML = `
     <div class="top"><div class="ben">${beneficio(p)}</div><div class="rub">${ICONO[p.rubro]||"🏷️"}</div></div>
     <div class="com">${esc(nombreCom(p.comercio))}</div>${enQue(p)}${confirmada(p)}
-    <div class="tags">${quien(p)}</div>
+    <div class="tags">${quien(p)}</div>${p.para_vos===false?'<div class="nolatenes">No la podés usar con tu billetera</div>':""}
     <div class="meta">${metaDiasTope(p,tope)}
       ${p.vigencia_hasta?`<span>Hasta el ${new Date(p.vigencia_hasta+"T12:00").toLocaleDateString("es-AR",{day:"numeric",month:"short"})}</span>`:""}</div>
     <div class="acc">${p.url?`<a href="${esc(p.url)}" target="_blank" rel="noopener">Ver promo ↗</a>`:""}<button>Preguntar</button></div>`;
@@ -424,7 +430,7 @@ function tarjetaPromo(p){
 }
 
 const COLORES=["var(--blue)","var(--green)","var(--yellow)"];
-function anexo(datos){
+function anexo(datos, respuesta){
   if(!datos) return null;
   const box=el("div","anexo");
   if(datos.tipo==="pago" && datos.opciones?.length){
@@ -444,7 +450,11 @@ function anexo(datos){
     return box;
   }
   if(datos.tipo==="lista" && datos.promos?.length){
-    const car=el("div","carrusel"); datos.promos.slice(0,8).forEach(p=>car.append(tarjetaPromo(p)));
+    // mostrar las promos de las que habla la respuesta; si no nombra ninguna, las 3 mejores
+    const txt=norm(respuesta||"");
+    const nombradas=datos.promos.filter(p=>p.comercio && txt.includes(norm(nombreCom(p.comercio))));
+    const lista=(nombradas.length?nombradas:datos.promos.slice(0,3)).slice(0,8);
+    const car=el("div","carrusel"); lista.forEach(p=>car.append(tarjetaPromo(p)));
     box.append(car); return box;
   }
   return null;
@@ -459,7 +469,7 @@ async function preguntar(texto){
     ev("pregunta",{con_billetera:perfil.instrumentos.length+perfil.billeteras.length+perfil.membresias.length>0,
                    tipo:j.datos?.tipo||null, resultados:(j.datos?.opciones||j.datos?.promos||[]).length});
     espera.innerHTML=md(j.respuesta);
-    const a=anexo(j.datos); if(a){ espera.after(a); a.scrollIntoView({block:"end"}); }
+    const a=anexo(j.datos, j.respuesta); if(a){ espera.after(a); a.scrollIntoView({block:"end"}); }
     historial.push({role:"assistant",content:j.respuesta});
   }catch(e){ espera.innerHTML="Uy, no pude conectarme. Probá de nuevo en un ratito (si la app estuvo dormida tarda ~1 minuto en despertar)."; }
 }

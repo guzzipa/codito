@@ -119,7 +119,15 @@ def tool_buscar_promos(promos, perfil: Perfil, comercio: str = "", rubro: Option
         promos = [p for p in promos if (not m or m in p.membresias) and (not e or e in p.emisores + p.billeteras)]
     res = engine.buscar(promos, comercio=comercio, rubro=rubro, fecha=_fecha(fecha), perfil=perfil,
                         solo_mias=solo_mias, limite=15)
-    return {"tipo": "lista", "fecha": str(_fecha(fecha)), "promos": [promo_a_dict(p) for p in res]}
+    tiene = bool(perfil.instrumentos or perfil.billeteras or perfil.membresias)
+    out = []
+    for p in res:
+        d = promo_a_dict(p)
+        if tiene:  # con billetera cargada, cada promo dice si la puede usar (y van primero las que sí)
+            d["para_vos"] = bool(engine.opciones_para(p, perfil))
+        out.append(d)
+    out.sort(key=lambda d: not d.get("para_vos", True))
+    return {"tipo": "lista", "fecha": str(_fecha(fecha)), "promos": out}
 
 
 def ejecutar_tool(nombre: str, args: dict, promos, perfil: Perfil) -> dict:
@@ -284,6 +292,6 @@ def responder_offline(texto: str, promos: list[Promo], perfil: Perfil, hoy: date
     rub = (" en " + q["rubro"].replace("_", " ")) if q["rubro"] else ""
     top = out["promos"][0]
     ben0 = f"{top['porcentaje']:.0f}%" if top["porcentaje"] else (f"{top['cuotas']} cuotas sin interés" if top["cuotas"] else top["tipo"])
-    resumen = (f"Encontré **{len(out['promos'])} promos** {'con ' + club if club else 'para vos'}{rub} el {dia}. "
+    resumen = (f"Encontré **{len(out['promos'])} promo{'s' if len(out['promos']) != 1 else ''}** {'con ' + club if club else 'para vos'}{rub} el {dia}. "
                f"La más alta: **{ben0} en {top['comercio']}**. Te las dejo abajo; tocá *Preguntar* en cualquiera para ver con qué pagar.")
     return {"respuesta": resumen, "herramientas": [tool], "modo": "offline", "datos": out}

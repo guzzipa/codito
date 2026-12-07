@@ -81,3 +81,10 @@ select lower(datos->>'q') as termino, count(*) as veces from public.eventos
 where evento = 'explorar' and datos ? 'q' and creado > now() - interval '7 days'
 group by 1 order by 2 desc limit 50;
 revoke all on public.busquedas_top from anon, authenticated;
+-- Los proyectos nuevos de Supabase no le dan permisos a la API sobre tablas creadas por SQL:
+-- sin estos GRANT, la app recibe "permission denied" (401) aunque las políticas RLS estén bien.
+-- Las políticas RLS siguen decidiendo QUÉ filas puede tocar cada uno.
+grant usage on schema public to anon, authenticated;
+grant select, insert, update, delete on public.perfiles to authenticated;
+grant insert on public.reportes to anon, authenticated;
+grant insert on public.eventos to anon, authenticated;

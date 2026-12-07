@@ -331,7 +331,9 @@ def mejor_forma_de_pago(promos: Iterable[Promo], *, comercio: str, monto: Option
             continue
         ahorros = [ahorro_de(p, monto, 0.0 if sin_monto else topes_usados.get(p.id, 0.0), ignorar_minimo=sin_monto)
                    for p in aplicables]
-        mejor = max(ahorros, key=lambda a: a.monto)
+        from .alcance import describir
+        # entre promos del mismo medio, primero las que valen para la compra en general (no "30% en lubricantes")
+        mejor = max(ahorros, key=lambda a: (describir(a.promo)["destacable"], a.monto))
         acum = [a for a in ahorros if a.promo.acumulable is True and a.monto > 0]
         if sum(a.monto for a in acum) > mejor.monto:
             elegidas, total = acum, sum(a.monto for a in acum)
@@ -344,7 +346,9 @@ def mejor_forma_de_pago(promos: Iterable[Promo], *, comercio: str, monto: Option
         genericas = any(match_comercio(a.promo, comercio)[1] for a in elegidas)
         recs.append(Recomendacion(op, total, elegidas, cuotas, genericas, p_cuotas if cuotas else None))
     # dedupe: si pagar "directo" y "vía billetera" dan lo mismo, preferir directo
-    recs.sort(key=lambda r: (-round(r.ahorro_total, 2), -r.cuotas, r.opcion.billetera is not None))
+    from .alcance import describir as _d
+    recs.sort(key=lambda r: (not all(_d(a.promo)["destacable"] for a in r.detalle),
+                             -round(r.ahorro_total, 2), -r.cuotas, r.opcion.billetera is not None))
     vistos, unicas = set(), []
     for r in recs:
         clave = (round(r.ahorro_total, 2), r.cuotas, tuple(sorted(a.promo.id for a in r.detalle)))

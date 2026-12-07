@@ -756,3 +756,20 @@ def test_ultimos_dias_en_mail():
     assert [p.comercio for p in pronto] == ["Beta"]
     h = armar_html(mejores_de_la_semana(promos, perfil, hoy, n=1), [], "https://codito.ar", pronto)
     assert "Últimos días" in h and "hasta el 09/12" in h
+
+
+def test_ypf_lubricantes_no_es_nafta():
+    from datetime import date
+    from codito import engine
+    from codito.alcance import describir
+    from codito.schema import Instrumento, Perfil, Promo
+    lub = Promo(id="cln:ypf", fuente="clublanacion", titulo="Descuento en YPF", comercio="YPF", porcentaje=30,
+                membresias=["clublanacion"], rubro="combustible",
+                condiciones="Aplica 30% en lubricante BOXES (App YPF), 15% en YPF Full y 10% en Infinia pagando con dinero en cuenta.")
+    nafta = Promo(id="m:ypf", fuente="macro", titulo="30% de reintegro en YPF", comercio="YPF", porcentaje=20,
+                  emisores=["macro"], rubro="combustible", condiciones="Cargá combustible con tu Visa Macro.")
+    assert describir(lub)["sobre"] == "en lubricantes · combustible 10%"
+    assert describir(nafta)["sobre"] is None
+    perfil = Perfil(instrumentos=[Instrumento(emisor="macro", red="visa", tipo="credito")], membresias=["clublanacion"])
+    recs = engine.mejor_forma_de_pago([lub, nafta], comercio="YPF", monto=None, perfil=perfil, fecha=date(2026, 12, 9))
+    assert recs[0].detalle[0].promo.id == "m:ypf"   # la nafta va primero aunque el 30% de lubricantes "suene" más

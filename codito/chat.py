@@ -202,7 +202,7 @@ def _con_llm(mensajes, promos, perfil, hoy, offline: Optional[dict]) -> dict:
         contexto = {"role": "system", "content": "Resultado de la herramienta " + offline["herramientas"][0]["nombre"]
                     + " (usalo; no inventes nada fuera de esto):\n" + json.dumps(offline["datos"], ensure_ascii=False)[:12000]}
         r = completion("CODITO_CHAT_MODEL", messages=[sistema] + mensajes + [contexto], temperature=0.2,
-                       max_tokens=500, timeout=8)
+                       max_tokens=500, timeout=6)
         txt = (r.choices[0].message.content or "").strip()
         if txt:
             return {"respuesta": txt, "herramientas": offline["herramientas"], "modo": "llm-rapido", "datos": offline["datos"]}

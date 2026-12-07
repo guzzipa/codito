@@ -52,8 +52,11 @@ def _args(m: str) -> dict:
 
 
 def _es_cuota(e: Exception) -> bool:
+    """Errores por los que conviene dejar descansar al proveedor un rato (cuota, saturación o timeout):
+    así la próxima consulta no espera de nuevo a un modelo que ya sabemos que no responde."""
     t = (type(e).__name__ + str(e)).lower()
-    return any(x in t for x in ("ratelimit", "429", "quota", "resource_exhausted", "too many requests"))
+    return any(x in t for x in ("ratelimit", "429", "quota", "resource_exhausted", "too many requests",
+                                "timeout", "timed out", "serviceunavailable", "503", "overloaded"))
 
 
 def falta_clave(modelo: str) -> str | None:

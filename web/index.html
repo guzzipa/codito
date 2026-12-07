@@ -67,6 +67,7 @@ __VERIFICACION__
   .flecha.izq{left:-20px}.flecha.der{right:-20px}
   @media (hover:hover) and (pointer:fine){ .flecha{display:grid;place-items:center} .flecha[hidden]{display:none} .carrusel,.chips.scroll{cursor:grab} }
   .promo .acc .fav.on{color:#b06000}
+  .termina{display:inline-block;font-size:11.5px;font-weight:600;color:#b3261e;background:#fce8e6;border-radius:999px;padding:1px 8px;margin:2px 4px 4px 0}
   .sobre{display:inline-block;font-size:12px;font-weight:600;color:#8a4b00;background:#fef7e0;border-radius:6px;padding:1px 7px;margin:2px 0 2px}
   small.hasta{font-size:13px;font-weight:500;margin-right:3px;color:var(--muted)}
   .via{font-size:12px;color:var(--muted);margin:0 2px}
@@ -363,6 +364,12 @@ function quien(p){
 }
 // Si no sabemos días ni tope, una sola línea discreta en vez de dos "a confirmar".
 // En cuotas sin interés el tope casi nunca aplica: no se muestra.
+// Últimos días: si la promo termina en 3 días o menos, se avisa bien visible
+function diasRestantes(p){ if(!p.vigencia_hasta) return null; return Math.round((new Date(p.vigencia_hasta+"T00:00:00") - new Date(new Date().toDateString()))/864e5); }
+function terminaPronto(p){
+  const d=diasRestantes(p); if(d===null || d>3 || d<0) return "";
+  return `<span class="termina">⏳ ${d===0?"Último día":d===1?"Termina mañana":`Termina en ${d} días`}</span>`;
+}
 // "Confirmada hoy": el crawler la volvió a ver en la página oficial del emisor
 function confirmada(p){
   if(!p.visto) return "";
@@ -415,7 +422,7 @@ function tarjetaPromo(p){
   const tope = p.tope ? `Tope ${pesos(p.tope)}${p.tope_periodo?" por "+esc(p.tope_periodo):""}${p.rinde_hasta?` · rinde hasta ${pesos(p.rinde_hasta)}`:""}` : (p.verificada ? "Sin tope" : "Tope en condiciones");
   c.innerHTML = `
     <div class="top"><div class="ben">${beneficio(p)}</div><div class="rub">${ICONO[p.rubro]||"🏷️"}</div></div>
-    ${p.sobre?`<div class="sobre">${esc(p.sobre)}</div>`:""}<div class="com">${esc(nombreCom(p.comercio))}</div>${enQue(p)}${confirmada(p)}
+    ${p.sobre?`<div class="sobre">${esc(p.sobre)}</div>`:""}<div class="com">${esc(nombreCom(p.comercio))}</div>${enQue(p)}${terminaPronto(p)}${confirmada(p)}
     <div class="tags">${quien(p)}</div>${p.para_vos===false?'<div class="nolatenes">No la podés usar con tu billetera</div>':""}
     <div class="meta">${metaDiasTope(p,tope)}
       ${p.vigencia_hasta?`<span>Hasta el ${new Date(p.vigencia_hasta+"T12:00").toLocaleDateString("es-AR",{day:"numeric",month:"short"})}</span>`:""}</div>
@@ -719,7 +726,11 @@ async function pintarGuardadas(){
     const j=await (await fetch("/api/promos/ids?ids="+encodeURIComponent(perfil.favoritos.join(",")))).json();
     const vivas=new Set(j.promos.map(p=>p.id));
     if(vivas.size!==perfil.favoritos.length){ perfil.favoritos=perfil.favoritos.filter(i=>vivas.has(i)); save(); } // las vencidas se van solas
-    box.innerHTML=""; j.promos.forEach(p=>box.append(tarjetaPromo(p)));
+    // las que terminan antes van primero, y el título avisa
+    const ord=[...j.promos].sort((a,b)=>(diasRestantes(a)??999)-(diasRestantes(b)??999));
+    box.innerHTML=""; ord.forEach(p=>box.append(tarjetaPromo(p)));
+    const pronto=ord.filter(p=>{const d=diasRestantes(p); return d!==null && d>=0 && d<=3;}).length;
+    sec.querySelector("h2").textContent = pronto ? `Tus guardadas · ${pronto} termina${pronto>1?"n":""} pronto` : "Tus guardadas";
     sec.hidden=!j.promos.length;
   }catch(e){}
 }

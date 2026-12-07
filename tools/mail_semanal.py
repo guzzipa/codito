@@ -56,13 +56,29 @@ def mejores_de_la_semana(promos: list[Promo], perfil: Perfil, desde: date, n: in
     return [{"promo": r["promo"], "dias": sorted(r["dias"])} for r in filas]
 
 
+def terminan_pronto(promos: list[Promo], perfil: Perfil, desde: date, ya: set[str], n: int = 3) -> list[Promo]:
+    """Promos que puede usar y terminan en los próximos 7 días (que no estén ya en el top)."""
+    out = []
+    for p in engine.buscar(promos, fecha=desde, perfil=perfil, solo_mias=True, limite=300):
+        if p.vigencia_hasta and 0 <= (p.vigencia_hasta - desde).days <= 6 and p.id not in ya and describir(p)["destacable"]:
+            out.append(p)
+    out.sort(key=lambda p: (p.vigencia_hasta, -(p.porcentaje or 0)))
+    vistos, res = set(), []
+    for p in out:
+        c = engine.norm(p.comercio)
+        if c not in vistos and c not in engine.GENERICOS and "adherid" not in c:
+            vistos.add(c)
+            res.append(p)
+    return res[:n]
+
+
 def _dias_txt(dias: list[int]) -> str:
     if len(dias) == 7:
         return "todos los días"
     return ", ".join(DIAS[d] for d in dias)
 
 
-def armar_html(filas: list[dict], guardadas: list[Promo], base: str) -> str:
+def armar_html(filas: list[dict], guardadas: list[Promo], base: str, pronto: list[Promo] | None = None) -> str:
     e = html.escape
     items = ""
     for f in filas:
@@ -78,8 +94,13 @@ def armar_html(filas: list[dict], guardadas: list[Promo], base: str) -> str:
         items += (f'<tr><td style="padding:10px 0;border-top:1px solid #e8eaed"><b style="color:#1e8e3e">{e(val)}</b> en '
                   f'<b>{e(p.comercio)}</b><br><span style="color:#5f6368;font-size:13px">con {e(con)} · {e(_dias_txt(f["dias"]))}{e(tope)}</span></td></tr>')
     extra = ""
+    if pronto:
+        extra += ('<p style="font-weight:700;margin:22px 0 6px">⏳ Últimos días</p><p style="margin:0;color:#5f6368">'
+                  + " · ".join(f"{e(p.comercio)} ({p.porcentaje:g}%, hasta el {p.vigencia_hasta.strftime('%d/%m')})"
+                               if p.porcentaje else f"{e(p.comercio)} (hasta el {p.vigencia_hasta.strftime('%d/%m')})" for p in pronto)
+                  + "</p>")
     if guardadas:
-        extra = ('<p style="font-weight:700;margin:22px 0 6px">Tus guardadas siguen vigentes</p><p style="margin:0;color:#5f6368">'
+        extra += ('<p style="font-weight:700;margin:22px 0 6px">Tus guardadas siguen vigentes</p><p style="margin:0;color:#5f6368">'
                  + " · ".join(e(p.comercio) for p in guardadas[:6]) + "</p>")
     return f"""<div style="font-family:Arial,Helvetica,sans-serif;max-width:520px;margin:0 auto;color:#202124;line-height:1.5">
 <p style="font-size:20px;font-weight:700;margin:0">codito</p>
@@ -149,7 +170,8 @@ def main(argv=None) -> int:
         mejor = filas[0]["promo"]
         val = (("hasta " if describir(mejor)["hasta"] else "") + f"{mejor.porcentaje:g}%") if mejor.porcentaje else "promos"
         asunto = f"Esta semana: {val} en {mejor.comercio} y {len(filas) - 1} más para tu billetera"
-        html_txt = armar_html(filas, guardadas, base)
+        pronto = terminan_pronto(promos, perfil, hoy, {f["promo"].id for f in filas})
+        html_txt = armar_html(filas, guardadas, base, pronto)
         if a.dry_run:
             print(f"--- {mail}: {asunto}")
             continue

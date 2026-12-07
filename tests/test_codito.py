@@ -710,3 +710,18 @@ def test_alcance_no_vende_humo():
     assert describir(plan_z)["sobre"] is None          # Plan Z es financiación, no suscripción
     assert describir(army)["hasta"] is True
     assert relevancia(coto) > relevancia(rappi)          # 20% en el súper va antes que el 90% de la suscripción
+
+
+def test_ultimos_dias_en_mail():
+    from datetime import date
+    from tools.mail_semanal import armar_html, mejores_de_la_semana, terminan_pronto
+    from codito.schema import Instrumento, Perfil, Promo
+    hoy = date(2026, 12, 7)
+    promos = [Promo(id="g:a", fuente="galicia", titulo="30% A", comercio="Alfa", porcentaje=30, emisores=["galicia"]),
+              Promo(id="g:b", fuente="galicia", titulo="15% B", comercio="Beta", porcentaje=15, emisores=["galicia"],
+                    vigencia_hasta=date(2026, 12, 9))]
+    perfil = Perfil(instrumentos=[Instrumento(emisor="galicia", red="visa", tipo="credito")])
+    pronto = terminan_pronto(promos, perfil, hoy, {"g:a"})
+    assert [p.comercio for p in pronto] == ["Beta"]
+    h = armar_html(mejores_de_la_semana(promos, perfil, hoy, n=1), [], "https://codito.ar", pronto)
+    assert "Últimos días" in h and "hasta el 09/12" in h

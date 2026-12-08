@@ -795,3 +795,28 @@ def test_galicia_api_mapea_listado_y_detalle():
     assert sin.segmentos == [] and sin.cuotas_sin_interes == 9
     assert desde_item({**item, "proximamente": True}) is None
     assert dias_de_leyenda("Lunes a viernes") == [0, 1, 2, 3, 4] and dias_de_leyenda("Miércoles y jueves") == [2, 3]
+
+
+def test_chat_pregunta_por_club_o_banco_no_responde_sobre_otra_billetera():
+    from datetime import date
+    from codito.chat import interpretar, responder_offline
+    from codito.schema import Perfil, Promo
+    hoy = date(2026, 12, 8)
+    ps = [Promo(id="osde:1", fuente="osde", comercio="Farmacity", titulo="30% en Farmacity", tipo="descuento",
+                porcentaje=30, membresias=["osde"]),
+          Promo(id="galicia:1", fuente="galicia", comercio="Coto", titulo="25% en Coto", tipo="descuento",
+                porcentaje=25, emisores=["galicia"]),
+          Promo(id="icbc:1", fuente="icbc", comercio="Jumbo", titulo="20% en Jumbo", tipo="descuento",
+                porcentaje=20, emisores=["icbc"])]
+    perfil = Perfil(instrumentos=[{"emisor": "icbc", "red": "visa", "tipo": "credito"}])
+    for q in ("¿Qué descuentos tengo con OSDE?", "que descuento tengo con osde"):
+        r = responder_offline(q, ps, perfil, hoy)
+        assert "OSDE" in r["respuesta"] and "ICBC" not in r["respuesta"]
+        assert [p["id"] for p in r["datos"]["promos"]] == ["osde:1"]
+    r = responder_offline("qué hay con Galicia en Coto", ps, perfil, hoy)
+    assert [p["id"] for p in r["datos"]["promos"]] == ["galicia:1"]
+    # palabras comunes no se confunden con clubes ni comercios
+    assert interpretar("qué hay por acá", ps, hoy)["membresia"] is None
+    assert interpretar("claro que quiero ir al super", ps, hoy)["comercio"] == ""
+    assert interpretar("descuentos con Banco Nación", ps, hoy)["emisor"] == "nacion"
+    assert interpretar("tengo Club La Nación", ps, hoy)["membresia"] == "clublanacion"

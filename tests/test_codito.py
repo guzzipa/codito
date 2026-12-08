@@ -876,3 +876,21 @@ def test_santander_api_mapea_publicacion():
     cuotas = desde_publicacion(marca, {**pub, "id": 1, "customerDiscount": 0, "interestFreeFees": True, "finalQuote": 6,
                                        "fullWeek": True}, hoy=date(2026, 12, 8))
     assert cuotas.cuotas_sin_interes == 6 and cuotas.dias == [] and cuotas.tipo.value == "cuotas"
+
+
+def test_hub_modo_macro_mapea_card():
+    from datetime import date
+    from codito.ingest.adapters.modohub import desde_card
+    c = {"slug": "supermercadosmayoristas-hergo-nov26", "title": "10% en Mayoristas Hergo",
+         "short_description": "2611-Supermercados-Mayoristas-Hergo-Presencial-10off", "days_of_week": "X",
+         "start_date": "2026-11-04T03:00:00.000Z", "stop_date": "2099-12-31T02:59:59.999Z", "payment_flow": "instore",
+         "where": "Consultá los locales adheridos", "credit_list": ["visa", "master"], "debit_list": [],
+         "content": {"row": [{"text": "Mayorista Hergo"}, {"text": "10% de reintegro"}, {"text": None}, {"text": None},
+                             {"text": "15000"}, {"text": "Bancos adheridos"}]}}
+    p = desde_card(c, "macro", "https://www.macro.com.ar/beneficios", hoy=date(2026, 12, 8))
+    assert p.id == "macro:supermercadosmayoristas-hergo-nov26" and p.comercio == "Mayorista Hergo"
+    assert p.porcentaje == 10 and p.dias == [2] and p.tope_monto == 15000 and p.billeteras == ["modo"]
+    assert p.tipos_tarjeta == ["credito"] and p.redes == ["mastercard", "visa"] and p.tipo.value == "reintegro"
+    sin_tope = desde_card({**c, "days_of_week": "LMXJVSD", "content": {"row": [{"text": "COTO"}, {"text": "25% de reintegro"},
+                           {"text": None}, {"text": None}, {"text": "0"}]}}, "macro", "u", hoy=date(2026, 12, 8))
+    assert sin_tope.dias == [] and sin_tope.tope_monto is None

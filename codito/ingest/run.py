@@ -61,6 +61,11 @@ def correr_fuente(f: dict, offline: bool = False) -> list[Promo]:
         if f.get("detalle", True) and promos:
             promos = _modo_con_detalle(promos)
         return promos
+    if f["metodo"] == "modo_hub":  # portal del banco = hub web de MODO (uso conversado con MODO y el banco)
+        if offline:
+            raise RuntimeError("no hay snapshot offline")
+        from .adapters.modohub import obtener_banco
+        return obtener_banco(f["id"])
     if f["metodo"].endswith("_api"):  # API del portal público del banco (uso conversado con cada banco)
         if offline:
             raise RuntimeError("no hay snapshot offline")

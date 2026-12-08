@@ -110,9 +110,9 @@ fuentes:
     nombre: Banco Macro
     tipo: banco
     prioridad: P0
-    metodo: render_llm
-    url: https://www.macro.com.ar/
-    url_verificada: false
+    metodo: modo_hub
+    url: https://www.macro.com.ar/beneficios
+    url_verificada: true
     frecuencia: diaria
     detalle: true
     defaults: {emisores: [macro]}

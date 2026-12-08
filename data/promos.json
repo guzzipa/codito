@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-08T19:42:36+00:00",
+ "generado": "2026-12-08T19:51:59+00:00",
  "promos": [
   {
    "id": "aca:aca-10pcdescuento-d",
@@ -31457,12 +31457,13 @@
    "url": "https://365.clarin.com/cuidado-personal/farmacias-y-perfumerias/avon",
    "condiciones": "15% o 10% de descuento en el total de la compra. Acumulable con otras promociones. Tope de $8.000. Todos los días.",
    "verificada": true,
-   "visto": "2026-12-07"
+   "visto": "2026-12-07",
+   "_faltas": 1
   },
   {
    "id": "clarin365:avon-15pcdescuento-d",
    "fuente": "clarin365",
-   "titulo": "Avon",
+   "titulo": "Avon descuento",
    "comercio": "Avon",
    "rubro": "farmacias",
    "porcentaje": 15.0,
@@ -31471,9 +31472,6 @@
    "membresias": [
     "clarin365"
    ],
-   "segmentos": [
-    "365 plus"
-   ],
    "canales": [
     "online",
     "presencial"
@@ -31481,12 +31479,13 @@
    "acumulable": true,
    "url": "https://365.clarin.com/cuidado-personal/farmacias-y-perfumerias/avon",
    "condiciones": "15% de descuento en el total de la compra. Acumulable con otras promociones. Tope de $8.000. Válido todos los días.",
-   "verificada": true
+   "verificada": true,
+   "visto": "2026-12-08"
   },
   {
    "id": "clarin365:azzaro-25pcdescuento-d",
    "fuente": "clarin365",
-   "titulo": "Azzaro 25%",
+   "titulo": "Azzaro 25% de descuento",
    "comercio": "Azzaro",
    "rubro": "indumentaria",
    "porcentaje": 25.0,
@@ -31502,8 +31501,8 @@
     "365 plus"
    ],
    "canales": [
-    "presencial",
-    "online"
+    "online",
+    "presencial"
    ],
    "zonas": [
     "buenos aires",
@@ -31512,14 +31511,14 @@
    ],
    "acumulable": false,
    "url": "https://365.clarin.com/moda/indumentaria/azzaro",
-   "condiciones": "No acumulable a las promociones vigentes.",
+   "condiciones": "25% de descuento en el total de la compra, hasta 6 cuotas sin interés los martes y jueves. No acumulable a las promociones vigentes.",
    "verificada": true,
-   "visto": "2026-12-07"
+   "visto": "2026-12-08"
   },
   {
    "id": "clarin365:buquebus-15pcdescuento-d",
    "fuente": "clarin365",
-   "titulo": "Buquebus 15%",
+   "titulo": "Buquebus 15% de descuento",
    "comercio": "Buquebus",
    "rubro": "turismo",
    "porcentaje": 15.0,
@@ -31527,19 +31526,23 @@
    "membresias": [
     "clarin365"
    ],
+   "segmentos": [
+    "365",
+    "365 plus"
+   ],
    "canales": [
     "online",
     "presencial"
    ],
    "url": "https://365.clarin.com/viajes-y-turismo/transporte/buquebus",
-   "condiciones": "15% de descuento en bodega y pasajes ida y vuelta. Válido hasta 31/12/2027.",
+   "condiciones": "15% de descuento en BODEGA + PASAJES ida y vuelta. Beneficio válido para viajar hasta el 31/12/2026.",
    "verificada": true,
-   "visto": "2026-12-07"
+   "visto": "2026-12-08"
   },
   {
    "id": "clarin365:catycan-15pcdescuento-d",
    "fuente": "clarin365",
-   "titulo": "Catycan 15%",
+   "titulo": "Catycan descuento",
    "comercio": "Catycan",
    "rubro": "mascotas",
    "porcentaje": 15.0,
@@ -31548,7 +31551,7 @@
     "clarin365"
    ],
    "segmentos": [
-    "365"
+    "socios 365"
    ],
    "canales": [
     "online",
@@ -31556,27 +31559,18 @@
    ],
    "acumulable": false,
    "url": "https://365.clarin.com/mascotas/mascotas/catycan",
-   "condiciones": "15% de descuento en accesorios, sobre el precio de lista. No acumulable con otras promociones. Válido para socios 365 en tienda online.",
+   "condiciones": "15% de descuento en accesorios sobre el precio de lista. No acumulable con otras promociones. Válido hasta 31/01/2027.",
    "verificada": true,
-   "visto": "2026-12-07"
+   "visto": "2026-12-08"
   },
   {
    "id": "clarin365:chelatto-30pc2x1-d",
    "fuente": "clarin365",
-   "titulo": "Chelatto",
+   "titulo": "Chelatto 2x1 y descuento",
    "comercio": "Chelatto",
    "rubro": "gastronomia",
    "tipo": "2x1",
    "porcentaje": 30.0,
-   "dias": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
-   ],
    "vigencia_hasta": "2027-01-08",
    "membresias": [
     "clarin365"
@@ -31594,8 +31588,9 @@
     "capital federal"
    ],
    "url": "https://365.clarin.com/heladerias/heladerias/chelatto",
-   "condiciones": "Válido en sucursales. 2x1 aplica únicamente los jueves en 1/4 kg, cucuruchos y batidos.",
-   "verificada": true
+   "condiciones": "Válido en sucursales. 30% en el total de la compra y 2x1 en 1/4 kg, cucuruchos y batidos (este último únicamente para los jueves).",
+   "verificada": true,
+   "visto": "2026-12-08"
   },
   {
    "id": "clarin365:chelatto-pc2x1-d",
@@ -31626,12 +31621,13 @@
    "url": "https://365.clarin.com/heladerias/heladerias/chelatto",
    "condiciones": "2x1 en 1/4 kg, cucuruchos y batidos. Válido únicamente en sucursales, para los jueves.",
    "verificada": true,
-   "visto": "2026-12-07"
+   "visto": "2026-12-07",
+   "_faltas": 1
   },
   {
    "id": "clarin365:chungo-20pcdescuento-d",
    "fuente": "clarin365",
-   "titulo": "Chungo 20%",
+   "titulo": "Chungo descuento",
    "comercio": "Chungo",
    "rubro": "gastronomia",
    "porcentaje": 20.0,
@@ -31655,12 +31651,12 @@
    "url": "https://365.clarin.com/heladerias/heladerias/chungo",
    "condiciones": "Válido con tarjeta 365 y 365 Plus. Ver sucursales adheridas.",
    "verificada": true,
-   "visto": "2026-12-07"
+   "visto": "2026-12-08"
   },
   {
    "id": "clarin365:civitatis-10pcdescuento-d",
    "fuente": "clarin365",
-   "titulo": "Civitatis 10%",
+   "titulo": "Civitatis 10% de descuento",
    "comercio": "Civitatis",
    "rubro": "turismo",
    "porcentaje": 10.0,
@@ -31668,51 +31664,22 @@
    "membresias": [
     "clarin365"
    ],
-   "segmentos": [
-    "365",
-    "365 plus"
-   ],
    "canales": [
-    "online",
-    "presencial"
+    "online"
    ],
    "url": "https://365.clarin.com/viajes-y-turismo/agencias-y-paquetes/civitatis",
-   "condiciones": "El beneficio se aplicará automáticamente en la web al ingresar.",
+   "condiciones": "10% de descuento en la compra de excursiones y actividades turísticas, se aplica automáticamente en la web al ingresar. Válido todos los días hasta 18/08/2027.",
    "verificada": true,
-   "visto": "2026-12-07"
+   "visto": "2026-12-08"
   },
   {
    "id": "clarin365:colonia-express-25pcdescuento-d",
    "fuente": "clarin365",
-   "titulo": "Colonia Express 25%",
+   "titulo": "Colonia Express descuento",
    "comercio": "Colonia Express",
    "rubro": "turismo",
    "porcentaje": 25.0,
    "vigencia_hasta": "2027-07-31",
-   "membresias": [
-    "clarin365"
-   ],
-   "segmentos": [
-    "socios 365"
-   ],
-   "canales": [
-    "online",
-    "presencial"
-   ],
-   "acumulable": false,
-   "url": "https://365.clarin.com/viajes-y-turismo/transporte/colonia-express",
-   "condiciones": "Aplica para titular + 3 acompañantes. Round trip (ida y vuelta al mismo destino). No acumulable.",
-   "verificada": true,
-   "visto": "2026-12-07"
-  },
-  {
-   "id": "clarin365:days-inn-15pcdescuento-d",
-   "fuente": "clarin365",
-   "titulo": "Days Inn 15%",
-   "comercio": "Days Inn",
-   "rubro": "turismo",
-   "porcentaje": 15.0,
-   "vigencia_hasta": "2027-12-31",
    "membresias": [
     "clarin365"
    ],
@@ -31723,50 +31690,55 @@
     "presencial",
     "online"
    ],
-   "zonas": [
-    "buenos aires",
-    "capital federal"
-   ],
    "acumulable": false,
-   "url": "https://365.clarin.com/viajes-y-turismo/hoteles/days-inn",
-   "condiciones": "15% de descuento en alojamiento sobre tarifa rack en temporada baja. No acumulable. Válido para socios 365.",
+   "url": "https://365.clarin.com/viajes-y-turismo/transporte/colonia-express",
+   "condiciones": "Aplica para titular + 3 acompañantes. Tipo de viaje Round trip. No acumulable.",
    "verificada": true,
-   "visto": "2026-12-07"
+   "visto": "2026-12-08"
   },
   {
-   "id": "clarin365:estilo-pilar-25pcdescuento-d",
+   "id": "clarin365:days-inn-15pcdescuento-d",
    "fuente": "clarin365",
-   "titulo": "Estilo Pilar 25%",
-   "comercio": "Estilo Pilar",
-   "rubro": "hogar",
-   "porcentaje": 25.0,
-   "dias": [
-    3,
-    4,
-    5,
-    6
-   ],
-   "vigencia_desde": "2024-11-28",
-   "vigencia_hasta": "2026-12-19",
+   "titulo": "Days Inn descuento",
+   "comercio": "Days Inn",
+   "rubro": "turismo",
+   "porcentaje": 15.0,
+   "vigencia_hasta": "2027-12-31",
    "membresias": [
     "clarin365"
    ],
    "canales": [
-    "online",
-    "presencial"
+    "presencial",
+    "online"
    ],
-   "zonas": [
-    "buenos aires"
+   "acumulable": false,
+   "url": "https://365.clarin.com/viajes-y-turismo/hoteles/days-inn",
+   "condiciones": "15% de descuento en alojamiento sobre tarifa rack, válido temporada baja, no válido fines de semana largos, temporada alta ni fechas especiales. Sujeto a disponibilidad. No acumulable.",
+   "verificada": true,
+   "visto": "2026-12-08"
+  },
+  {
+   "id": "clarin365:estilo-pilar-25pcdescuento-d",
+   "fuente": "clarin365",
+   "titulo": "Estilo Pilar 25% de descuento",
+   "comercio": "Estilo Pilar",
+   "rubro": "hogar",
+   "porcentaje": 25.0,
+   "membresias": [
+    "clarin365"
+   ],
+   "canales": [
+    "presencial",
+    "online"
    ],
    "url": "https://365.clarin.com/hogar/decoracion/estilo-pilar",
-   "condiciones": "Válido de jueves a domingos y feriados, por boletería o a través de passline.",
-   "verificada": true,
-   "visto": "2026-12-07"
+   "condiciones": "25% de descuento.",
+   "visto": "2026-12-08"
   },
   {
    "id": "clarin365:farmacia-selma-10pcdescuento-d",
    "fuente": "clarin365",
-   "titulo": "Farmacia Selma 10%",
+   "titulo": "Farmacia Selma 10% de descuento",
    "comercio": "Farmacia Selma",
    "rubro": "farmacias",
    "porcentaje": 10.0,
@@ -31788,9 +31760,9 @@
    ],
    "acumulable": true,
    "url": "https://365.clarin.com/cuidado-personal/farmacias-y-perfumerias/farmacia-selma",
-   "condiciones": "10% de descuento sobre todos los productos. Acumulable con ofertas. No acumulable con promociones bancarias ni con otros cupones. Una vez al mes por credencial.",
+   "condiciones": "10% de descuento en todos los productos, válido todos los días para socios 365 y 365 plus, acumulable con ofertas, una solicitud por mes.",
    "verificada": true,
-   "visto": "2026-12-07"
+   "visto": "2026-12-08"
   },
   {
    "id": "clarin365:farmacity-10pcdescuento-d03",
@@ -31812,12 +31784,13 @@
    ],
    "url": "https://365.clarin.com/",
    "condiciones": "Miércoles y Domingos 10% de descuento. Válido en sucursales y tienda online.",
-   "visto": "2026-12-07"
+   "visto": "2026-12-07",
+   "_faltas": 1
   },
   {
    "id": "clarin365:farmacity-10pcdescuento-d26",
    "fuente": "clarin365",
-   "titulo": "Farmacity",
+   "titulo": "Farmacity 10% de descuento",
    "comercio": "Farmacity",
    "rubro": "farmacias",
    "porcentaje": 10.0,
@@ -31833,7 +31806,8 @@
     "online"
    ],
    "url": "https://365.clarin.com/",
-   "condiciones": "Miércoles y Domingos 10% de descuento. Válido en sucursales y tienda online."
+   "condiciones": "Miércoles y Domingos 10% de descuento. Válido en sucursales y tienda online con cupón.",
+   "visto": "2026-12-08"
   },
   {
    "id": "clarin365:farmaonline-10pcdescuento-d",
@@ -31859,18 +31833,19 @@
    "url": "https://365.clarin.com/cuidado-personal/farmacias-y-perfumerias/farmaonline",
    "condiciones": "10% de descuento, con tope de $10.000, acumulable a todas las promociones del sitio. Todos los días.",
    "verificada": true,
-   "visto": "2026-12-07"
+   "visto": "2026-12-07",
+   "_faltas": 1
   },
   {
    "id": "clarin365:farmaonline-15pcdescuento-d",
    "fuente": "clarin365",
-   "titulo": "Farmaonline",
+   "titulo": "Farmaonline descuento",
    "comercio": "Farmaonline",
    "rubro": "farmacias",
    "porcentaje": 15.0,
-   "vigencia_desde": "2026-12-09",
+   "vigencia_desde": "2024-12-09",
    "vigencia_hasta": "2026-12-22",
-   "tope_monto": 12000.0,
+   "tope_monto": 10000.0,
    "membresias": [
     "clarin365"
    ],
@@ -31879,18 +31854,18 @@
     "365 plus"
    ],
    "canales": [
-    "online",
-    "presencial"
+    "online"
    ],
    "acumulable": true,
    "url": "https://365.clarin.com/cuidado-personal/farmacias-y-perfumerias/farmaonline",
-   "condiciones": "ESPECIAL NAVIDAD - Del 09 al 22 de diciembre aprovechá de un 15% de descuento, con tope de $12.000, acumulable a todas las promociones del sitio.",
-   "verificada": true
+   "condiciones": "ESPECIAL NAVIDAD - Del 09 al 22 de diciembre 15% de descuento, con tope de $12.000, acumulable a promociones del sitio.",
+   "verificada": true,
+   "visto": "2026-12-08"
   },
   {
    "id": "clarin365:grido-helado-15pcdescuento-d",
    "fuente": "clarin365",
-   "titulo": "Grido Helado 15%",
+   "titulo": "Grido Helado 15% de descuento",
    "comercio": "Grido Helado",
    "rubro": "gastronomia",
    "porcentaje": 15.0,
@@ -31942,12 +31917,12 @@
    "url": "https://365.clarin.com/heladerias/heladerias/grido-helado",
    "condiciones": "Los productos incluidos son: 1 Kilo, 1/2 Kilo, 1/4 Kilo en la línea granel; Potes tentación; Almendrado en caja, Casatta en caja, Crocantino, Barra Delicia.",
    "verificada": true,
-   "visto": "2026-12-07"
+   "visto": "2026-12-08"
   },
   {
    "id": "clarin365:heladeria-italia-15pcdescuento-d",
    "fuente": "clarin365",
-   "titulo": "Heladería Italia 15%",
+   "titulo": "Heladería Italia 15% de descuento",
    "comercio": "Heladería Italia",
    "rubro": "gastronomia",
    "porcentaje": 15.0,
@@ -31966,7 +31941,7 @@
    "url": "https://365.clarin.com/heladerias/heladerias/heladeria-italia",
    "condiciones": "15% de descuento únicamente en Potes de: 1kg, 1/2kg y 1/4kg. No se acumula con otras promociones.",
    "verificada": true,
-   "visto": "2026-12-07"
+   "visto": "2026-12-08"
   },
   {
    "id": "clarin365:howard-johnson-15pcdescuento-d",
@@ -32001,12 +31976,13 @@
    "url": "https://365.clarin.com/viajes-y-turismo/hoteles/howard-johnson",
    "condiciones": "Válido en temporada baja sobre tarifa rack. No válido para fines de semana largos, temporada alta ni fechas especiales. No acumulable.",
    "verificada": true,
-   "visto": "2026-12-07"
+   "visto": "2026-12-07",
+   "_faltas": 1
   },
   {
    "id": "clarin365:howard-johnson-20pcdescuento-d",
    "fuente": "clarin365",
-   "titulo": "Howard Johnson",
+   "titulo": "Howard Johnson descuento",
    "comercio": "Howard Johnson",
    "rubro": "turismo",
    "porcentaje": 20.0,
@@ -32022,25 +31998,26 @@
     "buenos aires",
     "capital federal",
     "chaco",
-    "cordoba",
-    "entre rios",
+    "córdoba",
+    "entre ríos",
     "formosa",
     "jujuy",
-    "neuquen",
+    "neuquén",
     "salta",
     "san luis",
     "santa fe",
-    "tucuman"
+    "tucumán"
    ],
    "acumulable": false,
    "url": "https://365.clarin.com/viajes-y-turismo/hoteles/howard-johnson",
-   "condiciones": "Válido en temporada baja sobre tarifa rack. No válido para fines de semana largos, temporada alta ni fechas especiales.",
-   "verificada": true
+   "condiciones": "15% de descuento en alojamiento sobre tarifa rack, válido para temporada baja. No válido para fines de semana largos, temporada alta ni fechas especiales. Sujeto a disponibilidad al momento de consulta/reserva. No acumulable con otros beneficios ni promociones.",
+   "verificada": true,
+   "visto": "2026-12-08"
   },
   {
    "id": "clarin365:isadora-15pcdescuento-d",
    "fuente": "clarin365",
-   "titulo": "Isadora 15%",
+   "titulo": "Isadora 15% de descuento",
    "comercio": "Isadora",
    "rubro": "indumentaria",
    "porcentaje": 15.0,
@@ -32048,18 +32025,14 @@
    "membresias": [
     "clarin365"
    ],
-   "segmentos": [
-    "365",
-    "365 plus"
-   ],
    "canales": [
     "online",
     "presencial"
    ],
    "url": "https://365.clarin.com/compras/regalos/isadora",
-   "condiciones": "Aprovechá un 15% de descuento en el total de la compra en la web de ISADORA.",
+   "condiciones": "Aprovechá un 15% de descuento en el total de la compra en la web de ISADORA. Válido hasta el 04/08/2027.",
    "verificada": true,
-   "visto": "2026-12-07"
+   "visto": "2026-12-08"
   },
   {
    "id": "clarin365:jetsmart-20pcdescuento-d",
@@ -32082,12 +32055,13 @@
    "url": "https://365.clarin.com/viajes-y-turismo/transporte/jetsmart",
    "condiciones": "Del viernes al domingo hasta un 20% de descuento en vuelos nacionales e internacionales para socios 365 Clásicos, con compra mínima 14 días de anticipación, válido para volar hasta 31/03/2027.",
    "verificada": true,
-   "visto": "2026-12-07"
+   "visto": "2026-12-07",
+   "_faltas": 1
   },
   {
    "id": "clarin365:jetsmart-30pcdescuento-d",
    "fuente": "clarin365",
-   "titulo": "JetSmart",
+   "titulo": "JetSmart descuento",
    "comercio": "JetSmart",
    "rubro": "turismo",
    "porcentaje": 30.0,
@@ -32101,21 +32075,20 @@
     "clarin365"
    ],
    "segmentos": [
-    "365 clasicos",
     "365 plus"
    ],
    "canales": [
-    "online",
-    "presencial"
+    "online"
    ],
    "url": "https://365.clarin.com/viajes-y-turismo/transporte/jetsmart",
-   "condiciones": "Del viernes al domingo hasta un 30% (365 Plus) o 20% (365 Clásicos) en vuelos nacionales e internacionales comprados con 14 días de anticipación.",
-   "verificada": true
+   "condiciones": "Válido del viernes al domingo hasta 30% desc. para socios 365 Plus en vuelos comprados con 14 días de anticipación.",
+   "verificada": true,
+   "visto": "2026-12-08"
   },
   {
    "id": "clarin365:kainos-20pcdescuento-d",
    "fuente": "clarin365",
-   "titulo": "Kainos 20%",
+   "titulo": "Kainos 20% de descuento",
    "comercio": "Kainos",
    "rubro": "gastronomia",
    "porcentaje": 20.0,
@@ -32135,12 +32108,12 @@
    "url": "https://365.clarin.com/heladerias/heladerias/kainos",
    "condiciones": "Válido únicamente por mostrador en cucuruchos, 1/4 y 1/2 kg. No incluye cafetería. No acumulable.",
    "verificada": true,
-   "visto": "2026-12-07"
+   "visto": "2026-12-08"
   },
   {
    "id": "clarin365:lacoste-15pcdescuento-d",
    "fuente": "clarin365",
-   "titulo": "Lacoste 15%",
+   "titulo": "Lacoste 15% de descuento",
    "comercio": "Lacoste",
    "rubro": "indumentaria",
    "porcentaje": 15.0,
@@ -32154,14 +32127,14 @@
    ],
    "acumulable": false,
    "url": "https://365.clarin.com/moda/indumentaria/lacoste",
-   "condiciones": "No acumulable con otras promociones ni descuentos vigentes.",
+   "condiciones": "15% de descuento en la Colección Invierno 2026. No acumulable con otras promociones. Válido todos los días hasta 31/05/2027.",
    "verificada": true,
-   "visto": "2026-12-07"
+   "visto": "2026-12-08"
   },
   {
    "id": "clarin365:lidherma-10pcdescuento-d",
    "fuente": "clarin365",
-   "titulo": "Lidherma 10%",
+   "titulo": "Lidherma 10% de descuento",
    "comercio": "Lidherma",
    "rubro": "salud_belleza",
    "porcentaje": 10.0,
@@ -32194,7 +32167,7 @@
    "url": "https://365.clarin.com/cuidado-personal/centros-de-estetica/lidherma",
    "condiciones": "10% de descuento con tarjeta 365 Clásica y Plus. Ver sucursales adheridas. Pago con efectivo, tarjeta de débito o crédito.",
    "verificada": true,
-   "visto": "2026-12-07"
+   "visto": "2026-12-08"
   },
   {
    "id": "clarin365:mafalda-inmersiva-pc2x1-d",
@@ -32210,8 +32183,6 @@
     4
    ],
    "vigencia_hasta": "2027-03-07",
-   "tope_monto": 100.0,
-   "tope_periodo": "dia",
    "membresias": [
     "clarin365"
    ],
@@ -32220,24 +32191,20 @@
     "presencial"
    ],
    "url": "https://365.clarin.com/espectaculos/teatros/mafalda-inmersiva",
-   "condiciones": "Beneficio 2x1 en entradas generales, válido de martes a viernes para compras on line y en boleterías físicas presentando credencial y dni titular.",
+   "condiciones": "Beneficio 2x1 en entradas generales. Válido de martes a viernes presentando credencial y DNI titular. Tope máximo de 100 promociones diarias.",
    "verificada": true,
-   "visto": "2026-12-07"
+   "visto": "2026-12-08"
   },
   {
    "id": "clarin365:margarita-20pcdescuento-d",
    "fuente": "clarin365",
-   "titulo": "Margarita 20%",
+   "titulo": "Margarita 20% de descuento",
    "comercio": "Margarita",
    "rubro": "entretenimiento",
    "porcentaje": 20.0,
    "vigencia_hasta": "2026-12-19",
    "membresias": [
     "clarin365"
-   ],
-   "segmentos": [
-    "365",
-    "365 plus"
    ],
    "canales": [
     "online",
@@ -32246,31 +32213,25 @@
    "url": "https://365.clarin.com/espectaculos/espectaculos-y-eventos/margarita",
    "condiciones": "Beneficio 20% de descuento en todas las categorías de entradas, válido exclusivo para show del 19/12. Beneficio exclusivo de uso online.",
    "verificada": true,
-   "visto": "2026-12-07"
+   "visto": "2026-12-08"
   },
   {
    "id": "clarin365:mi-vet-shop-40pcdescuento-d",
    "fuente": "clarin365",
-   "titulo": "Mi Vet Shop 40%",
+   "titulo": "Mi Vet Shop 40% de descuento",
    "comercio": "Mi Vet Shop",
    "rubro": "mascotas",
    "porcentaje": 40.0,
-   "vigencia_hasta": "2026-12-31",
-   "tope_monto": 8000.0,
    "membresias": [
     "clarin365"
    ],
-   "segmentos": [
-    "365"
-   ],
    "canales": [
-    "online",
-    "presencial"
+    "presencial",
+    "online"
    ],
    "url": "https://365.clarin.com/mascotas/mascotas/mi-vet-shop",
-   "condiciones": "40% de descuento con tope de $8.000 en toda la tienda online, para todos los socios 365.",
-   "verificada": true,
-   "visto": "2026-12-07"
+   "condiciones": "40% de descuento.",
+   "visto": "2026-12-08"
   },
   {
    "id": "clarin365:munchi-s-20pcdescuento-d",
@@ -32301,23 +32262,22 @@
    "url": "https://365.clarin.com/heladerias/heladerias/munchis",
    "condiciones": "25% de descuento en presentaciones de cucuruchos, 1/2 y 1/4 con todos los medios de pago. Válido en salón y take away.",
    "verificada": true,
-   "visto": "2026-12-07"
+   "visto": "2026-12-07",
+   "_faltas": 1
   },
   {
    "id": "clarin365:munchi-s-25pcdescuento-d",
    "fuente": "clarin365",
-   "titulo": "Munchi´s",
+   "titulo": "Munchi´s descuento",
    "comercio": "Munchi´s",
    "rubro": "gastronomia",
    "porcentaje": 25.0,
    "vigencia_hasta": "2027-12-31",
-   "tipos_tarjeta": [
-    "credito",
-    "debito",
-    "prepaga"
-   ],
    "membresias": [
     "clarin365"
+   ],
+   "segmentos": [
+    "365 plus"
    ],
    "canales": [
     "online",
@@ -32327,8 +32287,9 @@
     "buenos aires"
    ],
    "url": "https://365.clarin.com/heladerias/heladerias/munchis",
-   "condiciones": "25% de descuento con 365 Plus en cucuruchos, 1/2 y 1/4 con todos los medios de pago. Válido en salón y take away.",
-   "verificada": true
+   "condiciones": "25% de descuento en presentaciones de cucuruchos, 1/2 y 1/4 con todos los medios de pago. Salón y take away.",
+   "verificada": true,
+   "visto": "2026-12-08"
   },
   {
    "id": "clarin365:natura-20pcdescuento-d",
@@ -32363,12 +32324,13 @@
    "url": "https://365.clarin.com/cuidado-personal/farmacias-y-perfumerias/natura",
    "condiciones": "20% a 25% de descuento para 365 y 365 Plus. Mínimo de compra $35.000. Válido miércoles y viernes (y todos los días según variante). Tope de $10.000.",
    "verificada": true,
-   "visto": "2026-12-07"
+   "visto": "2026-12-07",
+   "_faltas": 1
   },
   {
    "id": "clarin365:natura-25pcdescuento-d",
    "fuente": "clarin365",
-   "titulo": "Natura",
+   "titulo": "Natura descuento",
    "comercio": "Natura",
    "rubro": "farmacias",
    "porcentaje": 25.0,
@@ -32382,13 +32344,9 @@
    "membresias": [
     "clarin365"
    ],
-   "segmentos": [
-    "365",
-    "365 plus"
-   ],
    "canales": [
-    "presencial",
-    "online"
+    "online",
+    "presencial"
    ],
    "zonas": [
     "buenos aires",
@@ -32396,8 +32354,9 @@
    ],
    "acumulable": false,
    "url": "https://365.clarin.com/cuidado-personal/farmacias-y-perfumerias/natura",
-   "condiciones": "Descuento válido según categoría de tarjeta 365 (Clásica o Plus). Mínimo de compra $35.000 en algunos beneficios. Tope de $10.000 en Tienda Online. No acumulable.",
-   "verificada": true
+   "condiciones": "20% y 25% de descuento para 365 Clásica y Plus. Mínimo de compra $35.000. Válido miércoles y viernes. Tope de $10.000 en Tienda Online.",
+   "verificada": true,
+   "visto": "2026-12-08"
   },
   {
    "id": "clarin365:natural-life-10pcdescuento-d",
@@ -32423,7 +32382,26 @@
    "url": "https://365.clarin.com/mascotas/mascotas/natural-life",
    "condiciones": "10% de descuento en las sucursales y tienda online para todos los productos, sobre el precio de lista. No acumulable con otras promociones.",
    "verificada": true,
-   "visto": "2026-12-07"
+   "visto": "2026-12-07",
+   "_faltas": 1
+  },
+  {
+   "id": "clarin365:natural-life-15pcdescuento-d",
+   "fuente": "clarin365",
+   "titulo": "Natural Life descuento",
+   "comercio": "Natural Life",
+   "rubro": "mascotas",
+   "porcentaje": 15.0,
+   "membresias": [
+    "clarin365"
+   ],
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "url": "https://365.clarin.com/mascotas/mascotas/natural-life",
+   "condiciones": "Descuento en alimentos y accesorios.",
+   "visto": "2026-12-08"
   },
   {
    "id": "clarin365:nescafe-dolce-gusto-10pcdescuento-d",
@@ -32448,12 +32426,13 @@
    "url": "https://365.clarin.com/gastronomia/compras-gastronomicas/nescafe-dolce-gusto",
    "condiciones": "15% en máquinas y 10% en cápsulas con 365 clásica y 365 plus en Tienda Online. Acumulable hasta 40% (máquinas) o 60% (cápsulas) de descuento total.",
    "verificada": true,
-   "visto": "2026-12-07"
+   "visto": "2026-12-07",
+   "_faltas": 1
   },
   {
    "id": "clarin365:nescafe-dolce-gusto-15pcdescuento-d",
    "fuente": "clarin365",
-   "titulo": "Nescafé Dolce Gusto",
+   "titulo": "Nescafé Dolce Gusto descuento",
    "comercio": "Nescafé Dolce Gusto",
    "rubro": "gastronomia",
    "porcentaje": 15.0,
@@ -32462,102 +32441,89 @@
     "clarin365"
    ],
    "segmentos": [
-    "365",
+    "365 clásica",
     "365 plus"
    ],
    "canales": [
-    "online",
-    "presencial"
+    "online"
    ],
    "acumulable": true,
    "url": "https://365.clarin.com/gastronomia/compras-gastronomicas/nescafe-dolce-gusto",
-   "condiciones": "15% de descuento en máquinas y 10% en cápsulas con 365 clásica y 365 plus en Tienda Online. Acumulable según bases.",
-   "verificada": true
+   "condiciones": "15% en máquinas y 10% en cápsulas con 365 clásica y 365 plus en Tienda Online. Acumulable hasta un límite total de descuento según producto.",
+   "verificada": true,
+   "visto": "2026-12-08"
   },
   {
    "id": "clarin365:nutrican-10pcdescuento-d",
    "fuente": "clarin365",
-   "titulo": "Nutrican 10%",
+   "titulo": "Nutrican descuento",
    "comercio": "Nutrican",
    "rubro": "mascotas",
    "porcentaje": 10.0,
-   "vigencia_hasta": "2027-12-31",
    "membresias": [
     "clarin365"
    ],
    "canales": [
-    "online",
-    "presencial"
-   ],
-   "zonas": [
-    "buenos aires",
-    "capital federal"
+    "presencial",
+    "online"
    ],
    "url": "https://365.clarin.com/mascotas/mascotas/nutrican",
-   "condiciones": "10% de descuento en accesorios todos los días. 5% de descuento en alimentos balanceados.",
-   "verificada": true,
-   "visto": "2026-12-07"
+   "condiciones": "Descuento para mascotas.",
+   "visto": "2026-12-08"
   },
   {
    "id": "clarin365:openfarma-15pcdescuento-d",
    "fuente": "clarin365",
-   "titulo": "OpenFarma 15%",
+   "titulo": "OpenFarma 15% de descuento",
    "comercio": "OpenFarma",
    "rubro": "farmacias",
    "porcentaje": 15.0,
-   "dias": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
-   ],
-   "vigencia_hasta": "2027-12-02",
    "membresias": [
     "clarin365"
    ],
-   "segmentos": [
-    "365",
-    "365 plus"
-   ],
    "canales": [
-    "online",
-    "presencial"
-   ],
-   "zonas": [
-    "buenos aires",
-    "capital federal"
+    "presencial",
+    "online"
    ],
    "url": "https://365.clarin.com/cuidado-personal/farmacias-y-perfumerias/openfarma",
-   "condiciones": "15% de descuento en farmacia particular y perfumería, en todas las sucursales.",
-   "verificada": true,
-   "visto": "2026-12-07"
+   "condiciones": "15% de descuento.",
+   "visto": "2026-12-08"
   },
   {
    "id": "clarin365:petba-10pcdescuento-d",
    "fuente": "clarin365",
-   "titulo": "Petba 10%",
+   "titulo": "Petba 10% de descuento",
    "comercio": "Petba",
    "rubro": "mascotas",
    "porcentaje": 10.0,
-   "vigencia_hasta": "2027-12-31",
    "membresias": [
     "clarin365"
    ],
-   "segmentos": [
-    "socios 365"
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "url": "https://365.clarin.com/mascotas/mascotas/petba",
+   "condiciones": "10% de descuento.",
+   "visto": "2026-12-08"
+  },
+  {
+   "id": "clarin365:petscenter-10pcdescuento-d",
+   "fuente": "clarin365",
+   "titulo": "Petscenter descuento",
+   "comercio": "Petscenter",
+   "rubro": "mascotas",
+   "porcentaje": 10.0,
+   "membresias": [
+    "clarin365"
    ],
    "canales": [
-    "online",
-    "presencial"
+    "presencial",
+    "online"
    ],
-   "acumulable": false,
-   "url": "https://365.clarin.com/mascotas/mascotas/petba",
-   "condiciones": "10% de descuento en el total de la compra, para todos los socios 365. No acumulable con otras promociones.",
-   "verificada": true,
-   "visto": "2026-12-07"
+   "url": "https://365.clarin.com/mascotas/mascotas/petscenter",
+   "condiciones": "Descuento en petshop.",
+   "visto": "2026-12-08"
   },
   {
    "id": "clarin365:petscenter-5pcdescuento-d",
@@ -32585,44 +32551,31 @@
    "url": "https://365.clarin.com/mascotas/mascotas/petscenter",
    "condiciones": "5% en alimentos los días Martes, Miércoles y Jueves.",
    "verificada": true,
-   "visto": "2026-12-07"
+   "visto": "2026-12-07",
+   "_faltas": 1
   },
   {
    "id": "clarin365:pigmento-10pcdescuento-d",
    "fuente": "clarin365",
-   "titulo": "Pigmento 10%",
+   "titulo": "Pigmento 10% de descuento",
    "comercio": "Pigmento",
    "rubro": "farmacias",
    "porcentaje": 10.0,
-   "vigencia_hasta": "2027-09-09",
-   "tipos_tarjeta": [
-    "credito",
-    "debito"
-   ],
    "membresias": [
     "clarin365"
    ],
-   "segmentos": [
-    "365",
-    "365 plus"
-   ],
    "canales": [
-    "online",
-    "presencial"
-   ],
-   "zonas": [
-    "buenos aires",
-    "capital federal"
+    "presencial",
+    "online"
    ],
    "url": "https://365.clarin.com/cuidado-personal/farmacias-y-perfumerias/pigmento",
-   "condiciones": "Aplica para pagos en efectivo, tarjeta de débito y tarjeta de crédito. Consultar bases y condiciones en el sitio.",
-   "verificada": true,
-   "visto": "2026-12-07"
+   "condiciones": "10% de descuento.",
+   "visto": "2026-12-08"
   },
   {
    "id": "clarin365:podio-helado-genuino-20pcdescuento-d",
    "fuente": "clarin365",
-   "titulo": "Podio. Helado Genuino 20%",
+   "titulo": "Podio. Helado Genuino 20% de descuento",
    "comercio": "Podio. Helado Genuino",
    "rubro": "gastronomia",
    "porcentaje": 20.0,
@@ -32645,12 +32598,12 @@
    "url": "https://365.clarin.com/heladerias/heladerias/podio-helado-genuino",
    "condiciones": "No acumulable con otras promociones. No válido para 24, 25 y 31 de diciembre, ni 01 de enero.",
    "verificada": true,
-   "visto": "2026-12-07"
+   "visto": "2026-12-08"
   },
   {
    "id": "clarin365:samsung-10pcdescuento-d",
    "fuente": "clarin365",
-   "titulo": "Samsung 10%",
+   "titulo": "Samsung 10% de descuento",
    "comercio": "Samsung",
    "rubro": "electro",
    "porcentaje": 10.0,
@@ -32687,12 +32640,12 @@
    "url": "https://365.clarin.com/electro-and-tecnologia/electro-and-tecnologia/samsung",
    "condiciones": "Aprovecha un 10% de descuento en Galaxy S26 FE y Galaxy A27 5G. Beneficio acumulable con otras promociones.",
    "verificada": true,
-   "visto": "2026-12-07"
+   "visto": "2026-12-08"
   },
   {
    "id": "clarin365:sensu-sushi-20pcdescuento-d",
    "fuente": "clarin365",
-   "titulo": "Sensu Sushi",
+   "titulo": "Sensu Sushi 20% de descuento",
    "comercio": "Sensu Sushi",
    "rubro": "gastronomia",
    "porcentaje": 20.0,
@@ -32704,7 +32657,8 @@
     "online"
    ],
    "url": "https://365.clarin.com/",
-   "condiciones": "Todos los días 20% de descuento"
+   "condiciones": "¡Todos los días! Disfrutá 20% de descuento.",
+   "visto": "2026-12-08"
   },
   {
    "id": "clarin365:sensu-sushi-20pcdescuento-d0123456",
@@ -32731,77 +32685,52 @@
    ],
    "url": "https://365.clarin.com/",
    "condiciones": "¡Todos los días! Disfrutá 20% de descuento.",
-   "visto": "2026-12-07"
+   "visto": "2026-12-07",
+   "_faltas": 1
   },
   {
    "id": "clarin365:shopee-60pcdescuento-d",
    "fuente": "clarin365",
-   "titulo": "Shopee",
+   "titulo": "Shopee 60% de descuento",
    "comercio": "Shopee",
    "porcentaje": 60.0,
    "vigencia_hasta": "2027-11-20",
    "tope_monto": 10000.0,
+   "tope_periodo": "compra",
    "compra_minima": 10000.0,
    "membresias": [
     "clarin365"
    ],
-   "segmentos": [
-    "365 plus"
-   ],
    "canales": [
-    "online",
-    "presencial"
+    "online"
    ],
    "url": "https://365.clarin.com/compras/otros-compras/shopee",
-   "condiciones": "60% de descuento en compras superiores a $10.000 con un tope de descuento de $10.000.",
-   "verificada": true
+   "condiciones": "60% de descuento en compras superiores a $10.000 con tope de $10.000. Válido todos los días hasta 20/11/2027.",
+   "verificada": true,
+   "visto": "2026-12-08"
   },
   {
    "id": "clarin365:simplicity-10pcdescuento-d",
    "fuente": "clarin365",
-   "titulo": "Simplicity 10%",
+   "titulo": "Simplicity 10% de descuento",
    "comercio": "Simplicity",
    "rubro": "farmacias",
    "porcentaje": 10.0,
-   "dias": [
-    0,
-    1,
-    2
-   ],
-   "vigencia_hasta": "2027-10-01",
-   "tipos_tarjeta": [
-    "credito",
-    "debito",
-    "prepaga"
-   ],
    "membresias": [
     "clarin365"
    ],
-   "segmentos": [
-    "365",
-    "365 plus"
-   ],
    "canales": [
-    "online",
-    "presencial"
-   ],
-   "zonas": [
-    "buenos aires",
-    "capital federal",
-    "chubut",
-    "entre rios",
-    "mendoza",
-    "santa fe"
+    "presencial",
+    "online"
    ],
    "url": "https://365.clarin.com/cuidado-personal/farmacias-y-perfumerias/simplicity",
-   "condiciones": "10% de descuento los días Lunes, Martes y Miércoles, con cualquier medio de pago, en todos los locales SIMPLICITY.",
-   "verificada": true,
-   "visto": "2026-12-07"
+   "condiciones": "10% de descuento.",
+   "visto": "2026-12-08"
   },
   {
    "id": "clarin365:sony-store-10pcdescuento-d",
    "fuente": "clarin365",
-   "titulo": "Sony Store 10%",
+   "titulo": "Sony Store descuento",
    "comercio": "Sony Store",
    "rubro": "electro",
    "porcentaje": 10.0,
@@ -32820,12 +32749,12 @@
    "url": "https://365.clarin.com/electro-and-tecnologia/electro-and-tecnologia/sony-store",
    "condiciones": "Excluye tarjetas digitales. Válido para socios 365 y 365 Plus.",
    "verificada": true,
-   "visto": "2026-12-07"
+   "visto": "2026-12-08"
   },
   {
    "id": "clarin365:termas-cacheuta-10pcdescuento-d",
    "fuente": "clarin365",
-   "titulo": "Termas Cacheuta 10%",
+   "titulo": "Termas Cacheuta 10% de descuento",
    "comercio": "Termas Cacheuta",
    "rubro": "turismo",
    "porcentaje": 10.0,
@@ -32845,41 +32774,32 @@
     "mendoza"
    ],
    "url": "https://365.clarin.com/viajes-y-turismo/paradores/termas-cacheuta",
-   "condiciones": "10% de descuento en la compra de entradas al Parque Termal y servicios del TermaSpa.",
+   "condiciones": "10% de descuento en la compra de entradas al Parque Termal y servicios del TermaSpa. Todos los días.",
    "verificada": true,
-   "visto": "2026-12-07"
+   "visto": "2026-12-08"
   },
   {
    "id": "clarin365:unipet-15pcdescuento-d",
    "fuente": "clarin365",
-   "titulo": "Unipet 15%",
+   "titulo": "Unipet descuento",
    "comercio": "Unipet",
    "rubro": "mascotas",
    "porcentaje": 15.0,
-   "vigencia_hasta": "2027-07-15",
    "membresias": [
     "clarin365"
    ],
-   "segmentos": [
-    "365",
-    "365 plus"
-   ],
    "canales": [
-    "online",
-    "presencial"
-   ],
-   "zonas": [
-    "capital federal"
+    "presencial",
+    "online"
    ],
    "url": "https://365.clarin.com/mascotas/mascotas/unipet",
-   "condiciones": "15% de descuento en accesorios, para todos los socios 365.",
-   "verificada": true,
-   "visto": "2026-12-07"
+   "condiciones": "Descuento en productos seleccionados.",
+   "visto": "2026-12-08"
   },
   {
    "id": "clarin365:yenny-el-ateneo-10pcdescuento-d",
    "fuente": "clarin365",
-   "titulo": "Yenny - El Ateneo 10%",
+   "titulo": "Yenny - El Ateneo 10% de descuento",
    "comercio": "Yenny - El Ateneo",
    "rubro": "jugueterias_librerias",
    "porcentaje": 10.0,
@@ -32888,7 +32808,7 @@
     "clarin365"
    ],
    "segmentos": [
-    "365",
+    "365 clásica",
     "365 plus"
    ],
    "canales": [
@@ -32897,9 +32817,9 @@
    ],
    "acumulable": true,
    "url": "https://365.clarin.com/compras/otros-compras/yenny-el-ateneo",
-   "condiciones": "Acumulable únicamente con promociones bancarias. No acumulable con otros beneficios o con el envío gratis.",
+   "condiciones": "10% de descuento en libros, música, películas y pasatiempos para socios 365 Clásica y Plus. Acumulable solo con promociones bancarias, no acumulable con otros beneficios ni envío gratis.",
    "verificada": true,
-   "visto": "2026-12-07"
+   "visto": "2026-12-08"
   },
   {
    "id": "clublanacion:aldos-wine-bar-20pcdescuento-d",
@@ -33565,8 +33485,7 @@
    "url": "https://club.lanacion.com.ar/beneficios/gastronomia/heladerias/descuentos-en-freddo-A26705",
    "condiciones": "Beneficio válido con Club LA NACION. Incluye 2x1 en cucuruchos, 35% de descuento en kilo de helado y 20% de descuento sobre el total de la factura todos los días.",
    "verificada": true,
-   "visto": "2026-12-07",
-   "_faltas": 1
+   "visto": "2026-12-07"
   },
   {
    "id": "clublanacion:freddo-35pcdescuento-d",
@@ -33767,8 +33686,7 @@
    "url": "https://club.lanacion.com.ar/beneficios/gastronomia/comidas-rapidas/descuentos-en-mcdonalds-argentina-A10300",
    "condiciones": "Máximo 2 códigos por mes. Ingresá el código Club LA NACION en la App de McDonald's.",
    "verificada": true,
-   "visto": "2026-12-07",
-   "_faltas": 1
+   "visto": "2026-12-07"
   },
   {
    "id": "clublanacion:mcdonalds-argentina-20pcdescuento-d",
@@ -34263,8 +34181,7 @@
    "acumulable": true,
    "url": "https://www.bancoprovincia.com.ar/web/CDNI_especial_localidades",
    "condiciones": "20% de ahorro en comercios de cercanía con Cuenta DNI. Tope de reintegro: $6.000 por semana y por persona.",
-   "visto": "2026-12-07",
-   "_faltas": 1
+   "visto": "2026-12-07"
   },
   {
    "id": "cuentadni:comercios-adheridos-30pcreintegro-d0123456-cuentadni-provincia",
@@ -86918,8 +86835,7 @@
     "presencial"
    ],
    "url": "https://www.mercadopago.com.ar/",
-   "condiciones": "Válido para compras desde $ 150.000 con QR de Mercado Pago.",
-   "_faltas": 1
+   "condiciones": "Válido para compras desde $ 150.000 con QR de Mercado Pago."
   },
   {
    "id": "modo:10-farmacias-jubilados-bna-dic26",
@@ -93547,8 +93463,7 @@
    "url": "https://www.modo.com.ar/promos/3csi-vuelos-viajes-bna-viajes-jul26",
    "condiciones": "Realizando una compra con tarjetas de crédito Visa y/o Mastercard del Banco Nación a través de MODO en tienda BNA+.",
    "verificada": true,
-   "visto": "2026-12-07",
-   "_faltas": 1
+   "visto": "2026-12-07"
   },
   {
    "id": "modo:47street-nov26",
@@ -94324,8 +94239,7 @@
    "url": "https://www.modo.com.ar/promos/6csi-vuelos-bna-viajes-jul26",
    "condiciones": "Realizando una compra con tus tarjetas de crédito Visa y/o Mastercard del Banco Nación, a través de MODO.",
    "verificada": true,
-   "visto": "2026-12-07",
-   "_faltas": 1
+   "visto": "2026-12-07"
   },
   {
    "id": "modo:6csi-vuelos-viajes-bna-viajes-jul26",
@@ -96940,8 +96854,7 @@
    ],
    "url": "https://www.naranjax.com/promociones",
    "condiciones": "Hasta 12 cuotas cero interés todos los días.",
-   "visto": "2026-12-07",
-   "_faltas": 1
+   "visto": "2026-12-07"
   },
   {
    "id": "naranjax:all-sport-10p6cotro-d1-naranjax",
@@ -97043,8 +96956,7 @@
    ],
    "url": "https://www.naranjax.com/promociones",
    "condiciones": "Hasta 14 cuotas cero interés todos los días.",
-   "visto": "2026-12-07",
-   "_faltas": 1
+   "visto": "2026-12-07"
   },
   {
    "id": "naranjax:carrefour-p4ccuotas-d-naranjax",
@@ -97119,8 +97031,7 @@
    ],
    "url": "https://www.naranjax.com/promociones",
    "condiciones": "Hasta 9 cuotas cero interés todos los días.",
-   "visto": "2026-12-07",
-   "_faltas": 1
+   "visto": "2026-12-07"
   },
   {
    "id": "naranjax:cata-10p6cdescuento-d0123456-naranjax",
@@ -97151,8 +97062,7 @@
    ],
    "url": "https://www.naranjax.com/promociones",
    "condiciones": "10% off y 6 cuotas cero interés todos los días.",
-   "visto": "2026-12-07",
-   "_faltas": 1
+   "visto": "2026-12-07"
   },
   {
    "id": "naranjax:cetrogar-p14ccuotas-d-naranjax",
@@ -97205,8 +97115,7 @@
    ],
    "url": "https://www.naranjax.com/promociones",
    "condiciones": "Hasta 14 cuotas cero interés todos los días.",
-   "visto": "2026-12-07",
-   "_faltas": 1
+   "visto": "2026-12-07"
   },
   {
    "id": "naranjax:changomas-25p12cotro-d-naranjax",
@@ -97260,8 +97169,7 @@
    ],
    "url": "https://www.naranjax.com/promociones",
    "condiciones": "10% off y 6 cuotas cero interés todos los días.",
-   "visto": "2026-12-07",
-   "_faltas": 1
+   "visto": "2026-12-07"
   },
   {
    "id": "naranjax:chevallier-10p6cotro-d-naranjax",
@@ -97315,8 +97223,7 @@
    ],
    "url": "https://www.naranjax.com/",
    "condiciones": "Beneficio 2x1 en entradas en Cinemark todos los días.",
-   "visto": "2026-12-07",
-   "_faltas": 1
+   "visto": "2026-12-07"
   },
   {
    "id": "naranjax:comercios-adheridos-25pcdescuento-d-naranjax",
@@ -97338,8 +97245,7 @@
    ],
    "url": "https://www.naranjax.com/",
    "condiciones": "Beneficio en supermercados con tarjetas Naranja X.",
-   "visto": "2026-12-07",
-   "_faltas": 1
+   "visto": "2026-12-07"
   },
   {
    "id": "naranjax:comercios-adheridos-p12ccuotas-d-naranjax",
@@ -97361,8 +97267,7 @@
    ],
    "url": "https://www.naranjax.com/",
    "condiciones": "Financiación en electro con tarjetas Naranja X.",
-   "visto": "2026-12-07",
-   "_faltas": 1
+   "visto": "2026-12-07"
   },
   {
    "id": "naranjax:comercios-adheridos-p3ccuotas-d-naranjax",
@@ -97383,8 +97288,7 @@
    "url": "https://www.naranjax.com/plan-z",
    "condiciones": "Exclusivo con tarjeta de crédito Naranja X en comercios adheridos. Elegís pagar en 1, 2 o 3 cuotas cero interés al cierre del resumen.",
    "verificada": true,
-   "visto": "2026-12-07",
-   "_faltas": 1
+   "visto": "2026-12-07"
   },
   {
    "id": "naranjax:dexter-10p9cotro-d01-naranjax",
@@ -97440,8 +97344,7 @@
    ],
    "url": "https://www.naranjax.com/promociones",
    "condiciones": "20% off y Plan Zeta en Día online.",
-   "visto": "2026-12-07",
-   "_faltas": 1
+   "visto": "2026-12-07"
   },
   {
    "id": "naranjax:diarco-p6ccuotas-d-naranjax",
@@ -97494,8 +97397,7 @@
    ],
    "url": "https://www.naranjax.com/promociones",
    "condiciones": "10% off y 6 cuotas cero interés todos los días.",
-   "visto": "2026-12-07",
-   "_faltas": 1
+   "visto": "2026-12-07"
   },
   {
    "id": "naranjax:el-norte-10p6cotro-d-naranjax",
@@ -97549,8 +97451,7 @@
    ],
    "url": "https://www.naranjax.com/promociones",
    "condiciones": "10% off y 6 cuotas cero interés todos los días.",
-   "visto": "2026-12-07",
-   "_faltas": 1
+   "visto": "2026-12-07"
   },
   {
    "id": "naranjax:el-practico-10p6cotro-d-naranjax",
@@ -97595,8 +97496,7 @@
    ],
    "url": "https://www.naranjax.com/promociones",
    "condiciones": "Hasta 20% off y 6 cuotas en días seleccionados.",
-   "visto": "2026-12-07",
-   "_faltas": 1
+   "visto": "2026-12-07"
   },
   {
    "id": "naranjax:flecha-bus-10p6cdescuento-d0123456-naranjax",
@@ -97627,8 +97527,7 @@
    ],
    "url": "https://www.naranjax.com/promociones",
    "condiciones": "10% off y 6 cuotas cero interés todos los días.",
-   "visto": "2026-12-07",
-   "_faltas": 1
+   "visto": "2026-12-07"
   },
   {
    "id": "naranjax:fravega-p14ccuotas-d-naranjax",
@@ -97681,8 +97580,7 @@
    ],
    "url": "https://www.naranjax.com/promociones",
    "condiciones": "Hasta 14 cuotas cero interés todos los días.",
-   "visto": "2026-12-07",
-   "_faltas": 1
+   "visto": "2026-12-07"
   },
   {
    "id": "naranjax:general-urquiza-10p6cdescuento-d0123456-naranjax",
@@ -97713,8 +97611,7 @@
    ],
    "url": "https://www.naranjax.com/promociones",
    "condiciones": "10% off y 6 cuotas cero interés todos los días.",
-   "visto": "2026-12-07",
-   "_faltas": 1
+   "visto": "2026-12-07"
   },
   {
    "id": "naranjax:general-urquiza-transportes-10p6cotro-d-naranjax",
@@ -97789,8 +97686,7 @@
    ],
    "url": "https://www.naranjax.com/promociones",
    "condiciones": "20% off y Plan Zeta todos los días en La Anónima.",
-   "visto": "2026-12-07",
-   "_faltas": 1
+   "visto": "2026-12-07"
   },
   {
    "id": "naranjax:la-anonima-online-20pcdescuento-d0123456-naranjax",
@@ -97819,8 +97715,7 @@
    ],
    "url": "https://www.naranjax.com/promociones",
    "condiciones": "20% off y Plan Zeta todos los días en La Anónima Online.",
-   "visto": "2026-12-07",
-   "_faltas": 1
+   "visto": "2026-12-07"
   },
   {
    "id": "naranjax:la-anonima-p12ccuotas-d-naranjax",
@@ -97895,8 +97790,7 @@
    ],
    "url": "https://www.naranjax.com/promociones",
    "condiciones": "Hasta 12 cuotas cero interés todos los días.",
-   "visto": "2026-12-07",
-   "_faltas": 1
+   "visto": "2026-12-07"
   },
   {
    "id": "naranjax:la-martina-25pcdescuento-d-naranjax",
@@ -97917,8 +97811,7 @@
    ],
    "url": "https://www.naranjax.com/promociones",
    "condiciones": "Hasta 25% off en días seleccionados.",
-   "visto": "2026-12-07",
-   "_faltas": 1
+   "visto": "2026-12-07"
   },
   {
    "id": "naranjax:la-veloz-del-norte-10p6cdescuento-d0123456-naranjax",
@@ -97949,8 +97842,7 @@
    ],
    "url": "https://www.naranjax.com/promociones",
    "condiciones": "10% off y 6 cuotas cero interés todos los días.",
-   "visto": "2026-12-07",
-   "_faltas": 1
+   "visto": "2026-12-07"
   },
   {
    "id": "naranjax:la-veloz-del-norte-10p6cotro-d-naranjax",
@@ -98025,8 +97917,7 @@
    ],
    "url": "https://www.naranjax.com/promociones",
    "condiciones": "20% off y Plan Zeta todos los días en Masonline.",
-   "visto": "2026-12-07",
-   "_faltas": 1
+   "visto": "2026-12-07"
   },
   {
    "id": "naranjax:mcdonalds-30pcdescuento-d-naranjax",
@@ -98048,8 +97939,7 @@
    ],
    "url": "https://www.naranjax.com/",
    "condiciones": "Descuento en combos seleccionados de McDonald's.",
-   "visto": "2026-12-07",
-   "_faltas": 1
+   "visto": "2026-12-07"
   },
   {
    "id": "naranjax:megatone-p14ccuotas-d-naranjax",
@@ -98102,8 +97992,7 @@
    ],
    "url": "https://www.naranjax.com/promociones",
    "condiciones": "Hasta 14 cuotas cero interés todos los días.",
-   "visto": "2026-12-07",
-   "_faltas": 1
+   "visto": "2026-12-07"
   },
   {
    "id": "naranjax:merrell-15pcotro-d3-naranjax",
@@ -98186,8 +98075,7 @@
    ],
    "url": "https://www.naranjax.com/promociones",
    "condiciones": "Hasta 14 cuotas cero interés todos los días.",
-   "visto": "2026-12-07",
-   "_faltas": 1
+   "visto": "2026-12-07"
   },
   {
    "id": "naranjax:naldo-online-p14ccuotas-d0123456-naranjax",
@@ -98217,8 +98105,7 @@
    ],
    "url": "https://www.naranjax.com/promociones",
    "condiciones": "Hasta 14 cuotas cero interés todos los días.",
-   "visto": "2026-12-07",
-   "_faltas": 1
+   "visto": "2026-12-07"
   },
   {
    "id": "naranjax:naldo-p14ccuotas-d-naranjax",
@@ -98271,8 +98158,7 @@
    ],
    "url": "https://www.naranjax.com/promociones",
    "condiciones": "Hasta 14 cuotas cero interés todos los días.",
-   "visto": "2026-12-07",
-   "_faltas": 1
+   "visto": "2026-12-07"
   },
   {
    "id": "naranjax:on-city-online-p14ccuotas-d-naranjax",
@@ -98346,8 +98232,7 @@
    ],
    "url": "https://www.naranjax.com/promociones",
    "condiciones": "Hasta 14 cuotas cero interés todos los días.",
-   "visto": "2026-12-07",
-   "_faltas": 1
+   "visto": "2026-12-07"
   },
   {
    "id": "naranjax:piero-p14ccuotas-d0123456-naranjax",
@@ -98378,8 +98263,7 @@
    ],
    "url": "https://www.naranjax.com/promociones",
    "condiciones": "Hasta 14 cuotas cero interés todos los días.",
-   "visto": "2026-12-07",
-   "_faltas": 1
+   "visto": "2026-12-07"
   },
   {
    "id": "naranjax:punto-deportivo-p8ccuotas-d0123456-naranjax",
@@ -98410,8 +98294,7 @@
    ],
    "url": "https://www.naranjax.com/promociones",
    "condiciones": "8 cuotas cero interés todos los días.",
-   "visto": "2026-12-07",
-   "_faltas": 1
+   "visto": "2026-12-07"
   },
   {
    "id": "naranjax:rosen-p14ccuotas-d-naranjax",
@@ -98464,8 +98347,7 @@
    ],
    "url": "https://www.naranjax.com/promociones",
    "condiciones": "Hasta 14 cuotas cero interés todos los días.",
-   "visto": "2026-12-07",
-   "_faltas": 1
+   "visto": "2026-12-07"
   },
   {
    "id": "naranjax:rossetti-deportes-10p6cotro-d1-naranjax",
@@ -98522,8 +98404,7 @@
    ],
    "url": "https://www.naranjax.com/promociones",
    "condiciones": "Hasta 5 cuotas cero interés todos los días.",
-   "visto": "2026-12-07",
-   "_faltas": 1
+   "visto": "2026-12-07"
   },
   {
    "id": "naranjax:selu-p5ccuotas-d0123456-naranjax",
@@ -98554,8 +98435,7 @@
    ],
    "url": "https://www.naranjax.com/promociones",
    "condiciones": "Hasta 5 cuotas cero interés todos los días.",
-   "visto": "2026-12-07",
-   "_faltas": 1
+   "visto": "2026-12-07"
   },
   {
    "id": "naranjax:seven-sport-20p6cdescuento-d-naranjax",
@@ -98577,8 +98457,7 @@
    ],
    "url": "https://www.naranjax.com/promociones",
    "condiciones": "Hasta 20% off y 6 cuotas en días seleccionados.",
-   "visto": "2026-12-07",
-   "_faltas": 1
+   "visto": "2026-12-07"
   },
   {
    "id": "naranjax:shopgallery-10p9cdescuento-d1-naranjax",
@@ -98603,8 +98482,7 @@
    ],
    "url": "https://www.naranjax.com/promociones",
    "condiciones": "10% off y 9 cuotas cero interés los martes.",
-   "visto": "2026-12-07",
-   "_faltas": 1
+   "visto": "2026-12-07"
   },
   {
    "id": "naranjax:shopgallery-10p9cotro-d1-naranjax",
@@ -98683,8 +98561,7 @@
    ],
    "url": "https://www.naranjax.com/promociones",
    "condiciones": "Hasta 18 cuotas cero interés todos los días.",
-   "visto": "2026-12-07",
-   "_faltas": 1
+   "visto": "2026-12-07"
   },
   {
    "id": "naranjax:stock-center-10p9cotro-d01-naranjax",
@@ -98742,8 +98619,7 @@
    ],
    "url": "https://www.naranjax.com/promociones",
    "condiciones": "Hasta 14 cuotas cero interés todos los días.",
-   "visto": "2026-12-07",
-   "_faltas": 1
+   "visto": "2026-12-07"
   },
   {
    "id": "naranjax:suavestar-p14ccuotas-d-naranjax",
@@ -98796,8 +98672,7 @@
    ],
    "url": "https://www.naranjax.com/promociones",
    "condiciones": "Hasta 14 cuotas cero interés todos los días.",
-   "visto": "2026-12-07",
-   "_faltas": 1
+   "visto": "2026-12-07"
   },
   {
    "id": "naranjax:tienda-newsan-p12ccuotas-d-naranjax",
@@ -98848,8 +98723,7 @@
    ],
    "url": "https://www.naranjax.com/promociones",
    "condiciones": "20% off y Plan Zeta en Vea online.",
-   "visto": "2026-12-07",
-   "_faltas": 1
+   "visto": "2026-12-07"
   },
   {
    "id": "naranjax:vea-25pcotro-d-naranjax",
@@ -98926,8 +98800,7 @@
    ],
    "url": "https://www.naranjax.com/promociones",
    "condiciones": "Hasta 12 cuotas cero interés todos los días.",
-   "visto": "2026-12-07",
-   "_faltas": 1
+   "visto": "2026-12-07"
   },
   {
    "id": "naranjax:viajes-naranjax-p12ccuotas-d-naranjax",
@@ -99762,8 +99635,7 @@
    "url": "https://beneficios.sportclub.com.ar/beneficios/che-bonche?id=2937",
    "condiciones": "20% de reintegro en Crédito SportClub abonando con dinero en cuenta en QR SportClub. Disponible todos los días.",
    "verificada": true,
-   "visto": "2026-12-07",
-   "_faltas": 1
+   "visto": "2026-12-07"
   },
   {
    "id": "sportclub:cinepolis-50pcdescuento-d",
@@ -99920,8 +99792,7 @@
    "url": "https://beneficios.sportclub.com.ar/beneficios/kansas?id=4382",
    "condiciones": "10% de reintegro en Créditos SportClub pagando con dinero en cuenta QR. Válido todos los días en Las Lomitas y lunes‑jueves 12‑16hs en Leloir. No acumulable con otras promociones.",
    "verificada": true,
-   "visto": "2026-12-07",
-   "_faltas": 1
+   "visto": "2026-12-07"
   },
   {
    "id": "sportclub:macchiato-15pcdescuento-d",
@@ -99989,8 +99860,7 @@
    "url": "https://beneficios.sportclub.com.ar/beneficios/mc-donald%C2%B4s?id=5526",
    "condiciones": "Aplica pidiendo por la App de MC Donald´s con código MCSPORT20. Compra mínima: $10.000. No acumulable.",
    "verificada": true,
-   "visto": "2026-12-07",
-   "_faltas": 1
+   "visto": "2026-12-07"
   },
   {
    "id": "sportclub:menu-box-20pcdescuento-d",
@@ -100064,8 +99934,7 @@
    "url": "https://beneficios.sportclub.com.ar/beneficios/sedes-sportclub?id=3526",
    "condiciones": "Aplica abonando con dinero en cuenta con cualquier medio virtual en QR SportClub. En productos seleccionados.",
    "verificada": true,
-   "visto": "2026-12-07",
-   "_faltas": 1
+   "visto": "2026-12-07"
   },
   {
    "id": "sportclub:sedes-sportclub-pcotro-d",
@@ -100079,8 +99948,7 @@
    ],
    "url": "https://beneficios.sportclub.com.ar/beneficios/sedes-sportclub?id=3526",
    "condiciones": "30% en créditos SEDES SPORTCLUB.",
-   "visto": "2026-12-07",
-   "_faltas": 1
+   "visto": "2026-12-07"
   },
   {
    "id": "sportclub:selvia-15pcotro-d",
@@ -100114,8 +99982,7 @@
    ],
    "url": "https://beneficios.sportclub.com.ar/beneficios/selvia?id=4666",
    "condiciones": "15% en créditos SELVIA.",
-   "visto": "2026-12-07",
-   "_faltas": 1
+   "visto": "2026-12-07"
   },
   {
    "id": "sportclub:sportclub-30pcotro-d",
@@ -100277,8 +100144,7 @@
     "presencial"
    ],
    "url": "https://www.supervielle.com.ar/",
-   "condiciones": "Con tarjeta de crédito Supervielle.",
-   "_faltas": 1
+   "condiciones": "Con tarjeta de crédito Supervielle."
   },
   {
    "id": "supervielle:adidas-p6ccuotas-d-supervielle",
@@ -100347,8 +100213,7 @@
    "url": "https://www.supervielle.com.ar/personas/beneficios/aerolineas-argentinas-plus",
    "condiciones": "6 cuotas sin interés con Tarjetas Supervielle de Crédito Visa y Mastercard en Aerolíneas Argentinas.",
    "verificada": true,
-   "visto": "2026-12-07",
-   "_faltas": 1
+   "visto": "2026-12-07"
   },
   {
    "id": "supervielle:alta-vista-wines-30p3cdescuento-d0123456-modo-supervielle",
@@ -100388,8 +100253,7 @@
    ],
    "url": "https://www.supervielle.com.ar/personas/beneficios",
    "condiciones": "Exclusivo Identité. 30% de ahorro y 3 cuotas sin interés con Tarjeta de Crédito vía MODO. Tope de reintegro $30.000.",
-   "visto": "2026-12-07",
-   "_faltas": 1
+   "visto": "2026-12-07"
   },
   {
    "id": "supervielle:alta-vista-wines-30p3creintegro-d0123456-modo-supervielle",
@@ -100470,8 +100334,7 @@
    ],
    "url": "https://www.supervielle.com.ar/personas/beneficios",
    "condiciones": "Exclusivo Identité. 30% de ahorro y 3 cuotas sin interés con Tarjeta de Crédito vía MODO. Tope de reintegro $30.000.",
-   "visto": "2026-12-07",
-   "_faltas": 1
+   "visto": "2026-12-07"
   },
   {
    "id": "supervielle:altocedro-30p3creintegro-d0123456-modo-supervielle",
@@ -100552,8 +100415,7 @@
    ],
    "url": "https://www.supervielle.com.ar/personas/beneficios",
    "condiciones": "Exclusivo Identité. 30% de ahorro y 3 cuotas sin interés con Tarjeta de Crédito vía MODO. Tope de reintegro $30.000.",
-   "visto": "2026-12-07",
-   "_faltas": 1
+   "visto": "2026-12-07"
   },
   {
    "id": "supervielle:anaia-wines-30p3creintegro-d0123456-modo-supervielle",
@@ -100634,8 +100496,7 @@
    ],
    "url": "https://www.supervielle.com.ar/personas/beneficios",
    "condiciones": "Exclusivo Identité. 30% de ahorro y 3 cuotas sin interés con Tarjeta de Crédito vía MODO. Tope de reintegro $30.000.",
-   "visto": "2026-12-07",
-   "_faltas": 1
+   "visto": "2026-12-07"
   },
   {
    "id": "supervielle:angelica-cocina-maestra-30p3creintegro-d0123456-modo-supervielle",
@@ -100708,8 +100569,7 @@
    ],
    "url": "https://www.supervielle.com.ar/personas/beneficios",
    "condiciones": "15% de ahorro con Tarjeta de Crédito y Débito. Tope de reintegro $15.000.",
-   "visto": "2026-12-07",
-   "_faltas": 1
+   "visto": "2026-12-07"
   },
   {
    "id": "supervielle:autoshop-15pcreintegro-d345-modo-supervielle",
@@ -100868,8 +100728,7 @@
    ],
    "url": "https://www.supervielle.com.ar/personas/beneficios",
    "condiciones": "Exclusivo Identité. 30% de ahorro y 3 cuotas sin interés con Tarjeta de Crédito vía MODO. Tope de reintegro $30.000.",
-   "visto": "2026-12-07",
-   "_faltas": 1
+   "visto": "2026-12-07"
   },
   {
    "id": "supervielle:casa-vigil-30p3creintegro-d0123456-modo-supervielle",
@@ -100950,8 +100809,7 @@
    ],
    "url": "https://www.supervielle.com.ar/personas/beneficios",
    "condiciones": "Exclusivo Identité. 30% de ahorro y 3 cuotas sin interés con Tarjeta de Crédito vía MODO. Tope de reintegro $30.000.",
-   "visto": "2026-12-07",
-   "_faltas": 1
+   "visto": "2026-12-07"
   },
   {
    "id": "supervielle:casa-vigil-wine-club-30p3creintegro-d0123456-modo-supervielle",
@@ -101012,8 +100870,7 @@
    ],
    "url": "https://www.supervielle.com.ar/",
    "condiciones": "20% de descuento los días martes en supermercados y farmacias.",
-   "visto": "2026-12-07",
-   "_faltas": 1
+   "visto": "2026-12-07"
   },
   {
    "id": "supervielle:comercios-adheridos-30pcdescuento-d3456-supervielle",
@@ -101038,8 +100895,7 @@
     "presencial"
    ],
    "url": "https://www.supervielle.com.ar/",
-   "condiciones": "De jueves a domingos. Exclusivo clientes Identité.",
-   "_faltas": 1
+   "condiciones": "De jueves a domingos. Exclusivo clientes Identité."
   },
   {
    "id": "supervielle:comercios-adheridos-p3ccuotas-d-modo-supervielle",
@@ -101104,8 +100960,7 @@
    ],
    "url": "https://www.supervielle.com.ar/personas/beneficios",
    "condiciones": "Exclusivo Identité. 30% de ahorro y 3 cuotas sin interés con Tarjeta de Crédito vía MODO. Tope de reintegro $30.000.",
-   "visto": "2026-12-07",
-   "_faltas": 1
+   "visto": "2026-12-07"
   },
   {
    "id": "supervielle:cruzat-30p3cdescuento-d0123456-modo-supervielle",
@@ -101145,8 +101000,7 @@
    ],
    "url": "https://www.supervielle.com.ar/personas/beneficios",
    "condiciones": "Exclusivo Identité. 30% de ahorro y 3 cuotas sin interés con Tarjeta de Crédito vía MODO. Tope de reintegro $30.000.",
-   "visto": "2026-12-07",
-   "_faltas": 1
+   "visto": "2026-12-07"
   },
   {
    "id": "supervielle:daytona-p12ccuotas-d0123456-supervielle",
@@ -101239,8 +101093,7 @@
    ],
    "url": "https://www.supervielle.com.ar/personas/beneficios",
    "condiciones": "Exclusivo Identité. 30% de ahorro y 3 cuotas sin interés con Tarjeta de Crédito vía MODO. Tope de reintegro $30.000.",
-   "visto": "2026-12-07",
-   "_faltas": 1
+   "visto": "2026-12-07"
   },
   {
    "id": "supervielle:durigutti-30p3cdescuento-d0123456-modo-supervielle",
@@ -101280,8 +101133,7 @@
    ],
    "url": "https://www.supervielle.com.ar/personas/beneficios",
    "condiciones": "Exclusivo Identité. 30% de ahorro y 3 cuotas sin interés con Tarjeta de Crédito vía MODO. Tope de reintegro $30.000.",
-   "visto": "2026-12-07",
-   "_faltas": 1
+   "visto": "2026-12-07"
   },
   {
    "id": "supervielle:finca-el-paraiso-luigi-bosca-30p3cdescuento-d0123456-modo-supervielle",
@@ -101321,8 +101173,7 @@
    ],
    "url": "https://www.supervielle.com.ar/personas/beneficios",
    "condiciones": "Exclusivo Identité. 30% de ahorro y 3 cuotas sin interés con Tarjeta de Crédito vía MODO. Tope de reintegro $30.000.",
-   "visto": "2026-12-07",
-   "_faltas": 1
+   "visto": "2026-12-07"
   },
   {
    "id": "supervielle:finca-savina-30p3cdescuento-d0123456-modo-supervielle",
@@ -101362,8 +101213,7 @@
    ],
    "url": "https://www.supervielle.com.ar/personas/beneficios",
    "condiciones": "Exclusivo Identité. 30% de ahorro y 3 cuotas sin interés con Tarjeta de Crédito vía MODO. Tope de reintegro $30.000.",
-   "visto": "2026-12-07",
-   "_faltas": 1
+   "visto": "2026-12-07"
   },
   {
    "id": "supervielle:goldstein-p6ccuotas-d0123456-supervielle",
@@ -101467,8 +101317,7 @@
    ],
    "url": "https://www.supervielle.com.ar/personas/beneficios",
    "condiciones": "Exclusivo Identité. 30% de ahorro y 3 cuotas sin interés con Tarjeta de Crédito vía MODO. Tope de reintegro $30.000.",
-   "visto": "2026-12-07",
-   "_faltas": 1
+   "visto": "2026-12-07"
   },
   {
    "id": "supervielle:huentala-wines-30p3cdescuento-d0123456-modo-supervielle",
@@ -101508,8 +101357,7 @@
    ],
    "url": "https://www.supervielle.com.ar/personas/beneficios",
    "condiciones": "Exclusivo Identité. 30% de ahorro y 3 cuotas sin interés con Tarjeta de Crédito vía MODO. Tope de reintegro $30.000.",
-   "visto": "2026-12-07",
-   "_faltas": 1
+   "visto": "2026-12-07"
   },
   {
    "id": "supervielle:kiehls-p9ccuotas-d0123456-supervielle",
@@ -101581,8 +101429,7 @@
    ],
    "url": "https://www.supervielle.com.ar/personas/beneficios",
    "condiciones": "Exclusivo Identité. 30% de ahorro y 3 cuotas sin interés con Tarjeta de Crédito vía MODO. Tope de reintegro $30.000.",
-   "visto": "2026-12-07",
-   "_faltas": 1
+   "visto": "2026-12-07"
   },
   {
    "id": "supervielle:lancome-p9ccuotas-d0123456-supervielle",
@@ -101696,8 +101543,7 @@
     "presencial"
    ],
    "url": "https://www.supervielle.com.ar/",
-   "condiciones": "Los domingos con débito y MODO. Exclusivo organizadores SuperFamilia.",
-   "_faltas": 1
+   "condiciones": "Los domingos con débito y MODO. Exclusivo organizadores SuperFamilia."
   },
   {
    "id": "supervielle:shell-10pcreintegro-d6-modo-supervielle",
@@ -101745,8 +101591,7 @@
    ],
    "url": "https://www.supervielle.com.ar/",
    "condiciones": "Hasta 12 cuotas sin interés en Tienda Supervielle de Mercado Libre.",
-   "visto": "2026-12-07",
-   "_faltas": 1
+   "visto": "2026-12-07"
   },
   {
    "id": "supervielle:yudica-neumaticos-p12ccuotas-d0123456-supervielle",

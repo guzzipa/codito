@@ -36,7 +36,7 @@
   "fecha": "2026-12-08",
   "hash": "28c6cd4e38d44f1b"
  },
- "nacion:rodo-p18ccuotas-d-nacion": {
+ "nacion:rodo-p18ccuotas-d0123456-nacion": {
   "campos": {
    "acumulable": null,
    "canales": [
@@ -63,10 +63,13 @@
    "tope_periodo": null,
    "vigencia_desde": "2026-09-01",
    "vigencia_hasta": "2026-12-31",
-   "zonas": []
+   "zonas": [
+    "Capital Federal",
+    "Buenos Aires"
+   ]
   },
-  "fecha": "2026-12-05",
-  "hash": "1e3e41303a96a0d8"
+  "fecha": "2026-12-08",
+  "hash": "4bf0e5aa2133a7d5"
  },
  "nacion:zara-p3ccuotas-d-nacion": {
   "campos": {

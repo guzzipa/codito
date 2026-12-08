@@ -2720,5 +2720,75 @@
 "detalle": "extractor: chunk 14000: Todos los modelos fallaron. gemini/gemini-3.5-flash-lite: litellm.ServiceUnavailableError: GeminiException - {\n  \"error\": {\n   "
 }
 }
+},
+{
+"fecha": "2026-12-08T19:47:11+00:00",
+"origen": "local",
+"total": 3891,
+"publicadas": {
+"aca": 12,
+"bbva": 1208,
+"brubank": 39,
+"ciudad": 38,
+"clarin365": 52,
+"clublanacion": 59,
+"cuentadni": 4,
+"galicia": 1916,
+"icbc": 3,
+"macro": 25,
+"mercadopago": 3,
+"modo": 267,
+"nacion": 72,
+"naranjax": 80,
+"osde": 24,
+"personalpay": 10,
+"sportclub": 25,
+"supervielle": 45,
+"uala": 9
+},
+"fuentes": {
+"nacion": {
+"estado": "conservada",
+"antes": 72,
+"despues": 72,
+"encontradas": 11,
+"detalle": "cayó de 72 a 11 promos (>50%)"
+}
+}
+},
+{
+"fecha": "2026-12-08T19:51:59+00:00",
+"origen": "local",
+"total": 3893,
+"publicadas": {
+"aca": 12,
+"bbva": 1208,
+"brubank": 39,
+"ciudad": 38,
+"clarin365": 54,
+"clublanacion": 59,
+"cuentadni": 4,
+"galicia": 1916,
+"icbc": 3,
+"macro": 25,
+"mercadopago": 3,
+"modo": 267,
+"nacion": 72,
+"naranjax": 80,
+"osde": 24,
+"personalpay": 10,
+"sportclub": 25,
+"supervielle": 45,
+"uala": 9
+},
+"fuentes": {
+"clarin365": {
+"estado": "ok",
+"antes": 52,
+"despues": 54,
+"encontradas": 42,
+"detalle": "+2 ~40 -0 (12 en gracia)"
+}
+}
 }
 ]

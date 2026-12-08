@@ -253,6 +253,7 @@ fuentes:
     metodo: render_llm
     url: https://www.personal.com.ar/
     url_verificada: false
+    notas: Club Personal publica sus beneficios solo en la app (no hay listado web). Personal Pay es otra fuente (personalpay).
     frecuencia: semanal
     detalle: true
     excluir_url: "/tienda/|/internet|/planes|promocion-personal|modulo_tienda"
@@ -268,16 +269,6 @@ fuentes:
     frecuencia: semanal
     excluir_url: "tiendaonline\\.|/productos-y-servicios/|ofertas\\.movistar"
     defaults: {membresias: [movistarclub]}
-
-  - id: serviclub
-    nombre: YPF Serviclub
-    tipo: club
-    prioridad: P1
-    metodo: render_llm
-    url: https://www.ypf.com/
-    url_verificada: false
-    frecuencia: semanal
-    defaults: {membresias: [serviclub]}
 
   # ------------------------------------------------------------ prepagas (clubes de beneficios de salud)
   - id: osde
@@ -326,8 +317,8 @@ fuentes:
     tipo: club
     prioridad: P2
     metodo: render_llm
-    url: https://www.omint.com.ar/
-    url_verificada: false
+    url: https://www.omint.com.ar/PlanDeSalud/ClubBeneficios
+    url_verificada: true
     frecuencia: semanal
     defaults: {membresias: [omint]}
 
@@ -347,10 +338,11 @@ fuentes:
   - id: claroclub
     nombre: Claro Club
     tipo: club
-    prioridad: P1
+    prioridad: P2
     metodo: render_llm
     url: https://www.claro.com.ar/
     url_verificada: false
+    notas: claroclub.com.co es Colombia; en Argentina no encontramos listado web público de Claro Club.
     frecuencia: semanal
     defaults: {membresias: [claroclub]}
 

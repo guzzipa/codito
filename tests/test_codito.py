@@ -870,7 +870,7 @@ def test_santander_api_mapea_publicacion():
                           {"code": "EXV", "description": "Exclusiva Visa"}, {"code": "SOR", "description": "Sorpresa"}],
            "texts": {"title": "20% de ahorro"}, "additionalText": "<p>Pagando con <strong>QR</strong></p>"}
     p = desde_publicacion(marca, pub, hoy=date(2026, 12, 8))
-    assert p.id == "santander:8158" and p.comercio == "Café Martínez" and p.porcentaje == 20 and p.dias == [2]
+    assert p.id == "santander:8158:60" and p.comercio == "Café Martínez" and p.porcentaje == 20 and p.dias == [2]
     assert p.tope_monto == 20000 and p.tope_periodo.value == "mes" and p.redes == ["visa"]
     assert p.segmentos == ["sorpresa"] and p.rubro.value == "gastronomia" and "<" not in (p.condiciones or "")
     cuotas = desde_publicacion(marca, {**pub, "id": 1, "customerDiscount": 0, "interestFreeFees": True, "finalQuote": 6,

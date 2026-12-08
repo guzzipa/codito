@@ -67,7 +67,7 @@ def desde_publicacion(marca: dict, pub: dict, hoy: Optional[date] = None) -> Opt
     legal = _texto(pub.get("legal"))
     extra = _texto(pub.get("additionalText"))
     titulo = ((pub.get("texts") or {}).get("title")) or (f"{pct:g}% de ahorro" if pct else f"{cuotas} cuotas sin interés")
-    datos = dict(id=f"santander:{pub['id']}", fuente="santander", titulo=f"{titulo} en {comercio}", comercio=comercio,
+    datos = dict(id=f"santander:{pub['id']}:{marca['id']}", fuente="santander", titulo=f"{titulo} en {comercio}", comercio=comercio,
                  rubro=inferir_rubro(rubro_txt, comercio), porcentaje=pct, cuotas_sin_interes=cuotas or None,
                  tipo=TipoBeneficio.reintegro if pct else TipoBeneficio.cuotas,
                  dias=[] if pub.get("fullWeek") or len(dias) == 7 else dias,

@@ -31,6 +31,7 @@ if [ ! -f .venv/.instalado ] || [ requirements.txt -nt .venv/.instalado ]; then
   pip install -q -r requirements.txt && python -m playwright install chromium && touch .venv/.instalado
 fi
 if [ -f .env ]; then set -a; source .env; set +a; else echo "Ojo: no hay .env (copiá .env.example y poné tus keys)"; fi
+export PYTHONUNBUFFERED=1
 export CODITO_PAUSA_LLM="${CODITO_PAUSA_LLM:-2}" CODITO_PRESUPUESTO_SEG="${CODITO_PRESUPUESTO_SEG:-1500}"
 
 # 2) traer lo último (otro crawl o cambios de código)

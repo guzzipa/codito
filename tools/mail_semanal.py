@@ -108,6 +108,7 @@ def armar_html(filas: list[dict], guardadas: list[Promo], base: str, pronto: lis
 <p style="margin:0 0 8px;color:#5f6368">Calculadas con las tarjetas, billeteras y membresías que cargaste.</p>
 <table style="width:100%;border-collapse:collapse">{items}</table>{extra}
 <p style="margin:22px 0"><a href="{base}/" style="display:inline-block;background:#202124;color:#fff;padding:12px 22px;border-radius:999px;text-decoration:none;font-weight:600">Ver todas en Codito</a></p>
+<p style="color:#5f6368;font-size:13px;margin:0 0 14px">☕ Codito es gratis e independiente. Si te hizo ahorrar, podés <a href="https://cafecito.app/coditoar" style="color:#202124;font-weight:600">invitarnos un cafecito</a>.</p>
 <p style="color:#5f6368;font-size:12px">Verificá cada promo en la página oficial antes de pagar.
 Para dejar de recibir este mail, entrá a <a href="{base}/?cuenta=1" style="color:#5f6368">tu cuenta</a> y desmarcá el aviso semanal.</p>
 </div>"""

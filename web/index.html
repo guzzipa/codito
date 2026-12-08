@@ -74,6 +74,7 @@ __VERIFICACION__
   .promo .top .rub{display:none}  /* arriba a la derecha van las acciones (guardar, compartir, avisar) */
   .promo .ben{padding-right:84px}
   .termina{display:inline-block;font-size:11.5px;font-weight:600;color:#b3261e;background:#fce8e6;border-radius:999px;padding:1px 8px;margin:2px 4px 4px 0}
+  .cafe{font-size:12.5px;color:var(--muted);margin:8px 2px 0;display:flex;gap:6px;align-items:center;flex-wrap:wrap}.cafe a{color:inherit;font-weight:600}.cafe button{border:0;background:none;color:var(--muted);cursor:pointer;padding:0 4px;font-size:12px}
   .rank{display:flex;gap:8px;align-items:flex-start;font-size:13px;font-weight:600;margin:-2px 0 4px;padding-right:84px;line-height:1.3}
   .rank b{flex:none;width:20px;height:20px;border-radius:50%;color:#fff;font-size:12px;display:grid;place-items:center}
   .sobre{display:inline-block;font-size:12px;font-weight:600;color:#8a4b00;background:#fef7e0;border-radius:6px;padding:1px 7px;margin:2px 0 2px}
@@ -464,7 +465,10 @@ function anexo(datos, respuesta){
       const extra = datos.monto && o.ahorro>0 ? ` · ahorrás ${pesos(o.ahorro)}` : (o.cuotas_sin_interes&&!p.porcentaje?` · ${o.cuotas_sin_interes} cuotas sin interés`:"");
       const cab=el("div","rank",`<b style="background:${COLORES[k]||"var(--muted)"}">${k+1}</b><span>Pagá con ${esc(con.join(" o "))}${extra}</span>`);
       t.prepend(cab); car.append(t); });
-    box.append(car); return box;
+    box.append(car);
+    const ahorro=Math.max(0,...datos.opciones.map(o=>o.ahorro||0));
+    if(ahorro>0 && cafecitoToca()) box.append(cafecitoLinea(ahorro));
+    return box;
   }
   if(datos.tipo==="lista" && datos.promos?.length){
     // mostrar las promos de las que habla la respuesta; si no nombra ninguna, las 3 mejores
@@ -476,6 +480,24 @@ function anexo(datos, respuesta){
   }
   return null;
 }
+
+// Donaciones (Cafecito): discretas, nunca bloquean nada. Una vez por sesión y solo cuando ya hubo ahorro concreto;
+// si la cierran, no vuelve por 30 días.
+const CAFECITO="https://cafecito.app/coditoar";
+let cafecitoMostrado=false;
+function cafecitoToca(){
+  if(cafecitoMostrado) return false;
+  try{ const c=+localStorage.getItem("cafecitoCerrado")||0; if(Date.now()-c<30*864e5) return false; }catch(e){}
+  return true;
+}
+function cafecitoLinea(ahorro){
+  cafecitoMostrado=true;
+  const d=el("div","cafe",`☕ ¿Te ahorró ${pesos(ahorro)}? Codito es gratis e independiente: <a href="${CAFECITO}" target="_blank" rel="noopener" data-cafe="chat">invitame un cafecito</a> <button aria-label="No mostrar más" title="No mostrar más">✕</button>`);
+  d.querySelector("button").onclick=()=>{ try{localStorage.setItem("cafecitoCerrado",Date.now())}catch(e){} d.remove(); ev("cafecito_cerrar"); };
+  ev("cafecito_visto",{lugar:"chat"});
+  return d;
+}
+document.addEventListener("click",e=>{ const a=e.target.closest("a[data-cafe]"); if(a) ev("cafecito_click",{lugar:a.dataset.cafe}); });
 
 function burbuja(html, quien){ $("#home").style.display="none"; $("#volverInicio").hidden=false; const d=el("div","msg "+quien, html); $("#chat").append(d); d.scrollIntoView({block:"end"}); return d; }
 async function preguntar(texto){
@@ -572,7 +594,7 @@ async function cargarMeta(){
   try{ const m=await api("/api/meta"); const g=m.generado?new Date(m.generado):null;
     const hoyMismo = g && g.toDateString()===new Date().toDateString();
     if($("#prueba")) $("#prueba").textContent=`${m.promos} promos de ${m.fuentes} fuentes · ${hoyMismo?"actualizado hoy":"actualizado todos los días"}`;
-    $("#metaPie").innerHTML=`${m.promos} promos de ${m.fuentes} fuentes${g?` · actualizado ${g.toLocaleDateString("es-AR",{day:"numeric",month:"short"})} ${g.toLocaleTimeString("es-AR",{hour:"2-digit",minute:"2-digit"})}`:""} · <a href="/privacidad">Privacidad</a>`;
+    $("#metaPie").innerHTML=`${m.promos} promos de ${m.fuentes} fuentes${g?` · actualizado ${g.toLocaleDateString("es-AR",{day:"numeric",month:"short"})} ${g.toLocaleTimeString("es-AR",{hour:"2-digit",minute:"2-digit"})}`:""} · <a href="/privacidad">Privacidad</a> · <a href="${CAFECITO}" target="_blank" rel="noopener" data-cafe="pie">☕ Bancá Codito</a>`;
   }catch(e){}
 }
 

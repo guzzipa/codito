@@ -237,7 +237,7 @@
   "fecha": "2026-12-05",
   "hash": "b9d2f0b38f0ff510"
  },
- "osde:sportclub-plan-total-mensual-20pcdescuento-d": {
+ "osde:sportclub-20pcdescuento-d": {
   "campos": {
    "acumulable": false,
    "canales": [
@@ -245,7 +245,7 @@
    ],
    "comercio": "SportClub",
    "compra_minima": null,
-   "condiciones": "Descuento exclusivo para contratación online. Forma de pago: tarjeta de crédito por débito automático. No acumulable.",
+   "condiciones": "Descuento exclusivo para contratación online. Pago con tarjeta de crédito por débito automático. No acumulable.",
    "cuotas_sin_interes": null,
    "dias": [],
    "emisores": [],
@@ -265,7 +265,7 @@
    "vigencia_hasta": "2027-12-31",
    "zonas": []
   },
-  "fecha": "2026-12-07",
+  "fecha": "2026-12-08",
   "hash": "66eebcdb233e1138"
  }
 }

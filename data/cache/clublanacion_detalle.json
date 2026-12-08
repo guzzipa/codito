@@ -1,4 +1,160 @@
 {
+ "clublanacion:aldos-wine-bar-20pcdescuento-d": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online",
+    "presencial"
+   ],
+   "comercio": "ALDO'S Wine Bar",
+   "compra_minima": null,
+   "condiciones": "20% de descuento en la compra online y en Aldo's Wine Bar todos los días con Club LA NACION.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 20,
+   "redes": null,
+   "rubro": "gastronomia",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": null,
+   "titulo": "Aldo's Wine Bar - 20% de descuento",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-08",
+  "hash": "ada438164c475164"
+ },
+ "clublanacion:always-rent-a-car-10pcdescuento-d": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Always Rent a Car",
+   "compra_minima": null,
+   "condiciones": "10% de descuento adicional en el alquiler online de autos para socios de Club LA NACION.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 10,
+   "redes": [],
+   "rubro": "turismo",
+   "segmentos": [
+    "black",
+    "premium",
+    "classic"
+   ],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [],
+   "titulo": "Always Rent a Car - 10% de descuento",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-01-21",
+   "vigencia_hasta": "2027-01-31",
+   "zonas": []
+  },
+  "fecha": "2026-12-08",
+  "hash": "1c1e2104d425bda6"
+ },
+ "clublanacion:andreani-30pcdescuento-d": {
+  "campos": {
+   "acumulable": false,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Andreani",
+   "compra_minima": null,
+   "condiciones": "30% de descuento en servicios postales en la web de Andreani. Exclusivo socios Club LA NACION. No acumulable.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 30,
+   "redes": [],
+   "rubro": "otros",
+   "segmentos": [
+    "black",
+    "premium",
+    "classic"
+   ],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [],
+   "titulo": "30% de descuento en servicios postales",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-07-01",
+   "vigencia_hasta": "2026-12-31",
+   "zonas": []
+  },
+  "fecha": "2026-12-08",
+  "hash": "340b732b6b35e63a"
+ },
+ "clublanacion:arcor-en-casa-15pcdescuento-d": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Arcor en Casa",
+   "compra_minima": null,
+   "condiciones": "15% de descuento en la compra online. Válido todos los días.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 15,
+   "redes": [],
+   "rubro": "supermercados",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [],
+   "titulo": "Arcor en Casa - 15% de descuento",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-08",
+  "hash": "21e062fd8d688f0a"
+ },
+ "clublanacion:arcor-en-casa-20pcdescuento-d": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Arcor en Casa",
+   "compra_minima": null,
+   "condiciones": "Aplica a compra online en Arcor en Casa. Exclusivo socios Black.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 20,
+   "redes": [],
+   "rubro": "supermercados",
+   "segmentos": [
+    "black"
+   ],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [],
+   "titulo": "Arcor en Casa - 20% Exclusivo Black",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-08",
+  "hash": "21e062fd8d688f0a"
+ },
  "clublanacion:army-30pcdescuento-d": {
   "campos": {
    "acumulable": null,
@@ -24,6 +180,190 @@
   },
   "fecha": "2026-12-08",
   "hash": "091788d04be752ba"
+ },
+ "clublanacion:arredo-20pcdescuento-d": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Arredo",
+   "compra_minima": null,
+   "condiciones": "Aplica sobre el total de la factura en tienda online y sucursales.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 20,
+   "redes": [],
+   "rubro": "hogar",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [],
+   "titulo": "Arredo - 20% de descuento",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-08",
+  "hash": "dbcda0a4994afee0"
+ },
+ "clublanacion:arredo-25pcdescuento-d": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Arredo",
+   "compra_minima": null,
+   "condiciones": "25% off sobre el total de la factura en tienda online y sucursales con Club LA NACION.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 25,
+   "redes": [],
+   "rubro": "hogar",
+   "segmentos": [
+    "black"
+   ],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [],
+   "titulo": "Arredo - 25% Exclusivo Black",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-08",
+  "hash": "dbcda0a4994afee0"
+ },
+ "clublanacion:assist-365-20pcdescuento-d": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Assist 365",
+   "compra_minima": null,
+   "condiciones": "Ingresando el cupón promocional por ser socio Club LA NACION en la web de Assist 365.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 20,
+   "redes": [],
+   "rubro": "turismo",
+   "segmentos": [
+    "black",
+    "premium",
+    "classic"
+   ],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [],
+   "titulo": "Assist 365 - 20% de descuento",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2025-09-09",
+   "vigencia_hasta": "2027-09-09",
+   "zonas": []
+  },
+  "fecha": "2026-12-08",
+  "hash": "60ac6512734bd388"
+ },
+ "clublanacion:assist-card-internacional-15pcdescuento-d": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Assist Card Internacional",
+   "compra_minima": null,
+   "condiciones": "Sobre el total de la factura, acumulable con promociones. Accedé ingresando el cupón de descuento por ser socio Club LA NACION.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 15,
+   "redes": [],
+   "rubro": "turismo",
+   "segmentos": [
+    "black",
+    "premium",
+    "classic"
+   ],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [],
+   "titulo": "Assist Card Internacional - 15% de descuento",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-08-31",
+   "vigencia_hasta": "2027-09-01",
+   "zonas": []
+  },
+  "fecha": "2026-12-08",
+  "hash": "d8fe8911e5b479f1"
+ },
+ "clublanacion:avon-10pcdescuento-d": {
+  "campos": {
+   "acumulable": true,
+   "canales": [],
+   "comercio": "Avon",
+   "compra_minima": null,
+   "condiciones": "Beneficio exclusivo Club LA NACION. Aplicable todos los días. Acumulable con promociones.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 15,
+   "redes": [],
+   "rubro": "salud_belleza",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [],
+   "titulo": "Avon - 15% y 10% de descuento",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-08",
+  "hash": "b1563662624d894c"
+ },
+ "clublanacion:avon-15pcdescuento-d": {
+  "campos": {
+   "acumulable": true,
+   "canales": [],
+   "comercio": "Avon",
+   "compra_minima": null,
+   "condiciones": "Válido todos los días. Acumulable con promociones.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 15,
+   "redes": [],
+   "rubro": "salud_belleza",
+   "segmentos": [
+    "black"
+   ],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [],
+   "titulo": "Avon - 15% Exclusivo Black",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-08",
+  "hash": "b1563662624d894c"
  },
  "clublanacion:beauty-web-20pcdescuento-d": {
   "campos": {
@@ -56,6 +396,39 @@
   },
   "fecha": "2026-12-08",
   "hash": "9c7b866f83c1620c"
+ },
+ "clublanacion:bebesit-5pcdescuento-d": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Bebesit",
+   "compra_minima": null,
+   "condiciones": "5% de descuento acumulable sobre el total de la compra en la web de BEBESIT para socios Club LA NACION.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 5,
+   "redes": null,
+   "rubro": "jugueterias_librerias",
+   "segmentos": [
+    "black",
+    "premium",
+    "classic"
+   ],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [],
+   "titulo": "Bebesit - 5% de descuento",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2025-12-23",
+   "vigencia_hasta": "2026-12-31",
+   "zonas": []
+  },
+  "fecha": "2026-12-08",
+  "hash": "a6ab3bc061aa6de2"
  },
  "clublanacion:bigbox-10pcdescuento-d": {
   "campos": {
@@ -819,7 +1192,7 @@
   "fecha": "2026-12-08",
   "hash": "2cf3dca8e0baf5f5"
  },
- "clublanacion:mcdonalds-argentina-20pcdescuento-d": {
+ "clublanacion:mcdonalds-20pcdescuento-d": {
   "campos": {
    "acumulable": null,
    "canales": [
@@ -827,27 +1200,27 @@
    ],
    "comercio": "McDonald's",
    "compra_minima": null,
-   "condiciones": "¡De descuento sobre el total de la factura en App McDonald's! Máximo 2 códigos por mes. Sujeto a términos y condiciones de App McDonald's.",
+   "condiciones": "Máximo 2 códigos por mes. Ingresá el código Club LA NACION en la App de McDonald's.",
    "cuotas_sin_interes": null,
    "dias": [],
    "emisores": [],
    "porcentaje": 20,
-   "redes": [],
+   "redes": null,
    "rubro": "gastronomia",
    "segmentos": [
-    "BLACK",
-    "PREMIUM",
-    "CLASSIC"
+    "black",
+    "premium",
+    "classic"
    ],
    "sin_tope": true,
    "tipo": "descuento",
    "tipos_tarjeta": [],
-   "titulo": "20% OFF",
+   "titulo": "20% OFF sobre el total de la factura en App McDonald's",
    "tope_monto": null,
    "tope_periodo": null,
    "vigencia_desde": "2026-07-01",
    "vigencia_hasta": "2026-12-31",
-   "zonas": []
+   "zonas": null
   },
   "fecha": "2026-12-08",
   "hash": "5036fd1f53ed39cf"

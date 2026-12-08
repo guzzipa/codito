@@ -27,7 +27,7 @@
   "fecha": "2026-12-04",
   "hash": "95b3c9133ba1cece"
  },
- "aca:automovil-club-argentino-aca-10pcdescuento-d0123456": {
+ "aca:automovil-club-argentino-10pcdescuento-d0123456": {
   "campos": {
    "acumulable": null,
    "canales": [
@@ -35,7 +35,7 @@
    ],
    "comercio": "Tiendas",
    "compra_minima": null,
-   "condiciones": "10% de descuento en tu compra presentando carnet de socio. Todos los días del año. Sin tope mensual. En tiendas del país adheridas.",
+   "condiciones": "10% de descuento presentando carnet de socio. Todos los días del año. Sin tope mensual. En tiendas adheridas.",
    "cuotas_sin_interes": null,
    "dias": [],
    "emisores": [],

@@ -380,6 +380,37 @@
   "fecha": "2026-12-05",
   "hash": "808d606e4f058913"
  },
+ "sportclub:sedes-sportclub-30pcotro-d": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "SportClub",
+   "compra_minima": null,
+   "condiciones": "Aplica abonando con dinero en cuenta con cualquier medio virtual en QR SportClub. El reintegro aplica en productos seleccionados.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 30,
+   "redes": [],
+   "rubro": "deportes",
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "prepaga"
+   ],
+   "titulo": "30% en creditos SEDES SPORTCLUB",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-08",
+  "hash": "4f5872d054286100"
+ },
  "sportclub:selvia-15pcotro-d": {
   "campos": {
    "acumulable": false,
@@ -408,35 +439,6 @@
   },
   "fecha": "2026-12-07",
   "hash": "e9530d946577d6cd"
- },
- "sportclub:sportclub-30pcotro-d": {
-  "campos": {
-   "acumulable": null,
-   "canales": [
-    "presencial"
-   ],
-   "comercio": "Sedes Sportclub",
-   "compra_minima": null,
-   "condiciones": "Aplica en productos seleccionados abonando con dinero en cuenta con cualquier medio virtual en QR SportClub.",
-   "cuotas_sin_interes": null,
-   "dias": [],
-   "emisores": [],
-   "porcentaje": 30,
-   "redes": [],
-   "rubro": "deportes",
-   "segmentos": [],
-   "sin_tope": true,
-   "tipo": "reintegro",
-   "tipos_tarjeta": [],
-   "titulo": "30% de reintegro en Crédito SportClub",
-   "tope_monto": null,
-   "tope_periodo": null,
-   "vigencia_desde": null,
-   "vigencia_hasta": null,
-   "zonas": []
-  },
-  "fecha": "2026-12-08",
-  "hash": "4f5872d054286100"
  },
  "sportclub:star-nutrition-ecommerce-15pcdescuento-d": {
   "campos": {

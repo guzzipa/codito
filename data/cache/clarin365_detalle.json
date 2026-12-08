@@ -1,5 +1,5 @@
 {
- "clarin365:avon-15pcdescuento-d": {
+ "clarin365:avon-10pcdescuento-d": {
   "campos": {
    "acumulable": true,
    "canales": [
@@ -7,18 +7,18 @@
    ],
    "comercio": "Avon",
    "compra_minima": null,
-   "condiciones": "15% de descuento en el total de la compra. Acumulable con otras promociones. Tope de $8.000. Válido todos los días.",
+   "condiciones": "10% de descuento en el total de la compra. Acumulable con otras promociones. Tope de $8.000.",
    "cuotas_sin_interes": null,
    "dias": [],
    "emisores": [],
-   "porcentaje": 15,
+   "porcentaje": 10,
    "redes": [],
    "rubro": "salud_belleza",
    "segmentos": [],
    "sin_tope": false,
    "tipo": "descuento",
    "tipos_tarjeta": [],
-   "titulo": "15% de descuento en Avon",
+   "titulo": "Avon 10%",
    "tope_monto": 8000,
    "tope_periodo": null,
    "vigencia_desde": null,
@@ -26,7 +26,7 @@
    "zonas": []
   },
   "fecha": "2026-12-08",
-  "hash": "af9f59b0f6481adf"
+  "hash": "50aa482330124f3d"
  },
  "clarin365:azzaro-25pcdescuento-d": {
   "campos": {
@@ -129,7 +129,7 @@
   "fecha": "2026-12-08",
   "hash": "75756ed73b8cb122"
  },
- "clarin365:chelatto-30pc2x1-d": {
+ "clarin365:chelatto-pc2x1-d": {
   "campos": {
    "acumulable": null,
    "canales": [
@@ -137,28 +137,30 @@
    ],
    "comercio": "Chelatto",
    "compra_minima": null,
-   "condiciones": "Válido en sucursales. 30% en el total de la compra y 2x1 en 1/4 kg, cucuruchos y batidos (este último únicamente para los jueves).",
+   "condiciones": "2x1 en 1/4 kg, cucuruchos y batidos. Válido únicamente en sucursales, para los jueves.",
    "cuotas_sin_interes": null,
-   "dias": [],
+   "dias": [
+    3
+   ],
    "emisores": [],
-   "porcentaje": 30,
-   "redes": [],
+   "porcentaje": null,
+   "redes": null,
    "rubro": "gastronomia",
    "segmentos": [
     "365",
-    "365 Plus"
+    "365 plus"
    ],
    "sin_tope": true,
-   "tipo": "descuento",
+   "tipo": "2x1",
    "tipos_tarjeta": [],
-   "titulo": "30% de descuento en el total de la compra / 2x1 en 1/4 kg, cucuruchos y batidos",
+   "titulo": "2x1 en 1/4 kg, cucuruchos y batidos",
    "tope_monto": null,
    "tope_periodo": null,
    "vigencia_desde": null,
    "vigencia_hasta": "2027-01-08",
    "zonas": [
-    "Capital Federal",
-    "Buenos Aires"
+    "Buenos Aires",
+    "Capital Federal"
    ]
   },
   "fecha": "2026-12-08",
@@ -354,7 +356,7 @@
   "fecha": "2026-12-08",
   "hash": "c4b588ebc85a0f60"
  },
- "clarin365:farmaonline-15pcdescuento-d": {
+ "clarin365:farmaonline-10pcdescuento-d": {
   "campos": {
    "acumulable": true,
    "canales": [
@@ -362,29 +364,29 @@
    ],
    "comercio": "Farmaonline",
    "compra_minima": null,
-   "condiciones": "ESPECIAL NAVIDAD - Del 09 al 22 de diciembre 15% de descuento, con tope de $12.000, acumulable a promociones del sitio.",
+   "condiciones": "10% de descuento, con tope de $10.000, acumulable a todas las promociones del sitio.",
    "cuotas_sin_interes": null,
    "dias": [],
    "emisores": [],
-   "porcentaje": 15,
+   "porcentaje": 10,
    "redes": [],
    "rubro": "farmacias",
    "segmentos": [
     "365",
-    "365 Plus"
+    "365 plus"
    ],
    "sin_tope": false,
    "tipo": "descuento",
    "tipos_tarjeta": [],
-   "titulo": "15% de descuento en Farmaonline",
+   "titulo": "10% de descuento en Farmaonline",
    "tope_monto": 10000,
    "tope_periodo": null,
-   "vigencia_desde": "2024-12-09",
-   "vigencia_hasta": "2026-12-22",
+   "vigencia_desde": null,
+   "vigencia_hasta": "2026-12-08",
    "zonas": []
   },
   "fecha": "2026-12-08",
-  "hash": "553647d1f7acf4b8"
+  "hash": "0b7dea545a628cc5"
  },
  "clarin365:grido-helado-15pcdescuento-d": {
   "campos": {
@@ -478,13 +480,13 @@
   "fecha": "2026-12-08",
   "hash": "4ccfa5d2b15e15b5"
  },
- "clarin365:howard-johnson-20pcdescuento-d": {
+ "clarin365:howard-johnson-15pcdescuento-d": {
   "campos": {
    "acumulable": false,
    "canales": null,
    "comercio": "Howard Johnson",
    "compra_minima": null,
-   "condiciones": "15% de descuento en alojamiento sobre tarifa rack, válido para temporada baja. No válido para fines de semana largos, temporada alta ni fechas especiales. Sujeto a disponibilidad al momento de consulta/reserva. No acumulable con otros beneficios ni promociones.",
+   "condiciones": "Válido para temporada baja sobre tarifa rack. No válido para fines de semana largos, temporada alta ni fechas especiales. No acumulable con otros beneficios.",
    "cuotas_sin_interes": null,
    "dias": [],
    "emisores": [],
@@ -495,7 +497,7 @@
    "sin_tope": true,
    "tipo": "descuento",
    "tipos_tarjeta": [],
-   "titulo": "Howard Johnson",
+   "titulo": "Howard Johnson 15%",
    "tope_monto": null,
    "tope_periodo": null,
    "vigencia_desde": null,
@@ -504,15 +506,15 @@
     "Buenos Aires",
     "Capital Federal",
     "Chaco",
-    "Córdoba",
-    "Entre Ríos",
+    "Cordoba",
+    "Entre Rios",
     "Formosa",
     "Jujuy",
-    "Neuquén",
+    "Neuquen",
     "Salta",
     "San Luis",
     "Santa Fe",
-    "Tucumán"
+    "Tucuman"
    ]
   },
   "fecha": "2026-12-08",
@@ -547,7 +549,7 @@
   "fecha": "2026-12-08",
   "hash": "9f08ec460e1b5a5c"
  },
- "clarin365:jetsmart-30pcdescuento-d": {
+ "clarin365:jetsmart-20pcdescuento-d": {
   "campos": {
    "acumulable": null,
    "canales": [
@@ -555,7 +557,7 @@
    ],
    "comercio": "JetSmart",
    "compra_minima": null,
-   "condiciones": "Válido del viernes al domingo hasta 30% desc. para socios 365 Plus en vuelos comprados con 14 días de anticipación.",
+   "condiciones": "Del viernes al domingo hasta un 20% de descuento en vuelos nacionales e internacionales para socios 365 Clásicos. Anticipación de 14 días.",
    "cuotas_sin_interes": null,
    "dias": [
     4,
@@ -563,16 +565,16 @@
     6
    ],
    "emisores": [],
-   "porcentaje": 30,
+   "porcentaje": 20,
    "redes": [],
    "rubro": "turismo",
    "segmentos": [
-    "365 Plus"
+    "365 Clásicos"
    ],
    "sin_tope": true,
    "tipo": "descuento",
    "tipos_tarjeta": [],
-   "titulo": "30% de descuento en vuelos nacionales e internacionales",
+   "titulo": "JetSmart 20%",
    "tope_monto": null,
    "tope_periodo": null,
    "vigencia_desde": null,
@@ -750,7 +752,7 @@
   "fecha": "2026-12-08",
   "hash": "94da8ff6fe07b008"
  },
- "clarin365:munchi-s-25pcdescuento-d": {
+ "clarin365:munchi-s-20pcdescuento-d": {
   "campos": {
    "acumulable": null,
    "canales": [
@@ -758,7 +760,7 @@
    ],
    "comercio": "Munchi´s",
    "compra_minima": null,
-   "condiciones": "25% de descuento en presentaciones de cucuruchos, 1/2 y 1/4 con todos los medios de pago. Salón y take away.",
+   "condiciones": "25% de descuento en presentaciones de cucuruchos, 1/2 y 1/4 con todos los medios de pago. Válido en salón y take away.",
    "cuotas_sin_interes": null,
    "dias": [],
    "emisores": [],
@@ -766,12 +768,12 @@
    "redes": [],
    "rubro": "gastronomia",
    "segmentos": [
-    "365 plus"
+    "365 Plus"
    ],
    "sin_tope": true,
    "tipo": "descuento",
    "tipos_tarjeta": [],
-   "titulo": "25% de descuento en Munchi´s",
+   "titulo": "25% de descuento en presentaciones de cucuruchos, 1/2 y 1/4",
    "tope_monto": null,
    "tope_periodo": null,
    "vigencia_desde": null,
@@ -783,16 +785,13 @@
   "fecha": "2026-12-08",
   "hash": "ce3f87c4da470a75"
  },
- "clarin365:natura-25pcdescuento-d": {
+ "clarin365:natura-20pcdescuento-d": {
   "campos": {
    "acumulable": false,
-   "canales": [
-    "presencial",
-    "online"
-   ],
+   "canales": null,
    "comercio": "Natura",
    "compra_minima": 35000,
-   "condiciones": "20% y 25% de descuento para 365 Clásica y Plus. Mínimo de compra $35.000. Válido miércoles y viernes. Tope de $10.000 en Tienda Online.",
+   "condiciones": "20% y 25% para 365 Clásica y Plus (Mín. $35000, Miér/Vie). 15% para Plus en Tienda Online (Tope $10000, No acumulable). Válido hasta 31/12/2026.",
    "cuotas_sin_interes": null,
    "dias": [
     2,
@@ -802,11 +801,14 @@
    "porcentaje": 25,
    "redes": [],
    "rubro": "salud_belleza",
-   "segmentos": [],
+   "segmentos": [
+    "365 clasica",
+    "365 plus"
+   ],
    "sin_tope": false,
    "tipo": "descuento",
    "tipos_tarjeta": [],
-   "titulo": "Natura - 20% y 25% de descuento con 365",
+   "titulo": "Natura 20%",
    "tope_monto": 10000,
    "tope_periodo": null,
    "vigencia_desde": null,
@@ -819,7 +821,7 @@
   "fecha": "2026-12-08",
   "hash": "5a8b8693ec821046"
  },
- "clarin365:nescafe-dolce-gusto-15pcdescuento-d": {
+ "clarin365:nescafe-dolce-gusto-10pcdescuento-d": {
   "campos": {
    "acumulable": true,
    "canales": [
@@ -827,7 +829,7 @@
    ],
    "comercio": "Nescafé Dolce Gusto",
    "compra_minima": null,
-   "condiciones": "15% en máquinas y 10% en cápsulas con 365 clásica y 365 plus en Tienda Online. Acumulable hasta un límite total de descuento según producto.",
+   "condiciones": "15% de descuento en máquinas y 10% en cápsulas con 365 clásica y 365 plus en Tienda Online. Acumulable hasta 40% o 60% según producto.",
    "cuotas_sin_interes": null,
    "dias": [],
    "emisores": [],
@@ -841,7 +843,7 @@
    "sin_tope": true,
    "tipo": "descuento",
    "tipos_tarjeta": [],
-   "titulo": "Nescafé Dolce Gusto - 15% y 10% de descuento",
+   "titulo": "Nescafé Dolce Gusto 10%",
    "tope_monto": null,
    "tope_periodo": null,
    "vigencia_desde": null,
@@ -861,23 +863,13 @@
    "compra_minima": null,
    "condiciones": "15% de descuento en farmacia particular y perfumería, en todas las sucursales.",
    "cuotas_sin_interes": null,
-   "dias": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
-   ],
+   "dias": [],
    "emisores": [],
    "porcentaje": 15,
    "redes": [],
    "rubro": "farmacias",
-   "segmentos": [
-    "365",
-    "365 Plus"
-   ],
+   "segmentos": [],
+   "sin_tope": true,
    "tipo": "descuento",
    "tipos_tarjeta": [],
    "titulo": "15% de descuento en farmacia particular y perfumería",
@@ -890,8 +882,43 @@
     "Capital Federal"
    ]
   },
-  "fecha": "2026-12-04",
-  "hash": "ead68b1bc67c2276"
+  "fecha": "2026-12-08",
+  "hash": "6c26f278c0dbf651"
+ },
+ "clarin365:petscenter-5pcdescuento-d": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Petscenter",
+   "compra_minima": null,
+   "condiciones": "5% en alimentos los días Martes, Miércoles y Jueves.",
+   "cuotas_sin_interes": null,
+   "dias": [
+    1,
+    2,
+    3
+   ],
+   "emisores": [],
+   "porcentaje": 5,
+   "redes": [],
+   "rubro": "mascotas",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [],
+   "titulo": "Petscenter 5%",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": "2027-11-30",
+   "zonas": [
+    "Buenos Aires"
+   ]
+  },
+  "fecha": "2026-12-08",
+  "hash": "88e9c672bedab1e5"
  },
  "clarin365:pigmento-10pcdescuento-d": {
   "campos": {
@@ -902,7 +929,7 @@
    ],
    "comercio": "Pigmento",
    "compra_minima": null,
-   "condiciones": "Aplica para pagos en efectivo, tarjeta de débito y tarjeta de crédito. Consultar bases y condiciones en el sitio.",
+   "condiciones": "10% de descuento en make up, perfumes y todos los productos según sucursal. Válido con tarjeta 365 y 365 Plus.",
    "cuotas_sin_interes": 6,
    "dias": [],
    "emisores": [],
@@ -910,15 +937,16 @@
    "redes": [],
    "rubro": "farmacias",
    "segmentos": [
-    "365",
     "365 plus"
    ],
+   "sin_tope": true,
    "tipo": "descuento",
    "tipos_tarjeta": [
     "credito",
-    "debito"
+    "debito",
+    "prepaga"
    ],
-   "titulo": "10% de descuento en make up, perfumes y todos los productos",
+   "titulo": "10% de descuento en Pigmento con 365",
    "tope_monto": null,
    "tope_periodo": null,
    "vigencia_desde": null,
@@ -928,8 +956,8 @@
     "Capital Federal"
    ]
   },
-  "fecha": "2026-12-04",
-  "hash": "eecaf4196c354ec5"
+  "fecha": "2026-12-08",
+  "hash": "86defaf1cbf8c6e1"
  },
  "clarin365:podio-helado-genuino-20pcdescuento-d": {
   "campos": {
@@ -1060,17 +1088,15 @@
    "porcentaje": 10,
    "redes": [],
    "rubro": "farmacias",
-   "segmentos": [
-    "365",
-    "365 plus"
-   ],
+   "segmentos": [],
+   "sin_tope": true,
    "tipo": "descuento",
    "tipos_tarjeta": [
     "credito",
     "debito",
     "prepaga"
    ],
-   "titulo": "10% de descuento en Simplicity",
+   "titulo": "10% de descuento",
    "tope_monto": null,
    "tope_periodo": null,
    "vigencia_desde": null,
@@ -1084,8 +1110,8 @@
     "Santa Fe"
    ]
   },
-  "fecha": "2026-12-04",
-  "hash": "87d331fe25ef506b"
+  "fecha": "2026-12-08",
+  "hash": "f1c838bb897c8dcd"
  },
  "clarin365:sony-store-10pcdescuento-d": {
   "campos": {

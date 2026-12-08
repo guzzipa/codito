@@ -2930,5 +2930,173 @@
 "detalle": "+60 ~10 -0 (15 en gracia)"
 }
 }
+},
+{
+"fecha": "2026-12-08T22:14:17+00:00",
+"origen": "github",
+"total": 6091,
+"publicadas": {
+"aca": 18,
+"bbva": 1208,
+"brubank": 39,
+"ciudad": 42,
+"clarin365": 54,
+"clublanacion": 59,
+"cuentadni": 4,
+"galicia": 1916,
+"icbc": 5,
+"macro": 2159,
+"mercadopago": 3,
+"modo": 319,
+"nacion": 72,
+"naranjax": 80,
+"osde": 24,
+"personalpay": 10,
+"sportclub": 25,
+"supervielle": 45,
+"uala": 9
+},
+"fuentes": {
+"modo": {
+"estado": "ok",
+"antes": 267,
+"despues": 319,
+"encontradas": 317,
+"detalle": "+52 ~0 -0 (2 en gracia)"
+},
+"mercadopago": {
+"estado": "conservada",
+"antes": 3,
+"despues": 3,
+"encontradas": 1,
+"detalle": "cayó de 3 a 1 promos (>50%)"
+},
+"cuentadni": {
+"estado": "ok",
+"antes": 4,
+"despues": 4,
+"encontradas": 4,
+"detalle": "+0 ~4 -0"
+},
+"naranjax": {
+"estado": "conservada",
+"antes": 80,
+"despues": 80,
+"encontradas": 39,
+"detalle": "cayó de 80 a 39 promos (>50%)"
+},
+"uala": {
+"estado": "conservada",
+"antes": 9,
+"despues": 9,
+"encontradas": 0,
+"detalle": "devolvió 0 promos"
+},
+"personalpay": {
+"estado": "ok",
+"antes": 10,
+"despues": 10,
+"encontradas": 10,
+"detalle": "+0 ~0 -0"
+},
+"galicia": {
+"estado": "ok",
+"antes": 1916,
+"despues": 1916,
+"encontradas": 1916,
+"detalle": "+0 ~120 -0"
+},
+"santander": {
+"estado": "error",
+"antes": 0,
+"despues": 0,
+"encontradas": null,
+"detalle": "The read operation timed out"
+},
+"bbva": {
+"estado": "ok",
+"antes": 1208,
+"despues": 1208,
+"encontradas": 1208,
+"detalle": "+0 ~632 -0"
+},
+"macro": {
+"estado": "ok",
+"antes": 85,
+"despues": 2159,
+"encontradas": 2089,
+"detalle": "+2089 ~0 -15 (70 en gracia)"
+},
+"nacion": {
+"estado": "conservada",
+"antes": 72,
+"despues": 72,
+"encontradas": 17,
+"detalle": "cayó de 72 a 17 promos (>50%)"
+},
+"icbc": {
+"estado": "ok",
+"antes": 3,
+"despues": 5,
+"encontradas": 3,
+"detalle": "+2 ~1 -0 (2 en gracia)"
+},
+"supervielle": {
+"estado": "conservada",
+"antes": 45,
+"despues": 45,
+"encontradas": null,
+"detalle": "extractor: 30% de ahorro los martes en COTO: Input should be a valid date or datetime, day value is outside expected range"
+},
+"ciudad": {
+"estado": "ok",
+"antes": 38,
+"despues": 42,
+"encontradas": 40,
+"detalle": "+4 ~1 -0 (2 en gracia)"
+},
+"brubank": {
+"estado": "ok",
+"antes": 39,
+"despues": 39,
+"encontradas": 38,
+"detalle": "+0 ~38 -0 (1 en gracia)"
+},
+"clarin365": {
+"estado": "ok",
+"antes": 54,
+"despues": 54,
+"encontradas": 37,
+"detalle": "+0 ~36 -0 (17 en gracia)"
+},
+"clublanacion": {
+"estado": "ok",
+"antes": 59,
+"despues": 59,
+"encontradas": 57,
+"detalle": "+0 ~39 -0 (2 en gracia)"
+},
+"sportclub": {
+"estado": "ok",
+"antes": 25,
+"despues": 25,
+"encontradas": 19,
+"detalle": "+0 ~8 -0 (6 en gracia)"
+},
+"osde": {
+"estado": "conservada",
+"antes": 24,
+"despues": 24,
+"encontradas": 9,
+"detalle": "cayó de 24 a 9 promos (>50%)"
+},
+"aca": {
+"estado": "ok",
+"antes": 14,
+"despues": 18,
+"encontradas": 10,
+"detalle": "+4 ~6 -0 (8 en gracia)"
+}
+}
 }
 ]

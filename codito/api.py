@@ -253,7 +253,21 @@ def sitemap():
 def robots():
     from fastapi.responses import PlainTextResponse
     from .paginas import base
-    return PlainTextResponse(f"User-agent: *\nAllow: /\nDisallow: /api/\nSitemap: {base()}/sitemap.xml\n")
+    return PlainTextResponse(f"User-agent: *\nAllow: /\nDisallow: /api/\nDisallow: /estado\nSitemap: {base()}/sitemap.xml\n")
+
+
+@app.get("/api/estado")
+def api_estado():
+    """Tablero del crawl: corridas, estado por fuente y comparación contra corridas previas."""
+    from . import estado
+    return estado.analizar()
+
+
+@app.get("/estado")
+def pagina_estado():
+    from fastapi.responses import HTMLResponse
+    return HTMLResponse((WEB / "estado.html").read_text(encoding="utf-8"),
+                        headers={"Cache-Control": "no-cache", "X-Robots-Tag": "noindex"})
 
 
 @app.get("/privacidad")

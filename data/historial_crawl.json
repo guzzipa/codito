@@ -1,0 +1,2556 @@
+[
+{
+"fecha": "2026-12-04T19:28:50+00:00",
+"origen": "manual",
+"total": 50,
+"publicadas": {
+"modo": 50
+},
+"fuentes": {
+"modo": {
+"estado": "ok",
+"antes": 0,
+"despues": 50,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+}
+},
+"reconstruido": true
+},
+{
+"fecha": "2026-12-04T19:52:07+00:00",
+"origen": "github",
+"total": 49,
+"publicadas": {
+"modo": 49
+},
+"fuentes": {
+"modo": {
+"estado": "ok",
+"antes": 50,
+"despues": 49,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+}
+},
+"reconstruido": true
+},
+{
+"fecha": "2026-12-04T19:57:27+00:00",
+"origen": "github",
+"total": 49,
+"publicadas": {
+"modo": 49
+},
+"fuentes": {
+"modo": {
+"estado": "sin cambios",
+"antes": 49,
+"despues": 49,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+}
+},
+"reconstruido": true
+},
+{
+"fecha": "2026-12-04T21:45:06+00:00",
+"origen": "github",
+"total": 66,
+"publicadas": {
+"galicia": 7,
+"icbc": 3,
+"mercadopago": 3,
+"modo": 49,
+"naranjax": 2,
+"sportclub": 1,
+"supervielle": 1
+},
+"fuentes": {
+"galicia": {
+"estado": "ok",
+"antes": 0,
+"despues": 7,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"icbc": {
+"estado": "ok",
+"antes": 0,
+"despues": 3,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"mercadopago": {
+"estado": "ok",
+"antes": 0,
+"despues": 3,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"modo": {
+"estado": "sin cambios",
+"antes": 49,
+"despues": 49,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"naranjax": {
+"estado": "ok",
+"antes": 0,
+"despues": 2,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"sportclub": {
+"estado": "ok",
+"antes": 0,
+"despues": 1,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"supervielle": {
+"estado": "ok",
+"antes": 0,
+"despues": 1,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+}
+},
+"reconstruido": true
+},
+{
+"fecha": "2026-12-04T21:58:33+00:00",
+"origen": "github",
+"total": 246,
+"publicadas": {
+"clarin365": 34,
+"clublanacion": 40,
+"galicia": 6,
+"icbc": 3,
+"mercadopago": 3,
+"modo": 49,
+"naranjax": 36,
+"sportclub": 15,
+"supervielle": 58,
+"uala": 2
+},
+"fuentes": {
+"clarin365": {
+"estado": "ok",
+"antes": 0,
+"despues": 34,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"clublanacion": {
+"estado": "ok",
+"antes": 0,
+"despues": 40,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"galicia": {
+"estado": "ok",
+"antes": 7,
+"despues": 6,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"icbc": {
+"estado": "sin cambios",
+"antes": 3,
+"despues": 3,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"mercadopago": {
+"estado": "sin cambios",
+"antes": 3,
+"despues": 3,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"modo": {
+"estado": "sin cambios",
+"antes": 49,
+"despues": 49,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"naranjax": {
+"estado": "ok",
+"antes": 2,
+"despues": 36,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"sportclub": {
+"estado": "ok",
+"antes": 1,
+"despues": 15,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"supervielle": {
+"estado": "ok",
+"antes": 1,
+"despues": 58,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"uala": {
+"estado": "ok",
+"antes": 0,
+"despues": 2,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+}
+},
+"reconstruido": true
+},
+{
+"fecha": "2026-12-04T22:30:24+00:00",
+"origen": "github",
+"total": 259,
+"publicadas": {
+"aca": 6,
+"clarin365": 38,
+"clublanacion": 40,
+"clubpersonal": 2,
+"galicia": 6,
+"icbc": 3,
+"macro": 12,
+"mercadopago": 2,
+"modo": 49,
+"movistarclub": 1,
+"naranjax": 27,
+"osde": 23,
+"sportclub": 15,
+"supervielle": 29,
+"uala": 6
+},
+"fuentes": {
+"aca": {
+"estado": "ok",
+"antes": 0,
+"despues": 6,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"clarin365": {
+"estado": "ok",
+"antes": 34,
+"despues": 38,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"clublanacion": {
+"estado": "sin cambios",
+"antes": 40,
+"despues": 40,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"clubpersonal": {
+"estado": "ok",
+"antes": 0,
+"despues": 2,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"galicia": {
+"estado": "sin cambios",
+"antes": 6,
+"despues": 6,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"icbc": {
+"estado": "sin cambios",
+"antes": 3,
+"despues": 3,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"macro": {
+"estado": "ok",
+"antes": 0,
+"despues": 12,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"mercadopago": {
+"estado": "ok",
+"antes": 3,
+"despues": 2,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"modo": {
+"estado": "sin cambios",
+"antes": 49,
+"despues": 49,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"movistarclub": {
+"estado": "ok",
+"antes": 0,
+"despues": 1,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"naranjax": {
+"estado": "ok",
+"antes": 36,
+"despues": 27,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"osde": {
+"estado": "ok",
+"antes": 0,
+"despues": 23,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"sportclub": {
+"estado": "sin cambios",
+"antes": 15,
+"despues": 15,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"supervielle": {
+"estado": "ok",
+"antes": 58,
+"despues": 29,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"uala": {
+"estado": "ok",
+"antes": 2,
+"despues": 6,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+}
+},
+"reconstruido": true
+},
+{
+"fecha": "2026-12-04T22:45:32+00:00",
+"origen": "github",
+"total": 279,
+"publicadas": {
+"aca": 3,
+"clarin365": 37,
+"clublanacion": 40,
+"clubpersonal": 10,
+"galicia": 6,
+"icbc": 3,
+"macro": 12,
+"mercadopago": 3,
+"modo": 49,
+"movistarclub": 5,
+"naranjax": 34,
+"osde": 23,
+"sportclub": 15,
+"supervielle": 33,
+"uala": 6
+},
+"fuentes": {
+"aca": {
+"estado": "ok",
+"antes": 6,
+"despues": 3,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"clarin365": {
+"estado": "ok",
+"antes": 38,
+"despues": 37,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"clublanacion": {
+"estado": "sin cambios",
+"antes": 40,
+"despues": 40,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"clubpersonal": {
+"estado": "ok",
+"antes": 2,
+"despues": 10,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"galicia": {
+"estado": "sin cambios",
+"antes": 6,
+"despues": 6,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"icbc": {
+"estado": "sin cambios",
+"antes": 3,
+"despues": 3,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"macro": {
+"estado": "sin cambios",
+"antes": 12,
+"despues": 12,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"mercadopago": {
+"estado": "ok",
+"antes": 2,
+"despues": 3,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"modo": {
+"estado": "sin cambios",
+"antes": 49,
+"despues": 49,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"movistarclub": {
+"estado": "ok",
+"antes": 1,
+"despues": 5,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"naranjax": {
+"estado": "ok",
+"antes": 27,
+"despues": 34,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"osde": {
+"estado": "sin cambios",
+"antes": 23,
+"despues": 23,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"sportclub": {
+"estado": "sin cambios",
+"antes": 15,
+"despues": 15,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"supervielle": {
+"estado": "ok",
+"antes": 29,
+"despues": 33,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"uala": {
+"estado": "sin cambios",
+"antes": 6,
+"despues": 6,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+}
+},
+"reconstruido": true
+},
+{
+"fecha": "2026-12-04T23:07:57+00:00",
+"origen": "github",
+"total": 395,
+"publicadas": {
+"aca": 9,
+"clarin365": 52,
+"clublanacion": 40,
+"clubpersonal": 29,
+"cuentadni": 3,
+"galicia": 6,
+"icbc": 3,
+"macro": 19,
+"mercadopago": 3,
+"modo": 50,
+"movistarclub": 5,
+"nacion": 45,
+"naranjax": 38,
+"osde": 24,
+"sportclub": 16,
+"supervielle": 47,
+"uala": 6
+},
+"fuentes": {
+"aca": {
+"estado": "ok",
+"antes": 3,
+"despues": 9,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"clarin365": {
+"estado": "ok",
+"antes": 37,
+"despues": 52,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"clublanacion": {
+"estado": "sin cambios",
+"antes": 40,
+"despues": 40,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"clubpersonal": {
+"estado": "ok",
+"antes": 10,
+"despues": 29,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"cuentadni": {
+"estado": "ok",
+"antes": 0,
+"despues": 3,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"galicia": {
+"estado": "sin cambios",
+"antes": 6,
+"despues": 6,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"icbc": {
+"estado": "sin cambios",
+"antes": 3,
+"despues": 3,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"macro": {
+"estado": "ok",
+"antes": 12,
+"despues": 19,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"mercadopago": {
+"estado": "sin cambios",
+"antes": 3,
+"despues": 3,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"modo": {
+"estado": "ok",
+"antes": 49,
+"despues": 50,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"movistarclub": {
+"estado": "sin cambios",
+"antes": 5,
+"despues": 5,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"nacion": {
+"estado": "ok",
+"antes": 0,
+"despues": 45,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"naranjax": {
+"estado": "ok",
+"antes": 34,
+"despues": 38,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"osde": {
+"estado": "ok",
+"antes": 23,
+"despues": 24,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"sportclub": {
+"estado": "ok",
+"antes": 15,
+"despues": 16,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"supervielle": {
+"estado": "ok",
+"antes": 33,
+"despues": 47,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"uala": {
+"estado": "sin cambios",
+"antes": 6,
+"despues": 6,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+}
+},
+"reconstruido": true
+},
+{
+"fecha": "2026-12-04T23:22:25+00:00",
+"origen": "github",
+"total": 386,
+"publicadas": {
+"aca": 11,
+"clarin365": 37,
+"clublanacion": 40,
+"clubpersonal": 27,
+"cuentadni": 4,
+"galicia": 6,
+"icbc": 5,
+"macro": 13,
+"mercadopago": 2,
+"modo": 49,
+"movistarclub": 5,
+"nacion": 58,
+"naranjax": 38,
+"osde": 24,
+"sportclub": 16,
+"supervielle": 45,
+"uala": 6
+},
+"fuentes": {
+"aca": {
+"estado": "ok",
+"antes": 9,
+"despues": 11,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"clarin365": {
+"estado": "ok",
+"antes": 52,
+"despues": 37,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"clublanacion": {
+"estado": "sin cambios",
+"antes": 40,
+"despues": 40,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"clubpersonal": {
+"estado": "ok",
+"antes": 29,
+"despues": 27,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"cuentadni": {
+"estado": "ok",
+"antes": 3,
+"despues": 4,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"galicia": {
+"estado": "sin cambios",
+"antes": 6,
+"despues": 6,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"icbc": {
+"estado": "ok",
+"antes": 3,
+"despues": 5,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"macro": {
+"estado": "ok",
+"antes": 19,
+"despues": 13,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"mercadopago": {
+"estado": "ok",
+"antes": 3,
+"despues": 2,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"modo": {
+"estado": "ok",
+"antes": 50,
+"despues": 49,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"movistarclub": {
+"estado": "sin cambios",
+"antes": 5,
+"despues": 5,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"nacion": {
+"estado": "ok",
+"antes": 45,
+"despues": 58,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"naranjax": {
+"estado": "sin cambios",
+"antes": 38,
+"despues": 38,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"osde": {
+"estado": "sin cambios",
+"antes": 24,
+"despues": 24,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"sportclub": {
+"estado": "sin cambios",
+"antes": 16,
+"despues": 16,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"supervielle": {
+"estado": "ok",
+"antes": 47,
+"despues": 45,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"uala": {
+"estado": "sin cambios",
+"antes": 6,
+"despues": 6,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+}
+},
+"reconstruido": true
+},
+{
+"fecha": "2026-12-05T00:00:14+00:00",
+"origen": "github",
+"total": 462,
+"publicadas": {
+"aca": 11,
+"clarin365": 37,
+"clublanacion": 58,
+"clubpersonal": 27,
+"cuentadni": 4,
+"galicia": 11,
+"icbc": 5,
+"macro": 39,
+"mercadopago": 2,
+"modo": 49,
+"movistarclub": 5,
+"nacion": 71,
+"naranjax": 39,
+"osde": 24,
+"sportclub": 20,
+"supervielle": 49,
+"uala": 11
+},
+"fuentes": {
+"aca": {
+"estado": "sin cambios",
+"antes": 11,
+"despues": 11,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"clarin365": {
+"estado": "sin cambios",
+"antes": 37,
+"despues": 37,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"clublanacion": {
+"estado": "ok",
+"antes": 40,
+"despues": 58,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"clubpersonal": {
+"estado": "sin cambios",
+"antes": 27,
+"despues": 27,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"cuentadni": {
+"estado": "sin cambios",
+"antes": 4,
+"despues": 4,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"galicia": {
+"estado": "ok",
+"antes": 6,
+"despues": 11,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"icbc": {
+"estado": "sin cambios",
+"antes": 5,
+"despues": 5,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"macro": {
+"estado": "ok",
+"antes": 13,
+"despues": 39,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"mercadopago": {
+"estado": "sin cambios",
+"antes": 2,
+"despues": 2,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"modo": {
+"estado": "sin cambios",
+"antes": 49,
+"despues": 49,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"movistarclub": {
+"estado": "sin cambios",
+"antes": 5,
+"despues": 5,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"nacion": {
+"estado": "ok",
+"antes": 58,
+"despues": 71,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"naranjax": {
+"estado": "ok",
+"antes": 38,
+"despues": 39,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"osde": {
+"estado": "sin cambios",
+"antes": 24,
+"despues": 24,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"sportclub": {
+"estado": "ok",
+"antes": 16,
+"despues": 20,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"supervielle": {
+"estado": "ok",
+"antes": 45,
+"despues": 49,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"uala": {
+"estado": "ok",
+"antes": 6,
+"despues": 11,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+}
+},
+"reconstruido": true
+},
+{
+"fecha": "2026-12-05T00:26:41+00:00",
+"origen": "github",
+"total": 470,
+"publicadas": {
+"aca": 11,
+"clarin365": 37,
+"clublanacion": 58,
+"clubpersonal": 27,
+"cuentadni": 4,
+"galicia": 11,
+"icbc": 5,
+"macro": 16,
+"mercadopago": 2,
+"modo": 52,
+"movistarclub": 5,
+"nacion": 71,
+"naranjax": 66,
+"osde": 24,
+"sportclub": 21,
+"supervielle": 49,
+"uala": 11
+},
+"fuentes": {
+"aca": {
+"estado": "sin cambios",
+"antes": 11,
+"despues": 11,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"clarin365": {
+"estado": "sin cambios",
+"antes": 37,
+"despues": 37,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"clublanacion": {
+"estado": "sin cambios",
+"antes": 58,
+"despues": 58,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"clubpersonal": {
+"estado": "sin cambios",
+"antes": 27,
+"despues": 27,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"cuentadni": {
+"estado": "sin cambios",
+"antes": 4,
+"despues": 4,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"galicia": {
+"estado": "sin cambios",
+"antes": 11,
+"despues": 11,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"icbc": {
+"estado": "sin cambios",
+"antes": 5,
+"despues": 5,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"macro": {
+"estado": "ok",
+"antes": 39,
+"despues": 16,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"mercadopago": {
+"estado": "sin cambios",
+"antes": 2,
+"despues": 2,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"modo": {
+"estado": "ok",
+"antes": 49,
+"despues": 52,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"movistarclub": {
+"estado": "sin cambios",
+"antes": 5,
+"despues": 5,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"nacion": {
+"estado": "sin cambios",
+"antes": 71,
+"despues": 71,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"naranjax": {
+"estado": "ok",
+"antes": 39,
+"despues": 66,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"osde": {
+"estado": "sin cambios",
+"antes": 24,
+"despues": 24,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"sportclub": {
+"estado": "ok",
+"antes": 20,
+"despues": 21,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"supervielle": {
+"estado": "sin cambios",
+"antes": 49,
+"despues": 49,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"uala": {
+"estado": "sin cambios",
+"antes": 11,
+"despues": 11,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+}
+},
+"reconstruido": true
+},
+{
+"fecha": "2026-12-05T12:16:32+00:00",
+"origen": "github",
+"total": 476,
+"publicadas": {
+"aca": 9,
+"clarin365": 36,
+"clublanacion": 57,
+"clubpersonal": 40,
+"cuentadni": 4,
+"galicia": 6,
+"icbc": 3,
+"macro": 15,
+"mercadopago": 2,
+"modo": 64,
+"movistarclub": 13,
+"nacion": 71,
+"naranjax": 68,
+"osde": 24,
+"sportclub": 20,
+"supervielle": 35,
+"uala": 9
+},
+"fuentes": {
+"aca": {
+"estado": "ok",
+"antes": 11,
+"despues": 9,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"clarin365": {
+"estado": "ok",
+"antes": 37,
+"despues": 36,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"clublanacion": {
+"estado": "ok",
+"antes": 58,
+"despues": 57,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"clubpersonal": {
+"estado": "ok",
+"antes": 27,
+"despues": 40,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"cuentadni": {
+"estado": "sin cambios",
+"antes": 4,
+"despues": 4,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"galicia": {
+"estado": "ok",
+"antes": 11,
+"despues": 6,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"icbc": {
+"estado": "ok",
+"antes": 5,
+"despues": 3,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"macro": {
+"estado": "ok",
+"antes": 16,
+"despues": 15,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"mercadopago": {
+"estado": "sin cambios",
+"antes": 2,
+"despues": 2,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"modo": {
+"estado": "ok",
+"antes": 52,
+"despues": 64,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"movistarclub": {
+"estado": "ok",
+"antes": 5,
+"despues": 13,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"nacion": {
+"estado": "sin cambios",
+"antes": 71,
+"despues": 71,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"naranjax": {
+"estado": "ok",
+"antes": 66,
+"despues": 68,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"osde": {
+"estado": "sin cambios",
+"antes": 24,
+"despues": 24,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"sportclub": {
+"estado": "ok",
+"antes": 21,
+"despues": 20,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"supervielle": {
+"estado": "ok",
+"antes": 49,
+"despues": 35,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"uala": {
+"estado": "ok",
+"antes": 11,
+"despues": 9,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+}
+},
+"reconstruido": true
+},
+{
+"fecha": "2026-12-05T12:44:12+00:00",
+"origen": "github",
+"total": 485,
+"publicadas": {
+"aca": 9,
+"clarin365": 44,
+"clublanacion": 47,
+"clubpersonal": 39,
+"cuentadni": 4,
+"galicia": 6,
+"icbc": 3,
+"macro": 16,
+"mercadopago": 3,
+"modo": 104,
+"movistarclub": 11,
+"nacion": 70,
+"naranjax": 40,
+"osde": 24,
+"sportclub": 23,
+"supervielle": 32,
+"uala": 10
+},
+"fuentes": {
+"aca": {
+"estado": "sin cambios",
+"antes": 9,
+"despues": 9,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"clarin365": {
+"estado": "ok",
+"antes": 36,
+"despues": 44,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"clublanacion": {
+"estado": "ok",
+"antes": 57,
+"despues": 47,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"clubpersonal": {
+"estado": "ok",
+"antes": 40,
+"despues": 39,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"cuentadni": {
+"estado": "sin cambios",
+"antes": 4,
+"despues": 4,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"galicia": {
+"estado": "sin cambios",
+"antes": 6,
+"despues": 6,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"icbc": {
+"estado": "sin cambios",
+"antes": 3,
+"despues": 3,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"macro": {
+"estado": "ok",
+"antes": 15,
+"despues": 16,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"mercadopago": {
+"estado": "ok",
+"antes": 2,
+"despues": 3,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"modo": {
+"estado": "ok",
+"antes": 64,
+"despues": 104,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"movistarclub": {
+"estado": "ok",
+"antes": 13,
+"despues": 11,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"nacion": {
+"estado": "ok",
+"antes": 71,
+"despues": 70,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"naranjax": {
+"estado": "ok",
+"antes": 68,
+"despues": 40,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"osde": {
+"estado": "sin cambios",
+"antes": 24,
+"despues": 24,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"sportclub": {
+"estado": "ok",
+"antes": 20,
+"despues": 23,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"supervielle": {
+"estado": "ok",
+"antes": 35,
+"despues": 32,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"uala": {
+"estado": "ok",
+"antes": 9,
+"despues": 10,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+}
+},
+"reconstruido": true
+},
+{
+"fecha": "2026-12-05T18:23:12+00:00",
+"origen": "github",
+"total": 528,
+"publicadas": {
+"aca": 10,
+"clarin365": 46,
+"clublanacion": 57,
+"clubpersonal": 28,
+"cuentadni": 4,
+"galicia": 7,
+"icbc": 3,
+"macro": 16,
+"mercadopago": 4,
+"modo": 118,
+"movistarclub": 13,
+"nacion": 70,
+"naranjax": 68,
+"osde": 24,
+"sportclub": 19,
+"supervielle": 32,
+"uala": 9
+},
+"fuentes": {
+"aca": {
+"estado": "ok",
+"antes": 9,
+"despues": 10,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"clarin365": {
+"estado": "ok",
+"antes": 44,
+"despues": 46,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"clublanacion": {
+"estado": "ok",
+"antes": 47,
+"despues": 57,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"clubpersonal": {
+"estado": "ok",
+"antes": 39,
+"despues": 28,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"cuentadni": {
+"estado": "sin cambios",
+"antes": 4,
+"despues": 4,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"galicia": {
+"estado": "ok",
+"antes": 6,
+"despues": 7,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"icbc": {
+"estado": "sin cambios",
+"antes": 3,
+"despues": 3,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"macro": {
+"estado": "sin cambios",
+"antes": 16,
+"despues": 16,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"mercadopago": {
+"estado": "ok",
+"antes": 3,
+"despues": 4,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"modo": {
+"estado": "ok",
+"antes": 104,
+"despues": 118,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"movistarclub": {
+"estado": "ok",
+"antes": 11,
+"despues": 13,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"nacion": {
+"estado": "sin cambios",
+"antes": 70,
+"despues": 70,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"naranjax": {
+"estado": "ok",
+"antes": 40,
+"despues": 68,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"osde": {
+"estado": "sin cambios",
+"antes": 24,
+"despues": 24,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"sportclub": {
+"estado": "ok",
+"antes": 23,
+"despues": 19,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"supervielle": {
+"estado": "sin cambios",
+"antes": 32,
+"despues": 32,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"uala": {
+"estado": "ok",
+"antes": 10,
+"despues": 9,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+}
+},
+"reconstruido": true
+},
+{
+"fecha": "2026-12-05T19:00:34+00:00",
+"origen": "manual",
+"total": 500,
+"publicadas": {
+"aca": 10,
+"clarin365": 46,
+"clublanacion": 57,
+"cuentadni": 4,
+"galicia": 7,
+"icbc": 3,
+"macro": 16,
+"mercadopago": 4,
+"modo": 118,
+"movistarclub": 13,
+"nacion": 70,
+"naranjax": 68,
+"osde": 24,
+"sportclub": 19,
+"supervielle": 32,
+"uala": 9
+},
+"fuentes": {
+"aca": {
+"estado": "sin cambios",
+"antes": 10,
+"despues": 10,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"clarin365": {
+"estado": "sin cambios",
+"antes": 46,
+"despues": 46,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"clublanacion": {
+"estado": "sin cambios",
+"antes": 57,
+"despues": 57,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"clubpersonal": {
+"estado": "error",
+"antes": 28,
+"despues": 0,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"cuentadni": {
+"estado": "sin cambios",
+"antes": 4,
+"despues": 4,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"galicia": {
+"estado": "sin cambios",
+"antes": 7,
+"despues": 7,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"icbc": {
+"estado": "sin cambios",
+"antes": 3,
+"despues": 3,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"macro": {
+"estado": "sin cambios",
+"antes": 16,
+"despues": 16,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"mercadopago": {
+"estado": "sin cambios",
+"antes": 4,
+"despues": 4,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"modo": {
+"estado": "sin cambios",
+"antes": 118,
+"despues": 118,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"movistarclub": {
+"estado": "sin cambios",
+"antes": 13,
+"despues": 13,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"nacion": {
+"estado": "sin cambios",
+"antes": 70,
+"despues": 70,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"naranjax": {
+"estado": "sin cambios",
+"antes": 68,
+"despues": 68,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"osde": {
+"estado": "sin cambios",
+"antes": 24,
+"despues": 24,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"sportclub": {
+"estado": "sin cambios",
+"antes": 19,
+"despues": 19,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"supervielle": {
+"estado": "sin cambios",
+"antes": 32,
+"despues": 32,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"uala": {
+"estado": "sin cambios",
+"antes": 9,
+"despues": 9,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+}
+},
+"reconstruido": true
+},
+{
+"fecha": "2026-12-05T19:05:04+00:00",
+"origen": "manual",
+"total": 487,
+"publicadas": {
+"aca": 10,
+"clarin365": 46,
+"clublanacion": 57,
+"cuentadni": 4,
+"galicia": 7,
+"icbc": 3,
+"macro": 16,
+"mercadopago": 4,
+"modo": 118,
+"nacion": 70,
+"naranjax": 68,
+"osde": 24,
+"sportclub": 19,
+"supervielle": 32,
+"uala": 9
+},
+"fuentes": {
+"aca": {
+"estado": "sin cambios",
+"antes": 10,
+"despues": 10,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"clarin365": {
+"estado": "sin cambios",
+"antes": 46,
+"despues": 46,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"clublanacion": {
+"estado": "sin cambios",
+"antes": 57,
+"despues": 57,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"cuentadni": {
+"estado": "sin cambios",
+"antes": 4,
+"despues": 4,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"galicia": {
+"estado": "sin cambios",
+"antes": 7,
+"despues": 7,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"icbc": {
+"estado": "sin cambios",
+"antes": 3,
+"despues": 3,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"macro": {
+"estado": "sin cambios",
+"antes": 16,
+"despues": 16,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"mercadopago": {
+"estado": "sin cambios",
+"antes": 4,
+"despues": 4,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"modo": {
+"estado": "sin cambios",
+"antes": 118,
+"despues": 118,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"movistarclub": {
+"estado": "error",
+"antes": 13,
+"despues": 0,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"nacion": {
+"estado": "sin cambios",
+"antes": 70,
+"despues": 70,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"naranjax": {
+"estado": "sin cambios",
+"antes": 68,
+"despues": 68,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"osde": {
+"estado": "sin cambios",
+"antes": 24,
+"despues": 24,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"sportclub": {
+"estado": "sin cambios",
+"antes": 19,
+"despues": 19,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"supervielle": {
+"estado": "sin cambios",
+"antes": 32,
+"despues": 32,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"uala": {
+"estado": "sin cambios",
+"antes": 9,
+"despues": 9,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+}
+},
+"reconstruido": true
+},
+{
+"fecha": "2026-12-05T19:27:50+00:00",
+"origen": "github",
+"total": 483,
+"publicadas": {
+"aca": 10,
+"clarin365": 39,
+"clublanacion": 57,
+"cuentadni": 4,
+"galicia": 7,
+"icbc": 3,
+"macro": 16,
+"mercadopago": 4,
+"modo": 121,
+"nacion": 70,
+"naranjax": 68,
+"osde": 24,
+"sportclub": 19,
+"supervielle": 32,
+"uala": 9
+},
+"fuentes": {
+"aca": {
+"estado": "sin cambios",
+"antes": 10,
+"despues": 10,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"clarin365": {
+"estado": "ok",
+"antes": 46,
+"despues": 39,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"clublanacion": {
+"estado": "sin cambios",
+"antes": 57,
+"despues": 57,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"cuentadni": {
+"estado": "sin cambios",
+"antes": 4,
+"despues": 4,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"galicia": {
+"estado": "sin cambios",
+"antes": 7,
+"despues": 7,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"icbc": {
+"estado": "sin cambios",
+"antes": 3,
+"despues": 3,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"macro": {
+"estado": "sin cambios",
+"antes": 16,
+"despues": 16,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"mercadopago": {
+"estado": "sin cambios",
+"antes": 4,
+"despues": 4,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"modo": {
+"estado": "ok",
+"antes": 118,
+"despues": 121,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"nacion": {
+"estado": "sin cambios",
+"antes": 70,
+"despues": 70,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"naranjax": {
+"estado": "sin cambios",
+"antes": 68,
+"despues": 68,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"osde": {
+"estado": "sin cambios",
+"antes": 24,
+"despues": 24,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"sportclub": {
+"estado": "sin cambios",
+"antes": 19,
+"despues": 19,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"supervielle": {
+"estado": "sin cambios",
+"antes": 32,
+"despues": 32,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"uala": {
+"estado": "sin cambios",
+"antes": 9,
+"despues": 9,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+}
+},
+"reconstruido": true
+},
+{
+"fecha": "2026-12-05T19:54:45+00:00",
+"origen": "github",
+"total": 483,
+"publicadas": {
+"aca": 10,
+"clarin365": 39,
+"clublanacion": 57,
+"cuentadni": 4,
+"galicia": 7,
+"icbc": 3,
+"macro": 16,
+"mercadopago": 4,
+"modo": 121,
+"nacion": 70,
+"naranjax": 68,
+"osde": 24,
+"sportclub": 19,
+"supervielle": 32,
+"uala": 9
+},
+"fuentes": {
+"aca": {
+"estado": "sin cambios",
+"antes": 10,
+"despues": 10,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"clarin365": {
+"estado": "sin cambios",
+"antes": 39,
+"despues": 39,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"clublanacion": {
+"estado": "sin cambios",
+"antes": 57,
+"despues": 57,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"cuentadni": {
+"estado": "sin cambios",
+"antes": 4,
+"despues": 4,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"galicia": {
+"estado": "sin cambios",
+"antes": 7,
+"despues": 7,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"icbc": {
+"estado": "sin cambios",
+"antes": 3,
+"despues": 3,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"macro": {
+"estado": "sin cambios",
+"antes": 16,
+"despues": 16,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"mercadopago": {
+"estado": "sin cambios",
+"antes": 4,
+"despues": 4,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"modo": {
+"estado": "sin cambios",
+"antes": 121,
+"despues": 121,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"nacion": {
+"estado": "sin cambios",
+"antes": 70,
+"despues": 70,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"naranjax": {
+"estado": "sin cambios",
+"antes": 68,
+"despues": 68,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"osde": {
+"estado": "sin cambios",
+"antes": 24,
+"despues": 24,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"sportclub": {
+"estado": "sin cambios",
+"antes": 19,
+"despues": 19,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"supervielle": {
+"estado": "sin cambios",
+"antes": 32,
+"despues": 32,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"uala": {
+"estado": "sin cambios",
+"antes": 9,
+"despues": 9,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+}
+},
+"reconstruido": true
+},
+{
+"fecha": "2026-12-06T18:18:34+00:00",
+"origen": "github",
+"total": 513,
+"publicadas": {
+"aca": 10,
+"clarin365": 39,
+"clublanacion": 57,
+"cuentadni": 4,
+"galicia": 7,
+"icbc": 3,
+"macro": 16,
+"mercadopago": 3,
+"modo": 175,
+"nacion": 68,
+"naranjax": 43,
+"osde": 24,
+"sportclub": 19,
+"supervielle": 36,
+"uala": 9
+},
+"fuentes": {
+"aca": {
+"estado": "sin cambios",
+"antes": 10,
+"despues": 10,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"clarin365": {
+"estado": "sin cambios",
+"antes": 39,
+"despues": 39,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"clublanacion": {
+"estado": "sin cambios",
+"antes": 57,
+"despues": 57,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"cuentadni": {
+"estado": "sin cambios",
+"antes": 4,
+"despues": 4,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"galicia": {
+"estado": "sin cambios",
+"antes": 7,
+"despues": 7,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"icbc": {
+"estado": "sin cambios",
+"antes": 3,
+"despues": 3,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"macro": {
+"estado": "sin cambios",
+"antes": 16,
+"despues": 16,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"mercadopago": {
+"estado": "ok",
+"antes": 4,
+"despues": 3,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"modo": {
+"estado": "ok",
+"antes": 121,
+"despues": 175,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"nacion": {
+"estado": "ok",
+"antes": 70,
+"despues": 68,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"naranjax": {
+"estado": "ok",
+"antes": 68,
+"despues": 43,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"osde": {
+"estado": "sin cambios",
+"antes": 24,
+"despues": 24,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"sportclub": {
+"estado": "sin cambios",
+"antes": 19,
+"despues": 19,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"supervielle": {
+"estado": "ok",
+"antes": 32,
+"despues": 36,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"uala": {
+"estado": "sin cambios",
+"antes": 9,
+"despues": 9,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+}
+},
+"reconstruido": true
+},
+{
+"fecha": "2026-12-07T14:12:27+00:00",
+"origen": "github",
+"total": 587,
+"publicadas": {
+"aca": 11,
+"clarin365": 52,
+"clublanacion": 58,
+"cuentadni": 4,
+"galicia": 6,
+"icbc": 3,
+"macro": 20,
+"mercadopago": 3,
+"modo": 211,
+"nacion": 76,
+"naranjax": 51,
+"osde": 24,
+"sportclub": 24,
+"supervielle": 35,
+"uala": 9
+},
+"fuentes": {
+"aca": {
+"estado": "ok",
+"antes": 10,
+"despues": 11,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"clarin365": {
+"estado": "ok",
+"antes": 39,
+"despues": 52,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"clublanacion": {
+"estado": "ok",
+"antes": 57,
+"despues": 58,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"cuentadni": {
+"estado": "sin cambios",
+"antes": 4,
+"despues": 4,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"galicia": {
+"estado": "ok",
+"antes": 7,
+"despues": 6,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"icbc": {
+"estado": "sin cambios",
+"antes": 3,
+"despues": 3,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"macro": {
+"estado": "ok",
+"antes": 16,
+"despues": 20,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"mercadopago": {
+"estado": "sin cambios",
+"antes": 3,
+"despues": 3,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"modo": {
+"estado": "ok",
+"antes": 175,
+"despues": 211,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"nacion": {
+"estado": "ok",
+"antes": 68,
+"despues": 76,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"naranjax": {
+"estado": "ok",
+"antes": 43,
+"despues": 51,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"osde": {
+"estado": "sin cambios",
+"antes": 24,
+"despues": 24,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"sportclub": {
+"estado": "ok",
+"antes": 19,
+"despues": 24,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"supervielle": {
+"estado": "ok",
+"antes": 36,
+"despues": 35,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"uala": {
+"estado": "sin cambios",
+"antes": 9,
+"despues": 9,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+}
+},
+"reconstruido": true
+},
+{
+"fecha": "2026-12-07T18:58:11+00:00",
+"origen": "github",
+"total": 2516,
+"publicadas": {
+"aca": 12,
+"clarin365": 52,
+"clublanacion": 57,
+"cuentadni": 4,
+"galicia": 1917,
+"icbc": 3,
+"macro": 25,
+"mercadopago": 3,
+"modo": 238,
+"nacion": 72,
+"naranjax": 41,
+"osde": 24,
+"sportclub": 24,
+"supervielle": 35,
+"uala": 9
+},
+"fuentes": {
+"aca": {
+"estado": "ok",
+"antes": 11,
+"despues": 12,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"clarin365": {
+"estado": "sin cambios",
+"antes": 52,
+"despues": 52,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"clublanacion": {
+"estado": "ok",
+"antes": 58,
+"despues": 57,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"cuentadni": {
+"estado": "sin cambios",
+"antes": 4,
+"despues": 4,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"galicia": {
+"estado": "ok",
+"antes": 6,
+"despues": 1917,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"icbc": {
+"estado": "sin cambios",
+"antes": 3,
+"despues": 3,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"macro": {
+"estado": "ok",
+"antes": 20,
+"despues": 25,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"mercadopago": {
+"estado": "sin cambios",
+"antes": 3,
+"despues": 3,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"modo": {
+"estado": "ok",
+"antes": 211,
+"despues": 238,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"nacion": {
+"estado": "ok",
+"antes": 76,
+"despues": 72,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"naranjax": {
+"estado": "ok",
+"antes": 51,
+"despues": 41,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"osde": {
+"estado": "sin cambios",
+"antes": 24,
+"despues": 24,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"sportclub": {
+"estado": "sin cambios",
+"antes": 24,
+"despues": 24,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"supervielle": {
+"estado": "sin cambios",
+"antes": 35,
+"despues": 35,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"uala": {
+"estado": "sin cambios",
+"antes": 9,
+"despues": 9,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+}
+},
+"reconstruido": true
+},
+{
+"fecha": "2026-12-07T22:51:02+00:00",
+"origen": "local",
+"total": 2510,
+"publicadas": {
+"aca": 12,
+"clarin365": 52,
+"clublanacion": 57,
+"cuentadni": 4,
+"galicia": 1911,
+"icbc": 3,
+"macro": 25,
+"mercadopago": 3,
+"modo": 238,
+"nacion": 72,
+"naranjax": 41,
+"osde": 24,
+"sportclub": 24,
+"supervielle": 35,
+"uala": 9
+},
+"fuentes": {
+"aca": {
+"estado": "sin cambios",
+"antes": 12,
+"despues": 12,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"clarin365": {
+"estado": "sin cambios",
+"antes": 52,
+"despues": 52,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"clublanacion": {
+"estado": "sin cambios",
+"antes": 57,
+"despues": 57,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"cuentadni": {
+"estado": "sin cambios",
+"antes": 4,
+"despues": 4,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"galicia": {
+"estado": "ok",
+"antes": 1917,
+"despues": 1911,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"icbc": {
+"estado": "sin cambios",
+"antes": 3,
+"despues": 3,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"macro": {
+"estado": "sin cambios",
+"antes": 25,
+"despues": 25,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"mercadopago": {
+"estado": "sin cambios",
+"antes": 3,
+"despues": 3,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"modo": {
+"estado": "sin cambios",
+"antes": 238,
+"despues": 238,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"nacion": {
+"estado": "sin cambios",
+"antes": 72,
+"despues": 72,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"naranjax": {
+"estado": "sin cambios",
+"antes": 41,
+"despues": 41,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"osde": {
+"estado": "sin cambios",
+"antes": 24,
+"despues": 24,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"sportclub": {
+"estado": "sin cambios",
+"antes": 24,
+"despues": 24,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"supervielle": {
+"estado": "sin cambios",
+"antes": 35,
+"despues": 35,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+},
+"uala": {
+"estado": "sin cambios",
+"antes": 9,
+"despues": 9,
+"encontradas": null,
+"detalle": "reconstruido del historial de git"
+}
+},
+"reconstruido": true
+}
+]

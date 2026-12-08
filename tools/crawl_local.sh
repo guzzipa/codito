@@ -51,14 +51,14 @@ printf '%s\n' $FUENTES | xargs -P "$PARALELO" -I{} sh -c \
 
 # 5) combinar con las mismas guardas que en GitHub, tests y alertas
 python -m codito.ingest.run --importar data/promos.json --combinar partes --exportar data/promos.json \
-  --reporte reporte.md --falla-si-todas-fallan
+  --reporte reporte.md --historial data/historial_crawl.json --falla-si-todas-fallan
 python tools/auditoria.py >> reporte.md 2>/dev/null || true
 pytest -q
 python tools/alertas.py --partes partes --promos data/promos.json || echo "Hubo alertas (ver arriba)"
 cat reporte.md | head -40
 
 # 6) commit (+ push) solo de datos
-git add data/promos.json data/cache data/alertas_estado.json 2>/dev/null || true
+git add data/promos.json data/cache data/alertas_estado.json data/historial_crawl.json 2>/dev/null || true
 if git diff --cached --quiet; then echo "Sin cambios en los datos"; exit 0; fi
 git commit -qm "datos: crawl local $(date +%F)"
 if [ "$PUSH" = 1 ]; then

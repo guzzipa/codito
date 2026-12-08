@@ -820,3 +820,19 @@ def test_chat_pregunta_por_club_o_banco_no_responde_sobre_otra_billetera():
     assert interpretar("claro que quiero ir al super", ps, hoy)["comercio"] == ""
     assert interpretar("descuentos con Banco Nación", ps, hoy)["emisor"] == "nacion"
     assert interpretar("tengo Club La Nación", ps, hoy)["membresia"] == "clublanacion"
+
+
+def test_tablero_estado_detecta_caidas_y_fallas():
+    from datetime import datetime, timezone
+    from codito.estado import analizar
+    ahora = datetime(2026, 12, 8, 12, tzinfo=timezone.utc)
+    hist = []
+    for i, (modo, nacion, est_nac) in enumerate([(200, 70, "ok"), (210, 72, "ok"), (205, 71, "ok"),
+                                                  (60, 71, "conservada"), ]):
+        hist.append({"fecha": f"2026-12-0{4 + i}T09:00:00+00:00", "origen": "github", "total": modo + nacion,
+                     "publicadas": {"modo": modo, "nacion": nacion},
+                     "fuentes": {"modo": {"estado": "ok", "despues": modo}, "nacion": {"estado": est_nac, "despues": nacion}}})
+    a = {f["id"]: f for f in analizar(hist, ahora)["fuentes"]}
+    assert a["modo"]["nivel"] == "critico" and "cayó" in a["modo"]["motivos"][0]   # 60 vs. mediana 205
+    assert a["nacion"]["nivel"] == "alerta" and a["nacion"]["fallas_seguidas"] == 1  # conservó datos
+    assert a["bbva"]["nivel"] == "critico"                                          # P0 en 0

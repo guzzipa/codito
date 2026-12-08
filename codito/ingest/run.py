@@ -193,6 +193,7 @@ def correr(con, elegidas: list[dict], offline: bool = False, obtener=None) -> li
         try:
             promos = obtener(f)
             n = len(promos)
+            fila["encontradas"] = n
             if n == 0:
                 raise RuntimeError("devolvió 0 promos")
             if antes and n < antes * (1 - CAIDA_MAXIMA):
@@ -239,6 +240,22 @@ def combinar(con, carpeta: Path) -> list[dict]:
     return correr(con, elegidas, obtener=obtener)
 
 
+HISTORIAL_MAX = 400
+
+
+def guardar_historial(path: Path, filas: list[dict], total: int, por_fuente: dict[str, int]) -> None:
+    """Suma esta corrida al historial que lee el tablero /estado (lo commitea el workflow o el crawl local)."""
+    import os
+    hist = json.loads(path.read_text(encoding="utf-8")) if path.exists() else []
+    origen = os.environ.get("CODITO_ORIGEN") or ("github" if os.environ.get("GITHUB_ACTIONS") else "local")
+    hist.append({"fecha": datetime.now(timezone.utc).isoformat(timespec="seconds"), "origen": origen, "total": total,
+                 "publicadas": por_fuente,
+                 "fuentes": {f["fuente"]: {k: f.get(k) for k in ("estado", "antes", "despues", "encontradas", "detalle")}
+                             for f in filas}})
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(hist[-HISTORIAL_MAX:], ensure_ascii=False, indent=0), encoding="utf-8")
+
+
 def reporte_md(filas: list[dict], total: int) -> str:
     ok = sum(f["estado"] == "ok" for f in filas)
     icon = {"ok": "✅", "conservada": "⚠️", "error": "❌"}
@@ -260,6 +277,7 @@ def main(argv=None):
     ap.add_argument("--importar", type=Path, help="JSON de la corrida anterior (para detectar bajas y aplicar guardas)")
     ap.add_argument("--exportar", type=Path, help="Escribe todas las promos activas a este JSON")
     ap.add_argument("--reporte", type=Path, help="Escribe un resumen en markdown")
+    ap.add_argument("--historial", type=Path, help="Suma la corrida a este JSON (tablero /estado)")
     ap.add_argument("--falla-si-todas-fallan", action="store_true")
     ap.add_argument("--parte", type=Path, help="Con --fuente: guarda el resultado crudo en este JSON (crawl paralelo)")
     ap.add_argument("--combinar", type=Path, help="Carpeta con partes del crawl paralelo a combinar")
@@ -296,6 +314,8 @@ def main(argv=None):
         print(f"exportadas {exportar(con, a.exportar)} promos a {a.exportar}")
     if a.reporte:
         a.reporte.write_text(reporte_md(filas, total), encoding="utf-8")
+    if a.historial and filas:
+        guardar_historial(a.historial, filas, total, activas_por_fuente(con))
     if a.falla_si_todas_fallan and filas and not any(f["estado"] == "ok" for f in filas):
         sys.exit(1)
 

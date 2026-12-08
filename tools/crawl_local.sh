@@ -32,6 +32,8 @@ if [ ! -f .venv/.instalado ] || [ requirements.txt -nt .venv/.instalado ]; then
 fi
 if [ -f .env ]; then set -a; source .env; set +a; else echo "Ojo: no hay .env (copiá .env.example y poné tus keys)"; fi
 export PYTHONUNBUFFERED=1
+# GitHub Models (gratis) como respaldo cuando se agota la cuota de Gemini: usa tu sesión de gh si no hay token en .env
+if [ -z "${GITHUB_TOKEN:-}" ] && command -v gh >/dev/null 2>&1; then export GITHUB_TOKEN="$(gh auth token 2>/dev/null || true)"; fi
 export CODITO_PAUSA_LLM="${CODITO_PAUSA_LLM:-2}" CODITO_PRESUPUESTO_SEG="${CODITO_PRESUPUESTO_SEG:-1500}"
 
 # 2) traer lo último (otro crawl o cambios de código)

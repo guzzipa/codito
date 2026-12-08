@@ -2860,5 +2860,75 @@
 "detalle": "+2 ~6 -0 (5 en gracia)"
 }
 }
+},
+{
+"fecha": "2026-12-08T19:54:03+00:00",
+"origen": "local",
+"total": 3895,
+"publicadas": {
+"aca": 14,
+"bbva": 1208,
+"brubank": 39,
+"ciudad": 38,
+"clarin365": 54,
+"clublanacion": 59,
+"cuentadni": 4,
+"galicia": 1916,
+"icbc": 3,
+"macro": 25,
+"mercadopago": 3,
+"modo": 267,
+"nacion": 72,
+"naranjax": 80,
+"osde": 24,
+"personalpay": 10,
+"sportclub": 25,
+"supervielle": 45,
+"uala": 9
+},
+"fuentes": {
+"uala": {
+"estado": "conservada",
+"antes": 9,
+"despues": 9,
+"encontradas": 0,
+"detalle": "devolvió 0 promos"
+}
+}
+},
+{
+"fecha": "2026-12-08T19:55:32+00:00",
+"origen": "local",
+"total": 3955,
+"publicadas": {
+"aca": 14,
+"bbva": 1208,
+"brubank": 39,
+"ciudad": 38,
+"clarin365": 54,
+"clublanacion": 59,
+"cuentadni": 4,
+"galicia": 1916,
+"icbc": 3,
+"macro": 85,
+"mercadopago": 3,
+"modo": 267,
+"nacion": 72,
+"naranjax": 80,
+"osde": 24,
+"personalpay": 10,
+"sportclub": 25,
+"supervielle": 45,
+"uala": 9
+},
+"fuentes": {
+"macro": {
+"estado": "ok",
+"antes": 25,
+"despues": 85,
+"encontradas": 70,
+"detalle": "+60 ~10 -0 (15 en gracia)"
+}
+}
 }
 ]

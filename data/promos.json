@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-08T19:53:46+00:00",
+ "generado": "2026-12-08T19:55:32+00:00",
  "promos": [
   {
    "id": "aca:aca-10pcdescuento-d",
@@ -115,8 +115,7 @@
    ],
    "url": "https://www.aca.org.ar/descuento-lubricantes/",
    "condiciones": "Presentar carnet de socio. Válido todos los días del año. Con cualquier modalidad de pago.",
-   "visto": "2026-12-07",
-   "_faltas": 1
+   "visto": "2026-12-07"
   },
   {
    "id": "aca:comercios-adheridos-5pcdescuento-d",
@@ -130,8 +129,7 @@
    ],
    "url": "https://www.aca.org.ar/descuento-combustibles/",
    "condiciones": "Descuento para socios ACA al presentar carnet. Válido en estaciones de servicio adheridas.",
-   "visto": "2026-12-07",
-   "_faltas": 1
+   "visto": "2026-12-07"
   },
   {
    "id": "aca:el-tronador-50pcdescuento-d",
@@ -211,8 +209,7 @@
    ],
    "url": "https://www.aca.org.ar/aca-te-cuida/",
    "condiciones": "25% de descuento en Planes Flex, Plus y Total de SportClub para socios de ACA. Válido todo el año.",
-   "visto": "2026-12-07",
-   "_faltas": 1
+   "visto": "2026-12-07"
   },
   {
    "id": "aca:sportclub-50pcdescuento-d",
@@ -270,8 +267,7 @@
    ],
    "url": "https://www.aca.org.ar/aca-te-cuida/",
    "condiciones": "50% de descuento en Plan Local en sedes adheridas (Flores, Luro, San Luis y Quilmes) para socios de ACA. Válido todo el año.",
-   "visto": "2026-12-07",
-   "_faltas": 1
+   "visto": "2026-12-07"
   },
   {
    "id": "aca:teatro-el-tronador-50pcdescuento-d",
@@ -291,8 +287,7 @@
    ],
    "url": "https://www.aca.org.ar/",
    "condiciones": "50% OFF en entradas para OTHELO, válido para socio y un acompañante.",
-   "visto": "2026-12-07",
-   "_faltas": 1
+   "visto": "2026-12-07"
   },
   {
    "id": "bbva:84055",
@@ -86217,9 +86212,28 @@
    "visto": "2026-12-08"
   },
   {
+   "id": "macro:almundo-10pcreintegro-d-macro",
+   "fuente": "macro",
+   "titulo": "Almundo Reintegro",
+   "comercio": "Almundo",
+   "rubro": "turismo",
+   "tipo": "reintegro",
+   "porcentaje": 10.0,
+   "emisores": [
+    "macro"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "acumulable": false,
+   "url": "https://www.macro.com.ar/macrobeneficios",
+   "condiciones": "Hasta 10% de reintegro con tope. General.",
+   "visto": "2026-12-08"
+  },
+  {
    "id": "macro:almundo-30pcreintegro-d-macro",
    "fuente": "macro",
-   "titulo": "Ahorro en Almundo",
+   "titulo": "Almundo Nivel 4 Selecta",
    "comercio": "Almundo",
    "rubro": "turismo",
    "tipo": "reintegro",
@@ -86231,12 +86245,12 @@
     "selecta"
    ],
    "canales": [
-    "online"
+    "presencial"
    ],
    "acumulable": false,
    "url": "https://www.macro.com.ar/macrobeneficios",
-   "condiciones": "Nivel 4 Selecta. Con tope.",
-   "visto": "2026-12-07"
+   "condiciones": "30% de reintegro Nivel 4 con tope Selecta.",
+   "visto": "2026-12-08"
   },
   {
    "id": "macro:almundo-30pcreintegro-d-macro-modo",
@@ -86262,13 +86276,147 @@
    "acumulable": false,
    "url": "https://www.macro.com.ar/beneficios?d=Any",
    "condiciones": "No acumula con otra promoción. No válido tarjeta de crédito empresa/agro. Cartera de consumo.",
-   "visto": "2026-12-07"
+   "visto": "2026-12-07",
+   "_faltas": 1
+  },
+  {
+   "id": "macro:asociacion-deportiva-francesa-15pcdescuento-d-macro",
+   "fuente": "macro",
+   "titulo": "15% de ahorro en Asociacion Deportiva Francesa",
+   "comercio": "ASOCIACION DEPORTIVA FRANCESA",
+   "rubro": "deportes",
+   "porcentaje": 15.0,
+   "emisores": [
+    "macro"
+   ],
+   "segmentos": [
+    "general"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "zonas": [
+    "buenos aires"
+   ],
+   "url": "https://www.macro.com.ar/BeneficiosEnInstituciones",
+   "visto": "2026-12-08"
+  },
+  {
+   "id": "macro:asociacion-medica-argentina-20pcdescuento-d-macro",
+   "fuente": "macro",
+   "titulo": "20% de ahorro en Asociacion Medica Argentina",
+   "comercio": "ASOCIACION MEDICA ARGENTINA",
+   "rubro": "salud_belleza",
+   "porcentaje": 20.0,
+   "emisores": [
+    "macro"
+   ],
+   "segmentos": [
+    "general"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "zonas": [
+    "buenos aires"
+   ],
+   "url": "https://www.macro.com.ar/BeneficiosEnInstituciones",
+   "visto": "2026-12-08"
+  },
+  {
+   "id": "macro:asociacion-pergamino-cultural-inglesa-15pcdescuento-d-macro",
+   "fuente": "macro",
+   "titulo": "15% de ahorro en Asociacion Pergamino Cultural Inglesa",
+   "comercio": "ASOCIACION PERGAMINO CULTURAL INGLESA",
+   "rubro": "educacion",
+   "porcentaje": 15.0,
+   "emisores": [
+    "macro"
+   ],
+   "segmentos": [
+    "general"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "zonas": [
+    "buenos aires"
+   ],
+   "url": "https://www.macro.com.ar/BeneficiosEnInstituciones",
+   "visto": "2026-12-08"
+  },
+  {
+   "id": "macro:campana-boat-club-15pcdescuento-d-macro",
+   "fuente": "macro",
+   "titulo": "15% de ahorro en Campana Boat Club",
+   "comercio": "CAMPANA BOAT CLUB",
+   "rubro": "deportes",
+   "porcentaje": 15.0,
+   "emisores": [
+    "macro"
+   ],
+   "segmentos": [
+    "general"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "zonas": [
+    "buenos aires"
+   ],
+   "url": "https://www.macro.com.ar/BeneficiosEnInstituciones",
+   "visto": "2026-12-08"
+  },
+  {
+   "id": "macro:casa-de-padua-rugby-15pcdescuento-d-macro",
+   "fuente": "macro",
+   "titulo": "15% de ahorro en Casa de Padua Rugby",
+   "comercio": "CASA DE PADUA RUGBY",
+   "rubro": "deportes",
+   "porcentaje": 15.0,
+   "emisores": [
+    "macro"
+   ],
+   "segmentos": [
+    "general"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "zonas": [
+    "buenos aires"
+   ],
+   "url": "https://www.macro.com.ar/BeneficiosEnInstituciones",
+   "visto": "2026-12-08"
+  },
+  {
+   "id": "macro:casi-20pcdescuento-d-macro",
+   "fuente": "macro",
+   "titulo": "20% de ahorro en Casi",
+   "comercio": "CASI",
+   "rubro": "deportes",
+   "porcentaje": 20.0,
+   "emisores": [
+    "macro"
+   ],
+   "segmentos": [
+    "general"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "zonas": [
+    "buenos aires"
+   ],
+   "url": "https://www.macro.com.ar/BeneficiosEnInstituciones",
+   "visto": "2026-12-08"
   },
   {
    "id": "macro:cecchini-30pcreintegro-d-macro",
    "fuente": "macro",
-   "titulo": "Ahorro en Cecchini",
+   "titulo": "Cecchini Nivel 4 Selecta",
    "comercio": "Cecchini",
+   "rubro": "gastronomia",
    "tipo": "reintegro",
    "porcentaje": 30.0,
    "emisores": [
@@ -86282,8 +86430,8 @@
    ],
    "acumulable": false,
    "url": "https://www.macro.com.ar/macrobeneficios",
-   "condiciones": "Nivel 4 Selecta. Sin tope.",
-   "visto": "2026-12-07"
+   "condiciones": "30% de reintegro Nivel 4 Sin tope Selecta.",
+   "visto": "2026-12-08"
   },
   {
    "id": "macro:cecchini-30pcreintegro-d-macro-modo",
@@ -86308,12 +86456,13 @@
    "acumulable": false,
    "url": "https://www.macro.com.ar/beneficios?d=Any",
    "condiciones": "Sin tope. No acumula con otra promoción. No válido tarjeta de crédito empresa/agro. Cartera de consumo.",
-   "visto": "2026-12-07"
+   "visto": "2026-12-07",
+   "_faltas": 1
   },
   {
    "id": "macro:ceviche-30pcreintegro-d-macro",
    "fuente": "macro",
-   "titulo": "Ahorro en Ceviche",
+   "titulo": "Ceviche Nivel 4 Selecta",
    "comercio": "Ceviche",
    "rubro": "gastronomia",
    "tipo": "reintegro",
@@ -86329,8 +86478,8 @@
    ],
    "acumulable": false,
    "url": "https://www.macro.com.ar/macrobeneficios",
-   "condiciones": "Nivel 4 Selecta. Con tope.",
-   "visto": "2026-12-07"
+   "condiciones": "30% de reintegro Nivel 4 con tope Selecta.",
+   "visto": "2026-12-08"
   },
   {
    "id": "macro:ceviche-30pcreintegro-d-macro-modo",
@@ -86355,7 +86504,664 @@
    "acumulable": false,
    "url": "https://www.macro.com.ar/beneficios?d=Any",
    "condiciones": "No acumula con otra promoción. No válido tarjeta de crédito empresa/agro. Cartera de consumo.",
-   "visto": "2026-12-07"
+   "visto": "2026-12-07",
+   "_faltas": 1
+  },
+  {
+   "id": "macro:changomas-20pcreintegro-d-macro",
+   "fuente": "macro",
+   "titulo": "ChangoMás Reintegro",
+   "comercio": "ChangoMás",
+   "rubro": "supermercados",
+   "tipo": "reintegro",
+   "porcentaje": 20.0,
+   "emisores": [
+    "macro"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "acumulable": false,
+   "url": "https://www.macro.com.ar/macrobeneficios",
+   "condiciones": "20% de reintegro Con tope. General.",
+   "visto": "2026-12-08"
+  },
+  {
+   "id": "macro:club-alianza-pescadores-e-hispano-americano-colon-15pcdescuento-d-macro",
+   "fuente": "macro",
+   "titulo": "15% de ahorro en Club Alianza Pescadores e Hispano Americano Colon",
+   "comercio": "CLUB ALIANZA PESCADORES E HISPANO AMERICANO COLON",
+   "rubro": "deportes",
+   "porcentaje": 15.0,
+   "emisores": [
+    "macro"
+   ],
+   "segmentos": [
+    "general"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "zonas": [
+    "buenos aires"
+   ],
+   "url": "https://www.macro.com.ar/BeneficiosEnInstituciones",
+   "visto": "2026-12-08"
+  },
+  {
+   "id": "macro:club-argentino-de-rugby-15pcdescuento-d-macro",
+   "fuente": "macro",
+   "titulo": "15% de ahorro en Club Argentino de Rugby",
+   "comercio": "CLUB ARGENTINO DE RUGBY",
+   "rubro": "deportes",
+   "porcentaje": 15.0,
+   "emisores": [
+    "macro"
+   ],
+   "segmentos": [
+    "general"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "zonas": [
+    "buenos aires"
+   ],
+   "url": "https://www.macro.com.ar/BeneficiosEnInstituciones",
+   "visto": "2026-12-08"
+  },
+  {
+   "id": "macro:club-atletico-mitre-15pcdescuento-d-macro",
+   "fuente": "macro",
+   "titulo": "15% de ahorro en Club Atletico Mitre",
+   "comercio": "CLUB ATLETICO MITRE",
+   "rubro": "deportes",
+   "porcentaje": 15.0,
+   "emisores": [
+    "macro"
+   ],
+   "segmentos": [
+    "general"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "zonas": [
+    "buenos aires"
+   ],
+   "url": "https://www.macro.com.ar/BeneficiosEnInstituciones",
+   "visto": "2026-12-08"
+  },
+  {
+   "id": "macro:club-blanco-y-negro-15pcdescuento-d-macro",
+   "fuente": "macro",
+   "titulo": "15% de ahorro en Club Blanco y Negro",
+   "comercio": "CLUB BLANCO Y NEGRO",
+   "rubro": "deportes",
+   "porcentaje": 15.0,
+   "emisores": [
+    "macro"
+   ],
+   "segmentos": [
+    "general"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "zonas": [
+    "buenos aires"
+   ],
+   "url": "https://www.macro.com.ar/BeneficiosEnInstituciones",
+   "visto": "2026-12-08"
+  },
+  {
+   "id": "macro:club-ciudad-de-campana-15pcdescuento-d-macro",
+   "fuente": "macro",
+   "titulo": "15% de ahorro en Club Ciudad de Campana",
+   "comercio": "CLUB CIUDAD DE CAMPANA",
+   "rubro": "deportes",
+   "porcentaje": 15.0,
+   "emisores": [
+    "macro"
+   ],
+   "segmentos": [
+    "general"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "zonas": [
+    "buenos aires"
+   ],
+   "url": "https://www.macro.com.ar/BeneficiosEnInstituciones",
+   "visto": "2026-12-08"
+  },
+  {
+   "id": "macro:club-comunicaciones-15pcdescuento-d-macro",
+   "fuente": "macro",
+   "titulo": "15% de ahorro en Club Comunicaciones",
+   "comercio": "CLUB COMUNICACIONES",
+   "rubro": "deportes",
+   "porcentaje": 15.0,
+   "emisores": [
+    "macro"
+   ],
+   "segmentos": [
+    "general"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "zonas": [
+    "buenos aires"
+   ],
+   "url": "https://www.macro.com.ar/BeneficiosEnInstituciones",
+   "visto": "2026-12-08"
+  },
+  {
+   "id": "macro:club-comunicaciones-pergamino-15pcdescuento-d-macro",
+   "fuente": "macro",
+   "titulo": "15% de ahorro en Club Comunicaciones Pergamino",
+   "comercio": "CLUB COMUNICACIONES PERGAMINO",
+   "rubro": "deportes",
+   "porcentaje": 15.0,
+   "emisores": [
+    "macro"
+   ],
+   "segmentos": [
+    "general"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "zonas": [
+    "buenos aires"
+   ],
+   "url": "https://www.macro.com.ar/BeneficiosEnInstituciones",
+   "visto": "2026-12-08"
+  },
+  {
+   "id": "macro:club-de-pesca-y-nautica-las-barrancas-15pcdescuento-d-macro",
+   "fuente": "macro",
+   "titulo": "15% de ahorro en Club de Pesca y Nautica Las Barrancas",
+   "comercio": "CLUB DE PESCA Y NAUTICA LAS BARRANCAS",
+   "rubro": "deportes",
+   "porcentaje": 15.0,
+   "emisores": [
+    "macro"
+   ],
+   "segmentos": [
+    "general"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "zonas": [
+    "buenos aires"
+   ],
+   "url": "https://www.macro.com.ar/BeneficiosEnInstituciones",
+   "visto": "2026-12-08"
+  },
+  {
+   "id": "macro:club-de-regatas-san-nicolas-15pcdescuento-d-macro",
+   "fuente": "macro",
+   "titulo": "15% de ahorro en Club de Regatas San Nicolas",
+   "comercio": "CLUB DE REGATAS SAN NICOLAS",
+   "rubro": "deportes",
+   "porcentaje": 15.0,
+   "emisores": [
+    "macro"
+   ],
+   "segmentos": [
+    "general"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "zonas": [
+    "buenos aires"
+   ],
+   "url": "https://www.macro.com.ar/BeneficiosEnInstituciones",
+   "visto": "2026-12-08"
+  },
+  {
+   "id": "macro:club-de-rugby-pueyrredon-15pcdescuento-d-macro",
+   "fuente": "macro",
+   "titulo": "15% de ahorro en Club de Rugby Pueyrredon",
+   "comercio": "CLUB DE RUGBY PUEYRREDON",
+   "rubro": "deportes",
+   "porcentaje": 15.0,
+   "emisores": [
+    "macro"
+   ],
+   "segmentos": [
+    "general"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "zonas": [
+    "buenos aires"
+   ],
+   "url": "https://www.macro.com.ar/BeneficiosEnInstituciones",
+   "visto": "2026-12-08"
+  },
+  {
+   "id": "macro:club-empleados-de-telpin-asociacion-civil-15pcdescuento-d-macro",
+   "fuente": "macro",
+   "titulo": "15% de ahorro en Club Empleados de Telpin Asociacion Civil",
+   "comercio": "CLUB EMPLEADOS DE TELPIN ASOCIACION CIVIL",
+   "rubro": "deportes",
+   "porcentaje": 15.0,
+   "emisores": [
+    "macro"
+   ],
+   "segmentos": [
+    "general"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "zonas": [
+    "buenos aires"
+   ],
+   "url": "https://www.macro.com.ar/BeneficiosEnInstituciones",
+   "visto": "2026-12-08"
+  },
+  {
+   "id": "macro:club-los-miuras-15pcdescuento-d-macro",
+   "fuente": "macro",
+   "titulo": "15% de ahorro en Club Los Miuras",
+   "comercio": "CLUB LOS MIURAS",
+   "rubro": "deportes",
+   "porcentaje": 15.0,
+   "emisores": [
+    "macro"
+   ],
+   "segmentos": [
+    "general"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "zonas": [
+    "buenos aires"
+   ],
+   "url": "https://www.macro.com.ar/BeneficiosEnInstituciones",
+   "visto": "2026-12-08"
+  },
+  {
+   "id": "macro:club-manuel-belgrano-15pcdescuento-d-macro",
+   "fuente": "macro",
+   "titulo": "15% de ahorro en Club Manuel Belgrano",
+   "comercio": "CLUB MANUEL BELGRANO",
+   "rubro": "deportes",
+   "porcentaje": 15.0,
+   "emisores": [
+    "macro"
+   ],
+   "segmentos": [
+    "general"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "zonas": [
+    "buenos aires"
+   ],
+   "url": "https://www.macro.com.ar/BeneficiosEnInstituciones",
+   "visto": "2026-12-08"
+  },
+  {
+   "id": "macro:club-mar-del-plata-acantilados-15pcdescuento-d-macro",
+   "fuente": "macro",
+   "titulo": "15% de ahorro en Club Mar del Plata Acantilados",
+   "comercio": "CLUB MAR DEL PLATA ACANTILADOS",
+   "rubro": "deportes",
+   "porcentaje": 15.0,
+   "emisores": [
+    "macro"
+   ],
+   "segmentos": [
+    "general"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "zonas": [
+    "buenos aires"
+   ],
+   "url": "https://www.macro.com.ar/BeneficiosEnInstituciones",
+   "visto": "2026-12-08"
+  },
+  {
+   "id": "macro:club-nautico-de-san-isidro-15pcdescuento-d-macro",
+   "fuente": "macro",
+   "titulo": "15% de ahorro en Club Nautico de San Isidro",
+   "comercio": "CLUB NAUTICO DE SAN ISIDRO",
+   "rubro": "deportes",
+   "porcentaje": 15.0,
+   "emisores": [
+    "macro"
+   ],
+   "segmentos": [
+    "general"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "zonas": [
+    "buenos aires"
+   ],
+   "url": "https://www.macro.com.ar/BeneficiosEnInstituciones",
+   "visto": "2026-12-08"
+  },
+  {
+   "id": "macro:club-nautico-mar-del-plata-15pcdescuento-d-macro",
+   "fuente": "macro",
+   "titulo": "15% de ahorro en Club Nautico Mar del Plata",
+   "comercio": "CLUB NAUTICO MAR DEL PLATA",
+   "rubro": "deportes",
+   "porcentaje": 15.0,
+   "emisores": [
+    "macro"
+   ],
+   "segmentos": [
+    "general"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "zonas": [
+    "buenos aires"
+   ],
+   "url": "https://www.macro.com.ar/BeneficiosEnInstituciones",
+   "visto": "2026-12-08"
+  },
+  {
+   "id": "macro:club-nautico-san-pedro-15pcdescuento-d-macro",
+   "fuente": "macro",
+   "titulo": "15% de ahorro en Club Nautico San Pedro",
+   "comercio": "CLUB NAUTICO SAN PEDRO",
+   "rubro": "deportes",
+   "porcentaje": 15.0,
+   "emisores": [
+    "macro"
+   ],
+   "segmentos": [
+    "general"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "zonas": [
+    "buenos aires"
+   ],
+   "url": "https://www.macro.com.ar/BeneficiosEnInstituciones",
+   "visto": "2026-12-08"
+  },
+  {
+   "id": "macro:club-nautico-zarate-15pcdescuento-d-macro",
+   "fuente": "macro",
+   "titulo": "15% de ahorro en Club Nautico Zarate",
+   "comercio": "CLUB NAUTICO ZARATE",
+   "rubro": "deportes",
+   "porcentaje": 15.0,
+   "emisores": [
+    "macro"
+   ],
+   "segmentos": [
+    "general"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "zonas": [
+    "buenos aires"
+   ],
+   "url": "https://www.macro.com.ar/BeneficiosEnInstituciones",
+   "visto": "2026-12-08"
+  },
+  {
+   "id": "macro:club-pucara-15pcdescuento-d-macro",
+   "fuente": "macro",
+   "titulo": "15% de ahorro en Club Pucara",
+   "comercio": "CLUB PUCARA",
+   "rubro": "deportes",
+   "porcentaje": 15.0,
+   "emisores": [
+    "macro"
+   ],
+   "segmentos": [
+    "general"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "zonas": [
+    "buenos aires"
+   ],
+   "url": "https://www.macro.com.ar/BeneficiosEnInstituciones",
+   "visto": "2026-12-08"
+  },
+  {
+   "id": "macro:club-regatas-chascomus-15pcdescuento-d-macro",
+   "fuente": "macro",
+   "titulo": "15% de ahorro en Club Regatas Chascomus",
+   "comercio": "CLUB REGATAS CHASCOMUS",
+   "rubro": "deportes",
+   "porcentaje": 15.0,
+   "emisores": [
+    "macro"
+   ],
+   "segmentos": [
+    "general"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "zonas": [
+    "buenos aires"
+   ],
+   "url": "https://www.macro.com.ar/BeneficiosEnInstituciones",
+   "visto": "2026-12-08"
+  },
+  {
+   "id": "macro:club-sirio-libanes-15pcdescuento-d-macro",
+   "fuente": "macro",
+   "titulo": "15% de ahorro en Club Sirio Libanes",
+   "comercio": "CLUB SIRIO LIBANES",
+   "rubro": "deportes",
+   "porcentaje": 15.0,
+   "emisores": [
+    "macro"
+   ],
+   "segmentos": [
+    "general"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "zonas": [
+    "buenos aires"
+   ],
+   "url": "https://www.macro.com.ar/BeneficiosEnInstituciones",
+   "visto": "2026-12-08"
+  },
+  {
+   "id": "macro:club-social-y-deportivo-el-retiro-15pcdescuento-d-macro",
+   "fuente": "macro",
+   "titulo": "15% de ahorro en Club Social y Deportivo El Retiro",
+   "comercio": "CLUB SOCIAL Y DEPORTIVO EL RETIRO",
+   "rubro": "deportes",
+   "porcentaje": 15.0,
+   "emisores": [
+    "macro"
+   ],
+   "segmentos": [
+    "general"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "zonas": [
+    "buenos aires"
+   ],
+   "url": "https://www.macro.com.ar/BeneficiosEnInstituciones",
+   "visto": "2026-12-08"
+  },
+  {
+   "id": "macro:club-villa-mitre-15pcdescuento-d-macro",
+   "fuente": "macro",
+   "titulo": "15% de ahorro en Club Villa Mitre",
+   "comercio": "CLUB VILLA MITRE",
+   "rubro": "deportes",
+   "porcentaje": 15.0,
+   "emisores": [
+    "macro"
+   ],
+   "segmentos": [
+    "general"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "zonas": [
+    "buenos aires"
+   ],
+   "url": "https://www.macro.com.ar/BeneficiosEnInstituciones",
+   "visto": "2026-12-08"
+  },
+  {
+   "id": "macro:colegio-de-abogados-de-necochea-15pcdescuento-d-macro",
+   "fuente": "macro",
+   "titulo": "15% de ahorro en Colegio de Abogados de Necochea",
+   "comercio": "COLEGIO DE ABOGADOS DE NECOCHEA",
+   "porcentaje": 15.0,
+   "emisores": [
+    "macro"
+   ],
+   "segmentos": [
+    "general"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "zonas": [
+    "buenos aires"
+   ],
+   "url": "https://www.macro.com.ar/BeneficiosEnInstituciones",
+   "visto": "2026-12-08"
+  },
+  {
+   "id": "macro:colegio-de-abogados-de-san-isidro-p6ccuotas-d-macro",
+   "fuente": "macro",
+   "titulo": "6 cuotas sin interés en Colegio de Abogados de San Isidro",
+   "comercio": "COLEGIO DE ABOGADOS DE SAN ISIDRO",
+   "tipo": "cuotas",
+   "cuotas_sin_interes": 6,
+   "emisores": [
+    "macro"
+   ],
+   "segmentos": [
+    "general"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "zonas": [
+    "buenos aires"
+   ],
+   "url": "https://www.macro.com.ar/BeneficiosEnInstituciones",
+   "visto": "2026-12-08"
+  },
+  {
+   "id": "macro:colegio-del-huerto-pergamino-15pcdescuento-d-macro",
+   "fuente": "macro",
+   "titulo": "15% de ahorro en Colegio Del Huerto Pergamino",
+   "comercio": "COLEGIO DEL HUERTO PERGAMINO",
+   "rubro": "educacion",
+   "porcentaje": 15.0,
+   "emisores": [
+    "macro"
+   ],
+   "segmentos": [
+    "general"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "zonas": [
+    "buenos aires"
+   ],
+   "url": "https://www.macro.com.ar/BeneficiosEnInstituciones",
+   "visto": "2026-12-08"
+  },
+  {
+   "id": "macro:colegio-modelo-marmol-15pcdescuento-d-macro",
+   "fuente": "macro",
+   "titulo": "15% de ahorro en Colegio Modelo Marmol",
+   "comercio": "COLEGIO MODELO MARMOL",
+   "rubro": "educacion",
+   "porcentaje": 15.0,
+   "emisores": [
+    "macro"
+   ],
+   "segmentos": [
+    "general"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "zonas": [
+    "buenos aires"
+   ],
+   "url": "https://www.macro.com.ar/BeneficiosEnInstituciones",
+   "visto": "2026-12-08"
+  },
+  {
+   "id": "macro:colegio-san-patricio-15pcdescuento-d-macro",
+   "fuente": "macro",
+   "titulo": "15% de ahorro en Colegio San Patricio",
+   "comercio": "COLEGIO SAN PATRICIO",
+   "rubro": "educacion",
+   "porcentaje": 15.0,
+   "emisores": [
+    "macro"
+   ],
+   "segmentos": [
+    "general"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "zonas": [
+    "buenos aires"
+   ],
+   "url": "https://www.macro.com.ar/BeneficiosEnInstituciones",
+   "visto": "2026-12-08"
+  },
+  {
+   "id": "macro:colegio-santos-unidos-15pcdescuento-d-macro",
+   "fuente": "macro",
+   "titulo": "15% de ahorro en Colegio Santos Unidos",
+   "comercio": "COLEGIO SANTOS UNIDOS",
+   "rubro": "educacion",
+   "porcentaje": 15.0,
+   "emisores": [
+    "macro"
+   ],
+   "segmentos": [
+    "general"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "zonas": [
+    "buenos aires"
+   ],
+   "url": "https://www.macro.com.ar/BeneficiosEnInstituciones",
+   "visto": "2026-12-08"
   },
   {
    "id": "macro:comercios-adheridos-20p12cdescuento-d-macro",
@@ -86385,12 +87191,13 @@
    "acumulable": false,
    "url": "https://www.macro.com.ar/personas/viumi",
    "condiciones": "20% de ahorro y hasta 12 cuotas sin interés en rubros seleccionados con Tarjetas de Crédito Visa Macro a través de viüMi. Tope $20.000 por cuenta por mes. No acumulable.",
-   "visto": "2026-12-07"
+   "visto": "2026-12-07",
+   "_faltas": 1
   },
   {
    "id": "macro:comercios-adheridos-20pcdescuento-d-macro",
    "fuente": "macro",
-   "titulo": "Ahorro en colectivo y subte",
+   "titulo": "Ahorro en transporte",
    "comercio": "Comercios adheridos",
    "rubro": "transporte",
    "porcentaje": 20.0,
@@ -86409,9 +87216,10 @@
    "canales": [
     "presencial"
    ],
+   "acumulable": false,
    "url": "https://www.macro.com.ar/macrobeneficios",
-   "condiciones": "Pagando con tu celular sin contacto con tus Tarjetas de Débito Visa Macro Selecta.",
-   "visto": "2026-12-07"
+   "condiciones": "Viajá en colectivo y subte pagando con tu celular sin contacto con tus Tarjetas de Débito Visa Macro Selecta.",
+   "visto": "2026-12-08"
   },
   {
    "id": "macro:comercios-adheridos-20pcdescuento-d-macro-modo",
@@ -86434,7 +87242,8 @@
    ],
    "url": "https://www.macro.com.ar/personas/seguros/otros-productos/cuenta-para-menores",
    "condiciones": "QR Transporte, tope $10.000 por mes. Pagando con la App Macro.",
-   "visto": "2026-12-07"
+   "visto": "2026-12-07",
+   "_faltas": 1
   },
   {
    "id": "macro:comercios-adheridos-20pcdescuento-d0123456-macro",
@@ -86470,26 +87279,31 @@
    "acumulable": false,
    "url": "https://www.macro.com.ar/macrobeneficios",
    "condiciones": "Todos los días pagando con celular sin contacto con Tarjetas de Débito Visa Macro Selecta.",
-   "visto": "2026-12-07"
+   "visto": "2026-12-07",
+   "_faltas": 1
   },
   {
    "id": "macro:comercios-adheridos-30pcdescuento-d-macro",
    "fuente": "macro",
-   "titulo": "Ahorro en Supermercados",
+   "titulo": "Supermercados Ahorro",
    "comercio": "Comercios adheridos",
    "rubro": "supermercados",
    "porcentaje": 30.0,
    "emisores": [
     "macro"
    ],
-   "url": "https://www.macro.com.ar/",
-   "condiciones": "Hasta 30% de ahorro en supermercados.",
-   "visto": "2026-12-07"
+   "canales": [
+    "presencial"
+   ],
+   "acumulable": false,
+   "url": "https://www.macro.com.ar/macrobeneficios",
+   "condiciones": "Hasta 30% de ahorro en Supermercados.",
+   "visto": "2026-12-08"
   },
   {
    "id": "macro:comercios-adheridos-35pcdescuento-d1-macro",
    "fuente": "macro",
-   "titulo": "Ahorro los días martes",
+   "titulo": "Ahorro general",
    "comercio": "Comercios adheridos",
    "porcentaje": 35.0,
    "dias": [
@@ -86497,8 +87311,12 @@
    ],
    "vigencia_hasta": "2026-12-31",
    "tope_monto": 10000.0,
+   "tope_periodo": "vigencia",
    "emisores": [
     "macro"
+   ],
+   "tipos_tarjeta": [
+    "debito"
    ],
    "segmentos": [
     "adolescente"
@@ -86508,8 +87326,8 @@
     "online"
    ],
    "url": "https://www.macro.com.ar/personas/seguros/otros-productos/cuenta-para-menores",
-   "condiciones": "Tope: $10,000. Pagando con App Macro.",
-   "visto": "2026-12-07"
+   "condiciones": "Tope: $10,000. Pagando con la App Macro.",
+   "visto": "2026-12-08"
   },
   {
    "id": "macro:comercios-adheridos-35pcdescuento-d1-macro-modo",
@@ -86533,7 +87351,8 @@
    ],
    "url": "https://www.macro.com.ar/personas/seguros/otros-productos/cuenta-para-menores",
    "condiciones": "Tope: $10,000. Pagando con App Macro.",
-   "visto": "2026-12-07"
+   "visto": "2026-12-07",
+   "_faltas": 1
   },
   {
    "id": "macro:comercios-adheridos-50pcdescuento-d-app-macro-macro",
@@ -86558,7 +87377,32 @@
    ],
    "url": "https://www.macro.com.ar/personas/seguros/otros-productos/cuenta-para-menores",
    "condiciones": "En pases mensuales, desde App Macro.",
-   "visto": "2026-12-07"
+   "visto": "2026-12-07",
+   "_faltas": 1
+  },
+  {
+   "id": "macro:comercios-adheridos-50pcdescuento-d-macro",
+   "fuente": "macro",
+   "titulo": "Ahorro en pases mensuales",
+   "comercio": "Comercios adheridos",
+   "rubro": "transporte",
+   "porcentaje": 50.0,
+   "vigencia_hasta": "2026-12-31",
+   "emisores": [
+    "macro"
+   ],
+   "tipos_tarjeta": [
+    "debito"
+   ],
+   "segmentos": [
+    "adolescente"
+   ],
+   "canales": [
+    "online"
+   ],
+   "url": "https://www.macro.com.ar/personas/seguros/otros-productos/cuenta-para-menores",
+   "condiciones": "En pases mensuales, desde App.",
+   "visto": "2026-12-08"
   },
   {
    "id": "macro:comercios-adheridos-50pcdescuento-d-macro-modo",
@@ -86579,7 +87423,8 @@
    ],
    "url": "https://www.macro.com.ar/personas/seguros/otros-productos/cuenta-para-menores",
    "condiciones": "En pases mensuales, desde App.",
-   "visto": "2026-12-07"
+   "visto": "2026-12-07",
+   "_faltas": 1
   },
   {
    "id": "macro:comercios-adheridos-p12ccuotas-d-macro",
@@ -86608,7 +87453,8 @@
    "acumulable": false,
    "url": "https://www.macro.com.ar/personas/viumi",
    "condiciones": "9 y 12 cuotas sin interés con tarjetas de crédito Visa, Mastercard y American Express de Banco Macro a través de viüMi. Rubro excluido: Viaje y Turismo.",
-   "visto": "2026-12-07"
+   "visto": "2026-12-07",
+   "_faltas": 1
   },
   {
    "id": "macro:comercios-adheridos-p6ccuotas-d-macro",
@@ -86623,7 +87469,8 @@
    ],
    "url": "https://www.macro.com.ar/",
    "condiciones": "Hasta 6 cuotas sin interés en combustible.",
-   "visto": "2026-12-07"
+   "visto": "2026-12-07",
+   "_faltas": 1
   },
   {
    "id": "macro:comercios-adheridos-p6ccuotas-d0123456-macro",
@@ -86661,12 +87508,236 @@
    "acumulable": false,
    "url": "https://www.macro.com.ar/personas/viumi",
    "condiciones": "3 y 6 cuotas sin interés todos los días con tarjetas de crédito Visa, Mastercard y American Express de Banco Macro a través de viüMi. Rubro excluido: Viaje y Turismo.",
-   "visto": "2026-12-07"
+   "visto": "2026-12-07",
+   "_faltas": 1
+  },
+  {
+   "id": "macro:congregacion-del-verbo-divino-15pcdescuento-d-macro",
+   "fuente": "macro",
+   "titulo": "15% de ahorro en Congregacion Del Verbo Divino",
+   "comercio": "CONGREGACION DEL VERBO DIVINO",
+   "rubro": "educacion",
+   "porcentaje": 15.0,
+   "emisores": [
+    "macro"
+   ],
+   "segmentos": [
+    "general"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "zonas": [
+    "buenos aires"
+   ],
+   "url": "https://www.macro.com.ar/BeneficiosEnInstituciones",
+   "visto": "2026-12-08"
+  },
+  {
+   "id": "macro:coop-de-trabajo-distribuidora-popular-20pcreintegro-d-macro",
+   "fuente": "macro",
+   "titulo": "Coop de Trabajo Distribuidora Popular Reintegro",
+   "comercio": "Coop de Trabajo Distribuidora Popular",
+   "rubro": "supermercados",
+   "tipo": "reintegro",
+   "porcentaje": 20.0,
+   "emisores": [
+    "macro"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "acumulable": false,
+   "url": "https://www.macro.com.ar/macrobeneficios",
+   "condiciones": "20% de reintegro Con tope. General.",
+   "visto": "2026-12-08"
+  },
+  {
+   "id": "macro:coronel-suarez-rugby-club-15pcdescuento-d-macro",
+   "fuente": "macro",
+   "titulo": "15% de ahorro en Coronel Suarez Rugby Club",
+   "comercio": "CORONEL SUAREZ RUGBY CLUB",
+   "rubro": "deportes",
+   "porcentaje": 15.0,
+   "emisores": [
+    "macro"
+   ],
+   "segmentos": [
+    "general"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "zonas": [
+    "buenos aires"
+   ],
+   "url": "https://www.macro.com.ar/BeneficiosEnInstituciones",
+   "visto": "2026-12-08"
+  },
+  {
+   "id": "macro:coto-25pcreintegro-d-macro",
+   "fuente": "macro",
+   "titulo": "COTO Reintegro",
+   "comercio": "COTO",
+   "rubro": "supermercados",
+   "tipo": "reintegro",
+   "porcentaje": 25.0,
+   "emisores": [
+    "macro"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "acumulable": false,
+   "url": "https://www.macro.com.ar/macrobeneficios",
+   "condiciones": "25% de reintegro Sin tope. General.",
+   "visto": "2026-12-08"
+  },
+  {
+   "id": "macro:crecer-15pcdescuento-d-macro",
+   "fuente": "macro",
+   "titulo": "15% de ahorro en Crecer",
+   "comercio": "CRECER",
+   "rubro": "educacion",
+   "porcentaje": 15.0,
+   "emisores": [
+    "macro"
+   ],
+   "segmentos": [
+    "general"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "zonas": [
+    "buenos aires"
+   ],
+   "url": "https://www.macro.com.ar/BeneficiosEnInstituciones",
+   "visto": "2026-12-08"
+  },
+  {
+   "id": "macro:curupayti-15pcdescuento-d-macro",
+   "fuente": "macro",
+   "titulo": "15% de ahorro en Curupayti",
+   "comercio": "CURUPAYTI",
+   "rubro": "deportes",
+   "porcentaje": 15.0,
+   "emisores": [
+    "macro"
+   ],
+   "segmentos": [
+    "general"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "zonas": [
+    "buenos aires"
+   ],
+   "url": "https://www.macro.com.ar/BeneficiosEnInstituciones",
+   "visto": "2026-12-08"
+  },
+  {
+   "id": "macro:daplim-srl-15pcdescuento-d-macro",
+   "fuente": "macro",
+   "titulo": "15% de ahorro en Daplim Srl",
+   "comercio": "DAPLIM SRL",
+   "porcentaje": 15.0,
+   "emisores": [
+    "macro"
+   ],
+   "segmentos": [
+    "general"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "zonas": [
+    "buenos aires"
+   ],
+   "url": "https://www.macro.com.ar/BeneficiosEnInstituciones",
+   "visto": "2026-12-08"
+  },
+  {
+   "id": "macro:dia-20pcreintegro-d-macro",
+   "fuente": "macro",
+   "titulo": "DIA Reintegro",
+   "comercio": "DIA",
+   "rubro": "supermercados",
+   "tipo": "reintegro",
+   "porcentaje": 20.0,
+   "emisores": [
+    "macro"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "acumulable": false,
+   "url": "https://www.macro.com.ar/macrobeneficios",
+   "condiciones": "20% de reintegro Con tope. General.",
+   "visto": "2026-12-08"
+  },
+  {
+   "id": "macro:diarco-barrio-20pcreintegro-d-macro",
+   "fuente": "macro",
+   "titulo": "Diarco Barrio Reintegro",
+   "comercio": "Diarco Barrio",
+   "rubro": "supermercados",
+   "tipo": "reintegro",
+   "porcentaje": 20.0,
+   "emisores": [
+    "macro"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "acumulable": false,
+   "url": "https://www.macro.com.ar/macrobeneficios",
+   "condiciones": "20% de reintegro Sin tope. General.",
+   "visto": "2026-12-08"
+  },
+  {
+   "id": "macro:el-tunel-20pcreintegro-d-macro",
+   "fuente": "macro",
+   "titulo": "El Tunel Reintegro",
+   "comercio": "El Tunel",
+   "rubro": "supermercados",
+   "tipo": "reintegro",
+   "porcentaje": 20.0,
+   "emisores": [
+    "macro"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "acumulable": false,
+   "url": "https://www.macro.com.ar/macrobeneficios",
+   "condiciones": "20% de reintegro Con tope. General.",
+   "visto": "2026-12-08"
+  },
+  {
+   "id": "macro:farmacias-del-puente-15pcreintegro-d-macro",
+   "fuente": "macro",
+   "titulo": "Farmacias del Puente Reintegro",
+   "comercio": "Farmacias del Puente",
+   "rubro": "farmacias",
+   "tipo": "reintegro",
+   "porcentaje": 15.0,
+   "emisores": [
+    "macro"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "acumulable": false,
+   "url": "https://www.macro.com.ar/macrobeneficios",
+   "condiciones": "15% de reintegro Con tope. General.",
+   "visto": "2026-12-08"
   },
   {
    "id": "macro:grupo-sport-78-30pcreintegro-d-macro",
    "fuente": "macro",
-   "titulo": "Ahorro en Grupo Sport 78",
+   "titulo": "Grupo Sport 78 Nivel 4 Selecta",
    "comercio": "Grupo Sport 78",
    "rubro": "deportes",
    "tipo": "reintegro",
@@ -86682,8 +87753,8 @@
    ],
    "acumulable": false,
    "url": "https://www.macro.com.ar/macrobeneficios",
-   "condiciones": "Nivel 4 Selecta. Sin tope.",
-   "visto": "2026-12-07"
+   "condiciones": "30% de reintegro Nivel 4 Sin tope Selecta.",
+   "visto": "2026-12-08"
   },
   {
    "id": "macro:grupo-sport-78-30pcreintegro-d-macro-modo",
@@ -86708,13 +87779,186 @@
    "acumulable": false,
    "url": "https://www.macro.com.ar/beneficios?d=Any",
    "condiciones": "Sin tope. No acumula con otra promoción. No válido tarjeta de crédito empresa/agro. Cartera de consumo.",
-   "visto": "2026-12-07"
+   "visto": "2026-12-07",
+   "_faltas": 1
+  },
+  {
+   "id": "macro:hipertehuelche-20pcreintegro-d-macro",
+   "fuente": "macro",
+   "titulo": "Hipertehuelche Reintegro",
+   "comercio": "Hipertehuelche",
+   "rubro": "hogar",
+   "tipo": "reintegro",
+   "porcentaje": 20.0,
+   "emisores": [
+    "macro"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "acumulable": false,
+   "url": "https://www.macro.com.ar/macrobeneficios",
+   "condiciones": "20% de reintegro Con tope. General.",
+   "visto": "2026-12-08"
+  },
+  {
+   "id": "macro:lacteos-el-milagro-20pcreintegro-d-macro",
+   "fuente": "macro",
+   "titulo": "Lacteos El Milagro Reintegro",
+   "comercio": "Lacteos El Milagro",
+   "rubro": "supermercados",
+   "tipo": "reintegro",
+   "porcentaje": 20.0,
+   "emisores": [
+    "macro"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "acumulable": false,
+   "url": "https://www.macro.com.ar/macrobeneficios",
+   "condiciones": "20% de reintegro Con tope. General.",
+   "visto": "2026-12-08"
+  },
+  {
+   "id": "macro:masgo-20pcreintegro-d-macro",
+   "fuente": "macro",
+   "titulo": "MasGo Reintegro",
+   "comercio": "MasGo",
+   "rubro": "mascotas",
+   "tipo": "reintegro",
+   "porcentaje": 20.0,
+   "emisores": [
+    "macro"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "acumulable": false,
+   "url": "https://www.macro.com.ar/macrobeneficios",
+   "condiciones": "20% de reintegro Con tope. General.",
+   "visto": "2026-12-08"
+  },
+  {
+   "id": "macro:mizuno-20pcreintegro-d-macro",
+   "fuente": "macro",
+   "titulo": "Mizuno Reintegro",
+   "comercio": "Mizuno",
+   "rubro": "deportes",
+   "tipo": "reintegro",
+   "porcentaje": 20.0,
+   "emisores": [
+    "macro"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "acumulable": false,
+   "url": "https://www.macro.com.ar/macrobeneficios",
+   "condiciones": "20% de reintegro Con tope. General.",
+   "visto": "2026-12-08"
+  },
+  {
+   "id": "macro:openfarma-15pcreintegro-d-macro",
+   "fuente": "macro",
+   "titulo": "Openfarma Reintegro",
+   "comercio": "Openfarma",
+   "rubro": "farmacias",
+   "tipo": "reintegro",
+   "porcentaje": 15.0,
+   "emisores": [
+    "macro"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "acumulable": false,
+   "url": "https://www.macro.com.ar/macrobeneficios",
+   "condiciones": "15% de reintegro Con tope. General.",
+   "visto": "2026-12-08"
+  },
+  {
+   "id": "macro:perfumeria-raffe-10pcreintegro-d-macro",
+   "fuente": "macro",
+   "titulo": "Perfumería Raffe Reintegro",
+   "comercio": "Perfumería Raffe",
+   "rubro": "salud_belleza",
+   "tipo": "reintegro",
+   "porcentaje": 10.0,
+   "emisores": [
+    "macro"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "acumulable": false,
+   "url": "https://www.macro.com.ar/macrobeneficios",
+   "condiciones": "10% de reintegro Con tope. General.",
+   "visto": "2026-12-08"
+  },
+  {
+   "id": "macro:simplicity-10pcreintegro-d-macro",
+   "fuente": "macro",
+   "titulo": "Simplicity Reintegro",
+   "comercio": "Simplicity",
+   "rubro": "farmacias",
+   "tipo": "reintegro",
+   "porcentaje": 10.0,
+   "emisores": [
+    "macro"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "acumulable": false,
+   "url": "https://www.macro.com.ar/macrobeneficios",
+   "condiciones": "10% de reintegro Con tope. General.",
+   "visto": "2026-12-08"
+  },
+  {
+   "id": "macro:supermercados-isis-20pcreintegro-d-macro",
+   "fuente": "macro",
+   "titulo": "Supermercados ISIS Reintegro",
+   "comercio": "Supermercados ISIS",
+   "rubro": "supermercados",
+   "tipo": "reintegro",
+   "porcentaje": 20.0,
+   "emisores": [
+    "macro"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "acumulable": false,
+   "url": "https://www.macro.com.ar/macrobeneficios",
+   "condiciones": "20% de reintegro Con tope. General.",
+   "visto": "2026-12-08"
+  },
+  {
+   "id": "macro:supermercados-todo-20pcreintegro-d-macro",
+   "fuente": "macro",
+   "titulo": "Supermercados TODO Reintegro",
+   "comercio": "Supermercados TODO",
+   "rubro": "supermercados",
+   "tipo": "reintegro",
+   "porcentaje": 20.0,
+   "emisores": [
+    "macro"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "acumulable": false,
+   "url": "https://www.macro.com.ar/macrobeneficios",
+   "condiciones": "20% de reintegro Con tope. General.",
+   "visto": "2026-12-08"
   },
   {
    "id": "macro:tiendamacro-30pcreintegro-d-macro",
    "fuente": "macro",
-   "titulo": "Ahorro en tiendaMacro",
+   "titulo": "tiendaMacro Nivel 4 Selecta",
    "comercio": "tiendaMacro",
+   "rubro": "electro",
    "tipo": "reintegro",
    "porcentaje": 30.0,
    "emisores": [
@@ -86728,8 +87972,46 @@
    ],
    "acumulable": false,
    "url": "https://www.macro.com.ar/macrobeneficios",
-   "condiciones": "Nivel 4 Selecta. Con tope.",
-   "visto": "2026-12-07"
+   "condiciones": "30% de reintegro Nivel 4 con tope Selecta.",
+   "visto": "2026-12-08"
+  },
+  {
+   "id": "macro:top-farma-y-mi-farma-30pcreintegro-d-macro",
+   "fuente": "macro",
+   "titulo": "Top Farma y Mi Farma Reintegro",
+   "comercio": "Top Farma y Mi Farma",
+   "rubro": "farmacias",
+   "tipo": "reintegro",
+   "porcentaje": 30.0,
+   "emisores": [
+    "macro"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "acumulable": false,
+   "url": "https://www.macro.com.ar/macrobeneficios",
+   "condiciones": "30% de reintegro Con tope. General.",
+   "visto": "2026-12-08"
+  },
+  {
+   "id": "macro:under-armour-20pcreintegro-d-macro",
+   "fuente": "macro",
+   "titulo": "Under Armour Reintegro",
+   "comercio": "Under Armour",
+   "rubro": "indumentaria",
+   "tipo": "reintegro",
+   "porcentaje": 20.0,
+   "emisores": [
+    "macro"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "acumulable": false,
+   "url": "https://www.macro.com.ar/macrobeneficios",
+   "condiciones": "20% de reintegro Con tope. General.",
+   "visto": "2026-12-08"
   },
   {
    "id": "macro:ypf-30pcdescuento-d2-macro",
@@ -86756,7 +88038,8 @@
    "acumulable": false,
    "url": "https://www.macro.com.ar/macrobeneficios",
    "condiciones": "Cartera de consumo. Miércoles con Tarjeta de Crédito Visa Macro. No acumula con otra promoción.",
-   "visto": "2026-12-07"
+   "visto": "2026-12-07",
+   "_faltas": 1
   },
   {
    "id": "macro:ypf-30pcdescuento-d3-macro",
@@ -86780,14 +88063,15 @@
    "canales": [
     "presencial"
    ],
+   "acumulable": false,
    "url": "https://www.macro.com.ar/macrobeneficios",
-   "condiciones": "Cargá combustible los miércoles con tu Tarjeta de Crédito Visa Macro.",
-   "visto": "2026-12-07"
+   "condiciones": "Cargá combustible los miércoles con tu Tarjeta de Crédito Visa Macro. No acumula con otra promoción.",
+   "visto": "2026-12-08"
   },
   {
    "id": "macro:ypf-30pcreintegro-d-macro",
    "fuente": "macro",
-   "titulo": "Ahorro en YPF (Selecta)",
+   "titulo": "YPF Nivel 4 Selecta",
    "comercio": "YPF",
    "rubro": "combustible",
    "tipo": "reintegro",
@@ -86803,8 +88087,8 @@
    ],
    "acumulable": false,
    "url": "https://www.macro.com.ar/macrobeneficios",
-   "condiciones": "Nivel 4 Selecta. Con tope.",
-   "visto": "2026-12-07"
+   "condiciones": "30% de reintegro Nivel 4 con tope Selecta.",
+   "visto": "2026-12-08"
   },
   {
    "id": "macro:ypf-30pcreintegro-d-macro-modo",
@@ -86829,7 +88113,8 @@
    "acumulable": false,
    "url": "https://www.macro.com.ar/beneficios?nombre=ypf",
    "condiciones": "No acumula con otra promoción. No válido tarjeta de crédito empresa/agro. Cartera de consumo.",
-   "visto": "2026-12-07"
+   "visto": "2026-12-07",
+   "_faltas": 1
   },
   {
    "id": "mercadopago:comercios-adheridos-p3ccuotas-d-mercadopago",

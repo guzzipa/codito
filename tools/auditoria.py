@@ -30,10 +30,11 @@ for f, xs in sorted(por.items(), key=lambda t: -len(t[1])):
           f"{pct(xs, lambda p: p.get('emisores') or p.get('billeteras') or p.get('membresias')):>6} "
           f"{pct(xs, lambda p: p.get('url') and p['url'].rstrip('/').count('/') > 2):>9}")
 
-print("\nDuplicados (mismo comercio+beneficio+días en una fuente):")
+print("\nDuplicados (misma oferta exacta en una fuente: comercio, beneficio, días, tope, tarjetas, vigencia):")
+from codito.ingest.normalize import clave_oferta
 for f, xs in por.items():
-    c = collections.Counter((norm(p.get("comercio")), p.get("porcentaje"), p.get("cuotas_sin_interes"), tuple(p.get("dias", []))) for p in xs)
-    dups = [(k, v) for k, v in c.items() if v > 1]
+    c = collections.Counter(clave_oferta(p) for p in xs)
+    dups = [(k[1:4], v) for k, v in c.items() if v > 1]
     if dups:
         print(f"  {f}: {len(dups)} grupos, ej. {dups[:2]}")
 

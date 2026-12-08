@@ -894,3 +894,16 @@ def test_hub_modo_macro_mapea_card():
     sin_tope = desde_card({**c, "days_of_week": "LMXJVSD", "content": {"row": [{"text": "COTO"}, {"text": "25% de reintegro"},
                            {"text": None}, {"text": None}, {"text": "0"}]}}, "macro", "u", hoy=date(2026, 12, 8))
     assert sin_tope.dias == [] and sin_tope.tope_monto is None
+
+
+def test_deduplicar_une_solo_ofertas_identicas():
+    from codito.ingest.normalize import deduplicar
+    from codito.schema import Promo
+    base = dict(fuente="bbva", comercio="Kevingston", titulo="30% y 6 cuotas", tipo="descuento", porcentaje=30,
+                cuotas_sin_interes=6, tope_monto=18000, emisores=["bbva"], redes=["visa"])
+    a = Promo(id="bbva:1", condiciones="En locales.", **base)
+    b = Promo(id="bbva:2", condiciones="Online también.", **{**base, "titulo": "Kevingston 30%"})
+    c = Promo(id="bbva:3", condiciones="Con NFC.", **{**base, "tope_monto": 20000})   # otra oferta: otro tope
+    out = deduplicar([a, b, c])
+    assert [p.id for p in out] == ["bbva:1", "bbva:3"]
+    assert "Online también." in out[0].condiciones and "En locales." in out[0].condiciones

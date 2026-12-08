@@ -46,6 +46,12 @@ def fuentes() -> list[dict]:
 
 
 def correr_fuente(f: dict, offline: bool = False) -> list[Promo]:
+    """Trae las promos de una fuente y une las ofertas idénticas que el banco publica más de una vez."""
+    from .normalize import deduplicar
+    return deduplicar(_correr_fuente_crudo(f, offline=offline))
+
+
+def _correr_fuente_crudo(f: dict, offline: bool = False) -> list[Promo]:
     from .fetch import fetch_descubrir, fetch_render, fetch_simple
     if f["metodo"] == "llms_txt" and f["id"] == "modo":
         if offline:

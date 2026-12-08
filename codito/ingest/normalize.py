@@ -85,3 +85,32 @@ def zonas_en(texto: str) -> list[str]:
 
 def slugify(s: str) -> str:
     return re.sub(r"[^a-z0-9]+", "-", norm(s)).strip("-")
+
+
+# Campos que definen "la misma oferta": si todo esto coincide, dos promos de una fuente son la misma aunque
+# cambien el id, el título o el texto de condiciones (p. ej. el banco la publica una vez por sucursal o campaña).
+_CLAVE_DEDUP = ("porcentaje", "cuotas_sin_interes", "dias", "tope_monto", "tope_periodo", "tipo", "emisores", "billeteras",
+                "redes", "tipos_tarjeta", "segmentos", "membresias", "vigencia_hasta", "compra_minima")
+
+
+def clave_oferta(p) -> tuple:
+    d = p.model_dump(mode="json") if hasattr(p, "model_dump") else p
+    val = lambda v: tuple(sorted(v)) if isinstance(v, list) else v
+    return (d.get("fuente"), norm(d.get("comercio") or "")) + tuple(val(d.get(k)) for k in _CLAVE_DEDUP)
+
+
+def deduplicar(promos: list) -> list:
+    """Une las promos idénticas de una misma fuente. Se queda con la primera (orden estable) y le suma las
+    condiciones distintas de las otras, para no perder información."""
+    vistas: dict[tuple, object] = {}
+    for p in promos:
+        k = clave_oferta(p)
+        if k not in vistas:
+            vistas[k] = p
+            continue
+        base = vistas[k]
+        extra = (getattr(p, "condiciones", None) or "").strip()
+        cond = (getattr(base, "condiciones", None) or "").strip()
+        if extra and extra not in cond:
+            vistas[k] = base.model_copy(update={"condiciones": f"{cond} / {extra}".strip(" /")[:600]})
+    return list(vistas.values())

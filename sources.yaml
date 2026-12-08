@@ -44,8 +44,8 @@ fuentes:
     tipo: billetera
     prioridad: P0
     metodo: render_llm
-    url: https://www.naranjax.com/
-    url_verificada: false
+    url: https://www.naranjax.com/promociones/
+    url_verificada: true
     frecuencia: diaria
     detalle: true
     defaults: {emisores: [naranjax]}
@@ -55,18 +55,18 @@ fuentes:
     tipo: billetera
     prioridad: P0
     metodo: render_llm
-    url: https://www.uala.com.ar/
-    url_verificada: false
+    url: https://www.uala.com.ar/promociones
+    url_verificada: true
     frecuencia: diaria
     defaults: {emisores: [uala]}
 
   - id: personalpay
     nombre: Personal Pay
     tipo: billetera
-    prioridad: P1
+    prioridad: P0
     metodo: render_llm
-    url: https://www.personalpay.com.ar/
-    url_verificada: false
+    url: https://www.personal.com.ar/pay/beneficios
+    url_verificada: true
     frecuencia: diaria
     defaults: {billeteras: [personalpay]}
 
@@ -98,8 +98,8 @@ fuentes:
     tipo: banco
     prioridad: P0
     metodo: render_llm
-    url: https://www.bbva.com.ar/personas/servicios/beneficios/
-    url_verificada: false
+    url: https://www.bbva.com.ar/beneficios/
+    url_verificada: true
     frecuencia: diaria
     defaults: {emisores: [bbva]}
 
@@ -151,8 +151,8 @@ fuentes:
     tipo: banco
     prioridad: P0
     metodo: render_llm
-    url: https://www.supervielle.com.ar/
-    url_verificada: false
+    url: https://www.supervielle.com.ar/personas/beneficios
+    url_verificada: true
     frecuencia: diaria
     detalle: true
     defaults: {emisores: [supervielle]}
@@ -180,20 +180,20 @@ fuentes:
   - id: ciudad
     nombre: Banco Ciudad
     tipo: banco
-    prioridad: P1
+    prioridad: P0
     metodo: render_llm
-    url: https://www.bancociudad.com.ar/
-    url_verificada: false
+    url: https://www.bancociudad.com.ar/beneficios/
+    url_verificada: true
     frecuencia: semanal
     defaults: {emisores: [ciudad]}
 
   - id: brubank
     nombre: Brubank
     tipo: banco
-    prioridad: P2
+    prioridad: P0
     metodo: render_llm
-    url: https://www.brubank.com/
-    url_verificada: false
+    url: https://www.brubank.com/beneficios
+    url_verificada: true
     frecuencia: semanal
     defaults: {emisores: [brubank]}
 

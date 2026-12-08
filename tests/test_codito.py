@@ -836,3 +836,23 @@ def test_tablero_estado_detecta_caidas_y_fallas():
     assert a["modo"]["nivel"] == "critico" and "cayó" in a["modo"]["motivos"][0]   # 60 vs. mediana 205
     assert a["nacion"]["nivel"] == "alerta" and a["nacion"]["fallas_seguidas"] == 1  # conservó datos
     assert a["bbva"]["nivel"] == "critico"                                          # P0 en 0
+
+
+def test_bbva_api_mapea_listado_y_detalle():
+    from codito.ingest.adapters.bbva import comercio_de, desde_item
+    assert comercio_de("Somos Los Juguetes 20% y 3 cuotas") == "Somos Los Juguetes"
+    assert comercio_de("Supermercados Hasta 25% de reintegro") == "Supermercados"
+    item = {"id": "88216", "cabecera": "Ypf 10%", "fechaDesde": "2026-09-28", "fechaHasta": "2099-12-31",
+            "diasPromo": None, "montoTope": "6000", "grupoTarjeta": "Tarjetas de crédito BBVA"}
+    det = {"beneficios": [{"cuota": 0, "tope": "6000", "tipoTope": "Usuario", "frecuenciaTope": " ",
+                           "requisitos": ["Todos los lunes\nPagando con Mastercard a través de la App YPF para compras mayores a $35.000"]}],
+           "basesCondiciones": "LA PROMOCIÓN CONSTA DE 10% DE reintegro CON TOPE DE $6.000 POR USUARIO POR SEMANA. TARJETAS DE CRÉDITO MASTERCARD EMITIDAS POR BBVA."}
+    p = desde_item(item, det)
+    assert p.id == "bbva:88216" and p.comercio == "Ypf" and p.porcentaje == 10 and p.dias == [0]
+    assert p.tope_monto == 6000 and p.tope_periodo.value == "semana" and p.redes == ["mastercard"]
+    assert p.tipos_tarjeta == ["credito"] and p.tipo.value == "reintegro" and p.verificada
+    q = desde_item({"id": "1", "cabecera": "Puppis 20%", "fechaHasta": "2099-12-31", "diasPromo": "0,1,0,0,0,0,0",
+                    "grupoTarjeta": "Tarjetas de crédito y débito BBVA"},
+                   {"beneficios": [{"requisitos": ["Pagando desde APP BBVA con QR MODO."]}], "basesCondiciones": ""})
+    assert q.dias == [1] and q.billeteras == ["modo"] and q.tipos_tarjeta == []
+    assert desde_item({"id": "2", "cabecera": "Futbol Lo mejores beneficios en River y Boca"}) is None

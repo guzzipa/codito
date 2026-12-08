@@ -61,11 +61,12 @@ def correr_fuente(f: dict, offline: bool = False) -> list[Promo]:
         if f.get("detalle", True) and promos:
             promos = _modo_con_detalle(promos)
         return promos
-    if f["metodo"] == "galicia_api":  # API del portal beneficios.galicia.ar (uso conversado con el banco)
+    if f["metodo"].endswith("_api"):  # API del portal público del banco (uso conversado con cada banco)
         if offline:
             raise RuntimeError("no hay snapshot offline")
-        from .adapters.galicia import obtener
-        return obtener(detalle_max=int(f.get("detalle_max", 400)))
+        import importlib
+        mod = importlib.import_module(f".adapters.{f['metodo'][:-4]}", __package__)
+        return mod.obtener(detalle_max=int(f.get("detalle_max", 400)))
     if offline:
         raise RuntimeError("no hay snapshot offline")
     from .extract import extraer

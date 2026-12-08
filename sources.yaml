@@ -97,7 +97,8 @@ fuentes:
     nombre: BBVA (BBVA Go)
     tipo: banco
     prioridad: P0
-    metodo: render_llm
+    metodo: bbva_api
+    detalle_max: 700
     url: https://www.bbva.com.ar/beneficios/
     url_verificada: true
     frecuencia: diaria

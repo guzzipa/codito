@@ -11,14 +11,17 @@ from playwright.sync_api import sync_playwright
 
 pares = [a.split("=", 1) for a in sys.argv[1:]]
 with sync_playwright() as p:
-    b = p.chromium.launch()
+    import os
+    b = p.chromium.launch(channel=os.environ.get("CODITO_CANAL") or None,
+                          headless=os.environ.get("CODITO_VISIBLE") != "1",
+                          args=["--disable-blink-features=AutomationControlled"])
     ctx = b.new_context(locale="es-AR", user_agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
                         "(KHTML, like Gecko) Chrome/131.0 Safari/537.36")
     for fid, url in pares:
         pg = ctx.new_page()
         try:
             pg.goto(url, timeout=30000, wait_until="domcontentloaded")
-            pg.wait_for_timeout(4000)
+            pg.wait_for_timeout(int(__import__("os").environ.get("CODITO_ESPERA", "4000")))
             for _ in range(4):
                 pg.mouse.wheel(0, 4000)
                 pg.wait_for_timeout(700)

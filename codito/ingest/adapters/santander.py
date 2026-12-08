@@ -31,6 +31,8 @@ PERIODO = {"mensual": PeriodoTope.mes, "semanal": PeriodoTope.semana, "diari": P
            "transacci": PeriodoTope.compra, "compra": PeriodoTope.compra}
 # categorías que no son rubro sino condición
 SEGMENTO = {"SOR": "sorpresa", "SEC": "select"}
+CODIGO_RUBRO = {"GAS": "gastronomía", "IND": "indumentaria", "PER": "perfumería", "VIA": "viajes", "ESP": "espectáculos",
+                "DIN": "gastronomía", "PET": "mascotas", "CON": "compra online", "HOG": "hogar", "SUP": "supermercado"}
 NO_RUBRO = {"MOD", "SMI", "GET", "VAR"}  # Modo, Súper Miércoles, Getnet, Varios: no dicen el rubro
 RED = {"EXV": "visa", "EXM": "mastercard", "EXA": "amex"}
 
@@ -58,7 +60,7 @@ def desde_publicacion(marca: dict, pub: dict, hoy: Optional[date] = None) -> Opt
         return None
     cats = pub.get("categories") or []
     codigos = {c.get("code") for c in cats}
-    rubro_txt = " ".join(c.get("description") or "" for c in cats if c.get("code") not in SEGMENTO and c.get("code") not in RED
+    rubro_txt = " ".join(c.get("description") or CODIGO_RUBRO.get(c.get("code"), "") for c in cats if c.get("code") not in SEGMENTO and c.get("code") not in RED
                          and c.get("code") not in NO_RUBRO)
     dias = [i for i, d in enumerate(DIAS) if pub.get(d)]
     pago = ((pub.get("paymentType") or {}).get("description") or "")
@@ -92,6 +94,36 @@ def desde_publicacion(marca: dict, pub: dict, hoy: Optional[date] = None) -> Opt
     return Promo(**datos)
 
 
+SEMILLA = Path(__file__).resolve().parents[3] / "data" / "semillas" / "santander.json"
+SEMILLA_DIAS = 10
+CAMPOS = ["marca", "nombre", "id", "customerDiscount", "topAmount", "frecuencia", "dias", "fullWeek", "cuotas",
+          "desde", "hasta", "cats", "pago", "titulo", "extra"]
+
+
+def desde_semilla(path: Path = SEMILLA, hoy: Optional[date] = None) -> list[Promo]:
+    """Respaldo: export tomado desde un navegador en el portal público (cuando el servidor del banco corta
+    conexiones que no son de navegador). Filas compactas en el orden de CAMPOS."""
+    hoy = hoy or date.today()
+    if not path.exists() or (time.time() - path.stat().st_mtime) > SEMILLA_DIAS * 86400:
+        return []
+    promos, ids = [], set()
+    for fila in json.loads(path.read_text(encoding="utf-8")):
+        r = dict(zip(CAMPOS, fila))
+        pub = {"id": r["id"], "customerDiscount": r["customerDiscount"], "topAmount": r["topAmount"],
+               "frecuency": {"description": r["frecuencia"]}, "fullWeek": bool(r["fullWeek"]),
+               "interestFreeFees": bool(r["cuotas"]), "finalQuote": r["cuotas"],
+               "startDatePublication": r["desde"] or None, "endDatePublication": r["hasta"] or None,
+               "categories": [{"code": c.split(":", 1)[0], "description": c.split(":", 1)[1] if ":" in c else ""}
+                              for c in (r["cats"] or "").split("|") if c],
+               "paymentType": {"description": r["pago"]}, "texts": {"title": r["titulo"]}, "additionalText": r["extra"],
+               **{d: r["dias"][i] == "1" for i, d in enumerate(DIAS)}}
+        p = desde_publicacion({"id": r["marca"], "name": r["nombre"]}, pub, hoy)
+        if p and p.id not in ids:
+            ids.add(p.id)
+            promos.append(p)
+    return promos
+
+
 def _get(url: str, client):
     r = client.get(url, headers=HEADERS, timeout=30)
     r.raise_for_status()
@@ -102,7 +134,14 @@ def obtener(client=None, detalle_max: int = 1000, pausa: float = 0.35,
             reloj: Callable[[], float] = time.time, presupuesto_seg: float = 1200) -> list[Promo]:
     import httpx
     client = client or httpx.Client(follow_redirects=True)
-    marcas = [m for m in (_get(f"{API}/brands?limit=1000", client).get("items") or []) if m.get("active", True)]
+    try:
+        marcas = [m for m in (_get(f"{API}/brands?limit=1000", client).get("items") or []) if m.get("active", True)]
+    except Exception as e:  # el servidor corta conexiones que no son de navegador: usar el export reciente
+        semilla = desde_semilla()
+        if semilla:
+            print(f"  santander api no disponible ({str(e)[:60]}); uso el export del portal: {len(semilla)} promos")
+            return semilla
+        raise
     try:
         cache = json.loads(CACHE.read_text()) if CACHE.exists() else {}
     except ValueError:

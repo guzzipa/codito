@@ -1,4 +1,41 @@
 {
+ "nacion:juleriaque-p12ccuotas-d45-nacion": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Juleriaque",
+   "compra_minima": null,
+   "condiciones": "Viernes y sábados 12 cuotas sin interés. TNA 0,00%, TEA 0,00%, CFTEA 0,00%. Del 01/01/26 al 31/01/27.",
+   "cuotas_sin_interes": 12,
+   "dias": [
+    4,
+    5
+   ],
+   "emisores": [],
+   "porcentaje": null,
+   "redes": [],
+   "rubro": "salud_belleza",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Juleriaque - 12 cuotas sin interés",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-01-01",
+   "vigencia_hasta": "2027-01-31",
+   "zonas": [
+    "Ciudad Autónoma de Buenos Aires"
+   ]
+  },
+  "fecha": "2026-12-08",
+  "hash": "28c6cd4e38d44f1b"
+ },
  "nacion:rodo-p18ccuotas-d-nacion": {
   "campos": {
    "acumulable": null,
@@ -30,5 +67,37 @@
   },
   "fecha": "2026-12-05",
   "hash": "1e3e41303a96a0d8"
+ },
+ "nacion:zara-p3ccuotas-d-nacion": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Zara",
+   "compra_minima": null,
+   "condiciones": "TNA 0,00% - TEA 0,00% - CFTEA 0,00%.",
+   "cuotas_sin_interes": 3,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": null,
+   "redes": [],
+   "rubro": "indumentaria",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "3 cuotas sin interés",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-10-06",
+   "vigencia_hasta": "2026-12-31",
+   "zonas": []
+  },
+  "fecha": "2026-12-08",
+  "hash": "d49674c3d1de8a12"
  }
 }

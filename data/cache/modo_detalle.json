@@ -658,6 +658,36 @@
   "fecha": "2026-12-06",
   "hash": "daf49ac07cbdc93a"
  },
+ "modo:10-pruebagabi2-ciudad-buepp-nov26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": "Tope de reintegro $10 por pago. Aplica todos los días. Modalidad presencial y online. Vigencia del 05/11/26 al 18/11/26.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 10,
+   "redes": [],
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [],
+   "titulo": "Prueba Gabi 2",
+   "tope_monto": 10,
+   "tope_periodo": "compra",
+   "vigencia_desde": "2026-11-05",
+   "vigencia_hasta": "2026-11-18",
+   "zonas": []
+  },
+  "fecha": "2026-12-08",
+  "hash": "ba12dd84ae8f1080"
+ },
  "modo:10-psa-credicoop-nov26": {
   "campos": {
    "acumulable": null,
@@ -788,6 +818,35 @@
   },
   "fecha": "2026-12-07",
   "hash": "3fd31960fd0a03ed"
+ },
+ "modo:10-supermercados-bna-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": "10% de reintegro en supermercados que acepten MODO, tope $20.000 por usuario, válido del 11/12/26 al 11/12/26, aplica todos los días, uso presencial.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 10,
+   "redes": [],
+   "rubro": "supermercados",
+   "segmentos": null,
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": "credito",
+   "titulo": "10% de reintegro",
+   "tope_monto": 20000,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-11",
+   "vigencia_hasta": "2026-12-11",
+   "zonas": null
+  },
+  "fecha": "2026-12-08",
+  "hash": "95b5e746cf853581"
  },
  "modo:10-supermercados-bna-nov26": {
   "campos": {
@@ -1002,6 +1061,135 @@
   "fecha": "2026-12-05",
   "hash": "85ef25f17da808af"
  },
+ "modo:100-activacion-030-ciudad-nov26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [],
+   "comercio": null,
+   "compra_minima": null,
+   "condiciones": null,
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": null,
+   "redes": [],
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": null,
+   "tipo": null,
+   "tipos_tarjeta": [],
+   "titulo": null,
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-08",
+  "hash": "daf49ac07cbdc93a"
+ },
+ "modo:100-activacion-3090-ciudad-nov26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [],
+   "comercio": null,
+   "compra_minima": null,
+   "condiciones": null,
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": null,
+   "redes": [],
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": null,
+   "tipo": null,
+   "tipos_tarjeta": [],
+   "titulo": null,
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-08",
+  "hash": "daf49ac07cbdc93a"
+ },
+ "modo:100-activacion-3090-ciudad-oct26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": "100% de reintegro en primeras compras con App Ciudad. Tope de $2.000 por usuario por pago. Válido con dinero en cuenta, tarjetas de crédito Visa/Mastercard y débito Visa/Maestro a través de MODO o App Móvil Ciudad.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [
+    "ciudad"
+   ],
+   "porcentaje": 100,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": "otros",
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito",
+    "prepaga"
+   ],
+   "titulo": "Primeras compras con App Ciudad",
+   "tope_monto": 2000,
+   "tope_periodo": "pago",
+   "vigencia_desde": "2026-10-10",
+   "vigencia_hasta": "2026-10-31",
+   "zonas": []
+  },
+  "fecha": "2026-12-08",
+  "hash": "706d521ad59016b3"
+ },
+ "modo:100-ciudad-buepp-supermercados-oct26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Supermercados adheridos",
+   "compra_minima": null,
+   "condiciones": "100% de reintegro en supermercados adheridos con Banco Ciudad y Buepp a través de MODO. Tope $61.400 por usuario por mes.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [
+    "ciudad"
+   ],
+   "porcentaje": 100,
+   "redes": [],
+   "rubro": "supermercados",
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito",
+    "prepaga"
+   ],
+   "titulo": "Supermercados con Ciudad y Buepp",
+   "tope_monto": 61400,
+   "tope_periodo": "mes",
+   "vigencia_desde": "2026-10-01",
+   "vigencia_hasta": "2026-10-31",
+   "zonas": []
+  },
+  "fecha": "2026-12-08",
+  "hash": "9828d56622ca9be4"
+ },
  "modo:100-cumplebna-bna-dic26": {
   "campos": {
    "acumulable": null,
@@ -1071,6 +1259,46 @@
   },
   "fecha": "2026-12-05",
   "hash": "d350de1c0565b241"
+ },
+ "modo:100-reactivacion-090-ciudad-oct26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": "100% de reintegro. Tope de reintegro $8.000 por usuario por pago. Válido pagando con dinero en cuenta, tarjetas de crédito Visa/Mastercard o débito a través de MODO o App Móvil Ciudad.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [
+    "ciudad"
+   ],
+   "porcentaje": 100,
+   "redes": [
+    "visa",
+    "mastercard",
+    "cabal"
+   ],
+   "rubro": "otros",
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito",
+    "prepaga"
+   ],
+   "titulo": "Primeras compras con App Ciudad",
+   "tope_monto": 8000,
+   "tope_periodo": "pago",
+   "vigencia_desde": "2026-10-10",
+   "vigencia_hasta": "2026-10-31",
+   "zonas": []
+  },
+  "fecha": "2026-12-08",
+  "hash": "1d524f5230938ed1"
  },
  "modo:100-todoslospagos-bbva-dic26": {
   "campos": {
@@ -2552,6 +2780,37 @@
   "fecha": "2026-12-05",
   "hash": "61cd45d9923a3959"
  },
+ "modo:12-vueltaalcole-utiles-uniformes-galicia-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": "Hasta 12 cuotas sin interés en comercios adheridos.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": null,
+   "redes": [],
+   "rubro": "jugueterias_librerias",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Hasta 12 cuotas sin interés en útiles y uniformes",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-01",
+   "vigencia_hasta": "2027-03-31",
+   "zonas": []
+  },
+  "fecha": "2026-12-08",
+  "hash": "61cd45d9923a3959"
+ },
  "modo:12csi-almundo-galicia-oct26": {
   "campos": {
    "acumulable": null,
@@ -3257,6 +3516,42 @@
   "fecha": "2026-12-05",
   "hash": "daf49ac07cbdc93a"
  },
+ "modo:12csi-samsung-s26fe-ciudad-buepp-oct26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Samsung",
+   "compra_minima": null,
+   "condiciones": "Válido pagando con tarjetas de crédito Visa y/o Mastercard del Ciudad/Buepp a través de MODO en tiendas online adheridas.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [
+    "ciudad"
+   ],
+   "porcentaje": null,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": "electro",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Lanzamiento Samsung Galaxy S26 FE - Hasta 12 cuotas sin interés",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-10-01",
+   "vigencia_hasta": "2026-10-18",
+   "zonas": []
+  },
+  "fecha": "2026-12-08",
+  "hash": "40ab4d7ac5601490"
+ },
  "modo:12csi-smartlife-santander-cyber-nov26": {
   "campos": {
    "acumulable": null,
@@ -3814,6 +4109,33 @@
   "fecha": "2026-12-07",
   "hash": "daf49ac07cbdc93a"
  },
+ "modo:15off-12csi-perfumerias-ddm-ciudad-buepp-oct26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [],
+   "comercio": null,
+   "compra_minima": null,
+   "condiciones": "Promoción no disponible",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 15,
+   "redes": [],
+   "rubro": "otros",
+   "segmentos": [],
+   "sin_tope": null,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [],
+   "titulo": null,
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-08",
+  "hash": "daf49ac07cbdc93a"
+ },
  "modo:15off-comerciosadh-credicoop-oct26-1": {
   "campos": {
    "acumulable": null,
@@ -4187,6 +4509,79 @@
   },
   "fecha": "2026-12-05",
   "hash": "3ef4c2ca689c4a43"
+ },
+ "modo:18-samsung-ciudad-buepp-oct26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Samsung",
+   "compra_minima": null,
+   "condiciones": "Válido pagando con tarjetas de crédito Visa y/o Mastercard del Ciudad/Buepp a través de MODO en tiendas físicas y online adheridas.",
+   "cuotas_sin_interes": 18,
+   "dias": [],
+   "emisores": [
+    "ciudad"
+   ],
+   "porcentaje": null,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": "electro",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Samsung con Ciudad y Buepp - Hasta 18 cuotas sin interés",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-10-19",
+   "vigencia_hasta": "2026-12-31",
+   "zonas": []
+  },
+  "fecha": "2026-12-08",
+  "hash": "81269d933305ce76"
+ },
+ "modo:18-tiendaciudad-ciudad-buepp-oct26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Tienda Ciudad",
+   "compra_minima": null,
+   "condiciones": "Pagando con tarjetas de crédito Visa y/o Mastercard del Banco Ciudad a través de MODO, App Móvil Ciudad o Buepp. Exclusivo en productos con tecnología de eficiencia en el consumo energético.",
+   "cuotas_sin_interes": 18,
+   "dias": [],
+   "emisores": [
+    "ciudad"
+   ],
+   "porcentaje": null,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": "electro",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Hasta 18 cuotas sin interés en Tienda Ciudad",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-10-01",
+   "vigencia_hasta": "2027-01-31",
+   "zonas": []
+  },
+  "fecha": "2026-12-08",
+  "hash": "f94da673f3d9a043"
  },
  "modo:18-tiendacredicoop-blackweek-credicoop-nov26": {
   "campos": {
@@ -4654,6 +5049,68 @@
   },
   "fecha": "2026-12-07",
   "hash": "7f4b4200b27374c2"
+ },
+ "modo:20-ciudad-buepp-bui-oct26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "GCBA",
+   "compra_minima": null,
+   "condiciones": "Exclusivo en pagos no tributarios del GCBA escaneando QR de BUI con App Ciudad o Buepp a través de MODO (dinero en cuenta).",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [
+    "ciudad"
+   ],
+   "porcentaje": 20,
+   "redes": [],
+   "rubro": "otros",
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [],
+   "titulo": "BUI con Ciudad y Buepp 20% de reintegro",
+   "tope_monto": 10000,
+   "tope_periodo": "vigencia",
+   "vigencia_desde": "2026-10-05",
+   "vigencia_hasta": "2026-12-31",
+   "zonas": []
+  },
+  "fecha": "2026-12-08",
+  "hash": "5defe663e02cc932"
+ },
+ "modo:20-ciudad-buepp-impuestosagip-oct26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": null,
+   "compra_minima": null,
+   "condiciones": "Tope de reintegro $10.000 por usuario por mes. Aplica todos los días. Modalidad presencial y online. Pago con dinero en cuenta vía App Ciudad o Buepp.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 20,
+   "redes": [],
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [],
+   "titulo": "Impuestos AGIP con Ciudad y Buepp",
+   "tope_monto": 10000,
+   "tope_periodo": "mes",
+   "vigencia_desde": "2026-10-05",
+   "vigencia_hasta": "2026-12-31",
+   "zonas": null
+  },
+  "fecha": "2026-12-08",
+  "hash": "b0c8f2121a884b45"
  },
  "modo:20-ddm-icbcmall-oct26": {
   "campos": {
@@ -5262,6 +5719,33 @@
   "fecha": "2026-12-06",
   "hash": "fcc417c963cb658c"
  },
+ "modo:20-librerias-ddm-ciudad-buepp-oct26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [],
+   "comercio": null,
+   "compra_minima": null,
+   "condiciones": null,
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": null,
+   "redes": [],
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": null,
+   "tipo": null,
+   "tipos_tarjeta": [],
+   "titulo": null,
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-08",
+  "hash": "daf49ac07cbdc93a"
+ },
  "modo:20-mendonza-feriadellibro-bna-oct26": {
   "campos": {
    "acumulable": null,
@@ -5359,6 +5843,36 @@
   },
   "fecha": "2026-12-05",
   "hash": "ad3fe82fbefe2641"
+ },
+ "modo:20-regimensimplificado-ciudad-buepp-oct26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": null,
+   "compra_minima": null,
+   "condiciones": "20% de reintegro con tope $10.000 por usuario por mes, válido todos los días, modalidad presencial y online, mediante pago con dinero en cuenta a través de Ciudad y/o Buepp.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 20,
+   "redes": [],
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [],
+   "titulo": "Pago del Régimen Simplificado en CABA",
+   "tope_monto": 10000,
+   "tope_periodo": "mes",
+   "vigencia_desde": "2026-10-09",
+   "vigencia_hasta": "2026-12-31",
+   "zonas": []
+  },
+  "fecha": "2026-12-08",
+  "hash": "77509727ea33a9fe"
  },
  "modo:20-renovacion-91-180-bna-dic26": {
   "campos": {
@@ -5689,6 +6203,45 @@
   },
   "fecha": "2026-12-06",
   "hash": "0d46f0a2d3242df6"
+ },
+ "modo:20off-12csi-indumentaria-diadelamadre-ciudad-buepp-oct26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Lazaro y Grimoldi",
+   "compra_minima": null,
+   "condiciones": "20% de descuento y hasta 12 cuotas sin interés en compras con tarjetas Visa o Mastercard de Ciudad o Buepp, sin tope, válido del 07/10/26 al 09/10/26, en tiendas Lazaro y Grimoldi, presencial y online.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [
+    "ciudad",
+    "buepp"
+   ],
+   "porcentaje": 20,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": "indumentaria",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "Día de la Madre con Ciudad y Buepp",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-10-07",
+   "vigencia_hasta": "2026-10-09",
+   "zonas": null
+  },
+  "fecha": "2026-12-08",
+  "hash": "268f1c8b0fc7e253"
  },
  "modo:20off-3csi-credicoop-distintos-rubros-dic26": {
   "campos": {
@@ -7054,6 +7607,33 @@
   "fecha": "2026-12-07",
   "hash": "ea99249a3f3eec49"
  },
+ "modo:24-tiendacredicoop-credicoop-oct26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [],
+   "comercio": null,
+   "compra_minima": null,
+   "condiciones": "Promoción no disponible.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": null,
+   "redes": [],
+   "rubro": "otros",
+   "segmentos": [],
+   "sin_tope": null,
+   "tipo": null,
+   "tipos_tarjeta": [],
+   "titulo": null,
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-08",
+  "hash": "daf49ac07cbdc93a"
+ },
  "modo:24csi-cyber-tiendabna-bna-nov26": {
   "campos": {
    "acumulable": null,
@@ -7089,6 +7669,42 @@
   },
   "fecha": "2026-12-07",
   "hash": "82a50f60078e36a0"
+ },
+ "modo:24csi-tiendaciudad-diadelamadre-oct26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Tienda Ciudad",
+   "compra_minima": null,
+   "condiciones": "Realizando una compra con tus tarjetas de crédito Visa y/o Mastercard del Ciudad a través de MODO, App Móvil Ciudad o Buepp. Exclusivo en productos seleccionados.",
+   "cuotas_sin_interes": 24,
+   "dias": [],
+   "emisores": [
+    "ciudad"
+   ],
+   "porcentaje": null,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Día de la Madre en Tienda Ciudad",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-10-07",
+   "vigencia_hasta": "2026-10-13",
+   "zonas": []
+  },
+  "fecha": "2026-12-08",
+  "hash": "0a787c6909727a70"
  },
  "modo:25-cafeterias-microcentro-bna-nov26": {
   "campos": {
@@ -7878,6 +8494,114 @@
   },
   "fecha": "2026-12-05",
   "hash": "808dc63e9262f193"
+ },
+ "modo:2610-credicoop-apasionados-indumentaria-10off": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": "Aplica pagando a través de MODO con tarjetas de crédito y débito Cabal del Banco Credicoop. Reintegro acreditado dentro de los 30 días.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [
+    "credicoop"
+   ],
+   "porcentaje": 10,
+   "redes": [
+    "cabal"
+   ],
+   "rubro": "indumentaria",
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "Apasionados Indumentaria",
+   "tope_monto": 3000,
+   "tope_periodo": "compra",
+   "vigencia_desde": "2026-10-14",
+   "vigencia_hasta": "2027-06-30",
+   "zonas": []
+  },
+  "fecha": "2026-12-08",
+  "hash": "6c85825e07750d07"
+ },
+ "modo:2610-credicoop-autoservicio-donpablo-30off": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Autoservicio Don Pablo",
+   "compra_minima": null,
+   "condiciones": "Aplica pagando con tarjetas de débito y crédito Cabal del Banco Credicoop a través de MODO.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [
+    "credicoop"
+   ],
+   "porcentaje": 30,
+   "redes": [
+    "cabal"
+   ],
+   "rubro": "supermercados",
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "30% de reintegro",
+   "tope_monto": 9000,
+   "tope_periodo": "semana",
+   "vigencia_desde": "2026-10-09",
+   "vigencia_hasta": "2027-06-30",
+   "zonas": []
+  },
+  "fecha": "2026-12-08",
+  "hash": "99910ca2e04ca04d"
+ },
+ "modo:2610-credicoop-autoservicio-septiembre-20off": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Autoservicio",
+   "compra_minima": null,
+   "condiciones": "Aplica pagando con MODO con tarjetas de crédito y débito Cabal del Banco Credicoop. Tope $6.000 por usuario por semana.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [
+    "credicoop"
+   ],
+   "porcentaje": 20,
+   "redes": [
+    "cabal"
+   ],
+   "rubro": "supermercados",
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "Autoservicio Septiembre 20% de reintegro",
+   "tope_monto": 6000,
+   "tope_periodo": "semana",
+   "vigencia_desde": "2026-10-19",
+   "vigencia_hasta": "2027-06-30",
+   "zonas": []
+  },
+  "fecha": "2026-12-08",
+  "hash": "46bcc305880c221a"
  },
  "modo:2610-credicoop-autoservicioseptiembre-20off": {
   "campos": {
@@ -10472,6 +11196,43 @@
   "fecha": "2026-12-07",
   "hash": "29d48df48284e1e6"
  },
+ "modo:2611-credicoop-combustible-5off": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": "Tope de reintegro $1.500 por usuario por semana. Aplica todos los días. Uso presencial. Válido del 01/11/26 al 30/11/26 con tarjetas Visa o Cabal (crédito) y Cabal (débito) del Banco Credicoop.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [
+    "credicoop"
+   ],
+   "porcentaje": 5,
+   "redes": [
+    "visa",
+    "cabal"
+   ],
+   "rubro": "combustible",
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "5% de reintegro",
+   "tope_monto": 1500,
+   "tope_periodo": "semana",
+   "vigencia_desde": "2026-11-01",
+   "vigencia_hasta": "2026-11-30",
+   "zonas": null
+  },
+  "fecha": "2026-12-08",
+  "hash": "44f94761b3e1b094"
+ },
  "modo:2611-credicoop-oncity-9csi": {
   "campos": {
    "acumulable": null,
@@ -11721,6 +12482,82 @@
   "fecha": "2026-12-05",
   "hash": "82de8add8c183c67"
  },
+ "modo:2612-3-primeras-compras-app-ciudad-100off": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": "100% de reintegro en primeras compras con App Ciudad a través de MODO. Tope de $2.000 por usuario por pago.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [
+    "ciudad"
+   ],
+   "porcentaje": 100,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": "otros",
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "Primeras compras con App Ciudad",
+   "tope_monto": 2000,
+   "tope_periodo": "compra",
+   "vigencia_desde": "2026-12-04",
+   "vigencia_hasta": "2026-12-31",
+   "zonas": []
+  },
+  "fecha": "2026-12-08",
+  "hash": "77a93fdd96fada1f"
+ },
+ "modo:2612-3-primeras-compras-appciudad-100off": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": "Tope de reintegro $2.000 por usuario por pago. Aplica todos los días. Modalidad presencial y online. Pago con tarjetas Visa/Mastercard o débito Visa/Maestro del Banco Ciudad a través de MODO.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [
+    "ciudad"
+   ],
+   "porcentaje": 100,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "Primeras compras con App Ciudad",
+   "tope_monto": 2000,
+   "tope_periodo": "compra",
+   "vigencia_desde": "2026-12-04",
+   "vigencia_hasta": "2026-12-31",
+   "zonas": []
+  },
+  "fecha": "2026-12-08",
+  "hash": "77a93fdd96fada1f"
+ },
  "modo:2612-bbva-farmacity-simplicity-3csi": {
   "campos": {
    "acumulable": null,
@@ -11894,6 +12731,115 @@
   "fecha": "2026-12-05",
   "hash": "7f588fdc1cae773e"
  },
+ "modo:2612-bna-aiello-supereuropa-30off": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": "Tope de reintegro $20.000 por usuario por semana. Aplica todos los días. Uso presencial con tarjetas Visa o Mastercard emitidas por BNA a través de MODO.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [
+    "nacion"
+   ],
+   "porcentaje": 30,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": "supermercados",
+   "segmentos": null,
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "Supermercados Aiello y Europa con BNA",
+   "tope_monto": 20000,
+   "tope_periodo": "semana",
+   "vigencia_desde": "2026-12-07",
+   "vigencia_hasta": "2026-12-28",
+   "zonas": null
+  },
+  "fecha": "2026-12-08",
+  "hash": "82040eb17ff47ba2"
+ },
+ "modo:2612-bna-oneshot-50off-3csi": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": "Tope de reintegro $60.000 por usuario por promo. Aplica todos los días. Uso presencial con tarjetas Visa o Mastercard emitidas por BNA. 50% de descuento y 3 cuotas sin interés.",
+   "cuotas_sin_interes": 3,
+   "dias": [],
+   "emisores": [
+    "nacion"
+   ],
+   "porcentaje": 50,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": "indumentaria",
+   "segmentos": null,
+   "sin_tope": false,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Indumentaria con el BNA 50% y 3 cuotas sin int...",
+   "tope_monto": 60000,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-10",
+   "vigencia_hasta": "2026-12-12",
+   "zonas": null
+  },
+  "fecha": "2026-12-08",
+  "hash": "74b2d69f2680dcfa"
+ },
+ "modo:2612-ciudadbuepp-supermercados-100off": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Supermercados adheridos",
+   "compra_minima": null,
+   "condiciones": "Tope de reintegro $64.700 por usuario por mes, válido todos los días, con tarjetas Visa o Mastercard del Ciudad/Buepp, uso presencial y online.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 100,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": "supermercados",
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "Supermercados con Ciudad y Buepp 100% de reintegro",
+   "tope_monto": 64700,
+   "tope_periodo": "mes",
+   "vigencia_desde": "2026-12-01",
+   "vigencia_hasta": "2026-12-31",
+   "zonas": []
+  },
+  "fecha": "2026-12-08",
+  "hash": "6d8395fcdf36314e"
+ },
  "modo:2612-coto-supervielle-25off": {
   "campos": {
    "acumulable": null,
@@ -11968,6 +12914,33 @@
   },
   "fecha": "2026-12-07",
   "hash": "157484033cc3ebdd"
+ },
+ "modo:2612-credicoop-opticaandrea-10off": {
+  "campos": {
+   "acumulable": null,
+   "canales": [],
+   "comercio": null,
+   "compra_minima": null,
+   "condiciones": null,
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": null,
+   "redes": [],
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": null,
+   "tipo": null,
+   "tipos_tarjeta": [],
+   "titulo": null,
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-08",
+  "hash": "daf49ac07cbdc93a"
  },
  "modo:2612-credicoop-supermercados-mayoristas-10off": {
   "campos": {
@@ -13261,6 +14234,258 @@
   "fecha": "2026-12-07",
   "hash": "bfc3747e13ff0d31"
  },
+ "modo:30-autoservicioceci-credicoop-oct26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Autoservicio Ceci",
+   "compra_minima": null,
+   "condiciones": "Aplica pagando con tarjetas de crédito y/o débito Cabal del Credicoop a través de MODO. Tope de $9.000 por usuario por semana.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [
+    "credicoop"
+   ],
+   "porcentaje": 30,
+   "redes": [
+    "cabal"
+   ],
+   "rubro": "supermercados",
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "30% de reintegro en Autoservicio Ceci con Credicoop",
+   "tope_monto": 9000,
+   "tope_periodo": "semana",
+   "vigencia_desde": "2026-10-22",
+   "vigencia_hasta": "2027-06-30",
+   "zonas": []
+  },
+  "fecha": "2026-12-08",
+  "hash": "2554d486d5e97c35"
+ },
+ "modo:30-autoserviciodoshermanos-credicoop-oct26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Autoservicio Dos Hermanos",
+   "compra_minima": null,
+   "condiciones": "30% de reintegro pagando con tarjetas Cabal Credicoop a través de MODO. Tope $9.000 por usuario por semana.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [
+    "credicoop"
+   ],
+   "porcentaje": 30,
+   "redes": [
+    "cabal"
+   ],
+   "rubro": "supermercados",
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "Autoservicio Dos Hermanos con Credicoop",
+   "tope_monto": 9000,
+   "tope_periodo": "semana",
+   "vigencia_desde": "2026-10-27",
+   "vigencia_hasta": "2027-06-30",
+   "zonas": []
+  },
+  "fecha": "2026-12-08",
+  "hash": "b715fef388b65bd9"
+ },
+ "modo:30-autoserviciofigoli-credicoop-oct26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Autoservicio Figoli",
+   "compra_minima": null,
+   "condiciones": "Pagando con tarjetas Cabal de Credicoop a través de MODO. Reintegro en cuenta en hasta 30 días.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [
+    "credicoop"
+   ],
+   "porcentaje": 30,
+   "redes": [
+    "cabal"
+   ],
+   "rubro": "supermercados",
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "Autoservicio Figoli con Credicoop",
+   "tope_monto": 9000,
+   "tope_periodo": "semana",
+   "vigencia_desde": "2026-10-23",
+   "vigencia_hasta": "2027-06-30",
+   "zonas": []
+  },
+  "fecha": "2026-12-08",
+  "hash": "6b2b3f289b4214c4"
+ },
+ "modo:30-autoservicioitalia-credicoop-oct26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Autoservicio Italia",
+   "compra_minima": null,
+   "condiciones": "Aplica pagando con tarjetas de crédito y/o débito Cabal del Credicoop a través de MODO. El reintegro se acreditará en la cuenta dentro de los 30 días.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [
+    "credicoop"
+   ],
+   "porcentaje": 30,
+   "redes": [
+    "cabal"
+   ],
+   "rubro": "supermercados",
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "Autoservicio Italia con Credicoop",
+   "tope_monto": 9000,
+   "tope_periodo": "semana",
+   "vigencia_desde": "2026-10-22",
+   "vigencia_hasta": "2027-03-28",
+   "zonas": []
+  },
+  "fecha": "2026-12-08",
+  "hash": "329ac218dceacd14"
+ },
+ "modo:30-autoserviciopitu-credicoop-oct26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": "30% de reintegro con tope de $9.000 por usuario por semana, válido todos los días, uso presencial con tarjetas Cabal de Credicoop, del 22/10/26 al 30/06/27.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [
+    "credicoop"
+   ],
+   "porcentaje": 30,
+   "redes": [
+    "cabal"
+   ],
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "Autoservicio Pitu con Credicoop",
+   "tope_monto": 9000,
+   "tope_periodo": "semana",
+   "vigencia_desde": "2026-10-22",
+   "vigencia_hasta": "2027-06-30",
+   "zonas": []
+  },
+  "fecha": "2026-12-08",
+  "hash": "69d0730cf1fddd88"
+ },
+ "modo:30-autoserviciorioparana-credicoop-oct26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": "Tope de reintegro $9.000 por usuario por semana. Días que aplica L M X J V S D. Modalidad de uso presencial. Vigencia del 22/10/26 al 30/06/27. Se paga con tarjetas de crédito y/o débito Cabal del Credicoop a través de MODO.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [
+    "credicoop"
+   ],
+   "porcentaje": 30,
+   "redes": [
+    "cabal"
+   ],
+   "rubro": "otros",
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "Autoservicio Río Paraná con Credicoop",
+   "tope_monto": 9000,
+   "tope_periodo": "semana",
+   "vigencia_desde": "2026-10-22",
+   "vigencia_hasta": "2027-06-30",
+   "zonas": []
+  },
+  "fecha": "2026-12-08",
+  "hash": "c3b84b06c89c98d3"
+ },
+ "modo:30-autoserviciovelezsarsfield-credicoop-oct26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": "Tope de reintegro $9.000 por usuario por semana. Aplica todos los días. Uso presencial con tarjetas Cabal de Credicoop a través de MODO.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [
+    "credicoop"
+   ],
+   "porcentaje": 30,
+   "redes": [
+    "cabal"
+   ],
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "30% de reintegro",
+   "tope_monto": 9000,
+   "tope_periodo": "semana",
+   "vigencia_desde": "2026-10-22",
+   "vigencia_hasta": "2027-06-30",
+   "zonas": null
+  },
+  "fecha": "2026-12-08",
+  "hash": "2b0aab2178b63914"
+ },
  "modo:30-changomas-icbc-oct26": {
   "campos": {
    "acumulable": null,
@@ -13687,6 +14912,150 @@
   "fecha": "2026-12-07",
   "hash": "1da928287a05f971"
  },
+ "modo:30-supermercadotodo-credicoop-oct26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": "Pagando con tarjetas Cabal Credicoop a través de MODO. Tope de $9.000 por usuario por semana.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [
+    "credicoop"
+   ],
+   "porcentaje": 30,
+   "redes": [
+    "cabal"
+   ],
+   "rubro": "supermercados",
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "Supermercado Todo con Credicoop 30% de reintegro",
+   "tope_monto": 9000,
+   "tope_periodo": "semana",
+   "vigencia_desde": "2026-10-27",
+   "vigencia_hasta": "2027-06-30",
+   "zonas": []
+  },
+  "fecha": "2026-12-08",
+  "hash": "f59a78c2d1da7f69"
+ },
+ "modo:30-supermercadoturrifruti-credicoop-oct26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": "Aplica pagando con tarjetas de débito y crédito Cabal Credicoop a través de MODO. El reintegro se acredita dentro de los 30 días.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [
+    "credicoop"
+   ],
+   "porcentaje": 30,
+   "redes": [
+    "cabal"
+   ],
+   "rubro": "supermercados",
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "Tuttifruti con Credicoop",
+   "tope_monto": 9000,
+   "tope_periodo": "semana",
+   "vigencia_desde": "2026-10-27",
+   "vigencia_hasta": "2027-06-30",
+   "zonas": []
+  },
+  "fecha": "2026-12-08",
+  "hash": "381c0c5dbf40654f"
+ },
+ "modo:30-superunico-credicoop-oct26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": "30% de reintegro con tarjetas Cabal Credicoop a través de MODO. Tope $9.000 por usuario por semana.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [
+    "credicoop"
+   ],
+   "porcentaje": 30,
+   "redes": [
+    "cabal"
+   ],
+   "rubro": "supermercados",
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "Super Único con Credicoop",
+   "tope_monto": 9000,
+   "tope_periodo": "semana",
+   "vigencia_desde": "2026-10-27",
+   "vigencia_hasta": "2027-06-30",
+   "zonas": []
+  },
+  "fecha": "2026-12-08",
+  "hash": "5c060f8c472ffac1"
+ },
+ "modo:30-suppermax-credicoop-oct26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Suppermax",
+   "compra_minima": null,
+   "condiciones": "Aplica con tarjetas Cabal Credicoop a través de MODO. Reintegro acreditado en la cuenta del Credicoop dentro de los 30 días.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [
+    "credicoop"
+   ],
+   "porcentaje": 30,
+   "redes": [
+    "cabal"
+   ],
+   "rubro": "supermercados",
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "30% de reintegro",
+   "tope_monto": 9000,
+   "tope_periodo": "semana",
+   "vigencia_desde": "2026-10-27",
+   "vigencia_hasta": "2027-06-30",
+   "zonas": []
+  },
+  "fecha": "2026-12-08",
+  "hash": "aca1a1dc6edad532"
+ },
  "modo:30-tiendabna-black-friday-bna-nov26": {
   "campos": {
    "acumulable": null,
@@ -14107,6 +15476,43 @@
   "fecha": "2026-12-06",
   "hash": "daf49ac07cbdc93a"
  },
+ "modo:30off-6csi-bbva-paruolo-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Paruolo",
+   "compra_minima": null,
+   "condiciones": "30% de reintegro con tarjetas de crédito Visa y/o Mastercard del Banco BBVA a través de MODO. 1 a 6 cuotas sin interés. Sin tope de reintegro.",
+   "cuotas_sin_interes": 6,
+   "dias": [],
+   "emisores": [
+    "bbva"
+   ],
+   "porcentaje": 30,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": "indumentaria",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "30% de reintegro y has...",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-05",
+   "vigencia_hasta": "2026-12-06",
+   "zonas": []
+  },
+  "fecha": "2026-12-08",
+  "hash": "dda3b336db9e8570"
+ },
  "modo:30off-6csi-dexter-bbva-presencialonline-nov26": {
   "campos": {
    "acumulable": null,
@@ -14289,6 +15695,122 @@
   },
   "fecha": "2026-12-05",
   "hash": "6db2b09dba9cbbfa"
+ },
+ "modo:30off-conexion-natural-credicoop-presencial-oct26": {
+  "campos": {
+   " acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Conexion Natural",
+   "compra_minima": null,
+   "condiciones": "Aplica pagando a través de MODO con tarjetas Cabal Credicoop (excepto Agrocabal, Mayorista y Cabal Empresa).",
+   "cuotas_sin_interes": null,
+   "dias": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "emisores": [
+    "credicoop"
+   ],
+   "porcentaje": 30,
+   "redes": [
+    "cabal"
+   ],
+   "rubro": "otros",
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "Conexion Natural con Credicoop",
+   "tope_monto": 9000,
+   "tope_periodo": "semana",
+   "vigencia_desde": "2026-10-30",
+   "vigencia_hasta": "2027-06-30",
+   "zonas": []
+  },
+  "fecha": "2026-12-08",
+  "hash": "10144ccfb4f7aa62"
+ },
+ "modo:30off-ianara-redbc-credicoop-oct26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Ianara",
+   "compra_minima": null,
+   "condiciones": "Aplica pagando a través de MODO con tarjetas de crédito y débito Cabal del Banco Credicoop.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [
+    "credicoop"
+   ],
+   "porcentaje": 30,
+   "redes": [
+    "cabal"
+   ],
+   "rubro": "otros",
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "Ianara con Credicoop - 30% de reintegro",
+   "tope_monto": 9000,
+   "tope_periodo": "semana",
+   "vigencia_desde": "2026-10-02",
+   "vigencia_hasta": "2027-06-30",
+   "zonas": []
+  },
+  "fecha": "2026-12-08",
+  "hash": "b8229c15c2accde0"
+ },
+ "modo:30off-ianaraverdu-redbc-credicoop-oct26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Ianara",
+   "compra_minima": null,
+   "condiciones": "30% de reintegro con tarjetas de crédito y débito Cabal del Banco Credicoop a través de MODO. Tope $9.000 por usuario por semana.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [
+    "credicoop"
+   ],
+   "porcentaje": 30,
+   "redes": [
+    "cabal"
+   ],
+   "rubro": "indumentaria",
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "Ianara con Credicoop",
+   "tope_monto": 9000,
+   "tope_periodo": "semana",
+   "vigencia_desde": "2026-10-09",
+   "vigencia_hasta": "2027-06-30",
+   "zonas": []
+  },
+  "fecha": "2026-12-08",
+  "hash": "0cf441d58342a883"
  },
  "modo:30off-icbc-changomas-dic26": {
   "campos": {
@@ -15219,41 +16741,6 @@
   "fecha": "2026-12-05",
   "hash": "def126c83215f1c7"
  },
- "modo:3csi-vuelos-viajes-bna-viajes-jul26": {
-  "campos": {
-   "acumulable": null,
-   "canales": [
-    "online"
-   ],
-   "comercio": "Tienda BNA+",
-   "compra_minima": null,
-   "condiciones": "Realizando una compra con tarjetas de crédito Visa y/o Mastercard del Banco Nación a través de MODO en tienda BNA+.",
-   "cuotas_sin_interes": 3,
-   "dias": [],
-   "emisores": [
-    "nacion"
-   ],
-   "porcentaje": null,
-   "redes": [
-    "visa",
-    "mastercard"
-   ],
-   "rubro": "turismo",
-   "segmentos": [],
-   "tipo": "cuotas",
-   "tipos_tarjeta": [
-    "credito"
-   ],
-   "titulo": "3 CSI Otros BNA Viajes",
-   "tope_monto": null,
-   "tope_periodo": null,
-   "vigencia_desde": "2026-07-01",
-   "vigencia_hasta": "2026-12-31",
-   "zonas": []
-  },
-  "fecha": "2026-12-05",
-  "hash": "def126c83215f1c7"
- },
  "modo:40-icbcmall-ddm-icbc-oct26": {
   "campos": {
    "acumulable": null,
@@ -15368,6 +16855,111 @@
   },
   "fecha": "2026-12-05",
   "hash": "18d8458debf537dc"
+ },
+ "modo:4csi-compra-gamer-ciudad-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": null,
+   "compra_minima": null,
+   "condiciones": "4 cuotas sin interés, aplica todos los días, modalidad online, vigencia del 02/12/26 al 31/01/27, bancos adheridos, tarjetas de crédito y dinero en cuenta.",
+   "cuotas_sin_interes": 4,
+   "dias": [],
+   "emisores": null,
+   "porcentaje": null,
+   "redes": null,
+   "rubro": null,
+   "segmentos": null,
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": null,
+   "titulo": "4 cuotas sin interés",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-02",
+   "vigencia_hasta": "2027-01-31",
+   "zonas": null
+  },
+  "fecha": "2026-12-08",
+  "hash": "d9e0d281fd157c75"
+ },
+ "modo:5-combustible-credicoop-oct26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Estaciones de servicio que acepten MODO",
+   "compra_minima": null,
+   "condiciones": "Exclusivo para socios que cobren su sueldo en Credicoop pagando a través de MODO con tarjetas Cabal y/o Visa.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [
+    "credicoop"
+   ],
+   "porcentaje": 5,
+   "redes": [
+    "visa",
+    "cabal"
+   ],
+   "rubro": "combustible",
+   "segmentos": [
+    "plan sueldo"
+   ],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "Extra en combustible con Credicoop",
+   "tope_monto": 1500,
+   "tope_periodo": "semana",
+   "vigencia_desde": "2026-10-01",
+   "vigencia_hasta": "2026-10-31",
+   "zonas": []
+  },
+  "fecha": "2026-12-08",
+  "hash": "c42f3187c76deab0"
+ },
+ "modo:5-coto-credicoop-oct26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Coto",
+   "compra_minima": null,
+   "condiciones": "Solo en productos seleccionados. Pagando con tarjetas Visa y/o Cabal de Credicoop a través de MODO en tiendas físicas.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [
+    "credicoop"
+   ],
+   "porcentaje": 5,
+   "redes": [
+    "visa",
+    "cabal"
+   ],
+   "rubro": "supermercados",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "5% de reintegro en Coto con Credicoop",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-10-01",
+   "vigencia_hasta": "2027-02-28",
+   "zonas": []
+  },
+  "fecha": "2026-12-08",
+  "hash": "ae1a407120110ab7"
  },
  "modo:5-extra-superanses-jubilados-bna-dic26": {
   "campos": {
@@ -15708,6 +17300,42 @@
   },
   "fecha": "2026-12-06",
   "hash": "80e64ffcaf556cdc"
+ },
+ "modo:50-todoslospagos-credicoop-oct26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": "50% de reintegro. Tope: $5.000 por usuario por pago. Todos los días. Vigencia: 03/10/26 al 03/02/27.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [
+    "credicoop"
+   ],
+   "porcentaje": 50,
+   "redes": [],
+   "rubro": "otros",
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito",
+    "prepaga"
+   ],
+   "titulo": "50% de reintegro",
+   "tope_monto": 5000,
+   "tope_periodo": "compra",
+   "vigencia_desde": "2026-10-03",
+   "vigencia_hasta": "2027-02-03",
+   "zonas": []
+  },
+  "fecha": "2026-12-08",
+  "hash": "29667f7c12d3cd6b"
  },
  "modo:50-voucher-ddm-bna-oct26": {
   "campos": {
@@ -16100,6 +17728,39 @@
    "zonas": []
   },
   "fecha": "2026-12-05",
+  "hash": "628701db97c2e29b"
+ },
+ "modo:6-vueltaalcole-utiles-uniformes-galicia-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": "1, 2, 3, 4, 5 y 6 cuotas sin interés. Válido online.",
+   "cuotas_sin_interes": 6,
+   "dias": [],
+   "emisores": [
+    "galicia"
+   ],
+   "porcentaje": null,
+   "redes": [],
+   "rubro": "jugueterias_librerias",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Hasta 6 cuotas sin interés",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-01",
+   "vigencia_hasta": "2027-03-31",
+   "zonas": []
+  },
+  "fecha": "2026-12-08",
   "hash": "628701db97c2e29b"
  },
  "modo:6csi-20off-icbc-underarmour-mizuno-champion-dic26": {
@@ -16613,6 +18274,41 @@
   "fecha": "2026-12-06",
   "hash": "daf49ac07cbdc93a"
  },
+ "modo:6csi-galicia-patrick-watson-venti-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Venti",
+   "compra_minima": null,
+   "condiciones": "Válido todos los días pagando con tarjetas de crédito Visa emitidas por Galicia a través de MODO en tienda online adherida.",
+   "cuotas_sin_interes": 6,
+   "dias": [],
+   "emisores": [
+    "galicia"
+   ],
+   "porcentaje": null,
+   "redes": [
+    "visa"
+   ],
+   "rubro": "entretenimiento",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Patrick Watson con Galicia",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-04",
+   "vigencia_hasta": "2027-04-06",
+   "zonas": []
+  },
+  "fecha": "2026-12-08",
+  "hash": "d1e7b6e1e1e52e3e"
+ },
  "modo:6csi-galicia-simplicity-oct26": {
   "campos": {
    "acumulable": null,
@@ -17036,41 +18732,6 @@
   "fecha": "2026-12-05",
   "hash": "daf49ac07cbdc93a"
  },
- "modo:6csi-vuelos-bna-viajes-jul26": {
-  "campos": {
-   "acumulable": null,
-   "canales": [
-    "online"
-   ],
-   "comercio": "Viajes BNA+",
-   "compra_minima": null,
-   "condiciones": "Realizando una compra con tus tarjetas de crédito Visa y/o Mastercard del Banco Nación, a través de MODO.",
-   "cuotas_sin_interes": 6,
-   "dias": [],
-   "emisores": [
-    "nacion"
-   ],
-   "porcentaje": null,
-   "redes": [
-    "visa",
-    "mastercard"
-   ],
-   "rubro": "turismo",
-   "segmentos": [],
-   "tipo": "cuotas",
-   "tipos_tarjeta": [
-    "credito"
-   ],
-   "titulo": "6 CSI Vuelos BNA Viajes",
-   "tope_monto": null,
-   "tope_periodo": null,
-   "vigencia_desde": "2026-07-01",
-   "vigencia_hasta": "2026-12-31",
-   "zonas": []
-  },
-  "fecha": "2026-12-05",
-  "hash": "c6f9f8149406e5bc"
- },
  "modo:6csi-vuelos-viajes-bna-viajes-jul26": {
   "campos": {
    "acumulable": null,
@@ -17394,6 +19055,35 @@
   },
   "fecha": "2026-12-05",
   "hash": "982f3875e688418b"
+ },
+ "modo:9csi-comerciosadh-credicoop-oct26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [],
+   "comercio": null,
+   "compra_minima": null,
+   "condiciones": "Promoción no disponible",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [
+    "credicoop"
+   ],
+   "porcentaje": null,
+   "redes": [],
+   "rubro": "otros",
+   "segmentos": [],
+   "sin_tope": null,
+   "tipo": null,
+   "tipos_tarjeta": [],
+   "titulo": null,
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-08",
+  "hash": "daf49ac07cbdc93a"
  },
  "modo:9csi-compra-gamer-icbc-oct26": {
   "campos": {

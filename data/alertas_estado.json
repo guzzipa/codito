@@ -1,18 +1,22 @@
 {
- "aca": 0,
- "bbva": 2,
- "clarin365": 1,
+ "aca": 1,
+ "bbva": 0,
+ "brubank": 0,
+ "ciudad": 0,
+ "clarin365": 0,
  "clublanacion": 0,
  "cuentadni": 0,
  "galicia": 0,
  "icbc": 0,
  "macro": 0,
- "mercadopago": 1,
+ "mercadopago": 0,
  "modo": 0,
  "nacion": 0,
  "naranjax": 0,
  "osde": 0,
+ "personalpay": 0,
+ "santander": 1,
  "sportclub": 0,
  "supervielle": 0,
- "uala": 0
+ "uala": 1
 }

@@ -856,3 +856,23 @@ def test_bbva_api_mapea_listado_y_detalle():
                    {"beneficios": [{"requisitos": ["Pagando desde APP BBVA con QR MODO."]}], "basesCondiciones": ""})
     assert q.dias == [1] and q.billeteras == ["modo"] and q.tipos_tarjeta == []
     assert desde_item({"id": "2", "cabecera": "Futbol Lo mejores beneficios en River y Boca"}) is None
+
+
+def test_santander_api_mapea_publicacion():
+    from datetime import date
+    from codito.ingest.adapters.santander import desde_publicacion
+    marca = {"id": 60, "name": "Café Martínez", "benefitDescription": "20%"}
+    pub = {"id": 8158, "startDatePublication": "2026-11-01T00:00:00", "endDatePublication": "2099-12-31T00:00:00",
+           "monday": False, "tuesday": False, "wednesday": True, "thursday": False, "friday": False, "saturday": False,
+           "sunday": False, "fullWeek": False, "customerDiscount": 20, "topAmount": 20000, "interestFreeFees": False,
+           "finalQuote": 0, "paymentType": {"description": "QR + NFC - Modo"}, "frecuency": {"description": "Mensual"},
+           "categories": [{"code": "GAS", "description": "Gastronomía"}, {"code": "MOD", "description": "Modo"},
+                          {"code": "EXV", "description": "Exclusiva Visa"}, {"code": "SOR", "description": "Sorpresa"}],
+           "texts": {"title": "20% de ahorro"}, "additionalText": "<p>Pagando con <strong>QR</strong></p>"}
+    p = desde_publicacion(marca, pub, hoy=date(2026, 12, 8))
+    assert p.id == "santander:8158" and p.comercio == "Café Martínez" and p.porcentaje == 20 and p.dias == [2]
+    assert p.tope_monto == 20000 and p.tope_periodo.value == "mes" and p.redes == ["visa"]
+    assert p.segmentos == ["sorpresa"] and p.rubro.value == "gastronomia" and "<" not in (p.condiciones or "")
+    cuotas = desde_publicacion(marca, {**pub, "id": 1, "customerDiscount": 0, "interestFreeFees": True, "finalQuote": 6,
+                                       "fullWeek": True}, hoy=date(2026, 12, 8))
+    assert cuotas.cuotas_sin_interes == 6 and cuotas.dias == [] and cuotas.tipo.value == "cuotas"

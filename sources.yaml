@@ -86,10 +86,12 @@ fuentes:
   - id: santander
     nombre: Santander
     tipo: banco
-    prioridad: P1   # timeout desde GitHub Actions; revisar
-    metodo: render_llm
-    url: https://www.santander.com.ar/
-    url_verificada: false
+    prioridad: P0
+    metodo: santander_api
+    detalle_max: 1000
+    url: https://www.santander.com.ar/personas/beneficios
+    url_verificada: true
+    notas: API JSON del portal santander.com.ar/personas/beneficios (~900 marcas + publicaciones). Sin LLM. Uso conversado con Santander (dic-2026).
     frecuencia: diaria
     defaults: {emisores: [santander]}
 

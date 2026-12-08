@@ -3098,5 +3098,41 @@
 "detalle": "+4 ~6 -0 (8 en gracia)"
 }
 }
+},
+{
+"fecha": "2026-12-08T22:15:14+00:00",
+"origen": "local",
+"total": 7452,
+"publicadas": {
+"aca": 18,
+"bbva": 1208,
+"brubank": 39,
+"ciudad": 42,
+"clarin365": 54,
+"clublanacion": 59,
+"cuentadni": 4,
+"galicia": 1916,
+"icbc": 5,
+"macro": 2159,
+"mercadopago": 3,
+"modo": 319,
+"nacion": 72,
+"naranjax": 80,
+"osde": 24,
+"personalpay": 10,
+"santander": 1361,
+"sportclub": 25,
+"supervielle": 45,
+"uala": 9
+},
+"fuentes": {
+"santander": {
+"estado": "ok",
+"antes": 0,
+"despues": 1361,
+"encontradas": 1361,
+"detalle": "+1361 ~0 -0"
+}
+}
 }
 ]

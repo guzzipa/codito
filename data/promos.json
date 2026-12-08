@@ -1,25 +1,22 @@
 {
- "generado": "2026-12-08T19:51:59+00:00",
+ "generado": "2026-12-08T19:53:46+00:00",
  "promos": [
   {
    "id": "aca:aca-10pcdescuento-d",
    "fuente": "aca",
-   "titulo": "10% de Descuento en Tiendas",
+   "titulo": "10% de Descuento en Lubricantes",
    "comercio": "ACA",
+   "rubro": "combustible",
    "porcentaje": 10.0,
    "membresias": [
     "aca"
    ],
-   "segmentos": [
-    "socios"
-   ],
    "canales": [
     "presencial"
    ],
-   "url": "https://www.aca.org.ar/descuento-tiendas/",
-   "condiciones": "Sólo presentando tu carnet de socio. Beneficio con renovación mensual. Disponible en estaciones del país adheridas.",
-   "verificada": true,
-   "visto": "2026-12-07"
+   "url": "https://www.aca.org.ar/descuento-lubricantes/",
+   "condiciones": "Beneficio para socios del ACA.",
+   "visto": "2026-12-08"
   },
   {
    "id": "aca:aca-5pcdescuento-d",
@@ -35,13 +32,32 @@
     "presencial"
    ],
    "url": "https://www.aca.org.ar/descuento-combustibles/",
-   "condiciones": "Beneficio para socios del ACA en combustibles.",
-   "visto": "2026-12-07"
+   "condiciones": "Beneficio para socios del ACA.",
+   "visto": "2026-12-08"
+  },
+  {
+   "id": "aca:automovil-club-argentino-aca-10pcdescuento-d",
+   "fuente": "aca",
+   "titulo": "10% de Descuento en Lubricantes",
+   "comercio": "Automóvil Club Argentino (ACA)",
+   "porcentaje": 10.0,
+   "membresias": [
+    "aca"
+   ],
+   "segmentos": [
+    "socios"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "url": "https://www.aca.org.ar/descuento-lubricantes/",
+   "condiciones": "10% de descuento en lubricantes presentando carnet de socio de ACA. Todos los días en estaciones adheridas.",
+   "visto": "2026-12-08"
   },
   {
    "id": "aca:automovil-club-argentino-aca-10pcdescuento-d0123456",
    "fuente": "aca",
-   "titulo": "10% de Descuento en Lubricantes",
+   "titulo": "10% de Descuento en Tiendas",
    "comercio": "Automóvil Club Argentino (ACA)",
    "porcentaje": 10.0,
    "dias": [
@@ -56,13 +72,19 @@
    "membresias": [
     "aca"
    ],
+   "segmentos": [
+    "socios"
+   ],
    "canales": [
     "presencial"
    ],
-   "url": "https://www.aca.org.ar/descuento-lubricantes/",
-   "condiciones": "Sólo presentando tu carnet de socio. Todos los días del año. Con cualquier modalidad de pago.",
+   "zonas": [
+    "todo el país"
+   ],
+   "url": "https://www.aca.org.ar/descuento-tiendas/",
+   "condiciones": "10% de descuento en tu compra presentando carnet de socio. Todos los días del año. Sin tope mensual. En tiendas del país adheridas.",
    "verificada": true,
-   "visto": "2026-12-07"
+   "visto": "2026-12-08"
   },
   {
    "id": "aca:automovil-club-argentino-aca-5pcdescuento-d",
@@ -79,7 +101,7 @@
    ],
    "url": "https://www.aca.org.ar/descuento-combustibles/",
    "condiciones": "5% de descuento en combustibles líquidos presentando carnet de socio (o QR desde la app en Sede Central). Válido todos los días.",
-   "visto": "2026-12-07"
+   "visto": "2026-12-08"
   },
   {
    "id": "aca:comercios-adheridos-10pcdescuento-d",
@@ -93,7 +115,8 @@
    ],
    "url": "https://www.aca.org.ar/descuento-lubricantes/",
    "condiciones": "Presentar carnet de socio. Válido todos los días del año. Con cualquier modalidad de pago.",
-   "visto": "2026-12-07"
+   "visto": "2026-12-07",
+   "_faltas": 1
   },
   {
    "id": "aca:comercios-adheridos-5pcdescuento-d",
@@ -107,14 +130,49 @@
    ],
    "url": "https://www.aca.org.ar/descuento-combustibles/",
    "condiciones": "Descuento para socios ACA al presentar carnet. Válido en estaciones de servicio adheridas.",
-   "visto": "2026-12-07"
+   "visto": "2026-12-07",
+   "_faltas": 1
+  },
+  {
+   "id": "aca:el-tronador-50pcdescuento-d",
+   "fuente": "aca",
+   "titulo": "50% OFF en entradas para Othelo",
+   "comercio": "El Tronador",
+   "rubro": "entretenimiento",
+   "porcentaje": 50.0,
+   "membresias": [
+    "aca"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "url": "https://www.aca.org.ar/",
+   "condiciones": "Válido para socio del ACA, para vos y un acompañante.",
+   "visto": "2026-12-08"
   },
   {
    "id": "aca:pardo-producciones-25pcdescuento-d",
    "fuente": "aca",
-   "titulo": "Pardo Producciones 25% OFF",
+   "titulo": "25% OFF en entradas para obras de Pardo Producciones",
    "comercio": "Pardo Producciones",
    "rubro": "entretenimiento",
+   "porcentaje": 25.0,
+   "membresias": [
+    "aca"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "url": "https://www.aca.org.ar/",
+   "condiciones": "Exclusivo para socios del ACA.",
+   "visto": "2026-12-08"
+  },
+  {
+   "id": "aca:sportclub-25pcdescuento-d",
+   "fuente": "aca",
+   "titulo": "25% OFF en Planes Flex, Plus y Total SportClub",
+   "comercio": "SportClub",
+   "rubro": "deportes",
    "porcentaje": 25.0,
    "membresias": [
     "aca"
@@ -125,23 +183,9 @@
    "canales": [
     "presencial"
    ],
-   "url": "https://www.aca.org.ar/",
-   "condiciones": "25% OFF en entradas para las obras de Pardo Producciones para socios del ACA.",
-   "visto": "2026-12-07"
-  },
-  {
-   "id": "aca:sportclub-25pcdescuento-d",
-   "fuente": "aca",
-   "titulo": "25% OFF en Planes Flex, Plus y Total (SportClub)",
-   "comercio": "SportClub",
-   "rubro": "deportes",
-   "porcentaje": 25.0,
-   "membresias": [
-    "aca"
-   ],
    "url": "https://www.aca.org.ar/aca-te-cuida/",
-   "condiciones": "Descuento para socios ACA al presentar carnet. Válido en todos los planes Flex, Plus y Total de SportClub durante todo el año.",
-   "visto": "2026-12-07"
+   "condiciones": "25% de descuento en planes Flex, Plus y Total de SportClub para socios ACA. Válido todo el año.",
+   "visto": "2026-12-08"
   },
   {
    "id": "aca:sportclub-25pcdescuento-d0123456",
@@ -167,21 +211,34 @@
    ],
    "url": "https://www.aca.org.ar/aca-te-cuida/",
    "condiciones": "25% de descuento en Planes Flex, Plus y Total de SportClub para socios de ACA. Válido todo el año.",
-   "visto": "2026-12-07"
+   "visto": "2026-12-07",
+   "_faltas": 1
   },
   {
    "id": "aca:sportclub-50pcdescuento-d",
    "fuente": "aca",
-   "titulo": "50% OFF en Plan Local (SportClub)",
+   "titulo": "50% OFF en Plan Local SportClub",
    "comercio": "SportClub",
    "rubro": "deportes",
    "porcentaje": 50.0,
    "membresias": [
     "aca"
    ],
+   "segmentos": [
+    "socios"
+   ],
+   "canales": [
+    "presencial"
+   ],
+   "zonas": [
+    "flores (caba)",
+    "mar del plata",
+    "ciudad de san luis",
+    "quilmes"
+   ],
    "url": "https://www.aca.org.ar/aca-te-cuida/",
-   "condiciones": "Descuento para socios ACA al presentar carnet. Válido en sedes locales de SportClub durante todo el año.",
-   "visto": "2026-12-07"
+   "condiciones": "50% de descuento en Plan Local para socios ACA en sedes Flores, Luro, San Luis y Quilmes. Válido todo el año.",
+   "visto": "2026-12-08"
   },
   {
    "id": "aca:sportclub-50pcdescuento-d0123456",
@@ -213,7 +270,8 @@
    ],
    "url": "https://www.aca.org.ar/aca-te-cuida/",
    "condiciones": "50% de descuento en Plan Local en sedes adheridas (Flores, Luro, San Luis y Quilmes) para socios de ACA. Válido todo el año.",
-   "visto": "2026-12-07"
+   "visto": "2026-12-07",
+   "_faltas": 1
   },
   {
    "id": "aca:teatro-el-tronador-50pcdescuento-d",
@@ -233,7 +291,8 @@
    ],
    "url": "https://www.aca.org.ar/",
    "condiciones": "50% OFF en entradas para OTHELO, válido para socio y un acompañante.",
-   "visto": "2026-12-07"
+   "visto": "2026-12-07",
+   "_faltas": 1
   },
   {
    "id": "bbva:84055",
@@ -31457,8 +31516,7 @@
    "url": "https://365.clarin.com/cuidado-personal/farmacias-y-perfumerias/avon",
    "condiciones": "15% o 10% de descuento en el total de la compra. Acumulable con otras promociones. Tope de $8.000. Todos los días.",
    "verificada": true,
-   "visto": "2026-12-07",
-   "_faltas": 1
+   "visto": "2026-12-07"
   },
   {
    "id": "clarin365:avon-15pcdescuento-d",
@@ -31621,8 +31679,7 @@
    "url": "https://365.clarin.com/heladerias/heladerias/chelatto",
    "condiciones": "2x1 en 1/4 kg, cucuruchos y batidos. Válido únicamente en sucursales, para los jueves.",
    "verificada": true,
-   "visto": "2026-12-07",
-   "_faltas": 1
+   "visto": "2026-12-07"
   },
   {
    "id": "clarin365:chungo-20pcdescuento-d",
@@ -31784,8 +31841,7 @@
    ],
    "url": "https://365.clarin.com/",
    "condiciones": "Miércoles y Domingos 10% de descuento. Válido en sucursales y tienda online.",
-   "visto": "2026-12-07",
-   "_faltas": 1
+   "visto": "2026-12-07"
   },
   {
    "id": "clarin365:farmacity-10pcdescuento-d26",
@@ -31833,8 +31889,7 @@
    "url": "https://365.clarin.com/cuidado-personal/farmacias-y-perfumerias/farmaonline",
    "condiciones": "10% de descuento, con tope de $10.000, acumulable a todas las promociones del sitio. Todos los días.",
    "verificada": true,
-   "visto": "2026-12-07",
-   "_faltas": 1
+   "visto": "2026-12-07"
   },
   {
    "id": "clarin365:farmaonline-15pcdescuento-d",
@@ -31976,8 +32031,7 @@
    "url": "https://365.clarin.com/viajes-y-turismo/hoteles/howard-johnson",
    "condiciones": "Válido en temporada baja sobre tarifa rack. No válido para fines de semana largos, temporada alta ni fechas especiales. No acumulable.",
    "verificada": true,
-   "visto": "2026-12-07",
-   "_faltas": 1
+   "visto": "2026-12-07"
   },
   {
    "id": "clarin365:howard-johnson-20pcdescuento-d",
@@ -32055,8 +32109,7 @@
    "url": "https://365.clarin.com/viajes-y-turismo/transporte/jetsmart",
    "condiciones": "Del viernes al domingo hasta un 20% de descuento en vuelos nacionales e internacionales para socios 365 Clásicos, con compra mínima 14 días de anticipación, válido para volar hasta 31/03/2027.",
    "verificada": true,
-   "visto": "2026-12-07",
-   "_faltas": 1
+   "visto": "2026-12-07"
   },
   {
    "id": "clarin365:jetsmart-30pcdescuento-d",
@@ -32262,8 +32315,7 @@
    "url": "https://365.clarin.com/heladerias/heladerias/munchis",
    "condiciones": "25% de descuento en presentaciones de cucuruchos, 1/2 y 1/4 con todos los medios de pago. Válido en salón y take away.",
    "verificada": true,
-   "visto": "2026-12-07",
-   "_faltas": 1
+   "visto": "2026-12-07"
   },
   {
    "id": "clarin365:munchi-s-25pcdescuento-d",
@@ -32324,8 +32376,7 @@
    "url": "https://365.clarin.com/cuidado-personal/farmacias-y-perfumerias/natura",
    "condiciones": "20% a 25% de descuento para 365 y 365 Plus. Mínimo de compra $35.000. Válido miércoles y viernes (y todos los días según variante). Tope de $10.000.",
    "verificada": true,
-   "visto": "2026-12-07",
-   "_faltas": 1
+   "visto": "2026-12-07"
   },
   {
    "id": "clarin365:natura-25pcdescuento-d",
@@ -32382,8 +32433,7 @@
    "url": "https://365.clarin.com/mascotas/mascotas/natural-life",
    "condiciones": "10% de descuento en las sucursales y tienda online para todos los productos, sobre el precio de lista. No acumulable con otras promociones.",
    "verificada": true,
-   "visto": "2026-12-07",
-   "_faltas": 1
+   "visto": "2026-12-07"
   },
   {
    "id": "clarin365:natural-life-15pcdescuento-d",
@@ -32426,8 +32476,7 @@
    "url": "https://365.clarin.com/gastronomia/compras-gastronomicas/nescafe-dolce-gusto",
    "condiciones": "15% en máquinas y 10% en cápsulas con 365 clásica y 365 plus en Tienda Online. Acumulable hasta 40% (máquinas) o 60% (cápsulas) de descuento total.",
    "verificada": true,
-   "visto": "2026-12-07",
-   "_faltas": 1
+   "visto": "2026-12-07"
   },
   {
    "id": "clarin365:nescafe-dolce-gusto-15pcdescuento-d",
@@ -32551,8 +32600,7 @@
    "url": "https://365.clarin.com/mascotas/mascotas/petscenter",
    "condiciones": "5% en alimentos los días Martes, Miércoles y Jueves.",
    "verificada": true,
-   "visto": "2026-12-07",
-   "_faltas": 1
+   "visto": "2026-12-07"
   },
   {
    "id": "clarin365:pigmento-10pcdescuento-d",
@@ -32685,8 +32733,7 @@
    ],
    "url": "https://365.clarin.com/",
    "condiciones": "¡Todos los días! Disfrutá 20% de descuento.",
-   "visto": "2026-12-07",
-   "_faltas": 1
+   "visto": "2026-12-07"
   },
   {
    "id": "clarin365:shopee-60pcdescuento-d",

@@ -459,6 +459,13 @@ const COLORES=["var(--blue)","var(--green)","var(--yellow)"];
 function anexo(datos, respuesta){
   if(!datos) return null;
   const box=el("div","anexo");
+  if(datos.tipo==="pago" && !datos.opciones?.length && datos.otras?.length){
+    const car=el("div","carrusel");
+    datos.otras.forEach(p=>{ const t=tarjetaPromo(p);
+      t.prepend(el("div","rank",`<span>No es para tu billetera · necesitás ${esc(p.requisito||"ver condiciones")}</span>`));
+      car.append(t); });
+    box.append(car); return box;
+  }
   if(datos.tipo==="pago" && datos.opciones?.length){
     // tarjetas verticales (como las de Explorar), con el puesto y "pagá con" arriba; una por promo
     const porPromo=new Map();

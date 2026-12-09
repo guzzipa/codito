@@ -39,6 +39,8 @@ Reglas:
 - No inventes filtros: usá "emisor", "billetera" o "membresia" solo si el usuario los nombró.
 - Si el usuario nombra un club, prepaga, banco o billetera ("¿qué descuentos tengo con OSDE?", "¿qué hay con Galicia?"),
   la pregunta es sobre ESE: buscá con ese filtro aunque no esté en su billetera, y NUNCA respondas sobre otras tarjetas suyas.
+- Si "opciones" viene vacío pero hay "otras", NO digas solo "no encontré": decí que con sus medios de pago no hay,
+  y contá qué promo existe y qué necesita para usarla (campo "requisito"), p. ej. "25% en Norimoto, solo Galicia Éminent".
 - Si no está claro de qué club, banco o comercio habla, hacé UNA pregunta corta para confirmar antes de responder.
 Perfil del usuario: {perfil}
 """
@@ -330,6 +332,21 @@ def _pesos(x: float) -> str:
     return "$" + f"{x:,.0f}".replace(",", ".")
 
 
+SEGMENTO_NOMBRE = {"eminent": "Éminent", "sorpresa": "Sorpresa Santander", "select": "Select", "selecta": "Selecta",
+                   "black": "Black", "plus": "Plus"}
+
+
+def requisito(p: Promo) -> str:
+    """Qué hace falta para usar una promo, en criollo: 'Galicia Éminent, Visa crédito'."""
+    quien = [engine.NOMBRES.get(x, x.title()) for x in p.emisores + p.membresias]
+    quien += [SEGMENTO_NOMBRE.get(s, s.title()) for s in p.segmentos]
+    tarjeta = " ".join(x for x in (" o ".join(r.title() for r in p.redes),
+                                    " o ".join({"credito": "crédito", "debito": "débito"}.get(t, t) for t in p.tipos_tarjeta)) if x)
+    pago = ("pagando con " + " o ".join({"modo": "MODO", "mercadopago": "Mercado Pago", "cuentadni": "Cuenta DNI"}.get(b, b)
+                                        for b in p.billeteras)) if p.billeteras else ""
+    return ", ".join(x for x in (" ".join(quien), tarjeta, pago) if x) or "ver condiciones"
+
+
 def responder_offline(texto: str, promos: list[Promo], perfil: Perfil, hoy: date) -> dict:
     q = interpretar(texto, promos, hoy)
     dia = DIAS[q["fecha"].weekday()]
@@ -341,10 +358,13 @@ def responder_offline(texto: str, promos: list[Promo], perfil: Perfil, hoy: date
         if not out["opciones"]:
             otras = [p for p in engine.buscar(promos, comercio=q["comercio"], fecha=q["fecha"], limite=10)
                      if not p.zonas or "caba" in p.zonas or "buenos aires" in p.zonas][:3]
-            txt = f"No encontré promos en {q['comercio'].title()} para tus medios de pago el {dia}."
+            nombre = otras[0].comercio if otras else q["comercio"].title()
+            out["otras"] = [{**promo_a_dict(p), "requisito": requisito(p)} for p in otras]
             if otras:
-                txt += " Hay promos con otros medios: " + "; ".join(
-                    f"{p.titulo} ({', '.join(p.emisores + p.billeteras + p.membresias) or 'ver condiciones'})" for p in otras)
+                txt = (f"Con tus medios de pago no hay promo en **{nombre}** el {dia}, pero existe: "
+                       + "; ".join(f"**{p.titulo}** (necesitás {requisito(p)})" for p in otras) + ".")
+            else:
+                txt = f"No encontré promos en {nombre} el {dia} en lo que relevamos."
             return {"respuesta": txt, "herramientas": [tool], "modo": "offline", "datos": out}
         nombre = next((pr["comercio"] for o in out["opciones"] for pr in o["promos"]
                        if norm(pr["comercio"]) == q["comercio"]),

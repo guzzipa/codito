@@ -907,3 +907,15 @@ def test_deduplicar_une_solo_ofertas_identicas():
     out = deduplicar([a, b, c])
     assert [p.id for p in out] == ["bbva:1", "bbva:3"]
     assert "Online también." in out[0].condiciones and "En locales." in out[0].condiciones
+
+
+def test_chat_explica_requisito_si_la_promo_no_es_para_tu_billetera():
+    from datetime import date
+    from codito.chat import responder_offline
+    from codito.schema import Perfil, Promo
+    ps = [Promo(id="galicia:1", fuente="galicia", comercio="Norimoto", titulo="25% de ahorro en Norimoto", tipo="descuento",
+                porcentaje=25, emisores=["galicia"], redes=["visa"], tipos_tarjeta=["credito"], segmentos=["eminent"])]
+    perfil = Perfil(instrumentos=[{"emisor": "galicia", "red": "visa", "tipo": "credito"}])
+    r = responder_offline("Descuento norimoto", ps, perfil, date(2026, 12, 8))
+    assert "Norimoto" in r["respuesta"] and "Éminent" in r["respuesta"]
+    assert r["datos"]["otras"][0]["requisito"] == "Galicia Éminent, Visa crédito"

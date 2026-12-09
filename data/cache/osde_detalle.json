@@ -56,7 +56,7 @@
    "vigencia_hasta": "2027-09-09",
    "zonas": []
   },
-  "fecha": "2026-12-05",
+  "fecha": "2026-12-09",
   "hash": "ec93fb688f3d5656"
  },
  "osde:cinemacenter-buenos-aires-pc2x1-d": {
@@ -93,7 +93,7 @@
     "Buenos Aires"
    ]
   },
-  "fecha": "2026-12-05",
+  "fecha": "2026-12-09",
   "hash": "3791a7ffe8f7aea4"
  },
  "osde:coderhouse-20pcdescuento-d": {
@@ -122,7 +122,7 @@
    "vigencia_hasta": "2027-12-31",
    "zonas": []
   },
-  "fecha": "2026-12-05",
+  "fecha": "2026-12-09",
   "hash": "375a6379022ac8f8"
  },
  "osde:eucerin-30pcdescuento-d": {
@@ -150,7 +150,7 @@
    "vigencia_hasta": "2027-12-31",
    "zonas": []
   },
-  "fecha": "2026-12-05",
+  "fecha": "2026-12-09",
   "hash": "b91dcce993efbbd8"
  },
  "osde:lancome-10pcdescuento-d": {
@@ -179,7 +179,7 @@
    "vigencia_hasta": "2027-09-30",
    "zonas": []
   },
-  "fecha": "2026-12-05",
+  "fecha": "2026-12-09",
   "hash": "d03ccb368c85a2d6"
  },
  "osde:natura-cosmeticos-15pcdescuento-d": {
@@ -234,10 +234,10 @@
     "Tucumán"
    ]
   },
-  "fecha": "2026-12-05",
+  "fecha": "2026-12-09",
   "hash": "b9d2f0b38f0ff510"
  },
- "osde:sportclub-20pcdescuento-d": {
+ "osde:sportclub-plan-total-mensual-20pcdescuento-d": {
   "campos": {
    "acumulable": false,
    "canales": [
@@ -245,7 +245,7 @@
    ],
    "comercio": "SportClub",
    "compra_minima": null,
-   "condiciones": "Descuento exclusivo para contratación online. Pago con tarjeta de crédito por débito automático. No acumulable.",
+   "condiciones": "Descuento exclusivo para contratación online. Pago con tarjeta de crédito por débito automático. No acumulable con otras promociones.",
    "cuotas_sin_interes": null,
    "dias": [],
    "emisores": [],
@@ -265,7 +265,7 @@
    "vigencia_hasta": "2027-12-31",
    "zonas": []
   },
-  "fecha": "2026-12-08",
+  "fecha": "2026-12-09",
   "hash": "66eebcdb233e1138"
  }
 }

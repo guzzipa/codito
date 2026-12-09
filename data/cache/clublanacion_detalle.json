@@ -430,36 +430,6 @@
   "fecha": "2026-12-08",
   "hash": "a6ab3bc061aa6de2"
  },
- "clublanacion:bigbox-10pcdescuento-d": {
-  "campos": {
-   "acumulable": null,
-   "canales": [
-    "presencial",
-    "online"
-   ],
-   "comercio": "Bigbox",
-   "compra_minima": null,
-   "condiciones": "15% y 10% OFF sobre el total de la factura en tienda online y locales, todos los días, sin tope.",
-   "cuotas_sin_interes": null,
-   "dias": [],
-   "emisores": [],
-   "porcentaje": null,
-   "redes": [],
-   "rubro": null,
-   "segmentos": [],
-   "sin_tope": true,
-   "tipo": "descuento",
-   "tipos_tarjeta": [],
-   "titulo": "Descuentos en Bigbox",
-   "tope_monto": null,
-   "tope_periodo": null,
-   "vigencia_desde": null,
-   "vigencia_hasta": null,
-   "zonas": []
-  },
-  "fecha": "2026-12-08",
-  "hash": "83ad3d15f79aa311"
- },
  "clublanacion:bon-marche-15pcdescuento-d": {
   "campos": {
    "acumulable": null,
@@ -547,7 +517,7 @@
    "vigencia_hasta": "2027-06-30",
    "zonas": []
   },
-  "fecha": "2026-12-05",
+  "fecha": "2026-12-09",
   "hash": "2f12c618b4b683f8"
  },
  "clublanacion:cabana-las-lilas-20pcdescuento-d": {
@@ -582,36 +552,6 @@
   "fecha": "2026-12-08",
   "hash": "c3e31a0390b31e99"
  },
- "clublanacion:carrefour-15pcdescuento-d": {
-  "campos": {
-   "acumulable": null,
-   "canales": [
-    "presencial",
-    "online"
-   ],
-   "comercio": "Carrefour",
-   "compra_minima": null,
-   "condiciones": "15% off online y en tiendas físicas Carrefour Hiper, Market y Express con Club LA NACION.",
-   "cuotas_sin_interes": null,
-   "dias": [],
-   "emisores": [],
-   "porcentaje": 15,
-   "redes": [],
-   "rubro": "supermercados",
-   "segmentos": [],
-   "sin_tope": true,
-   "tipo": "descuento",
-   "tipos_tarjeta": [],
-   "titulo": "15% OFF en Carrefour (Club LA NACION)",
-   "tope_monto": null,
-   "tope_periodo": null,
-   "vigencia_desde": null,
-   "vigencia_hasta": null,
-   "zonas": []
-  },
-  "fecha": "2026-12-08",
-  "hash": "3107984036756551"
- },
  "clublanacion:casa-pina-20pcdescuento-d": {
   "campos": {
    "acumulable": null,
@@ -644,63 +584,6 @@
   "fecha": "2026-12-08",
   "hash": "dce9130320207667"
  },
- "clublanacion:cinemark-pc2x1-d": {
-  "campos": {
-   "acumulable": null,
-   "canales": [],
-   "comercio": "Cinemark",
-   "compra_minima": null,
-   "condiciones": "2x1 en la compra de entradas para salas 2D XD, 3D XD, Premium Class, Comfort y sus variantes, válido todos los días.",
-   "cuotas_sin_interes": null,
-   "dias": [],
-   "emisores": [],
-   "porcentaje": null,
-   "redes": [],
-   "rubro": "entretenimiento",
-   "segmentos": [],
-   "sin_tope": true,
-   "tipo": "2x1",
-   "tipos_tarjeta": [],
-   "titulo": "Descuentos en Cinemark",
-   "tope_monto": null,
-   "tope_periodo": null,
-   "vigencia_desde": null,
-   "vigencia_hasta": null,
-   "zonas": null
-  },
-  "fecha": "2026-12-08",
-  "hash": "6c97d83fb83ce94d"
- },
- "clublanacion:colonia-express-20pcdescuento-d": {
-  "campos": {
-   "acumulable": null,
-   "canales": [
-    "presencial",
-    "online"
-   ],
-   "comercio": "Colonia Express",
-   "compra_minima": null,
-   "condiciones": "Aplica todos los días en compra de pasajes en locales, vía call center o tienda online según corresponda.",
-   "cuotas_sin_interes": null,
-   "dias": [],
-   "emisores": [],
-   "porcentaje": 25,
-   "redes": [],
-   "rubro": "turismo",
-   "segmentos": [],
-   "sin_tope": true,
-   "tipo": "descuento",
-   "tipos_tarjeta": [],
-   "titulo": "25% OFF en compra de pasajes en Colonia Express",
-   "tope_monto": null,
-   "tope_periodo": null,
-   "vigencia_desde": null,
-   "vigencia_hasta": null,
-   "zonas": []
-  },
-  "fecha": "2026-12-08",
-  "hash": "b35e045fdaa7f761"
- },
  "clublanacion:cyan-hotel-de-las-americas-20pcdescuento-d": {
   "campos": {
    "acumulable": null,
@@ -727,7 +610,7 @@
     "Buenos Aires"
    ]
   },
-  "fecha": "2026-12-05",
+  "fecha": "2026-12-09",
   "hash": "4ef618ef17a2fe3f"
  },
  "clublanacion:cyan-soho-neuquen-20pcdescuento-d": {
@@ -756,7 +639,7 @@
     "Neuquén"
    ]
   },
-  "fecha": "2026-12-05",
+  "fecha": "2026-12-09",
   "hash": "61758b755a06fb59"
  },
  "clublanacion:de-vera-grill-20pcdescuento-d": {
@@ -795,38 +678,6 @@
   },
   "fecha": "2026-12-08",
   "hash": "7eb6093be2e03a1d"
- },
- "clublanacion:easy-15pcdescuento-d": {
-  "campos": {
-   "acumulable": null,
-   "canales": [
-    "presencial",
-    "online"
-   ],
-   "comercio": "Easy",
-   "compra_minima": null,
-   "condiciones": "15% off ¡Todos los miércoles sobre el total de la factura! (también en Tienda Online) con Club LA NACION.",
-   "cuotas_sin_interes": null,
-   "dias": [
-    2
-   ],
-   "emisores": [],
-   "porcentaje": 15,
-   "redes": [],
-   "rubro": "hogar",
-   "segmentos": [],
-   "sin_tope": true,
-   "tipo": "descuento",
-   "tipos_tarjeta": [],
-   "titulo": "15% OFF en Easy",
-   "tope_monto": null,
-   "tope_periodo": null,
-   "vigencia_desde": null,
-   "vigencia_hasta": null,
-   "zonas": []
-  },
-  "fecha": "2026-12-08",
-  "hash": "a765b77622b1602a"
  },
  "clublanacion:edding-lamy-20pcdescuento-d": {
   "campos": {
@@ -949,35 +800,6 @@
   },
   "fecha": "2026-12-08",
   "hash": "90b1b91d6171a27f"
- },
- "clublanacion:freddo-35pcdescuento-d": {
-  "campos": {
-   "acumulable": null,
-   "canales": [
-    "presencial"
-   ],
-   "comercio": "Freddo",
-   "compra_minima": null,
-   "condiciones": "Beneficios de Club LA NACION en Freddo: 2x1 en cucuruchos, 35% de descuento en kilo de helado y 20% de descuento sobre el total de la factura.",
-   "cuotas_sin_interes": null,
-   "dias": [],
-   "emisores": [],
-   "porcentaje": 35,
-   "redes": [],
-   "rubro": "gastronomia",
-   "segmentos": [],
-   "sin_tope": true,
-   "tipo": "otro",
-   "tipos_tarjeta": [],
-   "titulo": "2x1 en Cucuruchos, 35% OFF en kilo de helado y 20% OFF sobre el total",
-   "tope_monto": null,
-   "tope_periodo": null,
-   "vigencia_desde": null,
-   "vigencia_hasta": null,
-   "zonas": []
-  },
-  "fecha": "2026-12-08",
-  "hash": "5931ab087fe30c68"
  },
  "clublanacion:hausbrot-15pcdescuento-d": {
   "campos": {
@@ -1192,65 +1014,6 @@
   "fecha": "2026-12-08",
   "hash": "2cf3dca8e0baf5f5"
  },
- "clublanacion:mcdonalds-20pcdescuento-d": {
-  "campos": {
-   "acumulable": null,
-   "canales": [
-    "online"
-   ],
-   "comercio": "McDonald's",
-   "compra_minima": null,
-   "condiciones": "Máximo 2 códigos por mes. Ingresá el código Club LA NACION en la App de McDonald's.",
-   "cuotas_sin_interes": null,
-   "dias": [],
-   "emisores": [],
-   "porcentaje": 20,
-   "redes": null,
-   "rubro": "gastronomia",
-   "segmentos": [
-    "black",
-    "premium",
-    "classic"
-   ],
-   "sin_tope": true,
-   "tipo": "descuento",
-   "tipos_tarjeta": [],
-   "titulo": "20% OFF sobre el total de la factura en App McDonald's",
-   "tope_monto": null,
-   "tope_periodo": null,
-   "vigencia_desde": "2026-07-01",
-   "vigencia_hasta": "2026-12-31",
-   "zonas": null
-  },
-  "fecha": "2026-12-08",
-  "hash": "5036fd1f53ed39cf"
- },
- "clublanacion:monti-pastas-20pcdescuento-d": {
-  "campos": {
-   "acumulable": null,
-   "canales": [],
-   "comercio": "Monti Pastas",
-   "compra_minima": null,
-   "condiciones": "20% OFF sobre el total de la factura en Monti Pastas.",
-   "cuotas_sin_interes": null,
-   "dias": [],
-   "emisores": [],
-   "porcentaje": 20,
-   "redes": [],
-   "rubro": "gastronomia",
-   "segmentos": [],
-   "tipo": "descuento",
-   "tipos_tarjeta": [],
-   "titulo": "Hasta 20% en Monti Pastas",
-   "tope_monto": null,
-   "tope_periodo": null,
-   "vigencia_desde": null,
-   "vigencia_hasta": null,
-   "zonas": []
-  },
-  "fecha": "2026-12-08",
-  "hash": "a861b3d5048b2d9c"
- },
  "clublanacion:nh-collection-20pcdescuento-d": {
   "campos": {
    "acumulable": null,
@@ -1259,7 +1022,7 @@
    ],
    "comercio": "NH Collection",
    "compra_minima": null,
-   "condiciones": "20% y 15% OFF sobre el total de la factura en el restaurante.",
+   "condiciones": "Aplica sobre el total de la factura en el restaurante del hotel. Beneficio de Club LA NACION.",
    "cuotas_sin_interes": null,
    "dias": [],
    "emisores": [],
@@ -1270,15 +1033,15 @@
    "sin_tope": true,
    "tipo": "descuento",
    "tipos_tarjeta": [],
-   "titulo": "Hasta 20% en NH Collection",
+   "titulo": "20% OFF ¡Sobre el total de la factura en el restaurante!",
    "tope_monto": null,
    "tope_periodo": null,
    "vigencia_desde": null,
    "vigencia_hasta": null,
    "zonas": []
   },
-  "fecha": "2026-12-05",
-  "hash": "e03e7b49b4995f64"
+  "fecha": "2026-12-09",
+  "hash": "d62f8296704a037f"
  },
  "clublanacion:on-fit-25pcdescuento-d": {
   "campos": {
@@ -1320,7 +1083,7 @@
    ],
    "comercio": "Osaka",
    "compra_minima": null,
-   "condiciones": "Descuento sobre el total de la factura.",
+   "condiciones": "20% y 15% de descuento sobre el total de la factura.",
    "cuotas_sin_interes": null,
    "dias": [],
    "emisores": [],
@@ -1331,15 +1094,15 @@
    "sin_tope": true,
    "tipo": "descuento",
    "tipos_tarjeta": [],
-   "titulo": "20% y 15% OFF sobre el total de la factura",
+   "titulo": "Hasta 20% de descuento en Osaka",
    "tope_monto": null,
    "tope_periodo": null,
    "vigencia_desde": null,
    "vigencia_hasta": null,
    "zonas": []
   },
-  "fecha": "2026-12-05",
-  "hash": "06f890f44a659503"
+  "fecha": "2026-12-09",
+  "hash": "2e859aee123dfabc"
  },
  "clublanacion:parador-maria-del-mar-10pcdescuento-d": {
   "campos": {
@@ -1369,7 +1132,7 @@
     "Buenos Aires"
    ]
   },
-  "fecha": "2026-12-05",
+  "fecha": "2026-12-09",
   "hash": "f962c9e42e84688e"
  },
  "clublanacion:pinata-15pcdescuento-d": {
@@ -1433,39 +1196,6 @@
   },
   "fecha": "2026-12-08",
   "hash": "356c2bfb1bdbd4c2"
- },
- "clublanacion:puma-20pcdescuento-d": {
-  "campos": {
-   "acumulable": false,
-   "canales": [
-    "online"
-   ],
-   "comercio": "PUMA",
-   "compra_minima": null,
-   "condiciones": "Descuento 20% con código Club LA NACION en ar.puma.com. No acumulable, válido todos los días, sin tope y requiere iniciar sesión.",
-   "cuotas_sin_interes": null,
-   "dias": [],
-   "emisores": [],
-   "porcentaje": 20,
-   "redes": [],
-   "rubro": "indumentaria",
-   "segmentos": [
-    "BLACK",
-    "PREMIUM",
-    "CLASSIC"
-   ],
-   "sin_tope": true,
-   "tipo": "descuento",
-   "tipos_tarjeta": [],
-   "titulo": "Descuentos en Puma",
-   "tope_monto": null,
-   "tope_periodo": null,
-   "vigencia_desde": "2026-02-05",
-   "vigencia_hasta": "2027-02-05",
-   "zonas": null
-  },
-  "fecha": "2026-12-08",
-  "hash": "8578463fefeec42c"
  },
  "clublanacion:robokids-15pcdescuento-d": {
   "campos": {
@@ -1573,7 +1303,7 @@
    ],
    "comercio": "Susana Balbo",
    "compra_minima": null,
-   "condiciones": "25% de descuento en la compra online todos los días con Club LA NACION.",
+   "condiciones": "25% y 20% de descuento en la compra online todos los días con Club LA NACION.",
    "cuotas_sin_interes": null,
    "dias": [],
    "emisores": [],
@@ -1584,48 +1314,15 @@
    "sin_tope": true,
    "tipo": "descuento",
    "tipos_tarjeta": [],
-   "titulo": "Hasta 25% en Susana Balbo",
+   "titulo": "Hasta 25% de descuento en Susana Balbo",
    "tope_monto": null,
    "tope_periodo": null,
    "vigencia_desde": null,
    "vigencia_hasta": null,
    "zonas": []
   },
-  "fecha": "2026-12-05",
-  "hash": "db3da4beb4ecdaec"
- },
- "clublanacion:temaiken-pc2x1-d": {
-  "campos": {
-   "acumulable": null,
-   "canales": [
-    "online"
-   ],
-   "comercio": "Temaikèn",
-   "compra_minima": null,
-   "condiciones": "Ingresá en la web de Temaikèn, cargá tu número de credencial de Club LA NACION y elegí la fecha de tu visita. Credencial y DNI requeridos.",
-   "cuotas_sin_interes": null,
-   "dias": [],
-   "emisores": [],
-   "porcentaje": null,
-   "redes": [],
-   "rubro": "entretenimiento",
-   "segmentos": [
-    "BLACK",
-    "PREMIUM",
-    "CLASSIC"
-   ],
-   "sin_tope": true,
-   "tipo": "2x1",
-   "tipos_tarjeta": [],
-   "titulo": "2x1 ¡En la compra de entradas anticipadas!",
-   "tope_monto": null,
-   "tope_periodo": null,
-   "vigencia_desde": "2026-06-22",
-   "vigencia_hasta": "2027-07-31",
-   "zonas": []
-  },
-  "fecha": "2026-12-08",
-  "hash": "13ce6e847e8b6068"
+  "fecha": "2026-12-09",
+  "hash": "7bdaa155c0aa4ab4"
  },
  "clublanacion:vr-parque-15pcdescuento-d": {
   "campos": {
@@ -1715,34 +1412,5 @@
   },
   "fecha": "2026-12-08",
   "hash": "d205876c73b55a67"
- },
- "clublanacion:ypf-30pcdescuento-d": {
-  "campos": {
-   "acumulable": null,
-   "canales": [
-    "online"
-   ],
-   "comercio": "YPF",
-   "compra_minima": null,
-   "condiciones": "Aplica a lubricante sintético en BOXES (30%), YPF Full (15%) e Infinia con dinero en cuenta (10%), a través de App YPF. Beneficios Club LA NACION.",
-   "cuotas_sin_interes": null,
-   "dias": [],
-   "emisores": [],
-   "porcentaje": 30,
-   "redes": [],
-   "rubro": "combustible",
-   "segmentos": [],
-   "sin_tope": true,
-   "tipo": "descuento",
-   "tipos_tarjeta": [],
-   "titulo": "Descuentos en YPF (Club LA NACION)",
-   "tope_monto": null,
-   "tope_periodo": null,
-   "vigencia_desde": null,
-   "vigencia_hasta": null,
-   "zonas": []
-  },
-  "fecha": "2026-12-08",
-  "hash": "6ab87795265a6c86"
  }
 }

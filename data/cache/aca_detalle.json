@@ -1,5 +1,5 @@
 {
- "aca:aca-10pcdescuento-d": {
+ "aca:automovil-club-argentino-aca-10pcdescuento-d": {
   "campos": {
    "acumulable": null,
    "canales": [
@@ -7,7 +7,7 @@
    ],
    "comercio": "Automóvil Club Argentino",
    "compra_minima": null,
-   "condiciones": "Sólo presentando tu carnet de socio. Beneficio con renovación mensual. Disponible en estaciones del país adheridas.",
+   "condiciones": "Sólo presentando tu carnet de socio. Todos los días del año. Con cualquier modalidad de pago.",
    "cuotas_sin_interes": null,
    "dias": [],
    "emisores": [],
@@ -15,6 +15,7 @@
    "redes": [],
    "rubro": "combustible",
    "segmentos": [],
+   "sin_tope": true,
    "tipo": "descuento",
    "tipos_tarjeta": [],
    "titulo": "10% de Descuento en Lubricantes",
@@ -24,38 +25,36 @@
    "vigencia_hasta": null,
    "zonas": []
   },
-  "fecha": "2026-12-04",
+  "fecha": "2026-12-09",
   "hash": "95b3c9133ba1cece"
  },
- "aca:automovil-club-argentino-10pcdescuento-d0123456": {
+ "aca:automovil-club-argentino-aca-5pcdescuento-d": {
   "campos": {
    "acumulable": null,
    "canales": [
     "presencial"
    ],
-   "comercio": "Tiendas",
+   "comercio": "Automóvil Club Argentino",
    "compra_minima": null,
-   "condiciones": "10% de descuento presentando carnet de socio. Todos los días del año. Sin tope mensual. En tiendas adheridas.",
+   "condiciones": "5% de descuento en combustibles líquidos en estaciones adheridas. Presentando carnet de socio o QR desde la app en Sede Central. Todos los días del año. Con cualquier modalidad de pago.",
    "cuotas_sin_interes": null,
    "dias": [],
    "emisores": [],
-   "porcentaje": 10,
+   "porcentaje": 5,
    "redes": [],
-   "rubro": "otros",
-   "segmentos": [
-    "socios"
-   ],
+   "rubro": "combustible",
+   "segmentos": [],
    "sin_tope": true,
    "tipo": "descuento",
    "tipos_tarjeta": [],
-   "titulo": "10% de Descuento en Tiendas",
+   "titulo": "5% de Descuento en Combustibles",
    "tope_monto": null,
    "tope_periodo": null,
    "vigencia_desde": null,
    "vigencia_hasta": null,
    "zonas": []
   },
-  "fecha": "2026-12-08",
-  "hash": "005dcc3beea556d5"
+  "fecha": "2026-12-09",
+  "hash": "1c3452529d064cd2"
  }
 }

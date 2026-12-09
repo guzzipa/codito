@@ -1,7 +1,7 @@
 {
  "aca": 0,
  "bbva": 0,
- "brubank": 0,
+ "brubank": 1,
  "ciudad": 0,
  "clarin365": 0,
  "clublanacion": 0,
@@ -17,6 +17,6 @@
  "personalpay": 0,
  "santander": 0,
  "sportclub": 0,
- "supervielle": 1,
- "uala": 2
+ "supervielle": 0,
+ "uala": 3
 }

@@ -133,8 +133,17 @@ def extraer(texto: str, *, fuente: str, url: str, defaults: dict | None = None,
             try:
                 p = Promo.model_validate(raw)
             except ValidationError as e:
-                errores.append(f"{raw.get('titulo')}: {e.errors()[0]['msg']}")
-                continue
+                # un dato mal leído (p. ej. una fecha imposible) no tira la promo entera: se saca ese campo y se reintenta
+                malos = {err["loc"][0] for err in e.errors() if err.get("loc")}
+                opcionales = malos - {"id", "fuente", "comercio", "titulo", "url"}
+                try:
+                    if not opcionales or opcionales != malos:
+                        raise e
+                    p = Promo.model_validate({k: v for k, v in raw.items() if k not in opcionales})
+                    errores.append(f"{raw.get('titulo')}: descarté {', '.join(sorted(map(str, opcionales)))} (dato inválido)")
+                except ValidationError:
+                    errores.append(f"{raw.get('titulo')}: {e.errors()[0]['msg']}")
+                    continue
             if not p.cuotas_sin_interes or p.porcentaje is None:  # completar desde el título
                 _, pct, cuotas = parse_beneficio(p.titulo)
                 p = p.model_copy(update={"cuotas_sin_interes": p.cuotas_sin_interes or cuotas,

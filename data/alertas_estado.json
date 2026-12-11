@@ -9,7 +9,7 @@
  "galicia": 0,
  "icbc": 0,
  "macro": 0,
- "mercadopago": 0,
+ "mercadopago": 1,
  "modo": 0,
  "nacion": 0,
  "naranjax": 0,
@@ -18,5 +18,5 @@
  "santander": 0,
  "sportclub": 0,
  "supervielle": 0,
- "uala": 4
+ "uala": 5
 }

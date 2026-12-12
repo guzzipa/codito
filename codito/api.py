@@ -263,6 +263,31 @@ def api_estado():
     return estado.analizar()
 
 
+_USO: dict = {"t": 0.0, "v": None}
+
+
+@app.get("/api/uso")
+def api_uso():
+    """Totales de uso (Supabase, función metricas_publicas: solo agregados). Caché de 10 minutos."""
+    import os
+    import time as _t
+    import httpx
+    if _USO["v"] is not None and _t.time() - _USO["t"] < 600:
+        return _USO["v"]
+    url, key = os.environ.get("SUPABASE_URL", ""), os.environ.get("SUPABASE_ANON_KEY", "")
+    if not (url and key):
+        return {"disponible": False, "motivo": "Supabase no configurado"}
+    try:
+        r = httpx.post(f"{url}/rest/v1/rpc/metricas_publicas", json={"dias": 30}, timeout=8,
+                       headers={"apikey": key, "Authorization": f"Bearer {key}"})
+        r.raise_for_status()
+        v = {"disponible": True, **r.json()}
+    except Exception as e:  # p. ej. todavía no se corrió sql/metricas_publicas.sql
+        return {"disponible": False, "motivo": str(e)[:120]}
+    _USO.update(t=_t.time(), v=v)
+    return v
+
+
 @app.get("/estado")
 def pagina_estado():
     from fastapi.responses import HTMLResponse

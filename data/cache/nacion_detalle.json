@@ -1,106 +1,38 @@
 {
- "nacion:felices-fiestas-30p12cdescuento-d-nacion": {
-  "campos": {
-   "acumulable": null,
-   "canales": null,
-   "comercio": "Comercios adheridos",
-   "compra_minima": null,
-   "condiciones": "Promoción Felices Fiestas: 30% y hasta 12 CSI en Indumentaria, Librerías, Perfumerías y Jugueterías todos los días con BNA.",
-   "cuotas_sin_interes": 12,
-   "dias": [],
-   "emisores": [
-    "nacion"
-   ],
-   "porcentaje": 30,
-   "redes": null,
-   "rubro": "indumentaria",
-   "segmentos": [],
-   "sin_tope": true,
-   "tipo": "descuento",
-   "tipos_tarjeta": [
-    "credito",
-    "debito"
-   ],
-   "titulo": "Felices Fiestas",
-   "tope_monto": null,
-   "tope_periodo": null,
-   "vigencia_desde": null,
-   "vigencia_hasta": null,
-   "zonas": null
-  },
-  "fecha": "2026-12-11",
-  "hash": "2b4dc1753ea5c272"
- },
- "nacion:juleriaque-p12ccuotas-d45-nacion": {
+ "nacion:rodo-p18ccuotas-d-nacion": {
   "campos": {
    "acumulable": null,
    "canales": [
     "presencial",
     "online"
    ],
-   "comercio": "Juleriaque",
+   "comercio": "RODO",
    "compra_minima": null,
-   "condiciones": "12 cuotas sin interés. TNA 0,00%, TEA 0,00%, CFTEA 0,00%.",
-   "cuotas_sin_interes": 12,
-   "dias": [
-    4,
-    5
-   ],
+   "condiciones": "TNA FIJA: 0,00% - TEA FIJA: 0,00% - CFTEA 0,00%.",
+   "cuotas_sin_interes": 18,
+   "dias": [],
    "emisores": [],
    "porcentaje": null,
-   "redes": [
-    "visa",
-    "mastercard",
-    "amex"
-   ],
-   "rubro": "salud_belleza",
+   "redes": [],
+   "rubro": "electro",
    "segmentos": [],
    "sin_tope": true,
    "tipo": "cuotas",
    "tipos_tarjeta": [
     "credito"
    ],
-   "titulo": "12 cuotas sin interés en Juleriaque",
+   "titulo": "Hasta 18 cuotas sin interés",
    "tope_monto": null,
    "tope_periodo": null,
-   "vigencia_desde": "2026-01-01",
-   "vigencia_hasta": "2027-01-31",
-   "zonas": []
+   "vigencia_desde": "2026-09-01",
+   "vigencia_hasta": "2026-12-31",
+   "zonas": [
+    "Capital Federal",
+    "Buenos Aires"
+   ]
   },
-  "fecha": "2026-12-10",
-  "hash": "28c6cd4e38d44f1b"
- },
- "nacion:turismo-p12ccuotas-d-nacion": {
-  "campos": {
-   "acumulable": null,
-   "canales": null,
-   "comercio": "Comercios adheridos",
-   "compra_minima": null,
-   "condiciones": "TNA FIJA: 0,00% - TEA FIJA: 0,00% - CFTEA 0,00%.",
-   "cuotas_sin_interes": 12,
-   "dias": [],
-   "emisores": [
-    "nacion"
-   ],
-   "porcentaje": null,
-   "redes": null,
-   "rubro": "turismo",
-   "segmentos": [],
-   "sin_tope": true,
-   "tipo": "cuotas",
-   "tipos_tarjeta": [
-    "credito",
-    "debito"
-   ],
-   "titulo": "Planeá tus vacaciones con BNA",
-   "tope_monto": null,
-   "tope_periodo": null,
-   "vigencia_desde": null,
-   "vigencia_hasta": null,
-   "zonas": []
-  },
-  "fecha": "2026-12-11",
-  "hash": "12d098006def7a9c"
+  "fecha": "2026-12-12",
+  "hash": "632810791adbf9ac"
  },
  "nacion:zara-p3ccuotas-d-nacion": {
   "campos": {

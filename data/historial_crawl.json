@@ -3543,5 +3543,125 @@
 "detalle": "cayó de 58 a 27 promos (>50%)"
 }
 }
+},
+{
+"fecha": "2026-12-12T02:53:40+00:00",
+"origen": "github",
+"total": 7607,
+"publicadas": {
+"aca": 18,
+"bbva": 1155,
+"brubank": 39,
+"ciudad": 42,
+"clarin365": 53,
+"clublanacion": 59,
+"cuentadni": 4,
+"galicia": 1866,
+"icbc": 5,
+"macro": 2233,
+"mercadopago": 4,
+"modo": 518,
+"nacion": 85,
+"naranjax": 80,
+"osde": 24,
+"personalpay": 8,
+"santander": 1323,
+"sportclub": 24,
+"supervielle": 58,
+"uala": 9
+},
+"fuentes": {
+"modo": {
+"estado": "ok",
+"antes": 441,
+"despues": 518,
+"encontradas": 517,
+"detalle": "+78 ~2 -1 (1 en gracia)"
+},
+"mercadopago": {
+"estado": "conservada",
+"antes": 4,
+"despues": 4,
+"encontradas": 0,
+"detalle": "devolvió 0 promos"
+},
+"cuentadni": {
+"estado": "ok",
+"antes": 4,
+"despues": 4,
+"encontradas": 4,
+"detalle": "+0 ~4 -0"
+},
+"naranjax": {
+"estado": "conservada",
+"antes": 80,
+"despues": 80,
+"encontradas": 38,
+"detalle": "cayó de 80 a 38 promos (>50%)"
+},
+"uala": {
+"estado": "conservada",
+"antes": 9,
+"despues": 9,
+"encontradas": 0,
+"detalle": "devolvió 0 promos"
+},
+"personalpay": {
+"estado": "ok",
+"antes": 11,
+"despues": 8,
+"encontradas": 8,
+"detalle": "+0 ~0 -3"
+},
+"galicia": {
+"estado": "ok",
+"antes": 1846,
+"despues": 1866,
+"encontradas": 1866,
+"detalle": "+23 ~0 -3"
+},
+"santander": {
+"estado": "ok",
+"antes": 1323,
+"despues": 1323,
+"encontradas": 1321,
+"detalle": "+0 ~0 -0 (2 en gracia)"
+},
+"bbva": {
+"estado": "ok",
+"antes": 1158,
+"despues": 1155,
+"encontradas": 1155,
+"detalle": "+0 ~0 -3"
+},
+"macro": {
+"estado": "ok",
+"antes": 2114,
+"despues": 2233,
+"encontradas": 2115,
+"detalle": "+151 ~5 -32 (118 en gracia)"
+},
+"nacion": {
+"estado": "conservada",
+"antes": 85,
+"despues": 85,
+"encontradas": 2,
+"detalle": "cayó de 85 a 2 promos (>50%)"
+},
+"icbc": {
+"estado": "conservada",
+"antes": 5,
+"despues": 5,
+"encontradas": 1,
+"detalle": "cayó de 5 a 1 promos (>50%)"
+},
+"supervielle": {
+"estado": "conservada",
+"antes": 58,
+"despues": 58,
+"encontradas": 28,
+"detalle": "cayó de 58 a 28 promos (>50%)"
+}
+}
 }
 ]

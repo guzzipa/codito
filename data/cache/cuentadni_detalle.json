@@ -8,7 +8,7 @@
    ],
    "comercio": "Comercios adheridos",
    "compra_minima": null,
-   "condiciones": "Bonificación del 30% pagando con Cuenta DNI. Tope unificado de $15.000 por mes y por persona. No acumulable con otras promociones.",
+   "condiciones": "Válido pagando con Cuenta DNI (QR, Clave DNI, link de pago). Tope unificado de $15.000 por mes y por persona. No acumulable con otras promociones.",
    "cuotas_sin_interes": null,
    "dias": [],
    "emisores": [
@@ -16,22 +16,23 @@
    ],
    "porcentaje": 30,
    "redes": [],
-   "rubro": "gastronomia",
+   "rubro": "otros",
    "segmentos": [],
    "sin_tope": false,
    "tipo": "reintegro",
    "tipos_tarjeta": [
-    "debito",
-    "prepaga"
+    "debito"
    ],
-   "titulo": "Especial de Temporada - Comercios Adheridos",
+   "titulo": "Marcas destacadas",
    "tope_monto": 15000,
    "tope_periodo": "mes",
    "vigencia_desde": "2026-12-01",
    "vigencia_hasta": "2026-12-31",
-   "zonas": []
+   "zonas": [
+    "Buenos Aires"
+   ]
   },
-  "fecha": "2026-12-09",
-  "hash": "94be138bb3a6e233"
+  "fecha": "2026-12-13",
+  "hash": "9d92ac3b5e3d1cd9"
  }
 }

@@ -1,4 +1,33 @@
 {
+ "icbc:icbc-mall-50pcdescuento-d-icbc": {
+  "campos": {
+   "acumulable": null,
+   "canales": [],
+   "comercio": "ICBC Mall",
+   "compra_minima": null,
+   "condiciones": "Error 403 The request could not be satisfied.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [
+    "icbc"
+   ],
+   "porcentaje": null,
+   "redes": [],
+   "rubro": "otros",
+   "segmentos": [],
+   "sin_tope": null,
+   "tipo": "descuento",
+   "tipos_tarjeta": [],
+   "titulo": null,
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-14",
+  "hash": "efc3efffb9787694"
+ },
  "icbc:malba-20pcdescuento-d0123456-icbc": {
   "campos": {
    "acumulable": null,

@@ -2315,6 +2315,42 @@
   "fecha": "2026-12-05",
   "hash": "22a1addef36858f8"
  },
+ "modo:10off-3csi-credicoop-solsona-farmacia-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Farmacia Solsona",
+   "compra_minima": null,
+   "condiciones": "Reintegro del 10 % con tope $3.000 por pago al usar tarjetas de crédito o débito Cabal del Credicoop en Farmacia Solsona, modalidad presencial, válido del 11/12/26 al 30/06/27.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [
+    "credicoop"
+   ],
+   "porcentaje": 10,
+   "redes": [
+    "cabal"
+   ],
+   "rubro": "farmacias",
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "10% de reintegro",
+   "tope_monto": 3000,
+   "tope_periodo": "compra",
+   "vigencia_desde": "2026-12-11",
+   "vigencia_hasta": "2027-06-30",
+   "zonas": []
+  },
+  "fecha": "2026-12-14",
+  "hash": "3a56739edd9906eb"
+ },
  "modo:10off-3y6csi-farmaonline-cyber-ciudad-nov26": {
   "campos": {
    "acumulable": null,
@@ -2873,7 +2909,7 @@
    "vigencia_hasta": "2027-03-31",
    "zonas": []
   },
-  "fecha": "2026-12-10",
+  "fecha": "2026-12-14",
   "hash": "5965cef5d4a5dcae"
  },
  "modo:10off-libreriapuntoycoma-redbc-credicoop-oct26": {
@@ -3251,6 +3287,143 @@
   "fecha": "2026-12-05",
   "hash": "989220c23d2742e4"
  },
+ "modo:12-electro-navidad-galicia-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": "1, 3, 6, 9 y 12 cuotas sin interés. Válido todos los días online del 14/12/26 al 25/12/26.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": null,
+   "redes": [],
+   "rubro": "electro",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Hasta 12 cuotas sin interés",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-14",
+   "vigencia_hasta": "2026-12-25",
+   "zonas": []
+  },
+  "fecha": "2026-12-14",
+  "hash": "ad868f257d3c503d"
+ },
+ "modo:12-fravega-bna-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Frávega",
+   "compra_minima": null,
+   "condiciones": "12 cuotas sin interés pagando con tarjetas de crédito Mastercard del Banco Nación a través de MODO en la tienda online de Frávega.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [
+    "nacion"
+   ],
+   "porcentaje": null,
+   "redes": [
+    "mastercard"
+   ],
+   "rubro": "electro",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "12 cuotas sin interés en Frávega con BNA",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-14",
+   "vigencia_hasta": "2026-12-24",
+   "zonas": []
+  },
+  "fecha": "2026-12-14",
+  "hash": "60b8784b5a160397"
+ },
+ "modo:12-fravega-p-bna-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Frávega",
+   "compra_minima": null,
+   "condiciones": "Pagando con tarjetas de crédito Mastercard del Banco Nación a través de MODO en tiendas físicas adheridas.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [
+    "nacion"
+   ],
+   "porcentaje": null,
+   "redes": [
+    "mastercard"
+   ],
+   "rubro": "electro",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "12 cuotas sin interés en Frávega con BNA",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-14",
+   "vigencia_hasta": "2026-12-24",
+   "zonas": []
+  },
+  "fecha": "2026-12-14",
+  "hash": "376c29676177f9fd"
+ },
+ "modo:12-hoteles-bnaviajes-bna-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "BNA Viajes",
+   "compra_minima": null,
+   "condiciones": "Válido pagando con tarjetas de crédito Visa y/o Mastercard del Banco Nación a través de MODO en Tienda BNA+ (viajes.tiendabna.com.ar).",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [
+    "nacion"
+   ],
+   "porcentaje": null,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": "turismo",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "12 cuotas sin interés BNA Viajes",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-14",
+   "vigencia_hasta": "2026-12-18",
+   "zonas": []
+  },
+  "fecha": "2026-12-14",
+  "hash": "feb626507855c874"
+ },
  "modo:12-hoteles-bnaviajes-bna-nov26": {
   "campos": {
    "acumulable": null,
@@ -3541,6 +3714,42 @@
   },
   "fecha": "2026-12-05",
   "hash": "f631c4dbfd7d00e8"
+ },
+ "modo:12-vuelos-bnaviajes-bna-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "BNA Viajes",
+   "compra_minima": null,
+   "condiciones": "Válido con tarjetas de crédito Visa y/o Mastercard del Banco Nación a través de MODO en tienda BNA+ (viajes.tiendabna.com.ar).",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [
+    "nacion"
+   ],
+   "porcentaje": null,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": "turismo",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "12 cuotas sin interés BNA Viajes",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-14",
+   "vigencia_hasta": "2026-12-18",
+   "zonas": []
+  },
+  "fecha": "2026-12-14",
+  "hash": "feb626507855c874"
  },
  "modo:12-vuelos-bnaviajes-bna-landing-nov261": {
   "campos": {
@@ -6867,6 +7076,39 @@
   "fecha": "2026-12-05",
   "hash": "daf49ac07cbdc93a"
  },
+ "modo:15-electro-navidad-galicia-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": "1, 3, 6, 9, 12 y 15 cuotas sin interés.",
+   "cuotas_sin_interes": 15,
+   "dias": [],
+   "emisores": [
+    "galicia"
+   ],
+   "porcentaje": null,
+   "redes": [],
+   "rubro": "electro",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Hasta 15 cuotas sin interés",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-14",
+   "vigencia_hasta": "2026-12-25",
+   "zonas": []
+  },
+  "fecha": "2026-12-14",
+  "hash": "8dcf4ebebc006db8"
+ },
  "modo:15-farmacias-galicia-dic26": {
   "campos": {
    "acumulable": null,
@@ -6905,6 +7147,76 @@
   },
   "fecha": "2026-12-05",
   "hash": "d5695ebbf202cdc7"
+ },
+ "modo:15-fravega-bna-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Frávega",
+   "compra_minima": null,
+   "condiciones": "Válido todos los días pagando con tarjetas de crédito Mastercard del Banco Nación a través de MODO en la tienda online de Frávega.",
+   "cuotas_sin_interes": 15,
+   "dias": [],
+   "emisores": [
+    "nacion"
+   ],
+   "porcentaje": null,
+   "redes": [
+    "mastercard"
+   ],
+   "rubro": "electro",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "15 cuotas sin interés",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-14",
+   "vigencia_hasta": "2026-12-24",
+   "zonas": []
+  },
+  "fecha": "2026-12-14",
+  "hash": "dd8127c935d58123"
+ },
+ "modo:15-fravega-p-bna-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Frávega",
+   "compra_minima": null,
+   "condiciones": "Aplica pagando con tarjetas de crédito Mastercard del Banco Nación a través de MODO en tiendas físicas adheridas.",
+   "cuotas_sin_interes": 15,
+   "dias": [],
+   "emisores": [
+    "nacion"
+   ],
+   "porcentaje": null,
+   "redes": [
+    "mastercard"
+   ],
+   "rubro": "electro",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "15 cuotas sin interés en Frávega",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-14",
+   "vigencia_hasta": "2026-12-24",
+   "zonas": []
+  },
+  "fecha": "2026-12-14",
+  "hash": "4a309aa4fcfbba7a"
  },
  "modo:15-oncity-credicoop-oct26": {
   "campos": {
@@ -7634,6 +7946,76 @@
   },
   "fecha": "2026-12-07",
   "hash": "45adad2f9fd86fb0"
+ },
+ "modo:18-electro-macstation-navidad-galicia-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "MacStation",
+   "compra_minima": null,
+   "condiciones": "Válido todos los días, exclusivamente online. 1, 3, 6, 9, 12, 15 y 18 cuotas sin interés.",
+   "cuotas_sin_interes": 18,
+   "dias": [],
+   "emisores": [
+    "galicia"
+   ],
+   "porcentaje": null,
+   "redes": [],
+   "rubro": "electro",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Hasta 18 cuotas sin interés en MacStation",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-14",
+   "vigencia_hasta": "2026-12-25",
+   "zonas": []
+  },
+  "fecha": "2026-12-14",
+  "hash": "b54bb8751c46a5fa"
+ },
+ "modo:18-electro-navidad-galicia-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": "Pagando con tarjetas de crédito Visa, Mastercard y/o American Express de Banco Galicia a través de MODO en tiendas online adheridas.",
+   "cuotas_sin_interes": 18,
+   "dias": [],
+   "emisores": [
+    "galicia"
+   ],
+   "porcentaje": null,
+   "redes": [
+    "visa",
+    "mastercard",
+    "amex"
+   ],
+   "rubro": "electro",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Electro Navidad con Galicia",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-14",
+   "vigencia_hasta": "2026-12-25",
+   "zonas": []
+  },
+  "fecha": "2026-12-14",
+  "hash": "f5bfc4e11ea5db4e"
  },
  "modo:18-hoteles-bnaviajes-bna-nov26": {
   "campos": {
@@ -9349,6 +9731,44 @@
   "fecha": "2026-12-06",
   "hash": "398b589918be8672"
  },
+ "modo:20-farmaonline-galicia-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Farmaonline",
+   "compra_minima": null,
+   "condiciones": "20% y hasta 6 cuotas sin interés con Galicia vía MODO en Farmaonline. Tope: $20.000 por usuario por promo.",
+   "cuotas_sin_interes": 6,
+   "dias": [],
+   "emisores": [
+    "galicia"
+   ],
+   "porcentaje": 20,
+   "redes": [
+    "visa",
+    "mastercard",
+    "amex"
+   ],
+   "rubro": "farmacias",
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "20% y hasta 6 cuotas s...",
+   "tope_monto": 20000,
+   "tope_periodo": "vigencia",
+   "vigencia_desde": "2026-12-14",
+   "vigencia_hasta": "2026-12-16",
+   "zonas": []
+  },
+  "fecha": "2026-12-14",
+  "hash": "1ccf14c91cc43b04"
+ },
  "modo:20-feriadellibro-mendonza-bna-oct26": {
   "campos": {
    "acumulable": null,
@@ -9709,6 +10129,43 @@
   },
   "fecha": "2026-12-07",
   "hash": "daf49ac07cbdc93a"
+ },
+ "modo:20-icbcmall-recurrente-icbc-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "ICBC Mall",
+   "compra_minima": null,
+   "condiciones": "20% de reintegro y 3 cuotas sin interés en compras online con tarjetas Visa o Mastercard del ICBC, tope $30.000 por pago, válido 14/12/26.",
+   "cuotas_sin_interes": 3,
+   "dias": [],
+   "emisores": [
+    "icbc"
+   ],
+   "porcentaje": 20,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": "otros",
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "ICBC Mall con ICBC",
+   "tope_monto": 30000,
+   "tope_periodo": "compra",
+   "vigencia_desde": "2026-12-14",
+   "vigencia_hasta": "2026-12-14",
+   "zonas": []
+  },
+  "fecha": "2026-12-14",
+  "hash": "05389cc1da55496b"
  },
  "modo:20-inactivos-d-61-90-bna-dic26": {
   "campos": {
@@ -10284,6 +10741,42 @@
   },
   "fecha": "2026-12-09",
   "hash": "b3add34167366722"
+ },
+ "modo:20-shopgallery-bbva-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "ShopGallery",
+   "compra_minima": null,
+   "condiciones": "20% y hasta 12 cuotas sin interés con tarjetas de crédito Visa y Mastercard BBVA a través de MODO. Tope $30.000 por usuario.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [
+    "bbva"
+   ],
+   "porcentaje": 20,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": "otros",
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "ShopGallery con BBVA",
+   "tope_monto": 30000,
+   "tope_periodo": "vigencia",
+   "vigencia_desde": "2026-12-14",
+   "vigencia_hasta": "2026-12-15",
+   "zonas": []
+  },
+  "fecha": "2026-12-14",
+  "hash": "bdad298b0d01864a"
  },
  "modo:20-simplicity-comafi-oct26": {
   "campos": {
@@ -12412,6 +12905,126 @@
   "fecha": "2026-12-13",
   "hash": "daf49ac07cbdc93a"
  },
+ "modo:20off-12csi-macro-presencial-instore-nfc-a8da3333-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [],
+   "comercio": null,
+   "compra_minima": null,
+   "condiciones": "Promoción no disponible. Podés explorar las promos activas que tenemos para vos.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": null,
+   "redes": [],
+   "rubro": "otros",
+   "segmentos": [],
+   "sin_tope": null,
+   "tipo": "descuento",
+   "tipos_tarjeta": [],
+   "titulo": "Promoción no disponible",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-14",
+  "hash": "daf49ac07cbdc93a"
+ },
+ "modo:20off-12csi-macro-presencial-instore-nfc-ac55aca3-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": null,
+   "compra_minima": null,
+   "condiciones": "Promoción no disponible",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [
+    "macro"
+   ],
+   "porcentaje": 20,
+   "redes": [],
+   "rubro": "otros",
+   "segmentos": [],
+   "sin_tope": null,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [],
+   "titulo": null,
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-14",
+  "hash": "daf49ac07cbdc93a"
+ },
+ "modo:20off-12csi-macro-presencial-instore-nfc-b96e9c81-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": null,
+   "compra_minima": null,
+   "condiciones": "Promoción no disponible",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [
+    "macro"
+   ],
+   "porcentaje": 20,
+   "redes": [],
+   "rubro": "otros",
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "descuento",
+   "tipos_tarjeta": [],
+   "titulo": null,
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": "2026-12-31",
+   "zonas": []
+  },
+  "fecha": "2026-12-14",
+  "hash": "daf49ac07cbdc93a"
+ },
+ "modo:20off-12csi-macro-presencial-instore-nfc-c0534d53-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": null,
+   "compra_minima": null,
+   "condiciones": "Promoción no disponible.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [
+    "macro"
+   ],
+   "porcentaje": 20,
+   "redes": [],
+   "rubro": "otros",
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "descuento",
+   "tipos_tarjeta": [],
+   "titulo": "Promoción no disponible",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": "2026-12-31",
+   "zonas": []
+  },
+  "fecha": "2026-12-14",
+  "hash": "daf49ac07cbdc93a"
+ },
  "modo:20off-12csi-macro-presencial-instore-nfc-c0ec637b-dic26": {
   "campos": {
    "acumulable": true,
@@ -13202,6 +13815,45 @@
   "fecha": "2026-12-08",
   "hash": "1503e09725be5cf4"
  },
+ "modo:20off-3csi-tedbodin-comafi-navidad-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Ted Bodin",
+   "compra_minima": null,
+   "condiciones": "20% y hasta 3 cuotas sin interés pagando con MODO con tarjetas de débito Visa y crédito Visa y/o MasterCard del Banco Comafi. Tope: $30.000 por usuario por promo.",
+   "cuotas_sin_interes": 3,
+   "dias": [],
+   "emisores": [
+    "comafi"
+   ],
+   "porcentaje": 20,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": "indumentaria",
+   "segmentos": [
+    "cartera general"
+   ],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "Navidad en Ted Bodin",
+   "tope_monto": 30000,
+   "tope_periodo": "vigencia",
+   "vigencia_desde": "2026-12-14",
+   "vigencia_hasta": "2026-12-20",
+   "zonas": []
+  },
+  "fecha": "2026-12-14",
+  "hash": "6946eda52985287c"
+ },
  "modo:20off-6csi-ahora-misiones-macro-dic26": {
   "campos": {
    "acumulable": true,
@@ -13349,6 +14001,42 @@
   "fecha": "2026-12-05",
   "hash": "5b7d8d07d70eb3e3"
  },
+ "modo:20off-6csi-bbva-navidad-somos-los-juguetes-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Somos Los Juguetes",
+   "compra_minima": null,
+   "condiciones": "20% y hasta 6 cuotas sin interés pagando con tarjetas de crédito Visa y/o MasterCard del Banco BBVA a través de MODO.",
+   "cuotas_sin_interes": 6,
+   "dias": [],
+   "emisores": [
+    "bbva"
+   ],
+   "porcentaje": 20,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": "jugueterias_librerias",
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Navidad en Somos Los Juguetes",
+   "tope_monto": 50000,
+   "tope_periodo": "vigencia",
+   "vigencia_desde": "2026-12-17",
+   "vigencia_hasta": "2026-12-19",
+   "zonas": []
+  },
+  "fecha": "2026-12-14",
+  "hash": "ff99f6b74cf25aa6"
+ },
  "modo:20off-6csi-bbva-paruolo-martesdemoda-dic26": {
   "campos": {
    "acumulable": null,
@@ -13461,6 +14149,127 @@
   },
   "fecha": "2026-12-11",
   "hash": "7f10cbe998b7d5a0"
+ },
+ "modo:20off-6csi-comafi-pp-navidad-cuspide-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Cúspide",
+   "compra_minima": null,
+   "condiciones": "Exclusivo Cartera Premium Platinum. Pagando a través de MODO con tarjetas de débito Visa y crédito Visa y/o MasterCard del Banco Comafi.",
+   "cuotas_sin_interes": 6,
+   "dias": [],
+   "emisores": [
+    "comafi"
+   ],
+   "porcentaje": 20,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": "jugueterias_librerias",
+   "segmentos": [
+    "premium",
+    "platinum"
+   ],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "Navidad en Cúspide con Comafi",
+   "tope_monto": 35000,
+   "tope_periodo": "vigencia",
+   "vigencia_desde": "2026-12-14",
+   "vigencia_hasta": "2026-12-20",
+   "zonas": []
+  },
+  "fecha": "2026-12-14",
+  "hash": "24b615fb564dccb8"
+ },
+ "modo:20off-6csi-comafi-pp-navidad-ted-bodin-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Ted Bodin",
+   "compra_minima": null,
+   "condiciones": "20% y hasta 6 cuotas s/i. Tope: $50.000 por usuario por promo. Exclusivo Cartera Premium Platinum. Pagando con MODO.",
+   "cuotas_sin_interes": 6,
+   "dias": [],
+   "emisores": [
+    "comafi"
+   ],
+   "porcentaje": 20,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": "indumentaria",
+   "segmentos": [
+    "platinum"
+   ],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "Navidad en Ted Bodin con Comafi",
+   "tope_monto": 50000,
+   "tope_periodo": "vigencia",
+   "vigencia_desde": "2026-12-14",
+   "vigencia_hasta": "2026-12-20",
+   "zonas": []
+  },
+  "fecha": "2026-12-14",
+  "hash": "b2a0f1e4a3753483"
+ },
+ "modo:20off-6csi-comafi-pp-navidad-topper-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Topper",
+   "compra_minima": null,
+   "condiciones": "20% y hasta 6 cuotas sin interés pagando con MODO. Tope $50.000 por usuario por promo. Exclusivo Cartera Premium Platinum.",
+   "cuotas_sin_interes": 6,
+   "dias": [],
+   "emisores": [
+    "comafi"
+   ],
+   "porcentaje": 20,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": "indumentaria",
+   "segmentos": [
+    "premium",
+    "platinum"
+   ],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "Navidad en Topper con Comafi",
+   "tope_monto": 50000,
+   "tope_periodo": "vigencia",
+   "vigencia_desde": "2026-12-14",
+   "vigencia_hasta": "2026-12-20",
+   "zonas": []
+  },
+  "fecha": "2026-12-14",
+  "hash": "a6571868b7143233"
  },
  "modo:20off-6csi-companiadelsol-comafi-oct26": {
   "campos": {
@@ -13994,6 +14803,46 @@
   "fecha": "2026-12-10",
   "hash": "2e858cb08c430538"
  },
+ "modo:20off-6csi-paula-comafi-navidad-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Paula Cahen d'Anvers",
+   "compra_minima": null,
+   "condiciones": "Exclusivo Cartera Premium Platinum. Pagando a través de MODO con tarjetas Comafi.",
+   "cuotas_sin_interes": 6,
+   "dias": [],
+   "emisores": [
+    "comafi"
+   ],
+   "porcentaje": 20,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": "indumentaria",
+   "segmentos": [
+    "cartera premium platinum"
+   ],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "Navidad en Paula Cahen d'Anvers",
+   "tope_monto": 50000,
+   "tope_periodo": "vigencia",
+   "vigencia_desde": "2026-12-14",
+   "vigencia_hasta": "2026-12-20",
+   "zonas": []
+  },
+  "fecha": "2026-12-14",
+  "hash": "ea76a92373574ced"
+ },
  "modo:20off-6csi-paulacahendanvers-comafi-oct26": {
   "campos": {
    "acumulable": null,
@@ -14030,6 +14879,46 @@
   },
   "fecha": "2026-12-10",
   "hash": "1ea4a09685a5ff42"
+ },
+ "modo:20off-6csi-penguin-comafi-navidad-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Penguin",
+   "compra_minima": null,
+   "condiciones": "Exclusivo Cartera Premium Platinum. Pagando a través de MODO con tarjetas de Banco Comafi.",
+   "cuotas_sin_interes": 6,
+   "dias": [],
+   "emisores": [
+    "comafi"
+   ],
+   "porcentaje": 20,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": "jugueterias_librerias",
+   "segmentos": [
+    "cartera premium platinum"
+   ],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "Navidad en Penguin - 20% y hasta 6 cuotas s...",
+   "tope_monto": 50000,
+   "tope_periodo": "vigencia",
+   "vigencia_desde": "2026-12-14",
+   "vigencia_hasta": "2026-12-20",
+   "zonas": []
+  },
+  "fecha": "2026-12-14",
+  "hash": "599eeb42db9d749b"
  },
  "modo:20off-6csi-rouge-comafi-oct26": {
   "campos": {
@@ -14204,6 +15093,46 @@
   "fecha": "2026-12-09",
   "hash": "503087b0ffc80c27"
  },
+ "modo:20off-6csi-sweet-comafi-navidad-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Sweet",
+   "compra_minima": null,
+   "condiciones": "Exclusivo Cartera Premium Platinum. Pagando a través de MODO con tarjetas de Banco Comafi.",
+   "cuotas_sin_interes": 6,
+   "dias": [],
+   "emisores": [
+    "comafi"
+   ],
+   "porcentaje": 20,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": "indumentaria",
+   "segmentos": [
+    "platinum"
+   ],
+   "sin_tope": false,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "Navidad en Sweet - 20% y hasta 6 cuotas s...",
+   "tope_monto": 50000,
+   "tope_periodo": "vigencia",
+   "vigencia_desde": "2026-12-14",
+   "vigencia_hasta": "2026-12-20",
+   "zonas": []
+  },
+  "fecha": "2026-12-14",
+  "hash": "beeda2dd061fc67d"
+ },
  "modo:20off-6csi-ver-comafi-oct26": {
   "campos": {
    "acumulable": null,
@@ -14317,6 +15246,205 @@
   "fecha": "2026-12-11",
   "hash": "a0c2e93bf070bd7f"
  },
+ "modo:20off-9csi-comafi-unico-navidad-cuspide-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Cúspide",
+   "compra_minima": null,
+   "condiciones": "20% y hasta 9 cuotas s/i. Tope $50.000 por usuario por promo. Exclusivo Cartera Único pagando con MODO con tarjetas Comafi.",
+   "cuotas_sin_interes": 9,
+   "dias": [],
+   "emisores": [
+    "comafi"
+   ],
+   "porcentaje": 20,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": "jugueterias_librerias",
+   "segmentos": [
+    "unico"
+   ],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "Navidad en Cúspide con Comafi",
+   "tope_monto": 50000,
+   "tope_periodo": "vigencia",
+   "vigencia_desde": "2026-12-14",
+   "vigencia_hasta": "2026-12-20",
+   "zonas": []
+  },
+  "fecha": "2026-12-14",
+  "hash": "889eb16f249a34db"
+ },
+ "modo:20off-9csi-comafi-unico-navidad-ted-bodin-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Ted Bodin",
+   "compra_minima": null,
+   "condiciones": "20% de reintegro y hasta 9 cuotas sin interés pagando con MODO con tarjetas Comafi. Tope $100.000 por usuario. Exclusivo Cartera Único.",
+   "cuotas_sin_interes": 9,
+   "dias": [],
+   "emisores": [
+    "comafi"
+   ],
+   "porcentaje": 20,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": "indumentaria",
+   "segmentos": [
+    "único"
+   ],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "Navidad en Ted Bodin con Comafi",
+   "tope_monto": 100000,
+   "tope_periodo": "vigencia",
+   "vigencia_desde": "2026-12-14",
+   "vigencia_hasta": "2026-12-20",
+   "zonas": []
+  },
+  "fecha": "2026-12-14",
+  "hash": "ce26579b3f08de91"
+ },
+ "modo:20off-9csi-comafi-unico-navidad-topper-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Topper",
+   "compra_minima": null,
+   "condiciones": "20% y hasta 9 cuotas s/i con Banco Comafi a través de MODO. Tope: $100.000 por usuario por promo. Exclusivo Cartera Único.",
+   "cuotas_sin_interes": 9,
+   "dias": [],
+   "emisores": [
+    "comafi"
+   ],
+   "porcentaje": 20,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": "indumentaria",
+   "segmentos": [
+    "único"
+   ],
+   "sin_tope": false,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "Navidad en Topper con Comafi",
+   "tope_monto": 100000,
+   "tope_periodo": "vigencia",
+   "vigencia_desde": "2026-12-14",
+   "vigencia_hasta": "2026-12-20",
+   "zonas": []
+  },
+  "fecha": "2026-12-14",
+  "hash": "ffc49ed6682fe1f9"
+ },
+ "modo:20off-9csi-paula-comafi-navidad-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Paula Cahen d'Anvers",
+   "compra_minima": null,
+   "condiciones": "20% y hasta 9 cuotas sin interés pagando con MODO. Tope de reintegro $100.000 por usuario por promo. Exclusivo Cartera Único.",
+   "cuotas_sin_interes": 9,
+   "dias": [],
+   "emisores": [
+    "comafi"
+   ],
+   "porcentaje": 20,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": "indumentaria",
+   "segmentos": [
+    "cartera unico"
+   ],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "Navidad en Paula Cahen d'Anvers",
+   "tope_monto": 100000,
+   "tope_periodo": "vigencia",
+   "vigencia_desde": "2026-12-14",
+   "vigencia_hasta": "2026-12-20",
+   "zonas": []
+  },
+  "fecha": "2026-12-14",
+  "hash": "de72fc3c8336a7b1"
+ },
+ "modo:20off-9csi-penguin-comafi-navidad-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Penguin",
+   "compra_minima": null,
+   "condiciones": "Exclusivo Cartera Único. Pagando con tarjetas de débito Visa y crédito Visa y/o MasterCard del Banco Comafi a través de MODO.",
+   "cuotas_sin_interes": 9,
+   "dias": [],
+   "emisores": [
+    "comafi"
+   ],
+   "porcentaje": 20,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": "jugueterias_librerias",
+   "segmentos": [
+    "unico"
+   ],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "Navidad en Penguin",
+   "tope_monto": 100000,
+   "tope_periodo": "vigencia",
+   "vigencia_desde": "2026-12-14",
+   "vigencia_hasta": "2026-12-20",
+   "zonas": []
+  },
+  "fecha": "2026-12-14",
+  "hash": "5174352c32104072"
+ },
  "modo:20off-9csi-primaverasound-bbva-oct26": {
   "campos": {
    "acumulable": null,
@@ -14345,6 +15473,46 @@
   },
   "fecha": "2026-12-05",
   "hash": "daf49ac07cbdc93a"
+ },
+ "modo:20off-9csi-sweet-comafi-navidad-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Sweet",
+   "compra_minima": null,
+   "condiciones": "Exclusivo Cartera Único pagando con tarjetas de débito Visa y crédito Visa y/o MasterCard del Banco Comafi a través de MODO.",
+   "cuotas_sin_interes": 9,
+   "dias": [],
+   "emisores": [
+    "comafi"
+   ],
+   "porcentaje": 20,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": "indumentaria",
+   "segmentos": [
+    "cartera unico"
+   ],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "Navidad en Sweet",
+   "tope_monto": 100000,
+   "tope_periodo": "vigencia",
+   "vigencia_desde": "2026-12-14",
+   "vigencia_hasta": "2026-12-20",
+   "zonas": []
+  },
+  "fecha": "2026-12-14",
+  "hash": "b5da3c7ab4396f51"
  },
  "modo:20off-ahora-chacra-macro-dic26": {
   "campos": {
@@ -15778,6 +16946,42 @@
   },
   "fecha": "2026-12-07",
   "hash": "daf49ac07cbdc93a"
+ },
+ "modo:24-tiendabna-6to-aniversario-bna-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Tienda BNA+",
+   "compra_minima": null,
+   "condiciones": "Válido pagando con tarjetas de crédito Visa y/o Mastercard del Banco Nación a través de MODO en Tienda BNA+.",
+   "cuotas_sin_interes": 24,
+   "dias": [],
+   "emisores": [
+    "nacion"
+   ],
+   "porcentaje": null,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": "electro",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Tienda BNA+ 6to Aniversario",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-14",
+   "vigencia_hasta": "2026-12-16",
+   "zonas": []
+  },
+  "fecha": "2026-12-14",
+  "hash": "1b045af639b17e30"
  },
  "modo:24-tiendabna-black-friday-bna-nov26": {
   "campos": {
@@ -17532,6 +18736,72 @@
   },
   "fecha": "2026-12-12",
   "hash": "daf49ac07cbdc93a"
+ },
+ "modo:25off-12csi-casa-rose-macro-dic26": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "CASA ROSE",
+   "compra_minima": null,
+   "condiciones": "25% de reintegro sin tope con Banco Macro. 12 cuotas sin interés. Válido del 18/12/26 al 23/12/26.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [
+    "macro"
+   ],
+   "porcentaje": 25,
+   "redes": [],
+   "rubro": "hogar",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "CASA ROSE con Macro",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-18",
+   "vigencia_hasta": "2026-12-23",
+   "zonas": []
+  },
+  "fecha": "2026-12-14",
+  "hash": "a0f36c2845055188"
+ },
+ "modo:25off-12csi-castillo-orellana-luciana-macro-dic26": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "CASTILLO ORELLANA LUCIANA",
+   "compra_minima": null,
+   "condiciones": "25% de reintegro. 1 a 12 cuotas sin interés. ¡Sin tope! Válido con tarjeta de crédito usando MODO o métodos habilitados.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [
+    "macro"
+   ],
+   "porcentaje": 25,
+   "redes": null,
+   "rubro": "otros",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "25% de reintegro y has...",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-18",
+   "vigencia_hasta": "2026-12-23",
+   "zonas": []
+  },
+  "fecha": "2026-12-14",
+  "hash": "a466de2404a0bb12"
  },
  "modo:25off-12csi-doscoronas-macro-dic26": {
   "campos": {
@@ -27160,6 +28430,374 @@
   "fecha": "2026-12-11",
   "hash": "bf90051a3737091c"
  },
+ "modo:2612-comafi-cebra-navidad-cg-20off-3csi": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Cebra",
+   "compra_minima": null,
+   "condiciones": "20% de reintegro y hasta 3 cuotas sin interés pagando con tarjetas de débito o crédito Comafi a través de MODO. Tope: $20.000 por usuario por promo.",
+   "cuotas_sin_interes": 3,
+   "dias": [],
+   "emisores": [
+    "comafi"
+   ],
+   "porcentaje": 20,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": "jugueterias_librerias",
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "Cebra con Comafi: 20% y hasta 3 cuotas sin interés",
+   "tope_monto": 20000,
+   "tope_periodo": "vigencia",
+   "vigencia_desde": "2026-12-14",
+   "vigencia_hasta": "2026-12-20",
+   "zonas": []
+  },
+  "fecha": "2026-12-14",
+  "hash": "5182b4f849a4366b"
+ },
+ "modo:2612-comafi-cebra-navidad-pp-20off-6csi": {
+  "campos": {
+   "acumulable": null,
+   "canales": [],
+   "comercio": null,
+   "compra_minima": null,
+   "condiciones": "Promoción no disponible.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": null,
+   "redes": [],
+   "rubro": "otros",
+   "segmentos": [],
+   "sin_tope": null,
+   "tipo": "otro",
+   "tipos_tarjeta": [],
+   "titulo": null,
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-14",
+  "hash": "daf49ac07cbdc93a"
+ },
+ "modo:2612-comafi-cebra-navidad-unico-20off-9csi": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Cebra",
+   "compra_minima": null,
+   "condiciones": "Exclusivo cartera UNICO pagando con MODO con tarjetas de crédito/débito Comafi. Tope $50.000 por usuario por promo.",
+   "cuotas_sin_interes": 9,
+   "dias": [],
+   "emisores": [
+    "comafi"
+   ],
+   "porcentaje": 20,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": "jugueterias_librerias",
+   "segmentos": [
+    "unico"
+   ],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "Cebra con Comafi: 20% y hasta 9 cuotas sin interés",
+   "tope_monto": 50000,
+   "tope_periodo": "vigencia",
+   "vigencia_desde": "2026-12-14",
+   "vigencia_hasta": "2026-12-20",
+   "zonas": []
+  },
+  "fecha": "2026-12-14",
+  "hash": "c540c523dfc402ae"
+ },
+ "modo:2612-comafi-citykids-navidad-cg-20off-3csi": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "City Kids",
+   "compra_minima": null,
+   "condiciones": "20% y hasta 3 cuotas sin interés pagando con tarjetas de débito Visa o crédito Visa y Mastercard de Banco Comafi a través de MODO.",
+   "cuotas_sin_interes": 3,
+   "dias": [],
+   "emisores": [
+    "comafi"
+   ],
+   "porcentaje": 20,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": "jugueterias_librerias",
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "City Kids con Comafi",
+   "tope_monto": 20000,
+   "tope_periodo": "vigencia",
+   "vigencia_desde": "2026-12-14",
+   "vigencia_hasta": "2026-12-20",
+   "zonas": []
+  },
+  "fecha": "2026-12-14",
+  "hash": "448a867b96af7255"
+ },
+ "modo:2612-comafi-citykids-navidad-pp-20off-6csi": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "City Kids",
+   "compra_minima": null,
+   "condiciones": "Exclusivo tarjetas Visa y Mastercard de Banco Comafi vía MODO. Cartera Premium Platinium. Tope $35.000 por usuario.",
+   "cuotas_sin_interes": 6,
+   "dias": [],
+   "emisores": [
+    "comafi"
+   ],
+   "porcentaje": 20,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": "jugueterias_librerias",
+   "segmentos": [
+    "premium platinium"
+   ],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "20% y hasta 6 cuotas sin interés en City Kids con Comafi",
+   "tope_monto": 35000,
+   "tope_periodo": "vigencia",
+   "vigencia_desde": "2026-12-14",
+   "vigencia_hasta": "2026-12-20",
+   "zonas": []
+  },
+  "fecha": "2026-12-14",
+  "hash": "5564456c353a81a8"
+ },
+ "modo:2612-comafi-citykids-navidad-unico-20off-9csi": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "City Kids",
+   "compra_minima": null,
+   "condiciones": "20% de descuento y hasta 9 cuotas sin interés con tarjetas Visa (crédito o débito) del Banco Comafi a través de MODO. Tope de reintegro $50.000 por usuario por promo. Aplica todos los días, presencial y online, del 14/12/26 al 20/12/26.",
+   "cuotas_sin_interes": 9,
+   "dias": [],
+   "emisores": [
+    "comafi"
+   ],
+   "porcentaje": 20,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": null,
+   "segmentos": null,
+   "sin_tope": false,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "City Kids con Comafi 20% y hasta 9 cuotas s...",
+   "tope_monto": 50000,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-14",
+   "vigencia_hasta": "2026-12-20",
+   "zonas": null
+  },
+  "fecha": "2026-12-14",
+  "hash": "952f86f9bbd899e3"
+ },
+ "modo:2612-comafi-converse-cg-navidad-3csi": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Converse",
+   "compra_minima": null,
+   "condiciones": null,
+   "cuotas_sin_interes": 3,
+   "dias": [],
+   "emisores": [
+    "comafi"
+   ],
+   "porcentaje": null,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": "indumentaria",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Navidad en Converse con Comafi",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-14",
+   "vigencia_hasta": "2026-12-20",
+   "zonas": null
+  },
+  "fecha": "2026-12-14",
+  "hash": "2b6735a190610a9d"
+ },
+ "modo:2612-comafi-converse-pp-navidad-6csi": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Converse",
+   "compra_minima": null,
+   "condiciones": "2, 3, 4, 5 y 6 cuotas sin interés en compras con tarjetas Visa o Mastercard del Banco Comafi en tiendas físicas adheridas, válido todos los días.",
+   "cuotas_sin_interes": 6,
+   "dias": [],
+   "emisores": [
+    "comafi"
+   ],
+   "porcentaje": null,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": "indumentaria",
+   "segmentos": [
+    "Premium Platinum"
+   ],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Navidad en Converse con Comafi",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-14",
+   "vigencia_hasta": "2026-12-20",
+   "zonas": null
+  },
+  "fecha": "2026-12-14",
+  "hash": "5ec78dcebf34bbd0"
+ },
+ "modo:2612-comafi-converse-unico-navidad-9csi": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Converse",
+   "compra_minima": null,
+   "condiciones": "Compra con tarjetas Visa o Mastercard del Banco Comafi a través de MODO, exclusivo para cartera UNICO. Tienda física adherida. Hasta 9 cuotas sin interés. Todos los días.",
+   "cuotas_sin_interes": 9,
+   "dias": [],
+   "emisores": [
+    "comafi"
+   ],
+   "porcentaje": null,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": "indumentaria",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Navidad en Converse con Comafi",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-14",
+   "vigencia_hasta": "2026-12-20",
+   "zonas": []
+  },
+  "fecha": "2026-12-14",
+  "hash": "1fb95607491ff1c8"
+ },
+ "modo:2612-comafi-cuesta-blanca-cg-navidad-20off-3csi": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Comafi",
+   "compra_minima": null,
+   "condiciones": "20% de descuento y hasta 3 cuotas sin interés con tarjetas Visa (crédito o débito) del Banco Comafi, válido todos los días, tope $30.000 por usuario.",
+   "cuotas_sin_interes": 3,
+   "dias": [],
+   "emisores": [
+    "comafi"
+   ],
+   "porcentaje": 20,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "Cuesta Blanca con Comafi",
+   "tope_monto": 30000,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-14",
+   "vigencia_hasta": "2026-12-20",
+   "zonas": []
+  },
+  "fecha": "2026-12-14",
+  "hash": "1f8a5f59be825e1c"
+ },
  "modo:2612-comafi-juleriaque-pp-15off-9csi": {
   "campos": {
    "acumulable": null,
@@ -27238,6 +28876,390 @@
   "fecha": "2026-12-11",
   "hash": "d6c3220f3b09b553"
  },
+ "modo:2612-comafi-kinderland-navidad-pp-20off-6csi": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Kinderland",
+   "compra_minima": null,
+   "condiciones": "Exclusivo tarjetas Visa y Mastercard de Banco Comafi a través de MODO. Cartera Premium Platinium. Tope $35.000 por usuario.",
+   "cuotas_sin_interes": 6,
+   "dias": [],
+   "emisores": [
+    "comafi"
+   ],
+   "porcentaje": 20,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": "jugueterias_librerias",
+   "segmentos": [
+    "premium platinium"
+   ],
+   "sin_tope": false,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "20% y hasta 6 cuotas sin interés",
+   "tope_monto": 35000,
+   "tope_periodo": "vigencia",
+   "vigencia_desde": "2026-12-14",
+   "vigencia_hasta": "2026-12-20",
+   "zonas": []
+  },
+  "fecha": "2026-12-14",
+  "hash": "05964618999abae6"
+ },
+ "modo:2612-comafi-kinderland-navidad-unico-20off-9csi": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Kinderland",
+   "compra_minima": null,
+   "condiciones": "Exclusivo para cartera UNICO pagando a través de MODO con tarjetas de crédito Visa/Mastercard y débito Visa de Banco Comafi.",
+   "cuotas_sin_interes": 9,
+   "dias": [],
+   "emisores": [
+    "comafi"
+   ],
+   "porcentaje": 20,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": "jugueterias_librerias",
+   "segmentos": [
+    "unico"
+   ],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "20% y hasta 9 cuotas sin interés en Kinderland con Comafi",
+   "tope_monto": 50000,
+   "tope_periodo": "vigencia",
+   "vigencia_desde": "2026-12-14",
+   "vigencia_hasta": "2026-12-20",
+   "zonas": []
+  },
+  "fecha": "2026-12-14",
+  "hash": "77fe0e9509ce24b7"
+ },
+ "modo:2612-comafi-macowens-cg-navidad-20off-3csi": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "MacOwens",
+   "compra_minima": null,
+   "condiciones": "Aplica pagando a través de MODO con tarjetas de crédito y débito Visa y Mastercard de Banco Comafi. Tope de reintegro: $30.000 por usuario por promo.",
+   "cuotas_sin_interes": 3,
+   "dias": [],
+   "emisores": [
+    "comafi"
+   ],
+   "porcentaje": 20,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": "indumentaria",
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "MacOwens con Comafi: 20% y hasta 3 cuotas sin interés",
+   "tope_monto": 30000,
+   "tope_periodo": "vigencia",
+   "vigencia_desde": "2026-12-14",
+   "vigencia_hasta": "2026-12-20",
+   "zonas": []
+  },
+  "fecha": "2026-12-14",
+  "hash": "a8e088a8c39a4f99"
+ },
+ "modo:2612-comafi-macowens-pp-navidad-20off-6csi": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "MacOwens",
+   "compra_minima": null,
+   "condiciones": "Exclusivo para cartera Premium Platinium pagando a través de MODO con tarjetas de débito Visa o crédito Visa y Mastercard de Banco Comafi.",
+   "cuotas_sin_interes": 6,
+   "dias": [],
+   "emisores": [
+    "comafi"
+   ],
+   "porcentaje": 20,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": "indumentaria",
+   "segmentos": [
+    "premium platinium"
+   ],
+   "sin_tope": false,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "MacOwens con Comafi - 20% y hasta 6 cuotas sin interés",
+   "tope_monto": 50000,
+   "tope_periodo": "vigencia",
+   "vigencia_desde": "2026-12-14",
+   "vigencia_hasta": "2026-12-20",
+   "zonas": []
+  },
+  "fecha": "2026-12-14",
+  "hash": "be6af764cacdd801"
+ },
+ "modo:2612-comafi-macowens-unico-navidad-20off-9csi": {
+  "campos": {
+   "acumulable": null,
+   "canales": [],
+   "comercio": "Macowens",
+   "compra_minima": null,
+   "condiciones": "Promoción no disponible.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [
+    "comafi"
+   ],
+   "porcentaje": 20,
+   "redes": null,
+   "rubro": "indumentaria",
+   "segmentos": [],
+   "sin_tope": null,
+   "tipo": "descuento",
+   "tipos_tarjeta": null,
+   "titulo": null,
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-14",
+  "hash": "daf49ac07cbdc93a"
+ },
+ "modo:2612-comafi-mariarivolta-navidad-30off-9csi": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Maria Rivolta",
+   "compra_minima": null,
+   "condiciones": "Exclusivo cartera UNICO. Pagando con tarjetas de débito Visa o crédito Visa Signature y Mastercard Black de Banco Comafi a través de MODO.",
+   "cuotas_sin_interes": 9,
+   "dias": [],
+   "emisores": [
+    "comafi"
+   ],
+   "porcentaje": 30,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": "indumentaria",
+   "segmentos": [
+    "unico"
+   ],
+   "sin_tope": true,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "Maria Rivolta con Comafi 30% y hasta 9 cuotas s...",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-12",
+   "vigencia_hasta": "2026-12-13",
+   "zonas": []
+  },
+  "fecha": "2026-12-14",
+  "hash": "83933f6a6945e516"
+ },
+ "modo:2612-comafi-monococo-navidad-cg-20off-3csi": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Monococo",
+   "compra_minima": null,
+   "condiciones": "20% de reintegro y hasta 3 cuotas sin interés pagando con MODO con tarjetas de débito y crédito Comafi. Tope: $20.000 por usuario por promo.",
+   "cuotas_sin_interes": 3,
+   "dias": [],
+   "emisores": [
+    "comafi"
+   ],
+   "porcentaje": 20,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": "otros",
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "Monococo con Comafi: 20% y hasta 3 cuotas sin interés",
+   "tope_monto": 20000,
+   "tope_periodo": "vigencia",
+   "vigencia_desde": "2026-12-14",
+   "vigencia_hasta": "2026-12-20",
+   "zonas": []
+  },
+  "fecha": "2026-12-14",
+  "hash": "f81174d5a42959fe"
+ },
+ "modo:2612-comafi-monococo-navidad-pp-20off-6csi": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Monococo",
+   "compra_minima": null,
+   "condiciones": "20% de reintegro y hasta 6 cuotas sin interés pagando con MODO con tarjetas de crédito Visa y Mastercard y débito Visa de Banco Comafi. Tope: $35.000 por usuario por promo. Exclusivo cartera Premium Platinium.",
+   "cuotas_sin_interes": 6,
+   "dias": [],
+   "emisores": [
+    "comafi"
+   ],
+   "porcentaje": 20,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": "otros",
+   "segmentos": [
+    "premium platinium"
+   ],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "Monococo con Comafi",
+   "tope_monto": 35000,
+   "tope_periodo": "vigencia",
+   "vigencia_desde": "2026-12-14",
+   "vigencia_hasta": "2026-12-20",
+   "zonas": []
+  },
+  "fecha": "2026-12-14",
+  "hash": "1b5bd5a8680b9272"
+ },
+ "modo:2612-comafi-monococo-navidad-unico-20off-9csi": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Monococo",
+   "compra_minima": null,
+   "condiciones": "Exclusivo cartera UNICO pagando a través de MODO con tarjetas de débito Visa o crédito Visa y Mastercard de Banco Comafi.",
+   "cuotas_sin_interes": 9,
+   "dias": [],
+   "emisores": [
+    "comafi"
+   ],
+   "porcentaje": 20,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": "otros",
+   "segmentos": [
+    "unico"
+   ],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "Monococo con Comafi 20% y hasta 9 cuotas",
+   "tope_monto": 50000,
+   "tope_periodo": "vigencia",
+   "vigencia_desde": "2026-12-14",
+   "vigencia_hasta": "2026-12-20",
+   "zonas": []
+  },
+  "fecha": "2026-12-14",
+  "hash": "f7fec719c80a9f20"
+ },
+ "modo:2612-comafi-mshaaccesorios-navidad-30off-9csi": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "MDHA Accesorios",
+   "compra_minima": null,
+   "condiciones": "Exclusivo cartera UNICO. Pagando a través de MODO con tarjetas de débito Visa o crédito Visa Signature y Mastercard Black de Banco Comafi.",
+   "cuotas_sin_interes": 9,
+   "dias": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "emisores": [
+    "comafi"
+   ],
+   "porcentaje": 30,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": "indumentaria",
+   "segmentos": [
+    "unico"
+   ],
+   "sin_tope": true,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "MDHA Accesorios con Comafi - 30% y hasta 9 cuotas sin interés",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-12",
+   "vigencia_hasta": "2026-12-13",
+   "zonas": []
+  },
+  "fecha": "2026-12-14",
+  "hash": "e1359c353ac65bb7"
+ },
  "modo:2612-comafi-mshahome-navidad-30off-9csi": {
   "campos": {
    "acumulable": null,
@@ -27305,6 +29327,198 @@
   },
   "fecha": "2026-12-12",
   "hash": "df4ee3c82483b458"
+ },
+ "modo:2612-comafi-nike-pp-navidad-6csi": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Nike",
+   "compra_minima": null,
+   "condiciones": "Exclusivo tarjetas de crédito Visa y Mastercard de Banco Comafi a través de MODO. Cartera Premium Platinum. Tienda física adherida.",
+   "cuotas_sin_interes": 6,
+   "dias": [],
+   "emisores": [
+    "comafi"
+   ],
+   "porcentaje": null,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": "indumentaria",
+   "segmentos": [
+    "premium",
+    "platinum"
+   ],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Hasta 6 cuotas sin interés en Nike con Comafi",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-14",
+   "vigencia_hasta": "2026-12-20",
+   "zonas": []
+  },
+  "fecha": "2026-12-14",
+  "hash": "deb9d39e203f8776"
+ },
+ "modo:2612-comafi-nike-unico-navidad-9csi": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Nike",
+   "compra_minima": null,
+   "condiciones": "Válido todos los días. Exclusivo tarjetas de crédito Visa y Mastercard de Banco Comafi a través de MODO. Cartera UNICO.",
+   "cuotas_sin_interes": 9,
+   "dias": [],
+   "emisores": [
+    "comafi"
+   ],
+   "porcentaje": null,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": "indumentaria",
+   "segmentos": [
+    "unico"
+   ],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Hasta 9 cuotas sin interés en Nike con Comafi",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-14",
+   "vigencia_hasta": "2026-12-20",
+   "zonas": []
+  },
+  "fecha": "2026-12-14",
+  "hash": "d9cdf51a6d076bc6"
+ },
+ "modo:2612-comafi-ositoazul-navidad-cg-20off-3csi": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Osito Azul",
+   "compra_minima": null,
+   "condiciones": "Aplica pagando a través de MODO con tarjetas de crédito y débito Visa y Mastercard del Banco Comafi.",
+   "cuotas_sin_interes": 3,
+   "dias": [],
+   "emisores": [
+    "comafi"
+   ],
+   "porcentaje": 20,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": "jugueterias_librerias",
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "20% y hasta 3 cuotas sin interés en Osito Azul",
+   "tope_monto": 20000,
+   "tope_periodo": "vigencia",
+   "vigencia_desde": "2026-12-14",
+   "vigencia_hasta": "2026-12-20",
+   "zonas": []
+  },
+  "fecha": "2026-12-14",
+  "hash": "8a1dd91e3b3e463a"
+ },
+ "modo:2612-comafi-ositoazul-navidad-pp-20off-6csi": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Osito Azul",
+   "compra_minima": null,
+   "condiciones": "Exclusivo tarjetas Visa y Mastercard de Banco Comafi a través de MODO. Cartera Premium Platinium.",
+   "cuotas_sin_interes": 6,
+   "dias": [],
+   "emisores": [
+    "comafi"
+   ],
+   "porcentaje": 20,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": "jugueterias_librerias",
+   "segmentos": [
+    "premium platinium"
+   ],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "Osito Azul con Comafi 20% y hasta 6 cuotas s...",
+   "tope_monto": 35000,
+   "tope_periodo": "vigencia",
+   "vigencia_desde": "2026-12-14",
+   "vigencia_hasta": "2026-12-20",
+   "zonas": []
+  },
+  "fecha": "2026-12-14",
+  "hash": "f43c554a0d53baa8"
+ },
+ "modo:2612-comafi-ositoazul-navidad-unico-20off-9csi": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Osito Azul",
+   "compra_minima": null,
+   "condiciones": "20% y hasta 9 cuotas s/i. Tope $50.000 por usuario por promo. Exclusivo cartera UNICO pagando con MODO con tarjetas Comafi.",
+   "cuotas_sin_interes": 9,
+   "dias": [],
+   "emisores": [
+    "comafi"
+   ],
+   "porcentaje": 20,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": "jugueterias_librerias",
+   "segmentos": [
+    "unico"
+   ],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "Osito Azul con Comafi - 20% y hasta 9 cuotas sin interés",
+   "tope_monto": 50000,
+   "tope_periodo": "vigencia",
+   "vigencia_desde": "2026-12-14",
+   "vigencia_hasta": "2026-12-20",
+   "zonas": []
+  },
+  "fecha": "2026-12-14",
+  "hash": "85e53e66853e5c2a"
  },
  "modo:2612-comafi-puertaresto-20off": {
   "campos": {
@@ -27510,6 +29724,160 @@
   "fecha": "2026-12-11",
   "hash": "bae6b26234481c6e"
  },
+ "modo:2612-comafi-soltime-navidad-30off-9csi": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Soltime",
+   "compra_minima": null,
+   "condiciones": "Exclusivo para cartera UNICO del Banco Comafi a través de MODO con tarjetas de débito Visa o tarjetas de crédito Visa Signature y Mastercard Black.",
+   "cuotas_sin_interes": 9,
+   "dias": [],
+   "emisores": [
+    "comafi"
+   ],
+   "porcentaje": 30,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": "otros",
+   "segmentos": [
+    "unico"
+   ],
+   "sin_tope": true,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "Soltime con Comafi 30% y hasta 9 cuotas sin interés",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-12",
+   "vigencia_hasta": "2026-12-13",
+   "zonas": []
+  },
+  "fecha": "2026-12-14",
+  "hash": "d38ad21b96ac3283"
+ },
+ "modo:2612-comafi-somoslosjuguetes-navidad-cg-20off-3csi": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Somos los juguetes",
+   "compra_minima": null,
+   "condiciones": "20% y hasta 3 cuotas sin interés pagando a través de MODO con tarjetas de débito o crédito Visa y Mastercard del Banco Comafi.",
+   "cuotas_sin_interes": 3,
+   "dias": [],
+   "emisores": [
+    "comafi"
+   ],
+   "porcentaje": 20,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": "jugueterias_librerias",
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "Somos los juguetes con Comafi",
+   "tope_monto": 20000,
+   "tope_periodo": "vigencia",
+   "vigencia_desde": "2026-12-14",
+   "vigencia_hasta": "2026-12-20",
+   "zonas": []
+  },
+  "fecha": "2026-12-14",
+  "hash": "d9f214831f7e0275"
+ },
+ "modo:2612-comafi-somoslosjuguetes-navidad-pp-20off-6csi": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Somos los Juguetes",
+   "compra_minima": null,
+   "condiciones": "20% y hasta 6 cuotas s/i. Tope: $35.000 por usuario por promo. Exclusivo tarjetas de débito Visa y crédito Visa y Mastercard de Banco Comafi a través de MODO. Cartera Premium Platinium.",
+   "cuotas_sin_interes": 6,
+   "dias": [],
+   "emisores": [
+    "comafi"
+   ],
+   "porcentaje": 20,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": "jugueterias_librerias",
+   "segmentos": [
+    "premium platinium"
+   ],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "Somos los Juguetes con Comafi",
+   "tope_monto": 35000,
+   "tope_periodo": "vigencia",
+   "vigencia_desde": "2026-12-14",
+   "vigencia_hasta": "2026-12-20",
+   "zonas": []
+  },
+  "fecha": "2026-12-14",
+  "hash": "971d47d07471d3ff"
+ },
+ "modo:2612-comafi-somoslosjuguetes-navidad-unico-20off-9csi": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Somos los Juguetes",
+   "compra_minima": null,
+   "condiciones": "Exclusivo Banco Comafi cartera UNICO pagando a través de MODO con tarjetas de débito Visa o crédito Visa y Mastercard.",
+   "cuotas_sin_interes": 9,
+   "dias": [],
+   "emisores": [
+    "comafi"
+   ],
+   "porcentaje": 20,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": "jugueterias_librerias",
+   "segmentos": [
+    "unico"
+   ],
+   "sin_tope": false,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "Somos los Juguetes con Comafi",
+   "tope_monto": 50000,
+   "tope_periodo": "vigencia",
+   "vigencia_desde": "2026-12-14",
+   "vigencia_hasta": "2026-12-20",
+   "zonas": []
+  },
+  "fecha": "2026-12-14",
+  "hash": "5fac0c125c0ad5fc"
+ },
  "modo:2612-comafi-style-store-navidad-30off-9csi": {
   "campos": {
    "acumulable": null,
@@ -27548,6 +29916,113 @@
   },
   "fecha": "2026-12-12",
   "hash": "698712b22c9949a5"
+ },
+ "modo:2612-comafi-ver-cg-navidad-20off-3csi": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": "20% y hasta 3 cuotas sin interés. Tope $30.000 por usuario por promo. Todos los días. Presencial y Online con MODO y tarjetas Comafi.",
+   "cuotas_sin_interes": 3,
+   "dias": [],
+   "emisores": [
+    "comafi"
+   ],
+   "porcentaje": 20,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": "otros",
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "20% y hasta 3 cuotas s...",
+   "tope_monto": 30000,
+   "tope_periodo": "vigencia",
+   "vigencia_desde": "2026-12-14",
+   "vigencia_hasta": "2026-12-20",
+   "zonas": []
+  },
+  "fecha": "2026-12-14",
+  "hash": "64c8eb1bad67f431"
+ },
+ "modo:2612-comafi-ver-pp-navidad-20off-6csi": {
+  "campos": {
+   "acumulable": null,
+   "canales": [],
+   "comercio": null,
+   "compra_minima": null,
+   "condiciones": "Promoción no disponible",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [
+    "comafi"
+   ],
+   "porcentaje": null,
+   "redes": [],
+   "rubro": "otros",
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "descuento",
+   "tipos_tarjeta": [],
+   "titulo": "Promoción no disponible",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-14",
+  "hash": "daf49ac07cbdc93a"
+ },
+ "modo:2612-comafi-ver-unico-navidad-20off-9csi": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": "Exclusivo cartera UNICO Banco Comafi a través de MODO. Tarjetas de débito Visa y crédito Visa y Mastercard.",
+   "cuotas_sin_interes": 9,
+   "dias": [],
+   "emisores": [
+    "comafi"
+   ],
+   "porcentaje": 20,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": "otros",
+   "segmentos": [
+    "unico"
+   ],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "20% y hasta 9 cuotas sin interés",
+   "tope_monto": 100000,
+   "tope_periodo": "vigencia",
+   "vigencia_desde": "2026-12-14",
+   "vigencia_hasta": "2026-12-20",
+   "zonas": []
+  },
+  "fecha": "2026-12-14",
+  "hash": "c9b41b04031d3ed0"
  },
  "modo:2612-comafi-wanama-navidad-30off-9csi": {
   "campos": {
@@ -33349,6 +35824,42 @@
   "fecha": "2026-12-09",
   "hash": "fecbd04ace63eb0e"
  },
+ "modo:3-chuwi-bbva-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Chuwi",
+   "compra_minima": null,
+   "condiciones": "Aplica pagando con tarjetas de crédito Visa y/o Mastercard de BBVA a través de MODO en tienda online adherida (venti.live/eventos).",
+   "cuotas_sin_interes": 3,
+   "dias": [],
+   "emisores": [
+    "bbva"
+   ],
+   "porcentaje": null,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": "electro",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Chuwi con BBVA",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-11",
+   "vigencia_hasta": "2027-04-03",
+   "zonas": []
+  },
+  "fecha": "2026-12-14",
+  "hash": "3ecbcfa8fe80acd0"
+ },
  "modo:3-disco-jumbo-vea-supervielle-oct26": {
   "campos": {
    "acumulable": null,
@@ -33382,6 +35893,37 @@
   },
   "fecha": "2026-12-09",
   "hash": "99aa606204833788"
+ },
+ "modo:3-electro-navidad-galicia-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": "3 cuotas sin interés. Todos los días. Online.",
+   "cuotas_sin_interes": 3,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": null,
+   "redes": [],
+   "rubro": "electro",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "3 cuotas sin interés",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-14",
+   "vigencia_hasta": "2026-12-25",
+   "zonas": []
+  },
+  "fecha": "2026-12-14",
+  "hash": "9a7a3d94244739df"
  },
  "modo:3-farmacias-galicia-dic26": {
   "campos": {
@@ -33964,6 +36506,43 @@
   "fecha": "2026-12-07",
   "hash": "aef78021fb1ab92d"
  },
+ "modo:30-abstracta-paseodeljockey-unico-comafi-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Abstracta",
+   "compra_minima": null,
+   "condiciones": "Pagando con tarjetas de débito Visa, crédito Visa y/o Mastercard del Banco Comafi a través de MODO en tiendas físicas adheridas.",
+   "cuotas_sin_interes": 9,
+   "dias": [],
+   "emisores": [
+    "comafi"
+   ],
+   "porcentaje": 30,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": "indumentaria",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "Abstracta con Banco Comafi",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-12",
+   "vigencia_hasta": "2026-12-13",
+   "zonas": []
+  },
+  "fecha": "2026-12-14",
+  "hash": "d1b74f32f12c7539"
+ },
  "modo:30-activa-con-master-bna-nov26": {
   "campos": {
    "acumulable": null,
@@ -34431,6 +37010,51 @@
   "fecha": "2026-12-08",
   "hash": "2b0aab2178b63914"
  },
+ "modo:30-azzaro-paseodeljockey-unico-comafi-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Azzaro",
+   "compra_minima": null,
+   "condiciones": "Aplica pagando a través de MODO con tarjetas de débito Visa, crédito Visa y/o Mastercard del Banco Comafi.",
+   "cuotas_sin_interes": 9,
+   "dias": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "emisores": [
+    "comafi"
+   ],
+   "porcentaje": 30,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": "indumentaria",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "Azzaro con Banco Comafi",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-12",
+   "vigencia_hasta": "2026-12-13",
+   "zonas": []
+  },
+  "fecha": "2026-12-14",
+  "hash": "f9a9d94141b47a59"
+ },
  "modo:30-brooksfield-mistral-paseoaldrey-unico-comafi-dic26": {
   "campos": {
    "acumulable": null,
@@ -34828,6 +37452,80 @@
   "fecha": "2026-12-08",
   "hash": "d7f51f72fad81c29"
  },
+ "modo:30-delplata-boulevardshopping-unico-comafi-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Del Plata",
+   "compra_minima": null,
+   "condiciones": "Pagando con tarjetas de débito Visa, crédito Visa y/o Mastercard de Banco Comafi a través de MODO en tiendas físicas adheridas.",
+   "cuotas_sin_interes": 9,
+   "dias": [],
+   "emisores": [
+    "comafi"
+   ],
+   "porcentaje": 30,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": "otros",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "Del Plata con Banco Comafi - 30% de reintegro y cuotas",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-12",
+   "vigencia_hasta": "2026-12-13",
+   "zonas": []
+  },
+  "fecha": "2026-12-14",
+  "hash": "ff6f320aeffd90d0"
+ },
+ "modo:30-delplatarelojeria-boulevardshopping-unico-comafi-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Del Plata Relojería",
+   "compra_minima": null,
+   "condiciones": "30% de reintegro y hasta 9 cuotas sin interés pagando con tarjetas de débito Visa, crédito Visa y/o Mastercard de Banco Comafi a través de MODO. Sin tope de reintegro.",
+   "cuotas_sin_interes": 9,
+   "dias": [],
+   "emisores": [
+    "comafi"
+   ],
+   "porcentaje": 30,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": "indumentaria",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "30% de reintegro y 9 cuotas sin interés en Del Plata Relojería con Banco Comafi",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-12",
+   "vigencia_hasta": "2026-12-13",
+   "zonas": []
+  },
+  "fecha": "2026-12-14",
+  "hash": "ef90e2e59055cff8"
+ },
  "modo:30-desiderata-paseoaldrey-unico-comafi-dic26": {
   "campos": {
    "acumulable": null,
@@ -35008,6 +37706,43 @@
   "fecha": "2026-12-08",
   "hash": "f1b366b56f7ac3a9"
  },
+ "modo:30-equus-paseodeljockey-unico-comafi-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Equus",
+   "compra_minima": null,
+   "condiciones": "Aplica pagando a través de MODO con tarjetas de débito Visa, crédito Visa y/o Mastercard del Banco Comafi en tiendas físicas adheridas.",
+   "cuotas_sin_interes": 9,
+   "dias": [],
+   "emisores": [
+    "comafi"
+   ],
+   "porcentaje": 30,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": "indumentaria",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "30% de reintegro y 9 cuotas sin interés en Equus con Banco Comafi",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-12",
+   "vigencia_hasta": "2026-12-13",
+   "zonas": []
+  },
+  "fecha": "2026-12-14",
+  "hash": "237fa11bed408a6f"
+ },
  "modo:30-express-losgallegos-unico-comafi-dic26": {
   "campos": {
    "acumulable": null,
@@ -35085,6 +37820,51 @@
   },
   "fecha": "2026-12-12",
   "hash": "3112299c64324b9d"
+ },
+ "modo:30-eyelit-boulevardshopping-unico-comafi-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Eyelit",
+   "compra_minima": null,
+   "condiciones": "Pagando con tarjetas de débito Visa, crédito Visa y/o Mastercard de Banco Comafi a través de MODO en tiendas físicas adheridas.",
+   "cuotas_sin_interes": 9,
+   "dias": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "emisores": [
+    "comafi"
+   ],
+   "porcentaje": 30,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": "indumentaria",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "Eyelit con Banco Comafi",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-12",
+   "vigencia_hasta": "2026-12-13",
+   "zonas": []
+  },
+  "fecha": "2026-12-14",
+  "hash": "4dadf893f09220c8"
  },
  "modo:30-farda-icbc-oct26": {
   "campos": {
@@ -35194,6 +37974,43 @@
   },
   "fecha": "2026-12-08",
   "hash": "c08c1ac91513f1c0"
+ },
+ "modo:30-icbcmall-market-icbc-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "ICBC Mall",
+   "compra_minima": null,
+   "condiciones": "30% de reintegro y 3 cuotas sin interés en compras online con tarjetas Visa o Mastercard del ICBC, tope $30.000 por pago, válido del 14/12/26 al 31/12/26.",
+   "cuotas_sin_interes": 3,
+   "dias": [],
+   "emisores": [
+    "icbc"
+   ],
+   "porcentaje": 30,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": "otros",
+   "segmentos": null,
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "30% y 3 cuotas sin int...",
+   "tope_monto": 30000,
+   "tope_periodo": "compra",
+   "vigencia_desde": "2026-12-14",
+   "vigencia_hasta": "2026-12-31",
+   "zonas": null
+  },
+  "fecha": "2026-12-14",
+  "hash": "0639ac324b2714c4"
  },
  "modo:30-icbcmall-navidad-icbc-dic26": {
   "campos": {
@@ -35349,6 +38166,80 @@
   },
   "fecha": "2026-12-12",
   "hash": "0fbd3a1d8b5d26af"
+ },
+ "modo:30-malabia-paseodeljockey-unico-comafi-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Malabia",
+   "compra_minima": null,
+   "condiciones": "Aplica pagando a través de MODO con tarjetas de crédito Visa y Mastercard y/o débito Visa de Banco Comafi en tiendas físicas adheridas.",
+   "cuotas_sin_interes": 9,
+   "dias": [],
+   "emisores": [
+    "comafi"
+   ],
+   "porcentaje": 30,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": "otros",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "Malabia con Banco Comafi",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-12",
+   "vigencia_hasta": "2026-12-13",
+   "zonas": []
+  },
+  "fecha": "2026-12-14",
+  "hash": "961b9c2b1d36cb3b"
+ },
+ "modo:30-naturallife-boulevardshopping-unico-comafi-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Natural Life",
+   "compra_minima": null,
+   "condiciones": "Realizando una compra con tus tarjetas de débito Visa, crédito Visa y/o Mastercard del Banco Comafi, a través de MODO en tiendas físicas adheridas.",
+   "cuotas_sin_interes": 9,
+   "dias": [],
+   "emisores": [
+    "comafi"
+   ],
+   "porcentaje": 30,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": "mascotas",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "30% de reintegro y 9 cuotas sin interés",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-12",
+   "vigencia_hasta": "2026-12-13",
+   "zonas": []
+  },
+  "fecha": "2026-12-14",
+  "hash": "3cbd57e3879b9775"
  },
  "modo:30-pandasupermercado-credicoop-oct26": {
   "campos": {
@@ -35919,6 +38810,51 @@
   },
   "fecha": "2026-12-13",
   "hash": "9df2734cf2c5add6"
+ },
+ "modo:30-shakti-boulevardshopping-unico-comafi-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Shakti",
+   "compra_minima": null,
+   "condiciones": "Aplica pagando a través de MODO con tarjetas de débito Visa, crédito Visa y/o Mastercard del Banco Comafi en tiendas físicas adheridas.",
+   "cuotas_sin_interes": 9,
+   "dias": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "emisores": [
+    "comafi"
+   ],
+   "porcentaje": 30,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": "indumentaria",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "30% de reintegro y 9 cuotas sin interés en Shakti con Banco Comafi",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-12",
+   "vigencia_hasta": "2026-12-13",
+   "zonas": []
+  },
+  "fecha": "2026-12-14",
+  "hash": "2104cdfe19a89016"
  },
  "modo:30-supercadenadar-credicoop-oct26": {
   "campos": {
@@ -36825,6 +39761,116 @@
   "fecha": "2026-12-08",
   "hash": "aca1a1dc6edad532"
  },
+ "modo:30-tejano-paseodeljockey-unico-comafi-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Tejano",
+   "compra_minima": null,
+   "condiciones": "Realizando una compra con tus tarjetas de débito Visa, crédito Visa y/o Mastercard del Banco Comafi, a través de MODO.",
+   "cuotas_sin_interes": 9,
+   "dias": [],
+   "emisores": [
+    "comafi"
+   ],
+   "porcentaje": 30,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": "indumentaria",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "Tejano con Banco Comafi",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-12",
+   "vigencia_hasta": "2026-12-13",
+   "zonas": []
+  },
+  "fecha": "2026-12-14",
+  "hash": "e2259efb49320ac1"
+ },
+ "modo:30-thebagbelt-paseodeljockey-unico-comafi-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": "30% de reintegro sin tope, válido del 12/12/26 al 13/12/26 en tiendas físicas con tarjetas Visa o Mastercard del Banco Comafi, cuotas sin interés de 2 a 9.",
+   "cuotas_sin_interes": 9,
+   "dias": [],
+   "emisores": [
+    "comafi"
+   ],
+   "porcentaje": 30,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "The Bag Belt",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-12",
+   "vigencia_hasta": "2026-12-13",
+   "zonas": null
+  },
+  "fecha": "2026-12-14",
+  "hash": "e514a68ada48bf9c"
+ },
+ "modo:30-tiendabna-6to-aniversario-bna-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Tienda BNA+",
+   "compra_minima": null,
+   "condiciones": "Pagando con tarjetas de crédito Visa y/o Mastercard del Banco Nación a través de MODO en Tienda BNA+.",
+   "cuotas_sin_interes": 30,
+   "dias": [],
+   "emisores": [
+    "nacion"
+   ],
+   "porcentaje": null,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": "electro",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Tienda BNA+ 6to Aniversario",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-14",
+   "vigencia_hasta": "2026-12-16",
+   "zonas": []
+  },
+  "fecha": "2026-12-14",
+  "hash": "5a41dcea0a3b89a4"
+ },
  "modo:30-tiendabna-black-friday-bna-nov26": {
   "campos": {
    "acumulable": null,
@@ -37040,6 +40086,80 @@
   },
   "fecha": "2026-12-06",
   "hash": "daf49ac07cbdc93a"
+ },
+ "modo:30-wanama-paseodeljockey-unico-comafi-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": "Realizando una compra con tus tarjetas de débito Visa, crédito Visa y/o Mastercard del Banco Comafi, a través de MODO.",
+   "cuotas_sin_interes": 9,
+   "dias": [],
+   "emisores": [
+    "comafi"
+   ],
+   "porcentaje": 30,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "Wanama con Banco Comafi",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-12",
+   "vigencia_hasta": "2026-12-13",
+   "zonas": []
+  },
+  "fecha": "2026-12-14",
+  "hash": "417adfe21705e588"
+ },
+ "modo:30-xl-paseodeljockey-unico-comafi-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": "Compra con tarjetas Visa o Mastercard (crédito o débito) del Banco Comafi a través de MODO en tiendas físicas adheridas. El reintegro del 30 % se acredita en la cuenta del Banco Comafi sin tope.",
+   "cuotas_sin_interes": 9,
+   "dias": [],
+   "emisores": [
+    "comafi"
+   ],
+   "porcentaje": 30,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "XL con Banco Comafi",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-12",
+   "vigencia_hasta": "2026-12-13",
+   "zonas": []
+  },
+  "fecha": "2026-12-14",
+  "hash": "5b48cb992e85a0a4"
  },
  "modo:30-yagmour-losgallegos-unico-comafi-dic26": {
   "campos": {
@@ -38460,6 +41580,43 @@
   "fecha": "2026-12-09",
   "hash": "c7be22b1221d0885"
  },
+ "modo:30off-6csi-bbva-navidad-dexter-stockcenter-moov-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Dexter, Stock Center y Moov",
+   "compra_minima": null,
+   "condiciones": "30% de descuento y hasta 6 cuotas sin interés pagando con tarjetas de crédito BBVA a través de MODO. Tope de reintegro: $75.000 por usuario por promo.",
+   "cuotas_sin_interes": 6,
+   "dias": [],
+   "emisores": [
+    "bbva"
+   ],
+   "porcentaje": 30,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": "deportes",
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Navidad en Dexter, Stock Center y Moov",
+   "tope_monto": 75000,
+   "tope_periodo": "vigencia",
+   "vigencia_desde": "2026-12-17",
+   "vigencia_hasta": "2026-12-19",
+   "zonas": []
+  },
+  "fecha": "2026-12-14",
+  "hash": "19ce9087e7692e0d"
+ },
  "modo:30off-6csi-bbva-paruolo-dic26": {
   "campos": {
    "acumulable": null,
@@ -38721,6 +41878,80 @@
   },
   "fecha": "2026-12-09",
   "hash": "98c2bd05efdc3fa4"
+ },
+ "modo:30off-9csi-comafi-navidad-abstracta-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Abstracta - Patio Olmos",
+   "compra_minima": null,
+   "condiciones": "30% de reintegro y hasta 9 cuotas sin interés, sin tope, válido del 12/12/26 al 13/12/26, con tarjetas Visa y MasterCard del Banco Comafi, en modalidad presencial.",
+   "cuotas_sin_interes": 9,
+   "dias": [],
+   "emisores": [
+    "comafi"
+   ],
+   "porcentaje": 30,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "Navidad en Abstracta con Comafi",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-12",
+   "vigencia_hasta": "2026-12-13",
+   "zonas": null
+  },
+  "fecha": "2026-12-14",
+  "hash": "27998d1552106f50"
+ },
+ "modo:30off-9csi-comafi-navidad-adriana-costantini-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Adriana Costantini - Galerías Pacífico",
+   "compra_minima": null,
+   "condiciones": "Realizando una compra con tus tarjetas de débito Visa y crédito Visa y/o MasterCard del Banco Comafi a través de MODO.",
+   "cuotas_sin_interes": 9,
+   "dias": [],
+   "emisores": [
+    "comafi"
+   ],
+   "porcentaje": 30,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "Navidad en Adriana Costantini con Comafi",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-12",
+   "vigencia_hasta": "2026-12-13",
+   "zonas": []
+  },
+  "fecha": "2026-12-14",
+  "hash": "6260682fef08686a"
  },
  "modo:30off-9csi-comafi-navidad-creciendo-dic26": {
   "campos": {
@@ -39097,6 +42328,84 @@
   "fecha": "2026-12-12",
   "hash": "e0813ca400d741c1"
  },
+ "modo:30off-9csi-comafi-navidad-the-bag-belt-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "The Bag Belt",
+   "compra_minima": null,
+   "condiciones": "Exclusivo cartera único Banco Comafi a través de MODO. Tarjetas Visa y MasterCard.",
+   "cuotas_sin_interes": 9,
+   "dias": [],
+   "emisores": [
+    "comafi"
+   ],
+   "porcentaje": 30,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": "indumentaria",
+   "segmentos": [
+    "cartera único"
+   ],
+   "sin_tope": true,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "Navidad en The Bag Belt con Comafi",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-12",
+   "vigencia_hasta": "2026-12-13",
+   "zonas": []
+  },
+  "fecha": "2026-12-14",
+  "hash": "9ce155307e2f845d"
+ },
+ "modo:30off-9csi-comafi-navidad-tienda-lucaya-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Tienda Lucaya",
+   "compra_minima": null,
+   "condiciones": "30% y hasta 9 cuotas sin interés pagando con tarjetas de débito Visa y crédito Visa y/o MasterCard de Banco Comafi a través de MODO. Exclusivo Cartera Único.",
+   "cuotas_sin_interes": 9,
+   "dias": [],
+   "emisores": [
+    "comafi"
+   ],
+   "porcentaje": 30,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": "otros",
+   "segmentos": [
+    "cartera único"
+   ],
+   "sin_tope": true,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "Navidad en Tienda Lucaya con Comafi",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-12",
+   "vigencia_hasta": "2026-12-13",
+   "zonas": []
+  },
+  "fecha": "2026-12-14",
+  "hash": "d048dcb6a8ff2815"
+ },
  "modo:30off-9csi-comafi-navidad-try-me-dic26": {
   "campos": {
    "acumulable": null,
@@ -39260,6 +42569,45 @@
   },
   "fecha": "2026-12-12",
   "hash": "0b4d2a209fa63b84"
+ },
+ "modo:30off-9csi-comafi-navidad-wanama-po-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Wanama",
+   "compra_minima": null,
+   "condiciones": "Exclusivo Cartera Único pagando a través de MODO con tarjetas de débito Visa y crédito Visa y/o MasterCard de Banco Comafi.",
+   "cuotas_sin_interes": 9,
+   "dias": [],
+   "emisores": [
+    "comafi"
+   ],
+   "porcentaje": 30,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": "indumentaria",
+   "segmentos": [
+    "cartera unico"
+   ],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "Navidad en Wanama con Comafi",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-12",
+   "vigencia_hasta": "2026-12-13",
+   "zonas": []
+  },
+  "fecha": "2026-12-14",
+  "hash": "405020ef4b62a56b"
  },
  "modo:30off-bbva-grupofarmacity-oct26": {
   "campos": {
@@ -39528,7 +42876,7 @@
    "vigencia_hasta": "2027-01-31",
    "zonas": []
   },
-  "fecha": "2026-12-10",
+  "fecha": "2026-12-14",
   "hash": "554d7b0aecd0829e"
  },
  "modo:30off-tiendanova-comafi-unico-nov26": {
@@ -39603,7 +42951,7 @@
    "vigencia_hasta": "2027-03-31",
    "zonas": []
   },
-  "fecha": "2026-12-10",
+  "fecha": "2026-12-14",
   "hash": "9fafaabaea4147e6"
  },
  "modo:35-farmacity-santander-nov26": {
@@ -40453,6 +43801,42 @@
   "fecha": "2026-12-13",
   "hash": "def126c83215f1c7"
  },
+ "modo:3csi-vuelos-viajes-bna-viajes-jul26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Tienda BNA+",
+   "compra_minima": null,
+   "condiciones": "Válido todos los días pagando con tarjetas de crédito Visa y/o Mastercard del Banco Nación a través de MODO en Tienda BNA+.",
+   "cuotas_sin_interes": 3,
+   "dias": [],
+   "emisores": [
+    "nacion"
+   ],
+   "porcentaje": null,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": "turismo",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Viajes BNA+ - 3 cuotas sin interés",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-07-01",
+   "vigencia_hasta": "2026-12-31",
+   "zonas": []
+  },
+  "fecha": "2026-12-14",
+  "hash": "def126c83215f1c7"
+ },
  "modo:40-icbcmall-ddm-icbc-oct26": {
   "campos": {
    "acumulable": null,
@@ -40481,6 +43865,43 @@
   },
   "fecha": "2026-12-07",
   "hash": "daf49ac07cbdc93a"
+ },
+ "modo:40-icbcmall-nochemall-navidad-icbc-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "ICBC Mall",
+   "compra_minima": null,
+   "condiciones": "Reintegro del 40 % con tope $40.000 por pago, 3 cuotas sin interés, válido para tarjetas Visa y Mastercard del ICBC en compras online, todos los días.",
+   "cuotas_sin_interes": 3,
+   "dias": [],
+   "emisores": [
+    "icbc"
+   ],
+   "porcentaje": 40,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": "otros",
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "ICBC Mall con ICBC",
+   "tope_monto": 40000,
+   "tope_periodo": "compra",
+   "vigencia_desde": "2026-12-14",
+   "vigencia_hasta": "2026-12-14",
+   "zonas": []
+  },
+  "fecha": "2026-12-14",
+  "hash": "cbb2db99278adc0f"
  },
  "modo:40-noche-mall-icbc-octubre-26": {
   "campos": {
@@ -40860,6 +44281,74 @@
   "fecha": "2026-12-06",
   "hash": "78a11f80cea4ec03"
  },
+ "modo:50-activa-master-bna-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Comercios adheridos",
+   "compra_minima": 7500,
+   "condiciones": "Monto mínimo $7.500. Tope $7.500 por usuario por pago. Válido pagando con MODO.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [
+    "nacion"
+   ],
+   "porcentaje": 50,
+   "redes": [],
+   "rubro": "otros",
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito",
+    "prepaga"
+   ],
+   "titulo": "50% de reintegro",
+   "tope_monto": 7500,
+   "tope_periodo": "pago",
+   "vigencia_desde": "2026-12-14",
+   "vigencia_hasta": "2026-12-17",
+   "zonas": []
+  },
+  "fecha": "2026-12-14",
+  "hash": "df415111a7baaab8"
+ },
+ "modo:50-activamaster-bna-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Comercios adheridos",
+   "compra_minima": 10000,
+   "condiciones": "Monto mínimo $10.000. Tope $10.000 por usuario por pago. Válido con tarjetas de crédito y dinero en cuenta a través de MODO.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 50,
+   "redes": [],
+   "rubro": "otros",
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "50% de reintegro",
+   "tope_monto": 10000,
+   "tope_periodo": "pago",
+   "vigencia_desde": "2026-12-14",
+   "vigencia_hasta": "2026-12-17",
+   "zonas": []
+  },
+  "fecha": "2026-12-14",
+  "hash": "b23a475e9e068f46"
+ },
  "modo:50-alimentos-sl-bna-nov26": {
   "campos": {
    "acumulable": null,
@@ -40996,6 +44485,38 @@
   },
   "fecha": "2026-12-05",
   "hash": "6e6dd981494ed835"
+ },
+ "modo:50-reactiva-master-bna-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Comercios que acepten MODO",
+   "compra_minima": 20000,
+   "condiciones": "50% de reintegro con tope $20.000 por usuario por pago, compra mínima $20.000, válido todos los días, modalidad presencial y online del 14/12/26 al 17/12/26.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 50,
+   "redes": [],
+   "rubro": null,
+   "segmentos": null,
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "50% de reintegro",
+   "tope_monto": 20000,
+   "tope_periodo": "compra",
+   "vigencia_desde": "2026-12-14",
+   "vigencia_hasta": "2026-12-17",
+   "zonas": null
+  },
+  "fecha": "2026-12-14",
+  "hash": "59e369638756e5ae"
  },
  "modo:50-reactiva-master-bna-nov26": {
   "campos": {
@@ -41586,6 +45107,37 @@
   },
   "fecha": "2026-12-12",
   "hash": "30876cce0a7c3794"
+ },
+ "modo:6-electro-navidad-galicia-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": "1, 3 y 6 cuotas sin interés todos los días. Válido con tarjetas de crédito.",
+   "cuotas_sin_interes": 6,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": null,
+   "redes": [],
+   "rubro": "electro",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Hasta 6 cuotas sin interés",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-14",
+   "vigencia_hasta": "2026-12-25",
+   "zonas": []
+  },
+  "fecha": "2026-12-14",
+  "hash": "c3667ac5fe394bd3"
  },
  "modo:6-farmacity-bna-dic26": {
   "campos": {
@@ -43259,6 +46811,39 @@
   "fecha": "2026-12-11",
   "hash": "053ac8568d6d5005"
  },
+ "modo:9-electro-navidad-galicia-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": "1, 3, 6 y 9 cuotas sin interés. Todos los días. Válido online.",
+   "cuotas_sin_interes": 9,
+   "dias": [],
+   "emisores": [
+    "galicia"
+   ],
+   "porcentaje": null,
+   "redes": [],
+   "rubro": "electro",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Hasta 9 cuotas sin interés",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-14",
+   "vigencia_hasta": "2026-12-25",
+   "zonas": []
+  },
+  "fecha": "2026-12-14",
+  "hash": "525dfcec53296006"
+ },
  "modo:9-fravega-icbc-jul26": {
   "campos": {
    "acumulable": null,
@@ -43840,6 +47425,41 @@
   },
   "fecha": "2026-12-05",
   "hash": "ce4ada57be20091c"
+ },
+ "modo:9csi-paruolo-santander-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Paruolo",
+   "compra_minima": null,
+   "condiciones": "Válido pagando con tarjetas de crédito Visa del Banco Santander a través de MODO en la tienda online.",
+   "cuotas_sin_interes": 9,
+   "dias": [],
+   "emisores": [
+    "santander"
+   ],
+   "porcentaje": null,
+   "redes": [
+    "visa"
+   ],
+   "rubro": "indumentaria",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "9 cuotas sin interés",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-12",
+   "vigencia_hasta": "2026-12-13",
+   "zonas": []
+  },
+  "fecha": "2026-12-14",
+  "hash": "81dc822b4991fc01"
  },
  "modo:9csi-paruolo-santander-oct26": {
   "campos": {
@@ -44685,7 +48305,7 @@
    "vigencia_hasta": "2026-12-31",
    "zonas": []
   },
-  "fecha": "2026-12-10",
+  "fecha": "2026-12-14",
   "hash": "cd20b0f3b22d5dca"
  },
  "modo:josimar-noviembre-2611": {
@@ -45553,7 +49173,7 @@
    "vigencia_hasta": "2027-01-29",
    "zonas": []
   },
-  "fecha": "2026-12-10",
+  "fecha": "2026-12-14",
   "hash": "2b4d003476df800e"
  },
  "modo:simpleplan-santander-oct26": {

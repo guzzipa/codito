@@ -1,33 +1,4 @@
 {
- "clarin365:avon-10pcdescuento-d": {
-  "campos": {
-   "acumulable": true,
-   "canales": [
-    "online"
-   ],
-   "comercio": "Avon",
-   "compra_minima": null,
-   "condiciones": "10% de descuento en el total de la compra. Acumulable con otras promociones. Tope de $8.000.",
-   "cuotas_sin_interes": null,
-   "dias": [],
-   "emisores": [],
-   "porcentaje": 10,
-   "redes": [],
-   "rubro": "salud_belleza",
-   "segmentos": [],
-   "sin_tope": false,
-   "tipo": "descuento",
-   "tipos_tarjeta": [],
-   "titulo": "Avon 10%",
-   "tope_monto": 8000,
-   "tope_periodo": null,
-   "vigencia_desde": null,
-   "vigencia_hasta": "2026-12-31",
-   "zonas": []
-  },
-  "fecha": "2026-12-08",
-  "hash": "50aa482330124f3d"
- },
  "clarin365:azzaro-25pcdescuento-d": {
   "campos": {
    "acumulable": false,
@@ -63,40 +34,8 @@
     "Cordoba"
    ]
   },
-  "fecha": "2026-12-08",
+  "fecha": "2026-12-15",
   "hash": "95a4abb5d491bd0f"
- },
- "clarin365:buquebus-15pcdescuento-d": {
-  "campos": {
-   "acumulable": null,
-   "canales": [
-    "online"
-   ],
-   "comercio": "Buquebus",
-   "compra_minima": null,
-   "condiciones": "15% de descuento en BODEGA + PASAJES ida y vuelta. Beneficio válido para viajar hasta el 31/12/2026.",
-   "cuotas_sin_interes": null,
-   "dias": [],
-   "emisores": [],
-   "porcentaje": 15,
-   "redes": [],
-   "rubro": "turismo",
-   "segmentos": [
-    "365",
-    "365 plus"
-   ],
-   "sin_tope": true,
-   "tipo": "descuento",
-   "tipos_tarjeta": [],
-   "titulo": "15% de descuento en BODEGA + PASAJES ida y vuelta",
-   "tope_monto": null,
-   "tope_periodo": null,
-   "vigencia_desde": null,
-   "vigencia_hasta": "2027-12-31",
-   "zonas": []
-  },
-  "fecha": "2026-12-08",
-  "hash": "b5b54fe7aadd83a7"
  },
  "clarin365:chelatto-pc2x1-d": {
   "campos": {
@@ -132,7 +71,7 @@
     "Capital Federal"
    ]
   },
-  "fecha": "2026-12-08",
+  "fecha": "2026-12-15",
   "hash": "bc1a99b8a94c32b9"
  },
  "clarin365:chungo-20pcdescuento-d": {
@@ -167,16 +106,19 @@
     "Cordoba"
    ]
   },
-  "fecha": "2026-12-08",
+  "fecha": "2026-12-15",
   "hash": "49cf76a9b2b56748"
  },
  "clarin365:estilo-pilar-25pcdescuento-d": {
   "campos": {
    "acumulable": null,
-   "canales": "presencial",
+   "canales": [
+    "presencial",
+    "online"
+   ],
    "comercio": "Estilo Pilar",
    "compra_minima": null,
-   "condiciones": "25% de descuento en la compra de entradas. Válido de jueves a domingos y feriados, por boletería y tienda online.",
+   "condiciones": "Descuento del 25% en la compra de entradas. Válido jueves a domingos y feriados, por boletería o en tienda online vía passline.",
    "cuotas_sin_interes": null,
    "dias": [
     3,
@@ -186,59 +128,23 @@
    ],
    "emisores": [],
    "porcentaje": 25,
-   "redes": [],
+   "redes": null,
    "rubro": "entretenimiento",
    "segmentos": [],
    "sin_tope": true,
    "tipo": "descuento",
    "tipos_tarjeta": [],
-   "titulo": "25% de descuento en la compra de entradas",
+   "titulo": "Estilo Pilar 25%",
    "tope_monto": null,
    "tope_periodo": null,
-   "vigencia_desde": "2025-11-28",
+   "vigencia_desde": "2026-11-28",
    "vigencia_hasta": "2026-12-19",
    "zonas": [
     "Buenos Aires"
    ]
   },
-  "fecha": "2026-12-08",
-  "hash": "23f3d61bb02a0da1"
- },
- "clarin365:farmacia-selma-10pcdescuento-d": {
-  "campos": {
-   "acumulable": true,
-   "canales": [
-    "online",
-    "presencial"
-   ],
-   "comercio": "Farmacia Selma",
-   "compra_minima": null,
-   "condiciones": "10% de descuento en todos los productos, válido todos los días para socios 365 y 365 plus, acumulable con ofertas, una solicitud por mes.",
-   "cuotas_sin_interes": null,
-   "dias": [],
-   "emisores": [],
-   "porcentaje": 10,
-   "redes": [],
-   "rubro": "farmacias",
-   "segmentos": [
-    "365",
-    "365 plus"
-   ],
-   "sin_tope": true,
-   "tipo": "descuento",
-   "tipos_tarjeta": [],
-   "titulo": "10% de descuento",
-   "tope_monto": null,
-   "tope_periodo": null,
-   "vigencia_desde": null,
-   "vigencia_hasta": "2027-01-17",
-   "zonas": [
-    "Buenos Aires",
-    "Capital Federal"
-   ]
-  },
-  "fecha": "2026-12-08",
-  "hash": "c4b588ebc85a0f60"
+  "fecha": "2026-12-15",
+  "hash": "3ed4dfaaa6ef2fc3"
  },
  "clarin365:farmaonline-15pcdescuento-d": {
   "campos": {
@@ -248,26 +154,26 @@
    ],
    "comercio": "Farmaonline",
    "compra_minima": null,
-   "condiciones": "15% de descuento con tope de $12.000, acumulable a todas las promociones del sitio. Válido para 365 y 365 Plus.",
+   "condiciones": "Especial Navidad: del 09 al 22 de diciembre, 15% de descuento con tope de $12.000, acumulable a todas las promociones del sitio. Obtené tu cupón.",
    "cuotas_sin_interes": null,
    "dias": [],
    "emisores": [],
    "porcentaje": 15,
-   "redes": [],
+   "redes": null,
    "rubro": "farmacias",
    "segmentos": [],
    "sin_tope": false,
    "tipo": "descuento",
-   "tipos_tarjeta": [],
-   "titulo": "15% de descuento en Farmaonline con 365",
+   "tipos_tarjeta": null,
+   "titulo": "Farmaonline 15%",
    "tope_monto": 12000,
    "tope_periodo": null,
-   "vigencia_desde": "2024-12-09",
+   "vigencia_desde": "2026-12-09",
    "vigencia_hasta": "2026-12-22",
    "zonas": []
   },
-  "fecha": "2026-12-09",
-  "hash": "98072ed80494250a"
+  "fecha": "2026-12-15",
+  "hash": "31c4149cc142c229"
  },
  "clarin365:grido-helado-15pcdescuento-d": {
   "campos": {
@@ -328,7 +234,7 @@
     "Tucuman"
    ]
   },
-  "fecha": "2026-12-08",
+  "fecha": "2026-12-15",
   "hash": "290915050687d8bd"
  },
  "clarin365:heladeria-italia-15pcdescuento-d": {
@@ -358,37 +264,8 @@
     "Capital Federal"
    ]
   },
-  "fecha": "2026-12-08",
+  "fecha": "2026-12-15",
   "hash": "4ccfa5d2b15e15b5"
- },
- "clarin365:isadora-15pcdescuento-d": {
-  "campos": {
-   "acumulable": null,
-   "canales": [
-    "online"
-   ],
-   "comercio": "Isadora",
-   "compra_minima": null,
-   "condiciones": "Aprovechá un 15% de descuento en el total de la compra en la web de ISADORA. Válido hasta el 04/08/2027.",
-   "cuotas_sin_interes": null,
-   "dias": [],
-   "emisores": [],
-   "porcentaje": 15,
-   "redes": [],
-   "rubro": null,
-   "segmentos": [],
-   "sin_tope": true,
-   "tipo": "descuento",
-   "tipos_tarjeta": [],
-   "titulo": "Isadora",
-   "tope_monto": null,
-   "tope_periodo": null,
-   "vigencia_desde": null,
-   "vigencia_hasta": "2027-08-04",
-   "zonas": []
-  },
-  "fecha": "2026-12-08",
-  "hash": "9f08ec460e1b5a5c"
  },
  "clarin365:kainos-20pcdescuento-d": {
   "campos": {
@@ -417,7 +294,7 @@
     "Capital Federal"
    ]
   },
-  "fecha": "2026-12-08",
+  "fecha": "2026-12-15",
   "hash": "d90af39a757c718c"
  },
  "clarin365:lacoste-15pcdescuento-d": {
@@ -428,71 +305,26 @@
    ],
    "comercio": "Lacoste",
    "compra_minima": null,
-   "condiciones": "15% de descuento en la Colección Invierno 2026. No acumulable con otras promociones. Válido todos los días hasta 31/05/2027.",
+   "condiciones": "15% de descuento en la Colección Invierno 2026 en Tienda Online. No acumulable con otras promociones ni descuentos vigentes.",
    "cuotas_sin_interes": null,
    "dias": [],
    "emisores": [],
    "porcentaje": 15,
-   "redes": [],
-   "rubro": null,
+   "redes": null,
+   "rubro": "indumentaria",
    "segmentos": [],
    "sin_tope": true,
    "tipo": "descuento",
    "tipos_tarjeta": [],
-   "titulo": "Lacoste",
+   "titulo": "Lacoste 15%",
    "tope_monto": null,
    "tope_periodo": null,
    "vigencia_desde": null,
    "vigencia_hasta": "2027-05-31",
    "zonas": []
   },
-  "fecha": "2026-12-08",
-  "hash": "f879202e067dc98a"
- },
- "clarin365:lidherma-10pcdescuento-d": {
-  "campos": {
-   "acumulable": null,
-   "canales": [
-    "presencial"
-   ],
-   "comercio": "Lidherma",
-   "compra_minima": null,
-   "condiciones": "10% de descuento con tarjeta 365 Clásica y Plus. Ver sucursales adheridas. Pago con efectivo, tarjeta de débito o crédito.",
-   "cuotas_sin_interes": null,
-   "dias": [],
-   "emisores": [],
-   "porcentaje": 10,
-   "redes": [],
-   "rubro": "salud_belleza",
-   "segmentos": [],
-   "sin_tope": true,
-   "tipo": "descuento",
-   "tipos_tarjeta": [
-    "credito",
-    "debito"
-   ],
-   "titulo": "10% de descuento con tarjeta 365 Clásica y Plus",
-   "tope_monto": null,
-   "tope_periodo": null,
-   "vigencia_desde": null,
-   "vigencia_hasta": "2026-12-31",
-   "zonas": [
-    "Buenos Aires",
-    "Capital Federal",
-    "Cordoba",
-    "Entre Rios",
-    "La Pampa",
-    "Mendoza",
-    "Neuquen",
-    "Salta",
-    "San Juan",
-    "Santa Fe",
-    "Santiago del Estero",
-    "Tucuman"
-   ]
-  },
-  "fecha": "2026-12-08",
-  "hash": "dba0253ae3d2ecec"
+  "fecha": "2026-12-15",
+  "hash": "bb868eb94d31c4ea"
  },
  "clarin365:mafalda-inmersiva-pc2x1-d": {
   "campos": {
@@ -501,9 +333,9 @@
     "presencial",
     "online"
    ],
-   "comercio": "Mafalda Inmersiva",
+   "comercio": "Comercios adheridos",
    "compra_minima": null,
-   "condiciones": "Beneficio 2x1 en entradas generales. Válido de martes a viernes presentando credencial y DNI titular. Tope máximo de 100 promociones diarias.",
+   "condiciones": "2x1 en entradas generales de martes a viernes, para compras online y en boleterías físicas presentando credencial y DNI del titular. Tope de 100 promociones diarias.",
    "cuotas_sin_interes": null,
    "dias": [
     1,
@@ -516,18 +348,18 @@
    "redes": [],
    "rubro": "entretenimiento",
    "segmentos": [],
-   "sin_tope": true,
+   "sin_tope": false,
    "tipo": "2x1",
    "tipos_tarjeta": [],
-   "titulo": "Mafalda Inmersiva",
+   "titulo": "Mafalda Inmersiva 2x1",
    "tope_monto": null,
-   "tope_periodo": null,
+   "tope_periodo": "dia",
    "vigencia_desde": null,
    "vigencia_hasta": "2027-03-07",
    "zonas": []
   },
-  "fecha": "2026-12-08",
-  "hash": "c9eff3e66d02a795"
+  "fecha": "2026-12-15",
+  "hash": "4e32b86e841668be"
  },
  "clarin365:margarita-20pcdescuento-d": {
   "campos": {
@@ -535,9 +367,9 @@
    "canales": [
     "online"
    ],
-   "comercio": "Margarita",
+   "comercio": "Comercios adheridos",
    "compra_minima": null,
-   "condiciones": "Beneficio 20% de descuento en todas las categorías de entradas, válido exclusivo para show del 19/12. Beneficio exclusivo de uso online.",
+   "condiciones": "20% de descuento en todas las categorías de entradas, válido exclusivo para show del 19/12. Beneficio exclusivo de uso online.",
    "cuotas_sin_interes": null,
    "dias": [],
    "emisores": [],
@@ -548,187 +380,73 @@
    "sin_tope": true,
    "tipo": "descuento",
    "tipos_tarjeta": [],
-   "titulo": "Margarita",
+   "titulo": "Margarita 20%",
    "tope_monto": null,
    "tope_periodo": null,
    "vigencia_desde": null,
    "vigencia_hasta": "2026-12-19",
    "zonas": []
   },
-  "fecha": "2026-12-08",
-  "hash": "94da8ff6fe07b008"
+  "fecha": "2026-12-15",
+  "hash": "c58ddfd2c08e3191"
  },
- "clarin365:munchi-s-20pcdescuento-d": {
+ "clarin365:munchis-20pcdescuento-d": {
   "campos": {
    "acumulable": null,
    "canales": [
     "presencial"
    ],
-   "comercio": "Munchi´s",
+   "comercio": "Munchi's",
    "compra_minima": null,
-   "condiciones": "25% de descuento en presentaciones de cucuruchos, 1/2 y 1/4 con todos los medios de pago. Válido en salón y take away.",
+   "condiciones": "20% de descuento en presentaciones de cucuruchos, 1/2 y 1/4 con todos los medios de pago. Ver sucursales adheridas. Puede utilizarse en salón y take away.",
    "cuotas_sin_interes": null,
    "dias": [],
    "emisores": [],
-   "porcentaje": 25,
+   "porcentaje": 20,
    "redes": [],
    "rubro": "gastronomia",
-   "segmentos": [
-    "365 Plus"
-   ],
-   "sin_tope": true,
-   "tipo": "descuento",
-   "tipos_tarjeta": [],
-   "titulo": "25% de descuento en presentaciones de cucuruchos, 1/2 y 1/4",
-   "tope_monto": null,
-   "tope_periodo": null,
-   "vigencia_desde": null,
-   "vigencia_hasta": "2027-12-31",
-   "zonas": [
-    "Buenos Aires"
-   ]
-  },
-  "fecha": "2026-12-08",
-  "hash": "ce3f87c4da470a75"
- },
- "clarin365:natura-20pcdescuento-d": {
-  "campos": {
-   "acumulable": false,
-   "canales": null,
-   "comercio": "Natura",
-   "compra_minima": 35000,
-   "condiciones": "20% y 25% para 365 Clásica y Plus (Mín. $35000, Miér/Vie). 15% para Plus en Tienda Online (Tope $10000, No acumulable). Válido hasta 31/12/2026.",
-   "cuotas_sin_interes": null,
-   "dias": [
-    2,
-    4
-   ],
-   "emisores": [],
-   "porcentaje": 25,
-   "redes": [],
-   "rubro": "salud_belleza",
-   "segmentos": [
-    "365 clasica",
-    "365 plus"
-   ],
-   "sin_tope": false,
-   "tipo": "descuento",
-   "tipos_tarjeta": [],
-   "titulo": "Natura 20%",
-   "tope_monto": 10000,
-   "tope_periodo": null,
-   "vigencia_desde": null,
-   "vigencia_hasta": "2026-12-31",
-   "zonas": [
-    "Buenos Aires",
-    "Capital Federal"
-   ]
-  },
-  "fecha": "2026-12-08",
-  "hash": "5a8b8693ec821046"
- },
- "clarin365:nescafe-dolce-gusto-10pcdescuento-d": {
-  "campos": {
-   "acumulable": true,
-   "canales": [
-    "online"
-   ],
-   "comercio": "Nescafé Dolce Gusto",
-   "compra_minima": null,
-   "condiciones": "15% de descuento en máquinas y 10% en cápsulas con 365 clásica y 365 plus en Tienda Online. Acumulable hasta 40% o 60% según producto.",
-   "cuotas_sin_interes": null,
-   "dias": [],
-   "emisores": [],
-   "porcentaje": 15,
-   "redes": [],
-   "rubro": "electro",
-   "segmentos": [
-    "365 clásica",
-    "365 plus"
-   ],
-   "sin_tope": true,
-   "tipo": "descuento",
-   "tipos_tarjeta": [],
-   "titulo": "Nescafé Dolce Gusto 10%",
-   "tope_monto": null,
-   "tope_periodo": null,
-   "vigencia_desde": null,
-   "vigencia_hasta": "2026-12-31",
-   "zonas": []
-  },
-  "fecha": "2026-12-08",
-  "hash": "6c047db0c4510408"
- },
- "clarin365:openfarma-15pcdescuento-d": {
-  "campos": {
-   "acumulable": null,
-   "canales": [
-    "presencial"
-   ],
-   "comercio": "OpenFarma",
-   "compra_minima": null,
-   "condiciones": "15% de descuento en farmacia particular y perfumería, en todas las sucursales.",
-   "cuotas_sin_interes": null,
-   "dias": [],
-   "emisores": [],
-   "porcentaje": 15,
-   "redes": [],
-   "rubro": "farmacias",
    "segmentos": [],
    "sin_tope": true,
    "tipo": "descuento",
    "tipos_tarjeta": [],
-   "titulo": "15% de descuento en farmacia particular y perfumería",
+   "titulo": "Munchi's 20%",
    "tope_monto": null,
    "tope_periodo": null,
    "vigencia_desde": null,
-   "vigencia_hasta": "2027-12-02",
-   "zonas": [
-    "Buenos Aires",
-    "Capital Federal"
-   ]
+   "vigencia_hasta": "2027-12-31",
+   "zonas": []
   },
-  "fecha": "2026-12-08",
-  "hash": "6c26f278c0dbf651"
+  "fecha": "2026-12-15",
+  "hash": "ce3f87c4da470a75"
  },
- "clarin365:pigmento-10pcdescuento-d": {
+ "clarin365:open-english-75pcdescuento-d": {
   "campos": {
    "acumulable": null,
    "canales": [
-    "presencial",
     "online"
    ],
-   "comercio": "Pigmento",
+   "comercio": "Open English",
    "compra_minima": null,
-   "condiciones": "10% de descuento en make up, perfumes y todos los productos según sucursal. Válido con tarjeta 365 y 365 Plus.",
-   "cuotas_sin_interes": 6,
+   "condiciones": "75% de descuento en los cursos de Open English y Open English Junior en la Tienda Online. Obtené tu cupón en la promoción.",
+   "cuotas_sin_interes": null,
    "dias": [],
    "emisores": [],
-   "porcentaje": 10,
+   "porcentaje": 75,
    "redes": [],
-   "rubro": "farmacias",
-   "segmentos": [
-    "365 plus"
-   ],
+   "rubro": "educacion",
+   "segmentos": [],
    "sin_tope": true,
    "tipo": "descuento",
-   "tipos_tarjeta": [
-    "credito",
-    "debito",
-    "prepaga"
-   ],
-   "titulo": "10% de descuento en Pigmento con 365",
+   "tipos_tarjeta": [],
+   "titulo": "Open English 75%",
    "tope_monto": null,
    "tope_periodo": null,
    "vigencia_desde": null,
-   "vigencia_hasta": "2027-09-09",
-   "zonas": [
-    "Buenos Aires",
-    "Capital Federal"
-   ]
+   "vigencia_hasta": "2027-11-20",
+   "zonas": []
   },
-  "fecha": "2026-12-08",
-  "hash": "86defaf1cbf8c6e1"
+  "fecha": "2026-12-15",
+  "hash": "e7b19c1e00165cb7"
  },
  "clarin365:podio-helado-genuino-20pcdescuento-d": {
   "campos": {
@@ -760,7 +478,7 @@
     "Capital Federal"
    ]
   },
-  "fecha": "2026-12-08",
+  "fecha": "2026-12-15",
   "hash": "9be50a9aaeba862b"
  },
  "clarin365:samsung-10pcdescuento-d": {
@@ -772,20 +490,18 @@
    ],
    "comercio": "Samsung",
    "compra_minima": null,
-   "condiciones": "Aprovecha un 10% de descuento en Galaxy S26 FE y Galaxy A27 5G. Beneficio acumulable con otras promociones.",
+   "condiciones": "10% de descuento en Galaxy S26 FE y Galaxy A27 5G. Beneficio acumulable con otras promociones. Válido todos los días.",
    "cuotas_sin_interes": null,
    "dias": [],
    "emisores": [],
    "porcentaje": 10,
    "redes": [],
    "rubro": "electro",
-   "segmentos": [
-    "365",
-    "365 Plus"
-   ],
+   "segmentos": [],
+   "sin_tope": true,
    "tipo": "descuento",
    "tipos_tarjeta": [],
-   "titulo": "10% de descuento en Galaxy S26 FE y Galaxy A27 5G",
+   "titulo": "Samsung 10%",
    "tope_monto": null,
    "tope_periodo": null,
    "vigencia_desde": null,
@@ -804,12 +520,12 @@
     "San Juan",
     "San Luis",
     "Santa Fe",
-    "Tierra Del Fuego",
+    "Tierra del Fuego",
     "Tucuman"
    ]
   },
-  "fecha": "2026-12-08",
-  "hash": "2acf91c074291086"
+  "fecha": "2026-12-15",
+  "hash": "32633959a22bd548"
  },
  "clarin365:shopee-60pcdescuento-d": {
   "campos": {
@@ -819,7 +535,7 @@
    ],
    "comercio": "Shopee",
    "compra_minima": 10000,
-   "condiciones": "60% de descuento en compras superiores a $10.000 con tope de $10.000. Válido todos los días hasta 20/11/2027.",
+   "condiciones": "60% de descuento en compras superiores a $10.000 con un tope de descuento de $10.000. Válido todos los días. Obtené tu cupón.",
    "cuotas_sin_interes": null,
    "dias": [],
    "emisores": [],
@@ -830,59 +546,15 @@
    "sin_tope": false,
    "tipo": "descuento",
    "tipos_tarjeta": [],
-   "titulo": "Shopee",
+   "titulo": "Shopee 60%",
    "tope_monto": 10000,
-   "tope_periodo": "compra",
+   "tope_periodo": null,
    "vigencia_desde": null,
    "vigencia_hasta": "2027-11-20",
    "zonas": []
   },
-  "fecha": "2026-12-08",
-  "hash": "4daed22b68fabdff"
- },
- "clarin365:simplicity-10pcdescuento-d": {
-  "campos": {
-   "acumulable": null,
-   "canales": [
-    "presencial"
-   ],
-   "comercio": "Simplicity",
-   "compra_minima": null,
-   "condiciones": "10% de descuento los días Lunes, Martes y Miércoles, con cualquier medio de pago, en todos los locales SIMPLICITY.",
-   "cuotas_sin_interes": null,
-   "dias": [
-    0,
-    1,
-    2
-   ],
-   "emisores": [],
-   "porcentaje": 10,
-   "redes": [],
-   "rubro": "farmacias",
-   "segmentos": [],
-   "sin_tope": true,
-   "tipo": "descuento",
-   "tipos_tarjeta": [
-    "credito",
-    "debito",
-    "prepaga"
-   ],
-   "titulo": "10% de descuento",
-   "tope_monto": null,
-   "tope_periodo": null,
-   "vigencia_desde": null,
-   "vigencia_hasta": "2027-10-01",
-   "zonas": [
-    "Buenos Aires",
-    "Capital Federal",
-    "Chubut",
-    "Entre Rios",
-    "Mendoza",
-    "Santa Fe"
-   ]
-  },
-  "fecha": "2026-12-08",
-  "hash": "f1c838bb897c8dcd"
+  "fecha": "2026-12-15",
+  "hash": "2c3ed6559a2433f0"
  },
  "clarin365:sony-store-10pcdescuento-d": {
   "campos": {
@@ -892,7 +564,7 @@
    ],
    "comercio": "Sony Store",
    "compra_minima": null,
-   "condiciones": "Excluye tarjetas digitales. Válido para socios 365 y 365 Plus.",
+   "condiciones": "10% en Auriculares, Parlantes personales, Grabadores y radios, Equipos de sonido, Home Theaters, Reproductores, Stereos, Televisores y Gaming. Excluye consolas, cascos, VR y tarjetas digitales.",
    "cuotas_sin_interes": null,
    "dias": [],
    "emisores": [],
@@ -900,20 +572,20 @@
    "redes": [],
    "rubro": "electro",
    "segmentos": [
-    "365",
-    "365 plus"
+    "365 Plus"
    ],
+   "sin_tope": true,
    "tipo": "descuento",
    "tipos_tarjeta": [],
-   "titulo": "5% y 10% de descuento en productos seleccionados",
+   "titulo": "Sony Store 10%",
    "tope_monto": null,
    "tope_periodo": null,
    "vigencia_desde": null,
    "vigencia_hasta": "2027-08-31",
    "zonas": []
   },
-  "fecha": "2026-12-08",
-  "hash": "cbd21fed17fd3f06"
+  "fecha": "2026-12-15",
+  "hash": "9f4d71dbfa142fa0"
  },
  "clarin365:yenny-el-ateneo-10pcdescuento-d": {
   "campos": {
@@ -921,9 +593,9 @@
    "canales": [
     "online"
    ],
-   "comercio": "El Ateneo",
+   "comercio": "Yenny - El Ateneo",
    "compra_minima": null,
-   "condiciones": "10% de descuento en libros, música, películas y pasatiempos para socios 365 Clásica y Plus. Acumulable solo con promociones bancarias, no acumulable con otros beneficios ni envío gratis.",
+   "condiciones": "10% en libros, música, películas y pasatiempos para socios 365 Clásica y Plus. Acumulable solo con promociones bancarias. No acumulable con otros beneficios ni envío gratis en Argentina.",
    "cuotas_sin_interes": null,
    "dias": [],
    "emisores": [],
@@ -944,7 +616,7 @@
    "vigencia_hasta": "2027-06-16",
    "zonas": []
   },
-  "fecha": "2026-12-08",
-  "hash": "30dbc3994cd7690e"
+  "fecha": "2026-12-15",
+  "hash": "87ba827cbd4ea340"
  }
 }

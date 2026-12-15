@@ -1,5 +1,5 @@
 {
- "cuentadni:comercios-adheridos-30pcreintegro-d0123456-cuentadni-provincia": {
+ "cuentadni:marcas-destacadas-adheridas-30pcreintegro-d-cuentadni": {
   "campos": {
    "acumulable": false,
    "canales": [
@@ -8,31 +8,27 @@
    ],
    "comercio": "Comercios adheridos",
    "compra_minima": null,
-   "condiciones": "Válido pagando con Cuenta DNI (QR, Clave DNI, link de pago). Tope unificado de $15.000 por mes y por persona. No acumulable con otras promociones.",
+   "condiciones": "Válido con Cuenta DNI (QR, Clave DNI, link de pago) con dinero en cuenta. Tope unificado $15.000 por mes, por CUIT y por persona. No acumulable. No aplica a clientes con atrasos.",
    "cuotas_sin_interes": null,
    "dias": [],
    "emisores": [
     "provincia"
    ],
    "porcentaje": 30,
-   "redes": [],
-   "rubro": "otros",
+   "redes": null,
+   "rubro": null,
    "segmentos": [],
    "sin_tope": false,
    "tipo": "reintegro",
-   "tipos_tarjeta": [
-    "debito"
-   ],
-   "titulo": "Marcas destacadas",
+   "tipos_tarjeta": null,
+   "titulo": "Especial de temporada: 30% de ahorro",
    "tope_monto": 15000,
    "tope_periodo": "mes",
    "vigencia_desde": "2026-12-01",
    "vigencia_hasta": "2026-12-31",
-   "zonas": [
-    "Buenos Aires"
-   ]
+   "zonas": []
   },
-  "fecha": "2026-12-13",
+  "fecha": "2026-12-15",
   "hash": "9d92ac3b5e3d1cd9"
  }
 }

@@ -919,3 +919,18 @@ def test_chat_explica_requisito_si_la_promo_no_es_para_tu_billetera():
     r = responder_offline("Descuento norimoto", ps, perfil, date(2026, 12, 8))
     assert "Norimoto" in r["respuesta"] and "Éminent" in r["respuesta"]
     assert r["datos"]["otras"][0]["requisito"] == "Galicia Éminent, Visa crédito"
+
+
+def test_caida_sostenida_se_acepta_despues_de_3_corridas(tmp_path):
+    import json
+    from codito.ingest.run import caida_sostenida
+    h = tmp_path / "h.json"
+    corrida = lambda est, n: {"fuentes": {"nacion": {"estado": est, "encontradas": n}}}
+    h.write_text(json.dumps([corrida("ok", 85), corrida("conservada", 8), corrida("conservada", 7)]))
+    assert not caida_sostenida("nacion", 8, h)            # recién 2 corridas con la baja
+    h.write_text(json.dumps([corrida("conservada", 8), corrida("conservada", 7), corrida("conservada", 9)]))
+    assert caida_sostenida("nacion", 8, h)
+    h.write_text(json.dumps([corrida("conservada", 0), corrida("conservada", 0), corrida("conservada", 0)]))
+    assert not caida_sostenida("nacion", 8, h)            # páginas caídas (0) no cuentan
+    h.write_text(json.dumps([corrida("conservada", 40), corrida("conservada", 8), corrida("conservada", 9)]))
+    assert not caida_sostenida("nacion", 8, h)            # números que saltan: no es estable

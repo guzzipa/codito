@@ -193,6 +193,24 @@ def exportar(con, path: Path) -> int:
     return len(ps)
 
 
+HISTORIAL = Path(__file__).resolve().parents[2] / "data" / "historial_crawl.json"
+CAIDAS_PARA_ACEPTAR = int(os.environ.get("CODITO_CAIDAS_PARA_ACEPTAR", "3"))
+
+
+def caida_sostenida(fid: str, n: int, path: Path = HISTORIAL) -> bool:
+    """La fuente viene trayendo ~n promos (±30%) en las últimas corridas: no es una falla, la página cambió
+    (p. ej. terminó una campaña). Después de CAIDAS_PARA_ACEPTAR corridas así, se acepta el número nuevo."""
+    try:
+        hist = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return False
+    previas = [h["fuentes"][fid] for h in hist if fid in h.get("fuentes", {})][-CAIDAS_PARA_ACEPTAR:]
+    if len(previas) < CAIDAS_PARA_ACEPTAR:
+        return False
+    return all(c.get("estado") == "conservada" and (c.get("encontradas") or 0) > 0
+               and abs((c.get("encontradas") or 0) - n) <= max(2, 0.3 * n) for c in previas)
+
+
 def correr(con, elegidas: list[dict], offline: bool = False, obtener=None) -> list[dict]:
     """Corre fuentes aplicando las guardas. Devuelve una fila de reporte por fuente.
     `obtener(f)` permite inyectar el resultado (p.ej. las partes del crawl en paralelo)."""
@@ -209,13 +227,15 @@ def correr(con, elegidas: list[dict], offline: bool = False, obtener=None) -> li
             if n == 0:
                 raise RuntimeError("devolvió 0 promos")
             if antes and n < antes * (1 - CAIDA_MAXIMA):
-                raise RuntimeError(f"cayó de {antes} a {n} promos (>{CAIDA_MAXIMA:.0%})")
+                if not caida_sostenida(f["id"], n):
+                    raise RuntimeError(f"cayó de {antes} a {n} promos (>{CAIDA_MAXIMA:.0%})")
+                fila["detalle"] = f"acepto la baja de {antes} a {n}: se repite hace {CAIDAS_PARA_ACEPTAR} corridas"
             hoy_ar = (datetime.now(timezone.utc) - timedelta(hours=3)).date()
             promos = [p.model_copy(update={"visto": hoy_ar}) for p in promos]  # confirmada hoy en la fuente
             stats = store.upsert_fuente(con, f["id"], promos)
             store.registrar_corrida(con, f["id"], inicio, True, stats)
             fila.update(despues=len(store.cargar_fuente(con, f["id"])), estado="ok",
-                        detalle=f"+{stats['altas']} ~{stats['cambios']} -{stats['bajas']}"
+                        detalle=(fila["detalle"] + " · " if fila["detalle"] else "") + f"+{stats['altas']} ~{stats['cambios']} -{stats['bajas']}"
                                 + (f" ({stats['en_gracia']} en gracia)" if stats.get("en_gracia") else ""))
         except Exception as e:
             store.registrar_corrida(con, f["id"], inicio, False, error=str(e)[:500])

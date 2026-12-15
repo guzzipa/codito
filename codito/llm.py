@@ -16,6 +16,7 @@ import os
 
 # free tiers, en orden de preferencia
 POR_DEFECTO = ",".join([
+    "anthropic/claude-haiku-5-5",  # solo si hay ANTHROPIC_API_KEY (sin clave se salta solo)
     "gemini/gemini-3.5-flash-lite",
     "ghm/openai/gpt-4.1-mini",
     "groq/openai/gpt-oss-120b",

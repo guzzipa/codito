@@ -1,1 +1,33 @@
-{}
+{
+ "nacion:shell-20pcdescuento-d-nacion": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Shell",
+   "compra_minima": null,
+   "condiciones": "Tope $10.000 por mes por cliente. Promo presencial. Ver bases y condiciones para más detalles.",
+   "cuotas_sin_interes": null,
+   "dias": [
+    4
+   ],
+   "emisores": [],
+   "porcentaje": 20,
+   "redes": null,
+   "rubro": "combustible",
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "descuento",
+   "tipos_tarjeta": [],
+   "titulo": "Shell -20% en un pago",
+   "tope_monto": 10000,
+   "tope_periodo": "mes",
+   "vigencia_desde": "2026-09-01",
+   "vigencia_hasta": "2027-01-31",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "89a3fcb02b60370d"
+ }
+}

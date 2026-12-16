@@ -8275,6 +8275,73 @@
   "fecha": "2026-12-10",
   "hash": "ff3bc00e53233ebe"
  },
+ "modo:15off-6csi-bbva-navidad-swarovski-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Swarovski",
+   "compra_minima": null,
+   "condiciones": "Pagando con tarjetas de crédito Visa o MasterCard del BBVA a través de MODO en la tienda online de Swarovski. El reintegro se acredita en la cuenta BBVA. Tope de $50.000 por usuario por promo.",
+   "cuotas_sin_interes": 6,
+   "dias": [],
+   "emisores": [
+    "bbva"
+   ],
+   "porcentaje": 15,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": "indumentaria",
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Navidad en Swarovski",
+   "tope_monto": 50000,
+   "tope_periodo": "vigencia",
+   "vigencia_desde": "2026-12-17",
+   "vigencia_hasta": "2026-12-19",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "8e0de37c368a258a"
+ },
+ "modo:15off-6csi-the-candle-shop-bbva-navidad-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "The Candle Shop",
+   "compra_minima": null,
+   "condiciones": "Descuento del 15%. Tope de $50.000 por usuario por promo. 1 a 6 cuotas sin interés. Modalidad presencial.",
+   "cuotas_sin_interes": 6,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 15,
+   "redes": null,
+   "rubro": "hogar",
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "15% y hasta 6 cuotas s...",
+   "tope_monto": 50000,
+   "tope_periodo": "vigencia",
+   "vigencia_desde": "2026-12-17",
+   "vigencia_hasta": "2026-12-19",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "b7a70e55334b8b1a"
+ },
  "modo:15off-ahora-gondola-birigoyen-macro-dic26": {
   "campos": {
    "acumulable": true,
@@ -15262,6 +15329,80 @@
   "fecha": "2026-12-05",
   "hash": "5b7d8d07d70eb3e3"
  },
+ "modo:20off-6csi-bbva-navidad-apioverde-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "ApioVerde",
+   "compra_minima": null,
+   "condiciones": "Pagar con tarjetas de crédito Visa/MasterCard BBVA a través de MODO. Reintegro acreditado en cuenta BBVA. Tope de $50.000 por usuario por promo.",
+   "cuotas_sin_interes": 6,
+   "dias": [],
+   "emisores": [
+    "bbva"
+   ],
+   "porcentaje": 20,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Navidad en ApioVerde",
+   "tope_monto": 50000,
+   "tope_periodo": "vigencia",
+   "vigencia_desde": "2026-12-17",
+   "vigencia_hasta": "2026-12-19",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "3a9f43eefb9f3f13"
+ },
+ "modo:20off-6csi-bbva-navidad-city-kids-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "City Kids",
+   "compra_minima": null,
+   "condiciones": "Pagando con tarjetas de crédito Visa/Mastercard BBVA a través de MODO, en tiendas presenciales y online adheridas. 1 a 6 cuotas sin interés. Reintegro acreditado en cuenta BBVA. Tope $50.000 por usuario por promo.",
+   "cuotas_sin_interes": 6,
+   "dias": [],
+   "emisores": [
+    "bbva"
+   ],
+   "porcentaje": 20,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Navidad en City Kids",
+   "tope_monto": 50000,
+   "tope_periodo": "vigencia",
+   "vigencia_desde": "2026-12-17",
+   "vigencia_hasta": "2026-12-19",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "362078d5ae2ad116"
+ },
  "modo:20off-6csi-bbva-navidad-grimoldi-vans-tnf-dic26": {
   "campos": {
    "acumulable": null,
@@ -15298,6 +15439,42 @@
   "fecha": "2026-12-16",
   "hash": "2830eb0d02dda71e"
  },
+ "modo:20off-6csi-bbva-navidad-mono-coco-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Mono Coco",
+   "compra_minima": null,
+   "condiciones": "Pagando con tarjetas de crédito Visa/MasterCard BBVA a través de MODO. Reintegro acreditado en cuenta BBVA. Tope de reintegro $50.000 por usuario por promo. Cuotas 1 a 6 sin interés.",
+   "cuotas_sin_interes": 6,
+   "dias": [],
+   "emisores": [
+    "bbva"
+   ],
+   "porcentaje": 20,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Navidad en Mono Coco",
+   "tope_monto": 50000,
+   "tope_periodo": "vigencia",
+   "vigencia_desde": "2026-12-17",
+   "vigencia_hasta": "2026-12-19",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "9e94ce2d56cd234b"
+ },
  "modo:20off-6csi-bbva-navidad-somos-los-juguetes-dic26": {
   "campos": {
    "acumulable": null,
@@ -15333,6 +15510,37 @@
   },
   "fecha": "2026-12-14",
   "hash": "ff99f6b74cf25aa6"
+ },
+ "modo:20off-6csi-bbva-navidad-super-jugueteria-san-jose-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": "Tope de reintegro $50.000 por usuario por promo. 1 a 6 cuotas sin interés. Modalidad presencial. Pago con tarjetas de crédito. Dinero en cuenta: no aplica.",
+   "cuotas_sin_interes": 6,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 20,
+   "redes": [],
+   "rubro": "jugueterias_librerias",
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "20% y hasta 6 cuotas s...",
+   "tope_monto": 50000,
+   "tope_periodo": "vigencia",
+   "vigencia_desde": "2026-12-17",
+   "vigencia_hasta": "2026-12-19",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "a26127c3fda82649"
  },
  "modo:20off-6csi-bbva-paruolo-martesdemoda-dic26": {
   "campos": {
@@ -15678,6 +15886,69 @@
   "fecha": "2026-12-11",
   "hash": "3001a76cd134ca35"
  },
+ "modo:20off-6csi-educando-bbva-navidad-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Educando",
+   "compra_minima": null,
+   "condiciones": "1 a 6 cuotas sin interés. Tope de reintegro $50.000 por usuario por promo. Modalidad presencial y online. Métodos: tarjetas de crédito. Bancos adheridos no especificados en el texto.",
+   "cuotas_sin_interes": 6,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 20,
+   "redes": null,
+   "rubro": "educacion",
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Educando 20% y hasta 6 cuotas s...",
+   "tope_monto": 50000,
+   "tope_periodo": "vigencia",
+   "vigencia_desde": "2026-12-17",
+   "vigencia_hasta": "2026-12-19",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "cb63f2f70041c313"
+ },
+ "modo:20off-6csi-el-mundo-del-juguete-bbva-navidad-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "El Mundo del Juguete",
+   "compra_minima": null,
+   "condiciones": "Modalidad presencial. Tope de reintegro $50.000 por usuario por promo. Pago con tarjetas de crédito; dinero en cuenta no aplica. Cuotas 1 a 6 sin interés.",
+   "cuotas_sin_interes": 6,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 20,
+   "redes": null,
+   "rubro": "jugueterias_librerias",
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "El Mundo del Juguete 20% y hasta 6 cuotas s...",
+   "tope_monto": 50000,
+   "tope_periodo": "vigencia",
+   "vigencia_desde": "2026-12-17",
+   "vigencia_hasta": "2026-12-19",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "96ca22bfe9bcd21c"
+ },
  "modo:20off-6csi-farmacity-galicia-oct26": {
   "campos": {
    "acumulable": null,
@@ -15771,6 +16042,79 @@
   "fecha": "2026-12-06",
   "hash": "515c37dd6aa365d9"
  },
+ "modo:20off-6csi-jugueterias-navidad-bbva-presencial-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": "Pagando con MODO con tarjetas de crédito Visa o Mastercard BBVA en jugueterías adheridas presenciales. Reintegro acreditado en cuenta BBVA. Tope de $50.000 por usuario por promo. No aplica con dinero en cuenta.",
+   "cuotas_sin_interes": 6,
+   "dias": [],
+   "emisores": [
+    "bbva"
+   ],
+   "porcentaje": 20,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": "jugueterias_librerias",
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Navidad con BBVA 20% y hasta 6 cuotas s...",
+   "tope_monto": 50000,
+   "tope_periodo": "vigencia",
+   "vigencia_desde": "2026-12-17",
+   "vigencia_hasta": "2026-12-19",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "aaeb6664d5be6d8c"
+ },
+ "modo:20off-6csi-jugueterias-navidad-bbva-presencial-online-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": "Pagar con tarjetas de crédito Visa/Mastercard BBVA a través de MODO. Reintegro acreditado en cuenta BBVA. Tope $50.000 por usuario por promo.",
+   "cuotas_sin_interes": 6,
+   "dias": [],
+   "emisores": [
+    "bbva"
+   ],
+   "porcentaje": 20,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": "jugueterias_librerias",
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Navidad con BBVA",
+   "tope_monto": 50000,
+   "tope_periodo": "vigencia",
+   "vigencia_desde": "2026-12-17",
+   "vigencia_hasta": "2026-12-19",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "96f2a082aa6531eb"
+ },
  "modo:20off-6csi-juleriaque-comafi-oct26": {
   "campos": {
    "acumulable": null,
@@ -15807,6 +16151,38 @@
   },
   "fecha": "2026-12-11",
   "hash": "dc0149ac930ac516"
+ },
+ "modo:20off-6csi-kinderland-magictoys-bbva-navidad-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Kinderland - MagicToys",
+   "compra_minima": null,
+   "condiciones": "20% de descuento y hasta 6 cuotas sin interés (1 a 6). Tope de reintegro $50.000 por usuario por promo. Vigencia del 17/12/26 al 19/12/26.",
+   "cuotas_sin_interes": 6,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 20,
+   "redes": null,
+   "rubro": "jugueterias_librerias",
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "20% y hasta 6 cuotas s...",
+   "tope_monto": 50000,
+   "tope_periodo": "vigencia",
+   "vigencia_desde": "2026-12-17",
+   "vigencia_hasta": "2026-12-19",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "f35fc6d3a71fb222"
  },
  "modo:20off-6csi-koxis-comafi-oct26": {
   "campos": {
@@ -23507,6 +23883,44 @@
   },
   "fecha": "2026-12-09",
   "hash": "5f1f318ded76d63d"
+ },
+ "modo:25off-navidad-farmaplus-galicia-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "FarmaPlus",
+   "compra_minima": null,
+   "condiciones": "Válido para compras online en farmaplus.com.ar con tarjetas de crédito Visa, Mastercard o American Express y débito Visa del Banco Galicia, a través de MODO. Tope de reintegro de $15.000 por usuario por promo. Reintegro acreditado en la cuenta Galicia.",
+   "cuotas_sin_interes": 3,
+   "dias": [],
+   "emisores": [
+    "galicia"
+   ],
+   "porcentaje": 25,
+   "redes": [
+    "visa",
+    "mastercard",
+    "amex"
+   ],
+   "rubro": "farmacias",
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "FarmaPlus con Galicia: 25% y hasta 3 cuotas s...",
+   "tope_monto": 15000,
+   "tope_periodo": "vigencia",
+   "vigencia_desde": "2026-12-18",
+   "vigencia_hasta": "2026-12-23",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "20c77881f7c17216"
  },
  "modo:25off-super-uaa-icbc-payroll-oct26": {
   "campos": {
@@ -32111,6 +32525,240 @@
   "fecha": "2026-12-11",
   "hash": "bae6b26234481c6e"
  },
+ "modo:2612-comafi-rex-3csi": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Rex",
+   "compra_minima": null,
+   "condiciones": "1, 2 y 3 cuotas sin interés pagando con tarjetas de crédito Visa y/o Mastercard del Banco Comafi a través de MODO, en tiendas físicas adheridas.",
+   "cuotas_sin_interes": 3,
+   "dias": [],
+   "emisores": [
+    "comafi"
+   ],
+   "porcentaje": null,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Rex con Comafi - Hasta 3 cuotas sin interés",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-01",
+   "vigencia_hasta": "2027-01-31",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "2270fa66abbf2d4e"
+ },
+ "modo:2612-comafi-rex-unico-9csi": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Rex",
+   "compra_minima": null,
+   "condiciones": "Pagando con tarjetas de crédito Visa/Mastercard de Banco Comafi a través de MODO. Aplica solo a cartera UNICO. Tienda física adherida. Cuotas 1, 4 a 9 sin interés.",
+   "cuotas_sin_interes": 9,
+   "dias": [],
+   "emisores": [
+    "comafi"
+   ],
+   "porcentaje": null,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": null,
+   "segmentos": [
+    "unico"
+   ],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Rex con Comafi",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-01",
+   "vigencia_hasta": "2027-01-31",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "b56998756e3bd3f5"
+ },
+ "modo:2612-comafi-rouge-5off-6csi": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": "Compras con tarjetas de débito Visa o crédito Visa/Mastercard del Banco Comafi a través de MODO. Solo cartera Premium Platinium. Reintegro acreditado en cuenta Comafi.",
+   "cuotas_sin_interes": 6,
+   "dias": [],
+   "emisores": [
+    "comafi"
+   ],
+   "porcentaje": 5,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": null,
+   "segmentos": [
+    "Premium Platinium"
+   ],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "Rouge con Comafi: 5% y hasta 6 cuotas si...",
+   "tope_monto": 30000,
+   "tope_periodo": "mes",
+   "vigencia_desde": "2026-12-01",
+   "vigencia_hasta": "2027-01-31",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "6f196bf833e08cde"
+ },
+ "modo:2612-comafi-rouge-unico-10off-9csi": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Rouge",
+   "compra_minima": null,
+   "condiciones": "Pagando con MODO, tarjetas de débito Visa o crédito Visa/Mastercard del Banco Comafi, solo cartera UNICO. Reintegro acreditado en cuenta Comafi. Tope de $30.000 por usuario por mes.",
+   "cuotas_sin_interes": 9,
+   "dias": [],
+   "emisores": [
+    "comafi"
+   ],
+   "porcentaje": 10,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": null,
+   "segmentos": [
+    "unico"
+   ],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "Rouge con Comafi",
+   "tope_monto": 30000,
+   "tope_periodo": "mes",
+   "vigencia_desde": "2026-12-01",
+   "vigencia_hasta": "2027-01-31",
+   "zonas": null
+  },
+  "fecha": "2026-12-16",
+  "hash": "c4db28489093d77f"
+ },
+ "modo:2612-comafi-rougemaison-5off-6csi": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Rouge Maison",
+   "compra_minima": null,
+   "condiciones": "Pagos con Visa débito o Visa/Mastercard crédito de Comafi vía MODO. Solo cartera Premium Platinium. Tope $30.000 por usuario por mes. Reintegro acreditado en cuenta Comafi.",
+   "cuotas_sin_interes": 6,
+   "dias": [],
+   "emisores": [
+    "comafi"
+   ],
+   "porcentaje": 5,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": null,
+   "segmentos": [
+    "Premium Platinium"
+   ],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "Rouge Maison con Comafi",
+   "tope_monto": 30000,
+   "tope_periodo": "mes",
+   "vigencia_desde": "2026-12-01",
+   "vigencia_hasta": "2027-01-31",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "12d8cfcae316ca97"
+ },
+ "modo:2612-comafi-rougemaison-unico-10off-9csi": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Rouge Maison",
+   "compra_minima": null,
+   "condiciones": "Pagar con tarjetas Visa de débito o Visa/Mastercard de crédito de Banco Comafi a través de MODO. Solo cartera UNICO. Reintegro acreditado en Comafi. Tope $30.000 por usuario por mes.",
+   "cuotas_sin_interes": 9,
+   "dias": [],
+   "emisores": [
+    "comafi"
+   ],
+   "porcentaje": 10,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": null,
+   "segmentos": [
+    "unico"
+   ],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "Rouge Maison con Comafi",
+   "tope_monto": 30000,
+   "tope_periodo": "mes",
+   "vigencia_desde": "2026-12-01",
+   "vigencia_hasta": "2027-01-31",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "b1a2e9fd240cb2a9"
+ },
  "modo:2612-comafi-soltime-navidad-30off-9csi": {
   "campos": {
    "acumulable": null,
@@ -32554,6 +33202,42 @@
   "fecha": "2026-12-07",
   "hash": "157484033cc3ebdd"
  },
+ "modo:2612-credicoop-hipermay-30off": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Hipermay",
+   "compra_minima": null,
+   "condiciones": "Compra con tarjetas de crédito y débito Cabal del Banco Credicoop a través de MODO. El reintegro se acredita en la cuenta del banco dentro de los 30 días.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [
+    "credicoop"
+   ],
+   "porcentaje": 30,
+   "redes": [
+    "cabal"
+   ],
+   "rubro": "supermercados",
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "Hipermay con Credicoop - 30% de reintegro",
+   "tope_monto": 9000,
+   "tope_periodo": "semana",
+   "vigencia_desde": "2026-12-15",
+   "vigencia_hasta": "2027-06-30",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "53d4b24bce877b3e"
+ },
  "modo:2612-credicoop-opticaandrea-10off": {
   "campos": {
    "acumulable": null,
@@ -32762,6 +33446,39 @@
   },
   "fecha": "2026-12-16",
   "hash": "386381db9e3a4b51"
+ },
+ "modo:2612-galicia-alejandrosanz-6csi": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Alejandro Sanz",
+   "compra_minima": null,
+   "condiciones": "2, 3, 4, 5 y 6 cuotas sin interés. Todos los días. Modalidad online. Pago con tarjetas de crédito. Ver términos y condiciones.",
+   "cuotas_sin_interes": 6,
+   "dias": [],
+   "emisores": [
+    "galicia"
+   ],
+   "porcentaje": null,
+   "redes": null,
+   "rubro": "entretenimiento",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Alejandro Sanz",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-15",
+   "vigencia_hasta": "2027-03-09",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "d8113cdf9eedaf36"
  },
  "modo:2612-galicia-alparamis-6csi": {
   "campos": {
@@ -33559,6 +34276,43 @@
   },
   "fecha": "2026-12-06",
   "hash": "e96246baa474a4da"
+ },
+ "modo:2612-icbc-mallrecu-20off": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "ICBC Mall",
+   "compra_minima": null,
+   "condiciones": "Pagar con tarjetas Visa/Mastercard de crédito o Visa débito emitidas por ICBC, a través de MODO. Reintegro acreditado en cuenta ICBC. Tope $30.000 por pago. 2 y 3 cuotas sin interés.",
+   "cuotas_sin_interes": 3,
+   "dias": [],
+   "emisores": [
+    "icbc"
+   ],
+   "porcentaje": 20,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": "otros",
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "20% y hasta 3 cuotas s...",
+   "tope_monto": 30000,
+   "tope_periodo": "compra",
+   "vigencia_desde": "2026-12-16",
+   "vigencia_hasta": "2026-12-22",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "46d2c7e245a9518b"
  },
  "modo:2612-macro-47street-20off-12csi": {
   "campos": {
@@ -41051,6 +41805,41 @@
   "fecha": "2026-12-15",
   "hash": "b4d064ac77cb1dc4"
  },
+ "modo:2612-macro-lapaloma-10off": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "La Paloma",
+   "compra_minima": null,
+   "condiciones": "Pagando con tarjeta de crédito Visa del Banco Macro, a través de MODO o NFC. El reintegro se acredita en tu cuenta Macro. Tope de $10.000 por usuario por mes.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [
+    "macro"
+   ],
+   "porcentaje": 10,
+   "redes": [
+    "visa"
+   ],
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "La Paloma con Macro",
+   "tope_monto": 10000,
+   "tope_periodo": "mes",
+   "vigencia_desde": "2026-12-18",
+   "vigencia_hasta": "2027-03-31",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "6945672ca5de649c"
+ },
  "modo:2612-macro-launion-12csi": {
   "campos": {
    "acumulable": true,
@@ -44784,6 +45573,1050 @@
   "fecha": "2026-12-16",
   "hash": "e561b15d10561456"
  },
+ "modo:2612-macro-online-presencial-instore-nfc-physical-card-10off-12csi-79a4154c": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "LAS MARGARITAS",
+   "compra_minima": null,
+   "condiciones": "Pagando con tarjeta de crédito (física, MODO QR o MODO NFC). El reintegro se ve en el resumen de la tarjeta. Acumulable con otras promos MODO si el pago es con QR y/o NFC.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 10,
+   "redes": [],
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "10% y hasta 12 cuotas",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-18",
+   "vigencia_hasta": "2026-12-23",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "1a4260358a78fb3f"
+ },
+ "modo:2612-macro-online-presencial-instore-nfc-physical-card-10off-12csi-9b03f3d4": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "ETERNA CADENCIA",
+   "compra_minima": null,
+   "condiciones": "Pagando con tarjeta de crédito (física, MODO QR o NFC). El reintegro se ve en el resumen de la tarjeta. Acumulable con promos de MODO si el pago es con QR y/o MODO NFC.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 10,
+   "redes": [],
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "ETERNA CADENCIA - 10% y hasta 12 cuotas",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-18",
+   "vigencia_hasta": "2026-12-23",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "0fef1e68ddd340a9"
+ },
+ "modo:2612-macro-online-presencial-instore-nfc-physical-card-20off-12csi-05a4b27a": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Optica Lux",
+   "compra_minima": null,
+   "condiciones": "Pago con tarjeta de crédito (física, MODO QR o NFC). El reintegro se ve en el resumen de la tarjeta. Acumulable con otras promos de MODO si el pago es con QR y/o NFC.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 20,
+   "redes": null,
+   "rubro": "salud_belleza",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Optica Lux Navidad",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-18",
+   "vigencia_hasta": "2026-12-23",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "7d4013912a7539ae"
+ },
+ "modo:2612-macro-online-presencial-instore-nfc-physical-card-20off-12csi-08b7b0ed": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "LAZARO",
+   "compra_minima": null,
+   "condiciones": "Pago con tarjeta de crédito (física, MODO QR o MODO NFC). El reintegro se refleja en el resumen de la tarjeta. Acumulable con otras promos MODO si el pago es con QR y/o NFC.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 20,
+   "redes": null,
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "LAZARO 20% y hasta 12 cuotas",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-18",
+   "vigencia_hasta": "2026-12-23",
+   "zonas": null
+  },
+  "fecha": "2026-12-16",
+  "hash": "9dd7993440057346"
+ },
+ "modo:2612-macro-online-presencial-instore-nfc-physical-card-20off-12csi-09bd046a": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "MONTAGNE",
+   "compra_minima": null,
+   "condiciones": "Pagá con tarjeta de crédito (física, MODO QR o MODO NFC). Cuotas sin interés: 1, 2, 3, 4, 5, 6, 8, 9, 10 y 12. El reintegro se ve en el resumen de la tarjeta. Acumulable con otras promos MODO solo si el pago es con QR y/o NFC.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 20,
+   "redes": [],
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "20% y hasta 12 cuotas",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-18",
+   "vigencia_hasta": "2026-12-23",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "de489f05b75be44c"
+ },
+ "modo:2612-macro-online-presencial-instore-nfc-physical-card-20off-12csi-0cbf7fbc": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "MORPH",
+   "compra_minima": null,
+   "condiciones": "Pagando con tarjeta de crédito (física, MODO QR o NFC). El reintegro se ve en el resumen de la tarjeta. Acumulable con otras promos de MODO si el pago es con QR y/o NFC.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 20,
+   "redes": null,
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "MORPH: 20% y hasta 12 cuotas",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-18",
+   "vigencia_hasta": "2026-12-23",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "45b1f7050d8558b1"
+ },
+ "modo:2612-macro-online-presencial-instore-nfc-physical-card-20off-12csi-1b116a2a": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "HERENCIA",
+   "compra_minima": null,
+   "condiciones": "Pago con tarjeta de crédito (física, MODO QR o NFC). El reintegro se ve en el resumen de la tarjeta. Acumulable con otras promos de MODO si el pago es con QR y/o NFC.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 20,
+   "redes": null,
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "HERENCIA - 20% y hasta 12 cuotas",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-18",
+   "vigencia_hasta": "2026-12-23",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "ea10903132e211ec"
+ },
+ "modo:2612-macro-online-presencial-instore-nfc-physical-card-20off-12csi-28590143": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "YAGMOUR",
+   "compra_minima": null,
+   "condiciones": "Pago con tarjeta de crédito (física, MODO QR o NFC). El reintegro se refleja en el resumen de la tarjeta. Acumulable con otras promos de MODO si el pago es con QR y/o MODO NFC.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 20,
+   "redes": null,
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "YAGMOUR 20% y hasta 12 cuotas",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-18",
+   "vigencia_hasta": "2026-12-23",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "afe5a39afbab65d5"
+ },
+ "modo:2612-macro-online-presencial-instore-nfc-physical-card-20off-12csi-374d7ad3": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "KOSIUKO",
+   "compra_minima": null,
+   "condiciones": "Pagar con tarjeta de crédito (física, MODO QR o NFC). El reintegro se refleja en el resumen de la tarjeta. Acumulable con otras promos MODO si el pago es con QR y/o MODO NFC.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 20,
+   "redes": [],
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "KOSIUKO 20% y hasta 12 cuotas ...",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-18",
+   "vigencia_hasta": "2026-12-23",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "c8f4e6edc3244221"
+ },
+ "modo:2612-macro-online-presencial-instore-nfc-physical-card-20off-12csi-3ba6c3a4": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "GIESSO",
+   "compra_minima": null,
+   "condiciones": "Pago con tarjeta de crédito mediante tarjeta física, MODO QR o MODO NFC (Apple Pay, Google Pay). El reintegro se ve en el resumen de la tarjeta. Acumulable con otras promos MODO si se paga con QR y/o NFC.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 20,
+   "redes": [],
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "GIESSO 20% y hasta 12 cuotas",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-18",
+   "vigencia_hasta": "2026-12-23",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "11184541fc215122"
+ },
+ "modo:2612-macro-online-presencial-instore-nfc-physical-card-20off-12csi-451723e7": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "ROCHAS",
+   "compra_minima": null,
+   "condiciones": "Cuotas sin interés: 1,2,3,4,5,6,8,9,10 y 12. Pago con tarjeta de crédito (física, MODO QR o NFC). Reintegro en el resumen de la tarjeta. Acumulable con promos MODO si se paga con QR y/o NFC.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 20,
+   "redes": null,
+   "rubro": "indumentaria",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "ROCHAS 20% y hasta 12 cuotas ...",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-18",
+   "vigencia_hasta": "2026-12-23",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "b5d02eebcd003547"
+ },
+ "modo:2612-macro-online-presencial-instore-nfc-physical-card-20off-12csi-4bdd5bd4": {
+  "campos": {},
+  "fecha": "2026-12-16",
+  "hash": "460abfe80c8c3fbd"
+ },
+ "modo:2612-macro-online-presencial-instore-nfc-physical-card-20off-12csi-65c89bb8": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "PAULA CAHEN DANVERS",
+   "compra_minima": null,
+   "condiciones": "Pagá con tarjeta de crédito con QR, NFC (Apple Pay, Google Pay, MODO NFC) o tarjeta física. El reintegro se ve en el resumen de la tarjeta. Acumulable con otras promos de MODO si pagás con QR y/o NFC.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 20,
+   "redes": null,
+   "rubro": "indumentaria",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "20% y hasta 12 cuotas ...",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-18",
+   "vigencia_hasta": "2026-12-23",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "c64195bc4e88ba25"
+ },
+ "modo:2612-macro-online-presencial-instore-nfc-physical-card-20off-12csi-8ad95c8f": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "MARK",
+   "compra_minima": null,
+   "condiciones": "Pagar con tarjeta de crédito usando tarjeta física, MODO QR o MODO NFC (Apple Pay, Google Pay). El reintegro se ve en el resumen de la tarjeta. Acumulable con otras promos de MODO si el pago es con QR y/o NFC.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 20,
+   "redes": null,
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "20% y hasta 12 cuotas",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-18",
+   "vigencia_hasta": "2026-12-23",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "0a3ec018acb05c49"
+ },
+ "modo:2612-macro-online-presencial-instore-nfc-physical-card-20off-12csi-8ddb01db": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "SOMOS LOS JUGUETES",
+   "compra_minima": null,
+   "condiciones": "Pagá con tarjeta de crédito (física, MODO QR o NFC). El reintegro se ve en el resumen de la tarjeta. Acumulable con otras promos MODO si el pago es con QR y/o MODO NFC.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 20,
+   "redes": null,
+   "rubro": "jugueterias_librerias",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "SOMOS LOS JUGUETES - 20% y hasta 12 cuotas",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-18",
+   "vigencia_hasta": "2026-12-23",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "8a464223782db89a"
+ },
+ "modo:2612-macro-online-presencial-instore-nfc-physical-card-20off-12csi-9af55352": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": "Pago con tarjeta de crédito (física, MODO QR o MODO NFC/Apple Pay/Google Pay). El reintegro se ve en el resumen de la tarjeta. Acumulable con otras promos MODO si se paga con QR y/o NFC.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 20,
+   "redes": null,
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "20% y hasta 12 cuotas",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-18",
+   "vigencia_hasta": "2026-12-23",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "bf7e908b8b592019"
+ },
+ "modo:2612-macro-online-presencial-instore-nfc-physical-card-20off-12csi-9eea14b8": {
+  "campos": {},
+  "fecha": "2026-12-16",
+  "hash": "ca4e4d2b650535fc"
+ },
+ "modo:2612-macro-online-presencial-instore-nfc-physical-card-20off-12csi-a41d098e": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "CHAMPION",
+   "compra_minima": null,
+   "condiciones": "Pago con tarjeta de crédito (física, MODO QR o NFC: Apple Pay, Google Pay, MODO NFC). El reintegro se ve en el resumen de la tarjeta. Acumulable con otras promos MODO si el pago es con QR y/o NFC.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 20,
+   "redes": [],
+   "rubro": "indumentaria",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "CHAMPION - 20% y hasta 12 cuotas",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-18",
+   "vigencia_hasta": "2026-12-23",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "60dc846d5ee3474b"
+ },
+ "modo:2612-macro-online-presencial-instore-nfc-physical-card-20off-12csi-c533cf55": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "MACOWENS",
+   "compra_minima": null,
+   "condiciones": "Pago con tarjeta de crédito (física, MODO QR o MODO NFC/Apple Pay/Google Pay). El reintegro se ve en el resumen de la tarjeta. Acumulable con promos de MODO si el pago es con QR y/o NFC.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 20,
+   "redes": [],
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "MACOWENS 20% y hasta 12 cuotas",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-18",
+   "vigencia_hasta": "2026-12-23",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "29ede3626b32e201"
+ },
+ "modo:2612-macro-online-presencial-instore-nfc-physical-card-20off-12csi-cf2b9876": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "KEY BISCAYNE",
+   "compra_minima": null,
+   "condiciones": "Pagar con tarjeta de crédito (física, MODO QR o NFC). El reintegro se ve en el resumen de la tarjeta. Acumulable con otras promos de MODO si el pago es con QR y/o NFC.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 20,
+   "redes": [],
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "KEY BISCAYNE 20% y hasta 12 cuotas ...",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-18",
+   "vigencia_hasta": "2026-12-23",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "e808a5f3ad284f75"
+ },
+ "modo:2612-macro-online-presencial-instore-nfc-physical-card-20off-12csi-de8e643b": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Ganum Julieta Paola",
+   "compra_minima": null,
+   "condiciones": "Pago con tarjeta de crédito (física, MODO QR o NFC). Reintegro en el resumen de la tarjeta. Acumulable con otras promos de MODO si el pago es con QR y/o NFC.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 20,
+   "redes": [],
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "20% y hasta 12 cuotas ...",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-18",
+   "vigencia_hasta": "2026-12-23",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "276e208c7786fccd"
+ },
+ "modo:2612-macro-online-presencial-instore-nfc-physical-card-20off-12csi-e19edbd8": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "PAPER POINT",
+   "compra_minima": null,
+   "condiciones": "Pagos con tarjeta de crédito (física, MODO QR o NFC). El descuento se ve en el resumen de la tarjeta. Acumulable con otras promos de MODO si el pago es con QR y/o NFC.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 20,
+   "redes": [],
+   "rubro": "jugueterias_librerias",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "PAPER POINT: 20% y hasta 12 cuotas",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-18",
+   "vigencia_hasta": "2026-12-23",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "221f9a822ea98d31"
+ },
+ "modo:2612-macro-online-presencial-instore-nfc-physical-card-20off-12csi-edfa0e87": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "DASH",
+   "compra_minima": null,
+   "condiciones": "Pago con tarjeta de crédito (física, MODO QR o MODO NFC/Apple Pay/Google Pay). Reintegro reflejado en el resumen de la tarjeta. Acumulable con otras promos MODO si el pago es con QR y/o NFC.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 20,
+   "redes": null,
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "DASH - 20% y hasta 12 cuotas",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-18",
+   "vigencia_hasta": "2026-12-23",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "2901659ffb1b1eb2"
+ },
+ "modo:2612-macro-online-presencial-instore-nfc-physical-card-20off-12csi-f35792bc": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "PINAR BAHIA",
+   "compra_minima": null,
+   "condiciones": "Pago con tarjeta de crédito (física, MODO QR o NFC). Reintegro en el resumen de la tarjeta. Acumulable con otras promos de MODO si el pago es con QR y/o NFC.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 20,
+   "redes": null,
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "PINAR BAHIA 20% y hasta 12 cuotas",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-18",
+   "vigencia_hasta": "2026-12-23",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "2b6d1765db8d8e75"
+ },
+ "modo:2612-macro-online-presencial-instore-nfc-physical-card-25off-12csi-0bafeece": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "HERENCIA",
+   "compra_minima": null,
+   "condiciones": "Pago con tarjeta de crédito (física, MODO QR o MODO NFC). El reintegro se ve en el resumen de la tarjeta. Acumulable con otras promos de MODO si el pago es con QR y/o MODO NFC.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 25,
+   "redes": null,
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "HERENCIA - 25% y hasta 12 cuotas",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-18",
+   "vigencia_hasta": "2026-12-23",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "f3806ed43fe862ae"
+ },
+ "modo:2612-macro-online-presencial-instore-nfc-physical-card-25off-12csi-16e5ff90": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Ganum Julieta Paola",
+   "compra_minima": null,
+   "condiciones": "Pago con tarjeta de crédito (física, MODO QR o NFC). El reintegro se ve en el resumen de la tarjeta. Acumulable con otras promos de MODO solo si el pago es con QR y/o MODO NFC.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 25,
+   "redes": [],
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "25% y hasta 12 cuotas ...",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-18",
+   "vigencia_hasta": "2026-12-23",
+   "zonas": null
+  },
+  "fecha": "2026-12-16",
+  "hash": "5e31ab0e4cc729cc"
+ },
+ "modo:2612-macro-online-presencial-instore-nfc-physical-card-25off-12csi-3373f6d6": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "LAZARO",
+   "compra_minima": null,
+   "condiciones": "Pagar con tarjeta de crédito (física, MODO QR o MODO NFC/Apple Pay/Google Pay). El reintegro se ve en el resumen de la tarjeta. Acumulable con promos MODO si el pago es con QR y/o NFC.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 25,
+   "redes": [],
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "25% y hasta 12 cuotas ...",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-18",
+   "vigencia_hasta": "2026-12-23",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "77592e870d63557d"
+ },
+ "modo:2612-macro-online-presencial-instore-nfc-physical-card-25off-12csi-4c52ca0c": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "PAULA CAHEN DANVERS",
+   "compra_minima": null,
+   "condiciones": "Pago con tarjeta de crédito (física, MODO QR o NFC). El descuento se refleja en el resumen de la tarjeta. Acumulable con otras promos de MODO si el pago es con QR y/o NFC.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 25,
+   "redes": [],
+   "rubro": "indumentaria",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "PAULA CAHEN DANVERS: 25% y hasta 12 cuotas",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-18",
+   "vigencia_hasta": "2026-12-23",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "ffa79c91a85e3e16"
+ },
+ "modo:2612-macro-online-presencial-instore-nfc-physical-card-25off-12csi-5ddbd380": {
+  "campos": {},
+  "fecha": "2026-12-16",
+  "hash": "b642974839c1eeb5"
+ },
+ "modo:2612-macro-online-presencial-instore-nfc-physical-card-25off-12csi-642a26f7": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": "Pagos con tarjeta de crédito (física, MODO QR o NFC). Cuotas sin interés: 1, 2, 3, 4, 5, 6, 8, 9, 10 y 12. Reintegro reflejado en el resumen de la tarjeta. Acumulable con otras promos MODO si el pago es con QR y/o NFC.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 25,
+   "redes": null,
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "25% y hasta 12 cuotas",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-18",
+   "vigencia_hasta": "2026-12-23",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "e0fe53d704fb4c52"
+ },
+ "modo:2612-macro-online-presencial-instore-nfc-physical-card-25off-12csi-790eca26": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "MIZUNO",
+   "compra_minima": null,
+   "condiciones": "Pagá con tarjeta de crédito (física, MODO QR o NFC). El reintegro se refleja en el resumen de la tarjeta. Acumulable con otras promos de MODO si el pago es con QR y/o NFC.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 25,
+   "redes": [],
+   "rubro": "deportes",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "MIZUNO 25% y hasta 12 cuotas ...",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-18",
+   "vigencia_hasta": "2026-12-23",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "7eb1df6991e2338b"
+ },
+ "modo:2612-macro-online-presencial-instore-nfc-physical-card-25off-12csi-80346cb6": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": "Pago con tarjeta de crédito (física, MODO QR o NFC). El reintegro se ve en el resumen de la tarjeta. Acumulable con otras promos de MODO si el pago es con QR y/o NFC.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 25,
+   "redes": [],
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "25% y hasta 12 cuotas ...",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-18",
+   "vigencia_hasta": "2026-12-23",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "bfca63d069138a29"
+ },
+ "modo:2612-macro-online-presencial-instore-nfc-physical-card-25off-12csi-8a1355d0": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "KEY BISCAYNE",
+   "compra_minima": null,
+   "condiciones": "Pagar con tarjeta de crédito (física, MODO QR o NFC). El reintegro se ve en el resumen de la tarjeta. Acumulable con otras promos de MODO si el pago es con QR y/o NFC.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 25,
+   "redes": [],
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "KEY BISCAYNE 25% y hasta 12 cuotas",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-18",
+   "vigencia_hasta": "2026-12-23",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "6b8fdf804d2d021c"
+ },
+ "modo:2612-macro-online-presencial-instore-nfc-physical-card-25off-12csi-95dd3613": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": "Pago con tarjeta de crédito (física, MODO QR o NFC). El reintegro se ve en el resumen de la tarjeta. Acumulable con otras promos de MODO si el pago es con QR y/o NFC.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 25,
+   "redes": null,
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "25% y hasta 12 cuotas",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-18",
+   "vigencia_hasta": "2026-12-23",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "96072e1cab1317e5"
+ },
+ "modo:2612-macro-online-presencial-instore-nfc-physical-card-25off-12csi-96006162": {
+  "campos": {},
+  "fecha": "2026-12-16",
+  "hash": "f80c9abf0dc52501"
+ },
+ "modo:2612-macro-online-presencial-instore-nfc-physical-card-25off-12csi-96598547": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Optica Lux",
+   "compra_minima": null,
+   "condiciones": "Pago con tarjeta de crédito (física, MODO QR o NFC). El descuento se refleja en el resumen de la tarjeta. Acumulable con otras promos de MODO si el pago es con QR y/o NFC.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 25,
+   "redes": null,
+   "rubro": "salud_belleza",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Optica Lux Navidad",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-18",
+   "vigencia_hasta": "2026-12-23",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "824aa3a4ae8a8744"
+ },
  "modo:2612-patagonia-almundo-6csi": {
   "campos": {
    "acumulable": null,
@@ -45305,6 +47138,43 @@
   },
   "fecha": "2026-12-10",
   "hash": "39243cc43fdaa2af"
+ },
+ "modo:2612-supervielle-farmaciapozuelo-6csi": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Farmacia Pozuelo",
+   "compra_minima": null,
+   "condiciones": "Pagando con tarjetas de crédito Visa o Mastercard de Supervielle a través de MODO. Del 2 al 6 cuotas sin interés. Tienda física adherida y tienda online.",
+   "cuotas_sin_interes": 6,
+   "dias": [],
+   "emisores": [
+    "supervielle"
+   ],
+   "porcentaje": null,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": "farmacias",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Farmacia Pozuelo con Supervielle",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-16",
+   "vigencia_hasta": "2026-12-31",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "2ef0469185dc1d2d"
  },
  "modo:2612-supervielle-gofarma-10off": {
   "campos": {
@@ -51831,6 +53701,43 @@
   "fecha": "2026-12-09",
   "hash": "9e256d8fa8fea925"
  },
+ "modo:30off-3csi-hipotecario-navidad-cebra-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Cebra",
+   "compra_minima": null,
+   "condiciones": "Pagar con tarjetas Visa de débito/crédito del Banco Hipotecario a través de MODO en tiendas presenciales y online adheridas. Reintegro acreditado en cuenta Hipotecario. Tope $20.000 por usuario por promo.",
+   "cuotas_sin_interes": 3,
+   "dias": [],
+   "emisores": [
+    "hipotecario"
+   ],
+   "porcentaje": 30,
+   "redes": [
+    "visa"
+   ],
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "Navidad en Cebra con Hipotecario",
+   "tope_monto": 20000,
+   "tope_periodo": "vigencia",
+   "vigencia_desde": "2026-12-17",
+   "vigencia_hasta": "2026-12-24",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "1cb4c5ed95b51eda"
+ },
  "modo:30off-3csi-supervielle-bodegas-dic26": {
   "campos": {
    "acumulable": null,
@@ -51867,6 +53774,211 @@
   },
   "fecha": "2026-12-09",
   "hash": "c7be22b1221d0885"
+ },
+ "modo:30off-6csi-airborn-bbva-navidad-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Airborn",
+   "compra_minima": null,
+   "condiciones": "30% de descuento y hasta 6 cuotas sin interés (1 a 6). Tope de reintegro $75.000 por usuario por promo. Modalidad presencial. Vigencia del 17/12/26 al 19/12/26. Válido con tarjetas de crédito.",
+   "cuotas_sin_interes": 6,
+   "dias": [],
+   "emisores": [
+    "bbva"
+   ],
+   "porcentaje": 30,
+   "redes": null,
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Airborn con BBVA",
+   "tope_monto": 75000,
+   "tope_periodo": "vigencia",
+   "vigencia_desde": "2026-12-17",
+   "vigencia_hasta": "2026-12-19",
+   "zonas": null
+  },
+  "fecha": "2026-12-16",
+  "hash": "36f52c3582f51e2a"
+ },
+ "modo:30off-6csi-akiabara-littleakiabara-bbva-navidad-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Akiabara - Little akiabara",
+   "compra_minima": null,
+   "condiciones": "Pagando con tarjetas de crédito Visa y/o Mastercard del Banco BBVA a través de MODO, en tiendas presenciales y online adheridas. El reintegro se acredita en cuenta BBVA. Tope de $75.000 por usuario por promo.",
+   "cuotas_sin_interes": 6,
+   "dias": [],
+   "emisores": [
+    "bbva"
+   ],
+   "porcentaje": 30,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": "electro",
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Navidad en Akiabara - Little akiabara",
+   "tope_monto": 75000,
+   "tope_periodo": "vigencia",
+   "vigencia_desde": "2026-12-17",
+   "vigencia_hasta": "2026-12-19",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "b580651f9911fefe"
+ },
+ "modo:30off-6csi-awada-bbva-navidad-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Awada",
+   "compra_minima": null,
+   "condiciones": "30% de descuento y hasta 6 cuotas sin interés (1 a 6). Tope de reintegro $75.000 por usuario por promo. Modalidad presencial.",
+   "cuotas_sin_interes": 6,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 30,
+   "redes": [],
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "30% y hasta 6 cuotas s...",
+   "tope_monto": 75000,
+   "tope_periodo": "vigencia",
+   "vigencia_desde": "2026-12-17",
+   "vigencia_hasta": "2026-12-19",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "0e7f4514e8cc2dfc"
+ },
+ "modo:30off-6csi-bbva-navidad-47street-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "47 Street",
+   "compra_minima": null,
+   "condiciones": "Compras con tarjetas de crédito Visa/MasterCard BBVA vía MODO, presencial y online. Hasta 6 cuotas sin interés. Tope $75.000 por usuario por promo. Reintegro acreditado en cuenta BBVA.",
+   "cuotas_sin_interes": 6,
+   "dias": [],
+   "emisores": [
+    "bbva"
+   ],
+   "porcentaje": 30,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": "indumentaria",
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Navidad en 47 Street",
+   "tope_monto": 75000,
+   "tope_periodo": "vigencia",
+   "vigencia_desde": "2026-12-17",
+   "vigencia_hasta": "2026-12-19",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "d3503954fe5fe26a"
+ },
+ "modo:30off-6csi-bbva-navidad-atomik-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": "Tope de reintegro $75.000 por usuario por promo. Cuotas: 1 a 6 sin interés. Modalidad presencial. Vigencia del 17/12/26 al 19/12/26. Métodos: tarjetas de crédito. No aplica dinero en cuenta.",
+   "cuotas_sin_interes": 6,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 30,
+   "redes": null,
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "30% y hasta 6 cuotas s...",
+   "tope_monto": 75000,
+   "tope_periodo": "vigencia",
+   "vigencia_desde": "2026-12-17",
+   "vigencia_hasta": "2026-12-19",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "a9e23b00c7f2ffbe"
+ },
+ "modo:30off-6csi-bbva-navidad-desiderata-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Desiderata",
+   "compra_minima": null,
+   "condiciones": "Compra con tarjetas de crédito Visa y/o MasterCard del Banco BBVA a través de MODO, en tiendas presenciales. Reintegro acreditado en cuenta BBVA. Tope $75.000 por usuario por promo.",
+   "cuotas_sin_interes": 6,
+   "dias": [],
+   "emisores": [
+    "bbva"
+   ],
+   "porcentaje": 30,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Navidad en Desiderata",
+   "tope_monto": 75000,
+   "tope_periodo": "vigencia",
+   "vigencia_desde": "2026-12-17",
+   "vigencia_hasta": "2026-12-19",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "9fbe1fb78deb30d7"
  },
  "modo:30off-6csi-bbva-navidad-dexter-stockcenter-moov-dic26": {
   "campos": {
@@ -51937,6 +54049,211 @@
   "fecha": "2026-12-16",
   "hash": "5356b108c6da0715"
  },
+ "modo:30off-6csi-bbva-navidad-express-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": "Tope de reintegro $75.000 por usuario por promo. Modalidad presencial. Pago con tarjetas de crédito; dinero en cuenta no aplica. Ver términos y condiciones.",
+   "cuotas_sin_interes": 6,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 30,
+   "redes": null,
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "30% y hasta 6 cuotas s...",
+   "tope_monto": 75000,
+   "tope_periodo": "vigencia",
+   "vigencia_desde": "2026-12-17",
+   "vigencia_hasta": "2026-12-19",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "666d7182ed0abecd"
+ },
+ "modo:30off-6csi-bbva-navidad-grisino-broer-other-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": "Tope de reintegro $75.000 por usuario por promo. Vigencia del 17/12/26 al 19/12/26. Pago con tarjetas de crédito. Modalidad presencial y online. 1 a 6 cuotas sin interés.",
+   "cuotas_sin_interes": 6,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 30,
+   "redes": [],
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "30% y hasta 6 cuotas s...",
+   "tope_monto": 75000,
+   "tope_periodo": "vigencia",
+   "vigencia_desde": "2026-12-17",
+   "vigencia_hasta": "2026-12-19",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "5356b108c6da0715"
+ },
+ "modo:30off-6csi-bbva-navidad-grupo-open-sports-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Grupo Open Sports",
+   "compra_minima": null,
+   "condiciones": "Compras con tarjetas de crédito Visa y/o Mastercard BBVA a través de MODO, en tiendas presenciales y online adheridas. Reintegro acreditado en cuenta BBVA. Tope $75.000 por usuario por promo.",
+   "cuotas_sin_interes": 6,
+   "dias": [],
+   "emisores": [
+    "bbva"
+   ],
+   "porcentaje": 30,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Navidad en Grupo Open Sports",
+   "tope_monto": 75000,
+   "tope_periodo": "vigencia",
+   "vigencia_desde": "2026-12-17",
+   "vigencia_hasta": "2026-12-19",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "aacacf33a958d466"
+ },
+ "modo:30off-6csi-bbva-navidad-landing-indumentaria-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": "30% de reintegro y hasta 6 cuotas sin interés pagando con tarjetas de crédito Visa/Mastercard del BBVA a través de MODO. Tope de $75.000 por usuario por promo. Comercios de indumentaria adheridos.",
+   "cuotas_sin_interes": 6,
+   "dias": [],
+   "emisores": [
+    "bbva"
+   ],
+   "porcentaje": 30,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": "indumentaria",
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Navidad con BBVA",
+   "tope_monto": 75000,
+   "tope_periodo": "vigencia",
+   "vigencia_desde": "2026-12-17",
+   "vigencia_hasta": "2026-12-19",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "a3fbd4fae2b9e2ee"
+ },
+ "modo:30off-6csi-bbva-navidad-landing-indumentaria-presencial-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": "Pagando con tarjetas de crédito Visa y/o Mastercard del Banco BBVA a través de MODO en tiendas adheridas. Reintegro acreditado en cuenta BBVA. Tope de $75.000 por usuario por promo.",
+   "cuotas_sin_interes": 6,
+   "dias": [],
+   "emisores": [
+    "bbva"
+   ],
+   "porcentaje": 30,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": "indumentaria",
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Navidad con BBVA",
+   "tope_monto": 75000,
+   "tope_periodo": "vigencia",
+   "vigencia_desde": "2026-12-17",
+   "vigencia_hasta": "2026-12-19",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "bcca70ab184f054a"
+ },
+ "modo:30off-6csi-bbva-navidad-lazaro-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": "Tope de reintegro de $75.000 por usuario por promo. Cuotas 1 a 6 sin interés. Tarjetas de crédito. Ver términos y condiciones.",
+   "cuotas_sin_interes": 6,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 30,
+   "redes": [],
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "30% y hasta 6 cuotas s...",
+   "tope_monto": 75000,
+   "tope_periodo": "vigencia",
+   "vigencia_desde": "2026-12-17",
+   "vigencia_hasta": "2026-12-19",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "5356b108c6da0715"
+ },
  "modo:30off-6csi-bbva-navidad-levis-bimbaylola-dic26": {
   "campos": {
    "acumulable": null,
@@ -51974,6 +54291,419 @@
   "fecha": "2026-12-16",
   "hash": "f8ebada64a39e80e"
  },
+ "modo:30off-6csi-bbva-navidad-mimo-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Mimo & Co",
+   "compra_minima": null,
+   "condiciones": "Pagando con tarjetas de crédito Visa o MasterCard del BBVA a través de MODO en tiendas presenciales. El reintegro se acredita en cuenta BBVA. Tope de $75.000 por usuario por promo.",
+   "cuotas_sin_interes": 6,
+   "dias": [],
+   "emisores": [
+    "bbva"
+   ],
+   "porcentaje": 30,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Navidad en Mimo & Co",
+   "tope_monto": 75000,
+   "tope_periodo": "vigencia",
+   "vigencia_desde": "2026-12-17",
+   "vigencia_hasta": "2026-12-19",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "ae9675079a144939"
+ },
+ "modo:30off-6csi-bbva-navidad-montagne-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": "Tope de reintegro $75.000 por usuario por promo. Válido en modalidad presencial con tarjetas de crédito, 1 a 6 cuotas sin interés.",
+   "cuotas_sin_interes": 6,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 30,
+   "redes": null,
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "30% y hasta 6 cuotas s...",
+   "tope_monto": 75000,
+   "tope_periodo": "vigencia",
+   "vigencia_desde": "2026-12-17",
+   "vigencia_hasta": "2026-12-19",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "666d7182ed0abecd"
+ },
+ "modo:30off-6csi-bbva-navidad-paruolo-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": "Tope de reintegro $75.000 por usuario por promo. 1 a 6 cuotas sin interés. Modalidad presencial y online. Métodos de pago: tarjetas de crédito. Ver términos y condiciones.",
+   "cuotas_sin_interes": 6,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 30,
+   "redes": null,
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "30% y hasta 6 cuotas s...",
+   "tope_monto": 75000,
+   "tope_periodo": "vigencia",
+   "vigencia_desde": "2026-12-17",
+   "vigencia_hasta": "2026-12-19",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "5356b108c6da0715"
+ },
+ "modo:30off-6csi-bbva-navidad-penguin-pcda-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Penguin y Paula Cahen D'Anvers",
+   "compra_minima": null,
+   "condiciones": "Compras con tarjetas de crédito Visa y/o Mastercard del Banco BBVA a través de MODO, en tiendas presenciales y online adheridas. Reintegro acreditado en cuenta BBVA. Tope de $75.000 por usuario por promo.",
+   "cuotas_sin_interes": 6,
+   "dias": [],
+   "emisores": [
+    "bbva"
+   ],
+   "porcentaje": 30,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": "indumentaria",
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Navidad en Penguin y Paula Cahen D'Anvers",
+   "tope_monto": 75000,
+   "tope_periodo": "vigencia",
+   "vigencia_desde": "2026-12-17",
+   "vigencia_hasta": "2026-12-19",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "b8c79c350d0a6750"
+ },
+ "modo:30off-6csi-bbva-navidad-portsaid-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Portsaid",
+   "compra_minima": null,
+   "condiciones": "Compras con tarjetas Visa/MasterCard de crédito BBVA a través de MODO en tiendas presenciales. Reintegro acreditado en cuenta BBVA. Tope de $75.000 por usuario por promo.",
+   "cuotas_sin_interes": 6,
+   "dias": [],
+   "emisores": [
+    "bbva"
+   ],
+   "porcentaje": 30,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Navidad en Portsaid",
+   "tope_monto": 75000,
+   "tope_periodo": "vigencia",
+   "vigencia_desde": "2026-12-17",
+   "vigencia_hasta": "2026-12-19",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "0692a56f721ee11d"
+ },
+ "modo:30off-6csi-bbva-navidad-rever-pass-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": "Tope de reintegro $75.000 por usuario por promo. Modalidad presencial. Cuotas 1 a 6 sin interés. Vigencia del 17/12/26 al 19/12/26.",
+   "cuotas_sin_interes": 6,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 30,
+   "redes": null,
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "30% y hasta 6 cuotas s...",
+   "tope_monto": 75000,
+   "tope_periodo": "vigencia",
+   "vigencia_desde": "2026-12-17",
+   "vigencia_hasta": "2026-12-19",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "666d7182ed0abecd"
+ },
+ "modo:30off-6csi-bbva-navidad-rimmel-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": "30% de descuento y hasta 6 cuotas sin interés. Tope de reintegro $75.000 por usuario por promo. Modalidad presencial. Pago con tarjetas de crédito.",
+   "cuotas_sin_interes": 6,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 30,
+   "redes": null,
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "30% y hasta 6 cuotas s...",
+   "tope_monto": 75000,
+   "tope_periodo": "vigencia",
+   "vigencia_desde": "2026-12-17",
+   "vigencia_hasta": "2026-12-19",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "666d7182ed0abecd"
+ },
+ "modo:30off-6csi-bbva-navidad-rossetti-deportes-dic26": {
+  "campos": {},
+  "fecha": "2026-12-16",
+  "hash": "5356b108c6da0715"
+ },
+ "modo:30off-6csi-bbva-navidad-samsonite-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": "30% de descuento y hasta 6 cuotas sin interés (1 a 6) en tarjetas de crédito. Tope de reintegro $75.000 por usuario por promo. Modalidad presencial.",
+   "cuotas_sin_interes": 6,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 30,
+   "redes": null,
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "30% y hasta 6 cuotas s...",
+   "tope_monto": 75000,
+   "tope_periodo": "vigencia",
+   "vigencia_desde": "2026-12-17",
+   "vigencia_hasta": "2026-12-19",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "666d7182ed0abecd"
+ },
+ "modo:30off-6csi-bbva-navidad-sarkany-sofia-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Sarkany y Sofia",
+   "compra_minima": null,
+   "condiciones": "30% de reintegro con tarjetas de crédito Visa/MasterCard del BBVA pagando con MODO. Cuotas 1 a 6 sin interés. Tope de reintegro $75.000 por usuario por promo.",
+   "cuotas_sin_interes": 6,
+   "dias": [],
+   "emisores": [
+    "bbva"
+   ],
+   "porcentaje": 30,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Navidad en Sarkany y Sofia",
+   "tope_monto": 75000,
+   "tope_periodo": "vigencia",
+   "vigencia_desde": "2026-12-17",
+   "vigencia_hasta": "2026-12-19",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "d0e34f3ab9fd4a4a"
+ },
+ "modo:30off-6csi-bbva-navidad-ver-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Ver",
+   "compra_minima": null,
+   "condiciones": "Pagando con tarjetas de crédito Visa y/o MasterCard del Banco BBVA a través de MODO, en tiendas presenciales y online adheridas. Reintegro acreditado en cuenta BBVA. Tope $75.000 por usuario por promo.",
+   "cuotas_sin_interes": 6,
+   "dias": [],
+   "emisores": [
+    "bbva"
+   ],
+   "porcentaje": 30,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Navidad en Ver 30% y hasta 6 cuotas s...",
+   "tope_monto": 75000,
+   "tope_periodo": "vigencia",
+   "vigencia_desde": "2026-12-17",
+   "vigencia_hasta": "2026-12-19",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "8210db5e24cdae5b"
+ },
+ "modo:30off-6csi-bbva-navidad-viamo-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": "1, 2, 3, 4, 5 y 6 cuotas sin interés. Tope de reintegro de $75.000 por usuario por promo. Métodos de pago: tarjetas de crédito, dinero en cuenta.",
+   "cuotas_sin_interes": 6,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 30,
+   "redes": null,
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "30% y hasta 6 cuotas s...",
+   "tope_monto": 75000,
+   "tope_periodo": "vigencia",
+   "vigencia_desde": "2026-12-17",
+   "vigencia_hasta": "2026-12-19",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "5356b108c6da0715"
+ },
+ "modo:30off-6csi-bbva-navidad-yagmour-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Yagmour",
+   "compra_minima": null,
+   "condiciones": "Compra con tarjetas de crédito Visa y/o MasterCard del Banco BBVA a través de MODO. Presencial y online (yagmour.com.ar). Reintegro acreditado en cuenta BBVA. Tope $75.000 por usuario por promo.",
+   "cuotas_sin_interes": 6,
+   "dias": [],
+   "emisores": [
+    "bbva"
+   ],
+   "porcentaje": 30,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Navidad en Yagmour",
+   "tope_monto": 75000,
+   "tope_periodo": "vigencia",
+   "vigencia_desde": "2026-12-17",
+   "vigencia_hasta": "2026-12-19",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "e458e034bd7e7932"
+ },
  "modo:30off-6csi-bbva-paruolo-dic26": {
   "campos": {
    "acumulable": null,
@@ -52010,6 +54740,76 @@
   },
   "fecha": "2026-12-08",
   "hash": "dda3b336db9e8570"
+ },
+ "modo:30off-6csi-bowen-bbva-navidad-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Bowen",
+   "compra_minima": null,
+   "condiciones": "Tope de reintegro $75.000 por usuario por promo. 1 a 6 cuotas sin interés. Modalidad presencial y online.",
+   "cuotas_sin_interes": 6,
+   "dias": [],
+   "emisores": [
+    "bbva"
+   ],
+   "porcentaje": 30,
+   "redes": [],
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "30% y hasta 6 cuotas s...",
+   "tope_monto": 75000,
+   "tope_periodo": "vigencia",
+   "vigencia_desde": "2026-12-17",
+   "vigencia_hasta": "2026-12-19",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "38c65eb30735ce97"
+ },
+ "modo:30off-6csi-cheeky-bbva-navidad-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Cheeky",
+   "compra_minima": null,
+   "condiciones": "Compras con tarjetas de crédito Visa/MasterCard del Banco BBVA a través de MODO. Reintegro acreditado en la cuenta BBVA. Tope de reintegro $75.000 por usuario por promo.",
+   "cuotas_sin_interes": 6,
+   "dias": [],
+   "emisores": [
+    "bbva"
+   ],
+   "porcentaje": 30,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": "indumentaria",
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Navidad en Cheeky",
+   "tope_monto": 75000,
+   "tope_periodo": "vigencia",
+   "vigencia_desde": "2026-12-17",
+   "vigencia_hasta": "2026-12-19",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "1cd682a04f9b7333"
  },
  "modo:30off-6csi-comafi-unico-ver-dic26": {
   "campos": {
@@ -52050,6 +54850,79 @@
   },
   "fecha": "2026-12-09",
   "hash": "0bdf86bbae45ef73"
+ },
+ "modo:30off-6csi-comoquieres-bbva-navidad-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Como Quieres",
+   "compra_minima": null,
+   "condiciones": "Compras con tarjetas de crédito Visa y/o Mastercard del Banco BBVA a través de MODO. El reintegro se acredita en la cuenta BBVA. Tope de reintegro $75.000 por usuario por promo.",
+   "cuotas_sin_interes": 6,
+   "dias": [],
+   "emisores": [
+    "bbva"
+   ],
+   "porcentaje": 30,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Navidad en Como Quieres",
+   "tope_monto": 75000,
+   "tope_periodo": "vigencia",
+   "vigencia_desde": "2026-12-17",
+   "vigencia_hasta": "2026-12-19",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "16fda369f3ee03ef"
+ },
+ "modo:30off-6csi-dash-grid-bbva-navidad-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Dash y Grid",
+   "compra_minima": null,
+   "condiciones": "Compras con tarjetas de crédito Visa/Mastercard BBVA vía MODO. Reintegro acreditado en cuenta BBVA. Tope $75.000 por usuario por promo.",
+   "cuotas_sin_interes": 6,
+   "dias": [],
+   "emisores": [
+    "bbva"
+   ],
+   "porcentaje": 30,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Navidad en Dash y Grid",
+   "tope_monto": 75000,
+   "tope_periodo": "vigencia",
+   "vigencia_desde": "2026-12-17",
+   "vigencia_hasta": "2026-12-19",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "a31acdaf29add4e2"
  },
  "modo:30off-6csi-dexter-bbva-presencialonline-nov26": {
   "campos": {
@@ -52126,6 +54999,40 @@
   "fecha": "2026-12-06",
   "hash": "da21197ff8746438"
  },
+ "modo:30off-6csi-macowens-devre-bbva-navidad-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Macowens - Devre",
+   "compra_minima": null,
+   "condiciones": "Tope de reintegro $75.000 por usuario por promo. Cuotas 1 a 6 sin interés. Modalidad presencial y online. Ver términos y condiciones.",
+   "cuotas_sin_interes": 6,
+   "dias": [],
+   "emisores": [
+    "bbva"
+   ],
+   "porcentaje": 30,
+   "redes": [],
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Macowens - Devre: 30% y hasta 6 cuotas s...",
+   "tope_monto": 75000,
+   "tope_periodo": "vigencia",
+   "vigencia_desde": "2026-12-17",
+   "vigencia_hasta": "2026-12-19",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "96d027fdd15f9900"
+ },
  "modo:30off-6csi-moov-bbva-presencialonline-nov26": {
   "campos": {
    "acumulable": null,
@@ -52161,6 +55068,43 @@
   },
   "fecha": "2026-12-05",
   "hash": "180489385a43639f"
+ },
+ "modo:30off-6csi-reebok-crocs-columbia-bbva-navidad-dic26": {
+  "campos": {},
+  "fecha": "2026-12-16",
+  "hash": "b5f7af544ee10abf"
+ },
+ "modo:30off-6csi-sevensport-exit-chelsea-topsport-bbva-navidad-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Seven Sport, Exit, Chelsea, Top Sport",
+   "compra_minima": null,
+   "condiciones": "Tope de reintegro $75.000 por usuario por promo. Cuotas: 1 a 6 sin interés. Bancos adheridos no especificados en el texto.",
+   "cuotas_sin_interes": 6,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 30,
+   "redes": null,
+   "rubro": "indumentaria",
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Seven Sport - Exit - Chelsea - Top Sport",
+   "tope_monto": 75000,
+   "tope_periodo": "vigencia",
+   "vigencia_desde": "2026-12-17",
+   "vigencia_hasta": "2026-12-19",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "499257c4bfad883a"
  },
  "modo:30off-6csi-stockcenter-bbva-presencialonline-nov26": {
   "campos": {
@@ -54415,6 +57359,76 @@
   },
   "fecha": "2026-12-05",
   "hash": "13323c76830d38eb"
+ },
+ "modo:3csi-comafi-pp-al-mundo-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Almundo",
+   "compra_minima": null,
+   "condiciones": "1, 2 y 3 cuotas sin interés pagando con tarjetas de crédito Visa y/o MasterCard del Banco Comafi a través de MODO. Exclusivo Cartera Premium Platinum. Presencial y online.",
+   "cuotas_sin_interes": 3,
+   "dias": [],
+   "emisores": [
+    "comafi"
+   ],
+   "porcentaje": null,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": "turismo",
+   "segmentos": [
+    "cartera premium platinum"
+   ],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Almundo con Comafi",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-01",
+   "vigencia_hasta": "2027-01-31",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "0a987629e934660a"
+ },
+ "modo:3csi-despegar-icbc-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Despegar",
+   "compra_minima": null,
+   "condiciones": "Modalidad de uso: online. Métodos de pago: tarjetas de crédito; no aplica dinero en cuenta. Ver términos y condiciones.",
+   "cuotas_sin_interes": 3,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": null,
+   "redes": null,
+   "rubro": "turismo",
+   "segmentos": [],
+   "sin_tope": null,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "2 y 3 cuotas sin interés",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-16",
+   "vigencia_hasta": "2026-12-16",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "013cf53177df1c87"
  },
  "modo:3csi-fravega-santander-cyber-nov26": {
   "campos": {
@@ -57608,6 +60622,41 @@
   "fecha": "2026-12-05",
   "hash": "daf49ac07cbdc93a"
  },
+ "modo:6csi-sporting-santander-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Sporting",
+   "compra_minima": null,
+   "condiciones": "Cuotas sin interés (1 a 6) realizando compras con tarjetas de crédito Visa del Banco Santander a través de MODO, en la tienda online sporting.com.ar.",
+   "cuotas_sin_interes": 6,
+   "dias": [],
+   "emisores": [
+    "santander"
+   ],
+   "porcentaje": null,
+   "redes": [
+    "visa"
+   ],
+   "rubro": "indumentaria",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Sporting con Santander",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-17",
+   "vigencia_hasta": "2026-12-17",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "8be3e7395016bc77"
+ },
  "modo:6csi-vuelos-viajes-bna-viajes-jul26": {
   "campos": {
    "acumulable": null,
@@ -58072,6 +61121,45 @@
   },
   "fecha": "2026-12-05",
   "hash": "982f3875e688418b"
+ },
+ "modo:9csi-comafi-unico-al-mundo-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Almundo",
+   "compra_minima": null,
+   "condiciones": "Compras con tarjetas de crédito Visa/Mastercard del Banco Comafi a través de MODO. Cuotas 1, 2, 3, 4, 5, 6, 8 y 9 sin interés. Presencial y online (almundo.com.ar). Exclusivo Cartera Único.",
+   "cuotas_sin_interes": 9,
+   "dias": [],
+   "emisores": [
+    "comafi"
+   ],
+   "porcentaje": null,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": "turismo",
+   "segmentos": [
+    "Cartera Único"
+   ],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Almundo con Comafi",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-01",
+   "vigencia_hasta": "2027-01-31",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "6e47a7af5a8bd8c5"
  },
  "modo:9csi-comerciosadh-credicoop-oct26": {
   "campos": {
@@ -58631,6 +61719,41 @@
   },
   "fecha": "2026-12-05",
   "hash": "c478af98555bc5f6"
+ },
+ "modo:9csi-prune-santander-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Prune",
+   "compra_minima": null,
+   "condiciones": "Cuotas 1, 2, 3, 4, 5, 6, 8 y 9 sin interés. Compra con tarjetas de crédito American Express del Banco Santander a través de MODO. Tienda online adherida: prune.com.ar.",
+   "cuotas_sin_interes": 9,
+   "dias": [],
+   "emisores": [
+    "santander"
+   ],
+   "porcentaje": null,
+   "redes": [
+    "amex"
+   ],
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Prune con Santander - Hasta 9 cuotas sin interés",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-18",
+   "vigencia_hasta": "2026-12-19",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "7ffb5fecb719e33a"
  },
  "modo:9csi-prune-santander-oct26": {
   "campos": {
@@ -59629,7 +62752,7 @@
    "vigencia_hasta": "2026-12-31",
    "zonas": []
   },
-  "fecha": "2026-12-11",
+  "fecha": "2026-12-16",
   "hash": "dcacf5c4e71f9f5a"
  },
  "modo:masgo-nov26": {

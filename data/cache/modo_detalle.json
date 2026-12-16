@@ -1,4 +1,234 @@
 {
+ "modo:10-adicional-comerciosadheridos-online-credicoop-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": "Compras online en tiendas adheridas, pagando con MODO con tarjetas Credicoop Cabal/Visa crédito o débito Cabal Credicoop. Reintegro acreditado en el resumen. Tope $30.000 por usuario por promo.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [
+    "credicoop"
+   ],
+   "porcentaje": 10,
+   "redes": [
+    "cabal",
+    "visa"
+   ],
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "Comercios adheridos con Credicoop",
+   "tope_monto": 30000,
+   "tope_periodo": "vigencia",
+   "vigencia_desde": "2026-12-16",
+   "vigencia_hasta": "2026-12-18",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "cdbfc157aa6928fe"
+ },
+ "modo:10-adicional-comerciosadheridos-po-credicoop-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": "Pagando con MODO con tarjetas de crédito Cabal y/o Visa o débito Cabal Credicoop. Reintegro acreditado en el resumen de la tarjeta Banco Credicoop. Válido en tiendas físicas y online adheridas.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [
+    "credicoop"
+   ],
+   "porcentaje": 10,
+   "redes": [
+    "cabal",
+    "visa"
+   ],
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "Comercios adheridos con Credicoop",
+   "tope_monto": 30000,
+   "tope_periodo": "vigencia",
+   "vigencia_desde": "2026-12-16",
+   "vigencia_hasta": "2026-12-18",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "9ecf7cd185c05e30"
+ },
+ "modo:10-adicional-comerciosadheridos-presencial-credicoop-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": "Pagando con MODO en tiendas físicas adheridas con tarjeta Cabal/Visa crédito o débito Cabal Credicoop. Reintegro acreditado en el resumen de la tarjeta Credicoop. Tope $30.000 por usuario por promo.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [
+    "credicoop"
+   ],
+   "porcentaje": 10,
+   "redes": [
+    "visa",
+    "cabal"
+   ],
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "Comercios adheridos con Credicoop",
+   "tope_monto": 30000,
+   "tope_periodo": "vigencia",
+   "vigencia_desde": "2026-12-16",
+   "vigencia_hasta": "2026-12-18",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "26b9abb7d1373503"
+ },
+ "modo:10-asalariados-comerciosadheridos-online-credicoop-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": "Compras con tarjetas Cabal y/o Visa (crédito) o débito Cabal Credicoop vía MODO en tiendas online adheridas. Exclusivo para quienes perciben haberes en el banco. Reintegro en resumen de tarjeta Credicoop.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [
+    "credicoop"
+   ],
+   "porcentaje": 10,
+   "redes": [
+    "visa",
+    "cabal"
+   ],
+   "rubro": null,
+   "segmentos": [
+    "plan sueldo"
+   ],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "Comercios adheridos con Credicoop",
+   "tope_monto": 30000,
+   "tope_periodo": "vigencia",
+   "vigencia_desde": "2026-12-16",
+   "vigencia_hasta": "2026-12-18",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "dca53416b912eb73"
+ },
+ "modo:10-asalariados-comerciosadheridos-po-credicoop-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": "Compras con tarjetas de crédito Cabal/Visa o débito Cabal Credicoop a través de MODO. Exclusivo para quienes perciben sus haberes en el banco. Tope $30.000 por usuario por promo. Reintegro en resumen.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [
+    "credicoop"
+   ],
+   "porcentaje": 10,
+   "redes": [
+    "visa",
+    "cabal"
+   ],
+   "rubro": null,
+   "segmentos": [
+    "asalariados (cobran sus haberes en Credicoop)"
+   ],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "Comercios adheridos con Credicoop",
+   "tope_monto": 30000,
+   "tope_periodo": "vigencia",
+   "vigencia_desde": "2026-12-16",
+   "vigencia_hasta": "2026-12-18",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "8b3d83eb12865b07"
+ },
+ "modo:10-asalariados-comerciosadheridos-presencial-credicoop-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": "Pagando con tarjetas Cabal y/o Visa o débito Cabal Credicoop vía MODO. Exclusivo para quienes cobran sus haberes en el banco. Reintegro en el resumen de la tarjeta.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [
+    "credicoop"
+   ],
+   "porcentaje": 10,
+   "redes": [
+    "visa",
+    "cabal"
+   ],
+   "rubro": null,
+   "segmentos": [
+    "plan sueldo"
+   ],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "Comercios adheridos con Credicoop",
+   "tope_monto": 30000,
+   "tope_periodo": "vigencia",
+   "vigencia_desde": "2026-12-16",
+   "vigencia_hasta": "2026-12-18",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "738e958627ae2b69"
+ },
  "modo:10-carrefour-bna-oct26": {
   "campos": {
    "acumulable": null,
@@ -179,6 +409,118 @@
   },
   "fecha": "2026-12-05",
   "hash": "daf49ac07cbdc93a"
+ },
+ "modo:10-comerciosadheridos-online-credicoop-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": "Pagando con tarjetas Credicoop (crédito Cabal/Visa o débito Cabal) a través de MODO en tiendas online adheridas. El reintegro se acredita en el resumen de la tarjeta.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [
+    "credicoop"
+   ],
+   "porcentaje": 10,
+   "redes": [
+    "visa",
+    "cabal"
+   ],
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "Comercios adheridos con Credicoop",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-16",
+   "vigencia_hasta": "2026-12-18",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "6157b83bd07680e3"
+ },
+ "modo:10-comerciosadheridos-po-credicoop-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": "Pagando con tarjetas Cabal y/o Visa de crédito o débito Cabal Credicoop a través de MODO, en tiendas físicas y online adheridas. El reintegro se acredita en el resumen de la tarjeta Credicoop.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [
+    "credicoop"
+   ],
+   "porcentaje": 10,
+   "redes": [
+    "visa",
+    "cabal"
+   ],
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "Comercios adheridos con Credicoop",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-16",
+   "vigencia_hasta": "2026-12-18",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "4ce2c6159e19a28c"
+ },
+ "modo:10-comerciosadheridos-presencial-credicoop-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": "Compra con tarjetas de crédito Cabal y/o Visa o débito Cabal Credicoop a través de MODO, en tiendas físicas adheridas. El reintegro se acredita en el resumen de la tarjeta Credicoop.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [
+    "credicoop"
+   ],
+   "porcentaje": 10,
+   "redes": [
+    "visa",
+    "cabal"
+   ],
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "Comercios adheridos con Credicoop",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-16",
+   "vigencia_hasta": "2026-12-18",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "a6635042f56996c8"
  },
  "modo:10-cooperativaobrera-credicoop-oct26": {
   "campos": {
@@ -885,6 +1227,43 @@
   "fecha": "2026-12-09",
   "hash": "daf49ac07cbdc93a"
  },
+ "modo:10-psa-credicoop-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "PSA",
+   "compra_minima": null,
+   "condiciones": "Compra con tarjetas de crédito y/o débito Cabal Credicoop a través de MODO. En tiendas físicas y online adheridas. Reintegro acreditado en Credicoop dentro de 30 días.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [
+    "credicoop"
+   ],
+   "porcentaje": 10,
+   "redes": [
+    "cabal"
+   ],
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "PSA con Credicoop",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-14",
+   "vigencia_hasta": "2026-12-16",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "02ed37b83d8d5989"
+ },
  "modo:10-psa-credicoop-nov26": {
   "campos": {
    "acumulable": null,
@@ -942,6 +1321,44 @@
   },
   "fecha": "2026-12-05",
   "hash": "daf49ac07cbdc93a"
+ },
+ "modo:10-psa-navidad-galicia-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "PSA",
+   "compra_minima": null,
+   "condiciones": "Compras en tiendas online adheridas (psa.com.ar) con tarjetas Galicia Visa, Mastercard o Amex crédito y Visa débito, pagando con MODO. Reintegro acreditado en cuenta Galicia.",
+   "cuotas_sin_interes": 15,
+   "dias": [],
+   "emisores": [
+    "galicia"
+   ],
+   "porcentaje": 10,
+   "redes": [
+    "visa",
+    "mastercard",
+    "amex"
+   ],
+   "rubro": "otros",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "PSA con Galicia",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-15",
+   "vigencia_hasta": "2026-12-23",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "0647cc109fc8b966"
  },
  "modo:10-supercoop-credicoop-dic26": {
   "campos": {
@@ -4116,6 +4533,37 @@
   "fecha": "2026-12-10",
   "hash": "8975f9fd5e68764f"
  },
+ "modo:12csi-al-mundo-galicia-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": "Cuotas sin interés: 2, 3, 4, 5, 6, 8, 9, 10 y 12. Todos los días. Modalidad online. Pago con tarjetas de crédito. Dinero en cuenta: no aplica.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": null,
+   "redes": null,
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Hasta 12 cuotas sin in...",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-14",
+   "vigencia_hasta": "2026-12-20",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "079cb5be1c14c822"
+ },
  "modo:12csi-alamo-macro-dic26": {
   "campos": {
    "acumulable": true,
@@ -5052,6 +5500,37 @@
   "fecha": "2026-12-05",
   "hash": "daf49ac07cbdc93a"
  },
+ "modo:12csi-galicia-al-mundo-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": "Cuotas sin interés: 2, 3, 4, 5, 6, 8, 9, 10 y 12. Todos los días. Modalidad online. Métodos de pago: tarjetas de crédito.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": null,
+   "redes": [],
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Hasta 12 cuotas sin in...",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-14",
+   "vigencia_hasta": "2026-12-20",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "079cb5be1c14c822"
+ },
  "modo:12csi-galicia-ddm-oct26": {
   "campos": {
    "acumulable": null,
@@ -5266,6 +5745,42 @@
   },
   "fecha": "2026-12-05",
   "hash": "daf49ac07cbdc93a"
+ },
+ "modo:12csi-larpon-galicia-online-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Larpon",
+   "compra_minima": null,
+   "condiciones": "Cuotas sin interés (1 a 10 y 12) con tarjetas de crédito Visa/Mastercard del Banco Galicia, pagando con MODO en tiendas online adheridas. El reintegro se acredita en la cuenta Galicia.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [
+    "galicia"
+   ],
+   "porcentaje": null,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": "indumentaria",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Larpon con Banco Galicia",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-10",
+   "vigencia_hasta": "2026-12-31",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "e124d30e09749f48"
  },
  "modo:12csi-libreria-mattioni-macro-dic26": {
   "campos": {
@@ -7149,6 +7664,118 @@
   "fecha": "2026-12-05",
   "hash": "daf49ac07cbdc93a"
  },
+ "modo:15-comerciosadheridos-online-credicoop-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": "Pagando con tarjetas Credicoop Cabal/Visa o débito Cabal Credicoop a través de MODO, en tiendas online adheridas. El reintegro se acredita en el resumen de la tarjeta Credicoop.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [
+    "credicoop"
+   ],
+   "porcentaje": 15,
+   "redes": [
+    "cabal",
+    "visa"
+   ],
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "Comercios adheridos con Credicoop",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-16",
+   "vigencia_hasta": "2026-12-18",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "7097d926af354be0"
+ },
+ "modo:15-comerciosadheridos-po-credicoop-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": "Pagar con tarjetas de crédito Cabal/Visa o débito Cabal Credicoop a través de MODO, en tiendas físicas y online adheridas. El reintegro se acredita en el resumen de la tarjeta Credicoop.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [
+    "credicoop"
+   ],
+   "porcentaje": 15,
+   "redes": [
+    "visa",
+    "cabal"
+   ],
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "Comercios adheridos con Credicoop",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-16",
+   "vigencia_hasta": "2026-12-18",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "7cb05122f6eb88ca"
+ },
+ "modo:15-comerciosadheridos-presencial-credicoop-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": "Compras con tarjetas Cabal o Visa de crédito, o débito Cabal Credicoop, a través de MODO en tiendas físicas adheridas. El reintegro se acredita en el resumen de la tarjeta Credicoop.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [
+    "credicoop"
+   ],
+   "porcentaje": 15,
+   "redes": [
+    "visa",
+    "cabal"
+   ],
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "Comercios adheridos con Credicoop",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-16",
+   "vigencia_hasta": "2026-12-18",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "b1267a307b9024b7"
+ },
  "modo:15-electro-navidad-galicia-dic26": {
   "campos": {
    "acumulable": null,
@@ -8513,6 +9140,37 @@
   "fecha": "2026-12-11",
   "hash": "daf49ac07cbdc93a"
  },
+ "modo:18csi-galicia-al-mundo-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": "Cuotas sin interés: 2, 3, 4, 5, 6, 8, 9, 10, 12, 15 y 18. Todos los días. Modalidad online. Pago con tarjetas de crédito. Ver términos y condiciones.",
+   "cuotas_sin_interes": 18,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": null,
+   "redes": [],
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": null,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Hasta 18 cuotas sin in...",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-14",
+   "vigencia_hasta": "2026-12-20",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "ce4d9d6016460920"
+ },
  "modo:18csi-hp-macro-dic26": {
   "campos": {
    "acumulable": null,
@@ -9103,6 +9761,37 @@
   "fecha": "2026-12-06",
   "hash": "cdaa1680f5ac0e14"
  },
+ "modo:20-aca-mar-del-plata-bna-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "ACA Mar del Plata",
+   "compra_minima": null,
+   "condiciones": "Tope de reintegro $10.000 por usuario por pago. Todos los días. Modalidad presencial. Pagos con tarjetas de crédito; dinero en cuenta: no aplica.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 20,
+   "redes": [],
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "20% de reintegro ACA Mar del Plata",
+   "tope_monto": 10000,
+   "tope_periodo": "compra",
+   "vigencia_desde": "2026-12-15",
+   "vigencia_hasta": "2027-02-28",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "1983947363594e70"
+ },
  "modo:20-activacion-0-30-bna-dic26": {
   "campos": {
    "acumulable": null,
@@ -9415,6 +10104,149 @@
   },
   "fecha": "2026-12-08",
   "hash": "b0c8f2121a884b45"
+ },
+ "modo:20-cocodrilo-pinamar-bna-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Cocodrilo Pinamar",
+   "compra_minima": null,
+   "condiciones": "Tope de reintegro $10.000 por usuario por pago. Modalidad presencial. Aplica todos los días. Métodos de pago: tarjetas de crédito y dinero en cuenta.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 20,
+   "redes": null,
+   "rubro": "otros",
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "20% de reintegro",
+   "tope_monto": 10000,
+   "tope_periodo": "compra",
+   "vigencia_desde": "2026-12-15",
+   "vigencia_hasta": "2027-02-28",
+   "zonas": null
+  },
+  "fecha": "2026-12-16",
+  "hash": "49024c41b06a009a"
+ },
+ "modo:20-comerciosadheridos-online-credicoop-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": "Reintegro del 20% al pagar con tarjetas de crédito Cabal/Visa o débito Cabal Credicoop a través de MODO, en tiendas online adheridas. Se acredita en el resumen de la tarjeta Credicoop.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [
+    "credicoop"
+   ],
+   "porcentaje": 20,
+   "redes": [
+    "visa",
+    "cabal"
+   ],
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "Comercios adheridos con Credicoop",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-16",
+   "vigencia_hasta": "2026-12-18",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "56e5af4865d614b4"
+ },
+ "modo:20-comerciosadheridos-po-credicoop-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": "Pagar con tarjeta de crédito Cabal/Visa o débito Cabal Credicoop a través de MODO. Reintegro en el resumen de tu tarjeta Credicoop. Tiendas físicas y online adheridas.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [
+    "credicoop"
+   ],
+   "porcentaje": 20,
+   "redes": [
+    "cabal",
+    "visa"
+   ],
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "Comercios adheridos con Credicoop",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-16",
+   "vigencia_hasta": "2026-12-18",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "3723e5c7273f7d57"
+ },
+ "modo:20-comerciosadheridos-presencial-credicoop-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": "Compra con tarjetas de crédito Cabal y/o Visa o débito Cabal Credicoop a través de MODO, en tiendas físicas adheridas. El reintegro se acredita en el resumen de la tarjeta Credicoop.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [
+    "credicoop"
+   ],
+   "porcentaje": 20,
+   "redes": [
+    "visa",
+    "cabal"
+   ],
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "Comercios adheridos con Credicoop",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-16",
+   "vigencia_hasta": "2026-12-18",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "c6f082f684656585"
  },
  "modo:20-cordiez-comafi-nov26": {
   "campos": {
@@ -10239,6 +11071,43 @@
   "fecha": "2026-12-14",
   "hash": "05389cc1da55496b"
  },
+ "modo:20-icbcmall-recurrente2-icbc-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "ICBC Mall",
+   "compra_minima": null,
+   "condiciones": "Pagar con tarjetas de crédito Visa/Mastercard o débito Visa del ICBC a través de MODO en tiendas online adheridas (mall.icbc.com.ar). Reintegro acreditado en la cuenta ICBC dentro de los 30 días.",
+   "cuotas_sin_interes": 3,
+   "dias": [],
+   "emisores": [
+    "icbc"
+   ],
+   "porcentaje": 20,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": "otros",
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "ICBC Mall con ICBC - 20% y 3 cuotas sin int...",
+   "tope_monto": 30000,
+   "tope_periodo": "compra",
+   "vigencia_desde": "2026-12-15",
+   "vigencia_hasta": "2026-12-15",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "174ca54a4cbb31dd"
+ },
  "modo:20-inactivos-d-61-90-bna-dic26": {
   "campos": {
    "acumulable": null,
@@ -10467,6 +11336,37 @@
   "fecha": "2026-12-08",
   "hash": "daf49ac07cbdc93a"
  },
+ "modo:20-marbella-mar-del-plata-bna-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Marbella Mar del Plata",
+   "compra_minima": null,
+   "condiciones": "Tope de reintegro $10.000 por usuario por pago. Aplica todos los días, modalidad presencial. Medios: tarjetas de crédito y dinero en cuenta (no aplica).",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 20,
+   "redes": [],
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "20% de reintegro",
+   "tope_monto": 10000,
+   "tope_periodo": "compra",
+   "vigencia_desde": "2026-12-15",
+   "vigencia_hasta": "2027-02-28",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "65da6c6ca07117d3"
+ },
  "modo:20-mariano-max-rm-supervielle-oct26": {
   "campos": {
    "acumulable": null,
@@ -10629,6 +11529,37 @@
   "fecha": "2026-12-09",
   "hash": "ad262005be49e04e"
  },
+ "modo:20-perla-norte-mar-del-plata-bna-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Perla Norte Mar del Plata",
+   "compra_minima": null,
+   "condiciones": "Tope de reintegro $10.000 por usuario por pago. Modalidad presencial. Aplica todos los días. Ver términos y condiciones.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 20,
+   "redes": null,
+   "rubro": "otros",
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "20% de reintegro",
+   "tope_monto": 10000,
+   "tope_periodo": "compra",
+   "vigencia_desde": "2026-12-15",
+   "vigencia_hasta": "2027-02-28",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "1fc21bdf0088a8fe"
+ },
  "modo:20-regimensimplificado-ciudad-buepp-oct26": {
   "campos": {
    "acumulable": null,
@@ -10697,6 +11628,37 @@
   },
   "fecha": "2026-12-06",
   "hash": "d050b68715b4de35"
+ },
+ "modo:20-restaurantes-costa-atlantica-visa-bna-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Restaurantes adheridos",
+   "compra_minima": null,
+   "condiciones": "Tope de reintegro de $20.000 por usuario por pago. Aplica todos los días, modalidad presencial. Ver términos y condiciones.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 20,
+   "redes": [],
+   "rubro": "gastronomia",
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "20% de reintegro en Restaurantes adheridos",
+   "tope_monto": 20000,
+   "tope_periodo": "compra",
+   "vigencia_desde": "2026-12-15",
+   "vigencia_hasta": "2027-02-28",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "10ccecbe8c3d9f7e"
  },
  "modo:20-shell-general-comafi-dic26": {
   "campos": {
@@ -12470,6 +13432,37 @@
   },
   "fecha": "2026-12-12",
   "hash": "daf49ac07cbdc93a"
+ },
+ "modo:20off-12csi-macro-presencial-instore-nfc-06838323-dic26": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "COQUETOS MYV",
+   "compra_minima": null,
+   "condiciones": "Pago con tarjeta de crédito (física, MODO QR o NFC). Reintegro en el resumen de la tarjeta. Acumulable con promos MODO solo si el pago es con QR y/o MODO NFC. Cuotas: 1 a 6, 8, 9, 10 y 12 sin interés.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 20,
+   "redes": null,
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "COQUETOS MYV 20% de reintegro y 12 ...",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-18",
+   "vigencia_hasta": "2026-12-23",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "c615b0983c73a239"
  },
  "modo:20off-12csi-macro-presencial-instore-nfc-0d648959-dic26": {
   "campos": {
@@ -14268,6 +15261,42 @@
   },
   "fecha": "2026-12-05",
   "hash": "5b7d8d07d70eb3e3"
+ },
+ "modo:20off-6csi-bbva-navidad-grimoldi-vans-tnf-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Grimoldi, Vans y The North Face",
+   "compra_minima": null,
+   "condiciones": "Pagar con tarjeta de crédito Visa del Banco BBVA a través de MODO, en tiendas presenciales y online adheridas. Reintegro acreditado en cuenta BBVA. Tope $50.000 por usuario por promo.",
+   "cuotas_sin_interes": 6,
+   "dias": [],
+   "emisores": [
+    "bbva"
+   ],
+   "porcentaje": 20,
+   "redes": [
+    "visa"
+   ],
+   "rubro": "indumentaria",
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Navidad en Grimoldi, Vans y TNF",
+   "tope_monto": 50000,
+   "tope_periodo": "vigencia",
+   "vigencia_desde": "2026-12-17",
+   "vigencia_hasta": "2026-12-19",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "2830eb0d02dda71e"
  },
  "modo:20off-6csi-bbva-navidad-somos-los-juguetes-dic26": {
   "campos": {
@@ -17043,6 +18072,37 @@
   },
   "fecha": "2026-12-07",
   "hash": "4a1af5c60a7ecaa8"
+ },
+ "modo:20restaurantes-mar-del-plata-master-bna-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": "Tope de reintegro $20.000 por usuario por pago. Modalidad presencial. Aplica todos los días. Medio de pago: tarjetas de crédito.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 20,
+   "redes": [],
+   "rubro": "gastronomia",
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "20% de reintegro - Restaurantes adheridos",
+   "tope_monto": 20000,
+   "tope_periodo": "compra",
+   "vigencia_desde": "2026-12-15",
+   "vigencia_hasta": "2027-02-28",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "10ccecbe8c3d9f7e"
  },
  "modo:20y24csi-fravega-cyber-ciudad-nov26": {
   "campos": {
@@ -20366,6 +21426,37 @@
   },
   "fecha": "2026-12-12",
   "hash": "daf49ac07cbdc93a"
+ },
+ "modo:25off-12csi-macro-presencial-instore-nfc-f0b0f939-dic26": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": "Pagar con tarjeta de crédito (física, MODO QR o NFC). El reintegro se ve en el resumen de la tarjeta. Acumulable con otras promos de MODO si el pago es con QR y/o NFC.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 25,
+   "redes": [],
+   "rubro": "otros",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "CAMPAÑA ESPECIAL FIESTAS",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-18",
+   "vigencia_hasta": "2026-12-23",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "959f232a9905490a"
  },
  "modo:25off-12csi-macro-presencial-instore-nfc-f6ec00fb-dic26": {
   "campos": {
@@ -28634,6 +29725,60 @@
   "fecha": "2026-12-05",
   "hash": "7f588fdc1cae773e"
  },
+ "modo:2612-bbva-juleriaque-navidad-15off-6csi": {
+  "campos": {
+   "acumulable": null,
+   "canales": [],
+   "comercio": null,
+   "compra_minima": null,
+   "condiciones": "La página indica 'Promoción no disponible'. El texto no incluye condiciones de la promo.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": null,
+   "redes": null,
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": null,
+   "tipo": null,
+   "tipos_tarjeta": [],
+   "titulo": null,
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "daf49ac07cbdc93a"
+ },
+ "modo:2612-bbva-parfumerie-navidad-15off-6csi": {
+  "campos": {
+   "acumulable": null,
+   "canales": [],
+   "comercio": null,
+   "compra_minima": null,
+   "condiciones": null,
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": null,
+   "redes": null,
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": null,
+   "tipo": null,
+   "tipos_tarjeta": [],
+   "titulo": null,
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "daf49ac07cbdc93a"
+ },
  "modo:2612-bbva-shop-gallery-9csi": {
   "campos": {
    "acumulable": null,
@@ -31472,6 +32617,80 @@
   "fecha": "2026-12-12",
   "hash": "aac3654fa58b7120"
  },
+ "modo:2612-credicoop-sipago-10off": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": "Reintegro del 10% pagando con tarjetas de crédito Visa y Cabal, o débito Cabal, del Banco Credicoop, a través de MODO. Tope de $10.000 por usuario por promo. Se acredita en la cuenta dentro de los 30 días.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [
+    "credicoop"
+   ],
+   "porcentaje": 10,
+   "redes": [
+    "visa",
+    "cabal"
+   ],
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "Comercios adheridos con Credicoop",
+   "tope_monto": 10000,
+   "tope_periodo": "vigencia",
+   "vigencia_desde": "2026-12-16",
+   "vigencia_hasta": "2026-12-18",
+   "zonas": null
+  },
+  "fecha": "2026-12-16",
+  "hash": "cf920dc90823f0dc"
+ },
+ "modo:2612-credicoop-sipago-30off": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": "Pagando con tarjetas Visa y Cabal de crédito, o Cabal de débito, del Banco Credicoop a través de MODO. El reintegro se acredita en la cuenta del banco dentro de los 30 días.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [
+    "credicoop"
+   ],
+   "porcentaje": 30,
+   "redes": [
+    "visa",
+    "cabal"
+   ],
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "Comercios adheridos con Credicoop - 30% de reintegro",
+   "tope_monto": 30000,
+   "tope_periodo": "vigencia",
+   "vigencia_desde": "2026-12-16",
+   "vigencia_hasta": "2026-12-18",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "abe0af9dfc66c39f"
+ },
  "modo:2612-credicoop-supermercados-mayoristas-10off": {
   "campos": {
    "acumulable": null,
@@ -31507,6 +32726,42 @@
   },
   "fecha": "2026-12-07",
   "hash": "0bf84a1eaee027d4"
+ },
+ "modo:2612-credicoop-superzeta-30off": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Supermercado Zeta",
+   "compra_minima": null,
+   "condiciones": "Comprando con tarjetas de crédito y débito Cabal del Banco Credicoop a través de MODO. El reintegro se acredita en la cuenta del banco dentro de los 30 días.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [
+    "credicoop"
+   ],
+   "porcentaje": 30,
+   "redes": [
+    "cabal"
+   ],
+   "rubro": "supermercados",
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "Supermercado Zeta con Credicoop",
+   "tope_monto": 9000,
+   "tope_periodo": "semana",
+   "vigencia_desde": "2026-12-15",
+   "vigencia_hasta": "2027-06-30",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "386381db9e3a4b51"
  },
  "modo:2612-galicia-alparamis-6csi": {
   "campos": {
@@ -31548,6 +32803,43 @@
   },
   "fecha": "2026-12-05",
   "hash": "20625a574e6ebd18"
+ },
+ "modo:2612-galicia-arena-mdq-6csi": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Arena Mar del Plata",
+   "compra_minima": null,
+   "condiciones": "Realizando una compra con tarjetas de crédito Visa, Mastercard y/o American Express del Banco Galicia, a través de MODO. Modalidad: tienda online adherida.",
+   "cuotas_sin_interes": 6,
+   "dias": [],
+   "emisores": [
+    "galicia"
+   ],
+   "porcentaje": null,
+   "redes": [
+    "visa",
+    "mastercard",
+    "amex"
+   ],
+   "rubro": "otros",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Arena Mar del Plata con Galicia",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-15",
+   "vigencia_hasta": "2027-03-31",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "7dd5acdd5e3045ba"
  },
  "modo:2612-galicia-combustible-10off": {
   "campos": {
@@ -31692,6 +32984,44 @@
   },
   "fecha": "2026-12-11",
   "hash": "3dde7e1e1a92757b"
+ },
+ "modo:2612-galicia-despegar-prueba-3csi": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Despegar",
+   "compra_minima": null,
+   "condiciones": "Compra con tarjetas de crédito Visa, Mastercard o American Express del Banco Galicia, a través de MODO. Aplica 1, 2 y 3 cuotas sin interés. Tienda online adherida.",
+   "cuotas_sin_interes": 3,
+   "dias": [],
+   "emisores": [
+    "galicia"
+   ],
+   "porcentaje": null,
+   "redes": [
+    "visa",
+    "mastercard",
+    "amex"
+   ],
+   "rubro": "turismo",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Despegar con Galicia",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-16",
+   "vigencia_hasta": "2026-12-16",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "4b187f1272e8082d"
  },
  "modo:2612-galicia-quilmes-rock-9csi": {
   "campos": {
@@ -31867,6 +33197,43 @@
   },
   "fecha": "2026-12-05",
   "hash": "62ba9453aa06be6f"
+ },
+ "modo:2612-hipotecario-educando-30off-3csi": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": "Pagando con tarjeta de crédito o débito Visa del Hipotecario a través de MODO. Reintegro acreditado en la cuenta del Hipotecario dentro de los 30 días.",
+   "cuotas_sin_interes": 3,
+   "dias": [],
+   "emisores": [
+    "hipotecario"
+   ],
+   "porcentaje": 30,
+   "redes": [
+    "visa"
+   ],
+   "rubro": "educacion",
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "Educando con el Banco Hipotecario",
+   "tope_monto": 20000,
+   "tope_periodo": "vigencia",
+   "vigencia_desde": "2026-12-17",
+   "vigencia_hasta": "2026-12-24",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "0e225d50d3033ce2"
  },
  "modo:2612-hipotecario-mundodeljuguete-30off-3csi": {
   "campos": {
@@ -33029,6 +34396,72 @@
   "fecha": "2026-12-13",
   "hash": "0b6ad50982e01a61"
  },
+ "modo:2612-macro-andres-calamaro-6csi": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Andres Calamaro",
+   "compra_minima": null,
+   "condiciones": "2, 3, 4, 5 y 6 cuotas sin interés. Todos los días. Modalidad online. Pago con tarjetas de crédito. Ver términos y condiciones.",
+   "cuotas_sin_interes": 6,
+   "dias": [],
+   "emisores": [
+    "macro"
+   ],
+   "porcentaje": null,
+   "redes": null,
+   "rubro": "entretenimiento",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Andres Calamaro con Macro",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-16",
+   "vigencia_hasta": "2027-05-01",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "5261bc99ecc7910f"
+ },
+ "modo:2612-macro-andres-calamaro-9csi": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Andres Calamaro",
+   "compra_minima": null,
+   "condiciones": "Hasta 9 cuotas sin interés (2 a 9 cuotas). Modalidad online. Pago con tarjetas de crédito de Macro. No aplica dinero en cuenta.",
+   "cuotas_sin_interes": 9,
+   "dias": [],
+   "emisores": [
+    "macro"
+   ],
+   "porcentaje": null,
+   "redes": [],
+   "rubro": "entretenimiento",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Andres Calamaro con Macro",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-15",
+   "vigencia_hasta": "2026-12-15",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "4de0a11ddae11ae8"
+ },
  "modo:2612-macro-annuarshopping-20off-12csi": {
   "campos": {
    "acumulable": true,
@@ -33788,6 +35221,39 @@
   "fecha": "2026-12-15",
   "hash": "c25f0d7e4cf6f13a"
  },
+ "modo:2612-macro-bonafide-10off-12csi": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Bonafide",
+   "compra_minima": null,
+   "condiciones": "Pagar con tarjeta de crédito (física, MODO QR o NFC). El descuento se ve en el resumen de la tarjeta. Acumulable con otras promos de MODO si el pago es con QR y/o NFC.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [
+    "macro"
+   ],
+   "porcentaje": 10,
+   "redes": null,
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "BONAFIDE 10% y hasta 12 cuotas",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-18",
+   "vigencia_hasta": "2026-12-23",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "0ffa08c3d10c8409"
+ },
  "modo:2612-macro-bondio-12csi": {
   "campos": {
    "acumulable": true,
@@ -34449,6 +35915,80 @@
   "fecha": "2026-12-13",
   "hash": "c230ee736de04798"
  },
+ "modo:2612-macro-casadelaudio-24csi": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Casa del audio",
+   "compra_minima": null,
+   "condiciones": "Válido con tarjetas de crédito Visa, Mastercard y American Express del Banco Macro, pagando a través de MODO en tienda online adherida. Días: todos los días.",
+   "cuotas_sin_interes": 24,
+   "dias": [],
+   "emisores": [
+    "macro"
+   ],
+   "porcentaje": null,
+   "redes": [
+    "visa",
+    "mastercard",
+    "amex"
+   ],
+   "rubro": "electro",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Casa del audio con Macro - 24 cuotas sin interés",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-15",
+   "vigencia_hasta": "2026-12-23",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "30a4e96b9fd01dc0"
+ },
+ "modo:2612-macro-casadelaudio-especial-18csi": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Casa del Audio",
+   "compra_minima": null,
+   "condiciones": "Compras con tarjetas de crédito Visa, Mastercard y/o American Express del Banco Macro a través de MODO, en tienda online adherida. 15 y 18 cuotas sin interés.",
+   "cuotas_sin_interes": 18,
+   "dias": [],
+   "emisores": [
+    "macro"
+   ],
+   "porcentaje": null,
+   "redes": [
+    "visa",
+    "mastercard",
+    "amex"
+   ],
+   "rubro": "electro",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Casa del Audio con Macro - Hasta 18 cuotas sin interés",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-15",
+   "vigencia_hasta": "2026-12-23",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "ba1efe547ff7e09a"
+ },
  "modo:2612-macro-casadoya-12csi": {
   "campos": {
    "acumulable": true,
@@ -34593,6 +36133,37 @@
   },
   "fecha": "2026-12-15",
   "hash": "daf49ac07cbdc93a"
+ },
+ "modo:2612-macro-cecchini-25off": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Cecchini",
+   "compra_minima": null,
+   "condiciones": "Pago con tarjeta de crédito (física, MODO QR o MODO NFC). El reintegro se ve en el resumen de la tarjeta. Acumulable con otras promos de MODO si el pago es con QR y/o NFC.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 25,
+   "redes": null,
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "CECCHINI 25% de reintegro",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-18",
+   "vigencia_hasta": "2026-12-23",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "7208ae4d254167f7"
  },
  "modo:2612-macro-centrodeldeporte-20off-12csi": {
   "campos": {
@@ -37066,6 +38637,191 @@
   },
   "fecha": "2026-12-13",
   "hash": "6059910c6c490904"
+ },
+ "modo:2612-macro-especialelectro-arredo-18csi": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Arredo",
+   "compra_minima": null,
+   "condiciones": "Compras con tarjetas de crédito Visa, Mastercard o American Express del Banco Macro, a través de MODO, en tienda online adherida. 15 y 18 cuotas sin interés.",
+   "cuotas_sin_interes": 18,
+   "dias": [],
+   "emisores": [
+    "macro"
+   ],
+   "porcentaje": null,
+   "redes": [
+    "visa",
+    "mastercard",
+    "amex"
+   ],
+   "rubro": "hogar",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Arredo con Macro - Hasta 18 cuotas sin interés",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-15",
+   "vigencia_hasta": "2026-12-23",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "ede72bd46e4dd10c"
+ },
+ "modo:2612-macro-especialelectro-fravega-18csi": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Frávega",
+   "compra_minima": null,
+   "condiciones": "Compras con tarjetas de crédito Visa, Mastercard y/o American Express del Banco Macro, a través de MODO, en tienda online adherida. 15 y 18 cuotas sin interés.",
+   "cuotas_sin_interes": 18,
+   "dias": [],
+   "emisores": [
+    "macro"
+   ],
+   "porcentaje": null,
+   "redes": [
+    "visa",
+    "mastercard",
+    "amex"
+   ],
+   "rubro": "electro",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Frávega con Macro - Hasta 18 cuotas sin interés",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-15",
+   "vigencia_hasta": "2026-12-23",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "d55cd7101ab0c19f"
+ },
+ "modo:2612-macro-especialelectro-megatone-18csi": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Megatone",
+   "compra_minima": null,
+   "condiciones": "Realizando una compra con tarjetas de crédito Visa, Mastercard y/o American Express del Banco Macro, a través de MODO. Modalidad: tienda online adherida. 15 y 18 cuotas sin interés.",
+   "cuotas_sin_interes": 18,
+   "dias": [],
+   "emisores": [
+    "macro"
+   ],
+   "porcentaje": null,
+   "redes": [
+    "visa",
+    "mastercard",
+    "amex"
+   ],
+   "rubro": "electro",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Megatone con Macro - Hasta 18 cuotas sin in...",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-15",
+   "vigencia_hasta": "2026-12-23",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "c2ac2dcc70e6c480"
+ },
+ "modo:2612-macro-especialelectro-psa-18csi": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "PSA",
+   "compra_minima": null,
+   "condiciones": "Compra con tarjetas de crédito Visa, Mastercard o American Express del Banco Macro, a través de MODO, en tienda online adherida. 15 y 18 cuotas sin interés.",
+   "cuotas_sin_interes": 18,
+   "dias": [],
+   "emisores": [
+    "macro"
+   ],
+   "porcentaje": null,
+   "redes": [
+    "visa",
+    "mastercard",
+    "amex"
+   ],
+   "rubro": "combustible",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Hasta 18 cuotas sin interés",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-15",
+   "vigencia_hasta": "2026-12-23",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "53385a1a82c0f910"
+ },
+ "modo:2612-macro-especialelectro-samsung-samshop-15csi": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Samsung y Samshop",
+   "compra_minima": null,
+   "condiciones": "Compra con tarjetas de crédito Visa, Mastercard o American Express del Banco Macro a través de MODO, en tienda online adherida. 15 cuotas sin interés.",
+   "cuotas_sin_interes": 15,
+   "dias": [],
+   "emisores": [
+    "macro"
+   ],
+   "porcentaje": null,
+   "redes": [
+    "visa",
+    "mastercard",
+    "amex"
+   ],
+   "rubro": "electro",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Samsung y Samshop con Macro",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-15",
+   "vigencia_hasta": "2026-12-23",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "abd87ab6b55d8166"
  },
  "modo:2612-macro-especialfiestasheroina-20off-12csi": {
   "campos": {
@@ -40173,6 +41929,105 @@
   "fecha": "2026-12-15",
   "hash": "6426018f0fabb4e5"
  },
+ "modo:2612-macro-marathona-20off-12csi": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Marathona",
+   "compra_minima": null,
+   "condiciones": "Pagando con tarjeta de crédito Macro vía MODO (tarjeta física, QR o NFC). El descuento se ve en el resumen de la tarjeta. Acumulable con otras promos de MODO si el pago es con QR y/o NFC.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [
+    "macro"
+   ],
+   "porcentaje": 20,
+   "redes": [],
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Marathona con Macro 20% y hasta 12 cuotas",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-18",
+   "vigencia_hasta": "2026-12-23",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "8fcaa1a6e4e18d84"
+ },
+ "modo:2612-macro-marathona-25off-12csi": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Marathona",
+   "compra_minima": null,
+   "condiciones": "Pagando con tarjeta de crédito (física, MODO QR o NFC). El reintegro se ve en el resumen de la tarjeta. Acumulable con promos de MODO si el pago es con QR y/o NFC.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [
+    "macro"
+   ],
+   "porcentaje": 25,
+   "redes": null,
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Marathona con Macro 25% y hasta 12 cuotas",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-18",
+   "vigencia_hasta": "2026-12-23",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "d84a745378e6131b"
+ },
+ "modo:2612-macro-marathona-30off-12csi": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Marathona",
+   "compra_minima": null,
+   "condiciones": "Pago con tarjeta de crédito (física, MODO QR o NFC). El descuento se ve en el resumen de la tarjeta. Acumulable con otras promos vigentes de MODO si el pago es con QR y/o NFC.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [
+    "macro"
+   ],
+   "porcentaje": 30,
+   "redes": null,
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Marathona con Macro",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-18",
+   "vigencia_hasta": "2026-12-23",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "628cd3ed4287ffd5"
+ },
  "modo:2612-macro-maria-cher-25off-12csi": {
   "campos": {
    "acumulable": null,
@@ -40406,6 +42261,105 @@
   "fecha": "2026-12-15",
   "hash": "49a7f2460e08b130"
  },
+ "modo:2612-macro-marleboutique-20off-12csi": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Marle Boutique",
+   "compra_minima": null,
+   "condiciones": "Pagá con tarjeta de crédito Macro (física, MODO QR o NFC). El reintegro se ve en el resumen de la tarjeta. Acumulable con promos MODO si pagás con QR y/o NFC.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [
+    "macro"
+   ],
+   "porcentaje": 20,
+   "redes": [],
+   "rubro": "indumentaria",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Marle Boutique con Macro 20% y hasta 12 cuotas",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-18",
+   "vigencia_hasta": "2026-12-23",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "8db218dd0a12a3be"
+ },
+ "modo:2612-macro-marleboutique-25off-12csi": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Marle Boutique",
+   "compra_minima": null,
+   "condiciones": "Pago con tarjeta de crédito con cualquier método (física, MODO QR o NFC). Reintegro reflejado en el resumen de la tarjeta. Acumulable con otras promos de MODO si el pago es con QR y/o MODO NFC.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [
+    "macro"
+   ],
+   "porcentaje": 25,
+   "redes": null,
+   "rubro": "indumentaria",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Marle Boutique con Macro - 25% y hasta 12 cuotas",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-18",
+   "vigencia_hasta": "2026-12-23",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "41186dea46778c23"
+ },
+ "modo:2612-macro-marleboutique-30off-12csi": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Marle Boutique",
+   "compra_minima": null,
+   "condiciones": "Pago con tarjeta de crédito (física, MODO QR o NFC). El reintegro se ve en el resumen de la tarjeta. Acumulable con otras promos de MODO si el pago es con QR y/o NFC.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [
+    "macro"
+   ],
+   "porcentaje": 30,
+   "redes": null,
+   "rubro": "indumentaria",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Marle Boutique con Macro: 30% y hasta 12 cuotas",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-18",
+   "vigencia_hasta": "2026-12-23",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "0ab18c183db300f5"
+ },
  "modo:2612-macro-mastersingenieriaelectronica-12csi": {
   "campos": {
    "acumulable": true,
@@ -40613,6 +42567,43 @@
   "fecha": "2026-12-15",
   "hash": "cab453cd415d61f0"
  },
+ "modo:2612-macro-megatone-24csi": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Megatone",
+   "compra_minima": null,
+   "condiciones": "Pagando con tarjetas de crédito Visa, Mastercard o American Express del Banco Macro, a través de MODO, en tienda online adherida.",
+   "cuotas_sin_interes": 24,
+   "dias": [],
+   "emisores": [
+    "macro"
+   ],
+   "porcentaje": null,
+   "redes": [
+    "visa",
+    "mastercard",
+    "amex"
+   ],
+   "rubro": "electro",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Megatone con Macro 24 cuotas sin interés",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-15",
+   "vigencia_hasta": "2026-12-23",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "565048fec93e9b6d"
+ },
  "modo:2612-macro-mercado1973-9csi": {
   "campos": {
    "acumulable": true,
@@ -40678,6 +42669,105 @@
   },
   "fecha": "2026-12-15",
   "hash": "64977665ee57a216"
+ },
+ "modo:2612-macro-miraquienhabla-20off-12csi": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": "Pagando con tarjeta de crédito (física, MODO QR o NFC). El reintegro se ve en el resumen de la tarjeta. Acumulable con otras promos de MODO si el pago es con QR y/o NFC.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [
+    "macro"
+   ],
+   "porcentaje": 20,
+   "redes": null,
+   "rubro": "otros",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Mira Quien Habla con Macro",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-18",
+   "vigencia_hasta": "2026-12-23",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "253dd8073cac78b2"
+ },
+ "modo:2612-macro-miraquienhabla-25off-12csi": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Mira Quien Habla",
+   "compra_minima": null,
+   "condiciones": "Pagos con tarjeta de crédito (física, MODO QR o MODO NFC). El descuento se ve reflejado en el resumen de la tarjeta. Acumulable con otras promos de MODO si el pago es con QR y/o NFC.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [
+    "macro"
+   ],
+   "porcentaje": 25,
+   "redes": null,
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Mira Quien Habla con Macro",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-18",
+   "vigencia_hasta": "2026-12-23",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "32db39ddfb5ceb12"
+ },
+ "modo:2612-macro-miraquienhabla-30off-12csi": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Mira Quien Habla",
+   "compra_minima": null,
+   "condiciones": "Pagá con tarjeta de crédito (física, MODO QR o NFC). El reintegro se ve en el resumen de la tarjeta. Acumulable con otras promos de MODO si el pago es con QR y/o NFC.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [
+    "macro"
+   ],
+   "porcentaje": 30,
+   "redes": null,
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Mira Quien Habla con Macro",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-18",
+   "vigencia_hasta": "2026-12-23",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "789c9ab50ee109af"
  },
  "modo:2612-macro-mocona-6csi": {
   "campos": {
@@ -41014,6 +43104,43 @@
   "fecha": "2026-12-15",
   "hash": "9431587fc975b6bd"
  },
+ "modo:2612-macro-motorola-18csi": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Motorola",
+   "compra_minima": null,
+   "condiciones": "Pagando con tarjetas de crédito Visa, Mastercard o American Express del Banco Macro a través de MODO, en tienda online adherida. 15 y 18 cuotas sin interés. Todos los días.",
+   "cuotas_sin_interes": 18,
+   "dias": [],
+   "emisores": [
+    "macro"
+   ],
+   "porcentaje": null,
+   "redes": [
+    "visa",
+    "mastercard",
+    "amex"
+   ],
+   "rubro": "electro",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Motorola con Macro - Hasta 18 cuotas sin interés",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-15",
+   "vigencia_hasta": "2026-12-23",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "800bce91562cae5b"
+ },
  "modo:2612-macro-mundomuebles-12csi": {
   "campos": {
    "acumulable": true,
@@ -41145,6 +43272,80 @@
   },
   "fecha": "2026-12-15",
   "hash": "a236eb174c8a5baf"
+ },
+ "modo:2612-macro-naldo-18csi": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Naldo",
+   "compra_minima": null,
+   "condiciones": "Comprando con tarjetas de crédito Visa, Mastercard o American Express del Banco Macro a través de MODO, en tienda online adherida. 15 y 18 cuotas sin interés.",
+   "cuotas_sin_interes": 18,
+   "dias": [],
+   "emisores": [
+    "macro"
+   ],
+   "porcentaje": null,
+   "redes": [
+    "visa",
+    "mastercard",
+    "amex"
+   ],
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Naldo con Macro",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-15",
+   "vigencia_hasta": "2026-12-23",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "e2226601baf84706"
+ },
+ "modo:2612-macro-naldo-24csi": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Naldo",
+   "compra_minima": null,
+   "condiciones": "Compras con tarjetas de crédito Visa, Mastercard o American Express del Banco Macro, a través de MODO, en tienda online adherida.",
+   "cuotas_sin_interes": 24,
+   "dias": [],
+   "emisores": [
+    "macro"
+   ],
+   "porcentaje": null,
+   "redes": [
+    "visa",
+    "mastercard",
+    "amex"
+   ],
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Naldo con Macro 24 cuotas sin interés",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-15",
+   "vigencia_hasta": "2026-12-23",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "ad52bc256b467250"
  },
  "modo:2612-macro-nankuru-10off-12csi": {
   "campos": {
@@ -41341,6 +43542,1280 @@
   },
   "fecha": "2026-12-15",
   "hash": "2a56ee0a6a14dc87"
+ },
+ "modo:2612-macro-neumaticosrio-6csi": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Neumáticos Rio",
+   "compra_minima": null,
+   "condiciones": "Pagando con tarjeta de crédito Macro (física o MODO QR con Apple Pay/Google Pay). Acumulable con otras promos de MODO solo si el pago es con MODO QR. Cuotas de 2 a 6 sin interés.",
+   "cuotas_sin_interes": 6,
+   "dias": [],
+   "emisores": [
+    "macro"
+   ],
+   "porcentaje": null,
+   "redes": [],
+   "rubro": "otros",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Neumáticos Rio con Macro - 6 cuotas sin interés",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-01",
+   "vigencia_hasta": "2027-01-31",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "7816c78c7eafae86"
+ },
+ "modo:2612-macro-niko-20off-12csi": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Niko",
+   "compra_minima": null,
+   "condiciones": "20% de descuento pagando con tarjeta de crédito de Macro, de forma presencial (tarjeta física, MODO QR o NFC). Sin tope. Acumulable con otras promos MODO si el pago es con QR y/o NFC. El reintegro se ve en el resumen.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [
+    "macro"
+   ],
+   "porcentaje": 20,
+   "redes": null,
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Niko con Macro",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-18",
+   "vigencia_hasta": "2026-12-23",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "20b130c40e32a971"
+ },
+ "modo:2612-macro-niko-25off-12csi": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Niko",
+   "compra_minima": null,
+   "condiciones": "25% de reintegro y hasta 12 cuotas sin interés pagando con tarjeta de crédito de Macro en Niko. Sin tope. Se ve en el resumen de la tarjeta. Acumulable con promos vigentes de MODO si el pago es con QR y/o MODO NFC.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [
+    "macro"
+   ],
+   "porcentaje": 25,
+   "redes": null,
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Niko con Macro",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-18",
+   "vigencia_hasta": "2026-12-23",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "24d8fd63fa90dc24"
+ },
+ "modo:2612-macro-niko-30off-12csi": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Niko",
+   "compra_minima": null,
+   "condiciones": "Pagos con tarjeta de crédito de Macro (física, MODO QR o NFC). El reintegro se ve en el resumen de la tarjeta. Acumulable con otras promos de MODO si el pago es con QR y/o NFC.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [
+    "macro"
+   ],
+   "porcentaje": 30,
+   "redes": null,
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Niko con Macro 30% y hasta 12 cuotas",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-18",
+   "vigencia_hasta": "2026-12-23",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "aeb6f9279d7f3eaa"
+ },
+ "modo:2612-macro-nix-6csi": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Nix",
+   "compra_minima": null,
+   "condiciones": "Pagando con tarjeta de crédito (física o MODO QR con Apple Pay/Google Pay). Acumulable con otras promos vigentes de MODO si el pago es con MODO QR.",
+   "cuotas_sin_interes": 6,
+   "dias": [],
+   "emisores": [
+    "macro"
+   ],
+   "porcentaje": null,
+   "redes": null,
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Nix con Macro: hasta 6 cuotas sin interés",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-01",
+   "vigencia_hasta": "2027-01-31",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "a66c6dd30364b8a0"
+ },
+ "modo:2612-macro-nuestrascostumbressrl-20off-12csi": {
+  "campos": {
+   "acumulable": null,
+   "canales": [],
+   "comercio": null,
+   "compra_minima": null,
+   "condiciones": null,
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": null,
+   "redes": null,
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": null,
+   "tipo": null,
+   "tipos_tarjeta": [],
+   "titulo": null,
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "daf49ac07cbdc93a"
+ },
+ "modo:2612-macro-nuestrascostumbressrl-25off-12csi": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "NUESTRAS COSTUMBRES SRL",
+   "compra_minima": null,
+   "condiciones": "Pagar con tarjeta de crédito (física, MODO QR o NFC). El reintegro se ve en el resumen de la tarjeta. Acumulable con otras promos vigentes de MODO si el pago es con QR y/o MODO NFC.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 25,
+   "redes": [],
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "25% y hasta 12 cuotas",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-18",
+   "vigencia_hasta": "2026-12-23",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "2d2b54a5a38837b7"
+ },
+ "modo:2612-macro-nuestrascostumbressrl-30off-12csi": {
+  "campos": {
+   "acumulable": null,
+   "canales": [],
+   "comercio": null,
+   "compra_minima": null,
+   "condiciones": null,
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": null,
+   "redes": [],
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": null,
+   "tipo": null,
+   "tipos_tarjeta": [],
+   "titulo": null,
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "daf49ac07cbdc93a"
+ },
+ "modo:2612-macro-nuevocentrofiestas-10off-12csi": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Nuevocentro Fiestas",
+   "compra_minima": null,
+   "condiciones": "Pago con tarjeta de crédito (física, MODO QR o NFC). El reintegro se ve en el resumen de la tarjeta. Acumulable con otras promos MODO si se paga con QR y/o NFC.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [
+    "macro"
+   ],
+   "porcentaje": 10,
+   "redes": null,
+   "rubro": "otros",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Nuevocentro Fiestas con Macro",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-18",
+   "vigencia_hasta": "2026-12-23",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "e3ba082e6a00ff74"
+ },
+ "modo:2612-macro-nuevocentrofiestas-20off-12csi": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Nuevocentro Fiestas",
+   "compra_minima": null,
+   "condiciones": "20% de descuento y hasta 12 cuotas sin interés (1,2,3,4,5,6,8,9,10 y 12) pagando con tarjeta de crédito (física, MODO QR o NFC). Reintegro en el resumen. Acumulable con otras promos de MODO si el pago es con QR y/o NFC.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [
+    "macro"
+   ],
+   "porcentaje": 20,
+   "redes": null,
+   "rubro": "otros",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Nuevocentro Fiestas con Macro",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-18",
+   "vigencia_hasta": "2026-12-23",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "c3ce4fa1af1c8509"
+ },
+ "modo:2612-macro-nuevocentrofiestas-25off-12csi": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Nuevocentro Fiestas",
+   "compra_minima": null,
+   "condiciones": "Pagando con tarjeta de crédito (física, MODO QR o NFC). El reintegro se ve en el resumen de la tarjeta. Acumulable con otras promos de MODO si el pago es con QR y/o NFC.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [
+    "macro"
+   ],
+   "porcentaje": 25,
+   "redes": null,
+   "rubro": "otros",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Nuevocentro Fiestas con Macro",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-18",
+   "vigencia_hasta": "2026-12-23",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "cb4d02e7b4c659b6"
+ },
+ "modo:2612-macro-nuevocentrofiestas-30off-12csi": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Nuevocentro Fiestas",
+   "compra_minima": null,
+   "condiciones": "Pago con tarjeta de crédito (física, MODO QR o NFC). El reintegro se ve en el resumen de la tarjeta. Acumulable con otras promos de MODO si el pago es con QR y/o NFC.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [
+    "macro"
+   ],
+   "porcentaje": 30,
+   "redes": null,
+   "rubro": "otros",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Nuevocentro Fiestas con Macro",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-18",
+   "vigencia_hasta": "2026-12-23",
+   "zonas": null
+  },
+  "fecha": "2026-12-16",
+  "hash": "cf078384a58cf7de"
+ },
+ "modo:2612-macro-numa-20off-12csi": {
+  "campos": {
+   "acumulable": null,
+   "canales": [],
+   "comercio": null,
+   "compra_minima": null,
+   "condiciones": "Promoción no disponible.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": null,
+   "redes": [],
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": null,
+   "tipo": null,
+   "tipos_tarjeta": [],
+   "titulo": null,
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "daf49ac07cbdc93a"
+ },
+ "modo:2612-macro-numa-25off-12csi": {
+  "campos": {
+   "acumulable": null,
+   "canales": [],
+   "comercio": null,
+   "compra_minima": null,
+   "condiciones": null,
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": null,
+   "redes": [],
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": null,
+   "tipo": null,
+   "tipos_tarjeta": [],
+   "titulo": null,
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "daf49ac07cbdc93a"
+ },
+ "modo:2612-macro-numa-30off-12csi": {
+  "campos": {
+   "acumulable": null,
+   "canales": [],
+   "comercio": null,
+   "compra_minima": null,
+   "condiciones": "Promoción no disponible.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": null,
+   "redes": [],
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": null,
+   "tipo": null,
+   "tipos_tarjeta": [],
+   "titulo": null,
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "daf49ac07cbdc93a"
+ },
+ "modo:2612-macro-numae-20off-12csi": {
+  "campos": {
+   "acumulable": null,
+   "canales": [],
+   "comercio": null,
+   "compra_minima": null,
+   "condiciones": "Promoción no disponible.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": null,
+   "redes": [],
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": null,
+   "tipo": null,
+   "tipos_tarjeta": [],
+   "titulo": null,
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "daf49ac07cbdc93a"
+ },
+ "modo:2612-macro-numae-25off-12csi": {
+  "campos": {
+   "acumulable": null,
+   "canales": [],
+   "comercio": null,
+   "compra_minima": null,
+   "condiciones": null,
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": null,
+   "redes": null,
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": null,
+   "tipo": null,
+   "tipos_tarjeta": [],
+   "titulo": null,
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "daf49ac07cbdc93a"
+ },
+ "modo:2612-macro-numae-30off-12csi": {
+  "campos": {
+   "acumulable": null,
+   "canales": [],
+   "comercio": null,
+   "compra_minima": null,
+   "condiciones": "Promoción no disponible. El texto es la página general de MODO y no incluye condiciones de la promo.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": null,
+   "redes": [],
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": null,
+   "tipo": null,
+   "tipos_tarjeta": [],
+   "titulo": null,
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "daf49ac07cbdc93a"
+ },
+ "modo:2612-macro-nunurijugueteriadidacti-20off-12csi": {
+  "campos": {
+   "acumulable": null,
+   "canales": [],
+   "comercio": null,
+   "compra_minima": null,
+   "condiciones": "Promoción no disponible. El texto no incluye condiciones de la promo.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": null,
+   "redes": [],
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": null,
+   "tipo": null,
+   "tipos_tarjeta": [],
+   "titulo": null,
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "daf49ac07cbdc93a"
+ },
+ "modo:2612-macro-nunurijugueteriadidacti-25off-12csi": {
+  "campos": {
+   "acumulable": null,
+   "canales": [],
+   "comercio": null,
+   "compra_minima": null,
+   "condiciones": "Promoción no disponible.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": null,
+   "redes": [],
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": null,
+   "tipo": null,
+   "tipos_tarjeta": [],
+   "titulo": null,
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "daf49ac07cbdc93a"
+ },
+ "modo:2612-macro-nunurijugueteriadidacti-30off-12csi": {
+  "campos": {
+   "acumulable": null,
+   "canales": [],
+   "comercio": null,
+   "compra_minima": null,
+   "condiciones": null,
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": null,
+   "redes": [],
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": null,
+   "tipo": null,
+   "tipos_tarjeta": [],
+   "titulo": null,
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "daf49ac07cbdc93a"
+ },
+ "modo:2612-macro-nymphelencerianavidad-20off-12csi": {
+  "campos": {
+   "acumulable": null,
+   "canales": [],
+   "comercio": null,
+   "compra_minima": null,
+   "condiciones": "Promoción no disponible.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": null,
+   "redes": null,
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": null,
+   "tipo": null,
+   "tipos_tarjeta": [],
+   "titulo": null,
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "daf49ac07cbdc93a"
+ },
+ "modo:2612-macro-nymphelencerianavidad-25off-12csi": {
+  "campos": {
+   "acumulable": null,
+   "canales": [],
+   "comercio": null,
+   "compra_minima": null,
+   "condiciones": "Promoción no disponible. Podés explorar las promos activas que tenemos para vos.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": null,
+   "redes": null,
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": null,
+   "tipo": null,
+   "tipos_tarjeta": [],
+   "titulo": null,
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "daf49ac07cbdc93a"
+ },
+ "modo:2612-macro-nymphelencerianavidad-30off-12csi": {
+  "campos": {
+   "acumulable": null,
+   "canales": [],
+   "comercio": null,
+   "compra_minima": null,
+   "condiciones": "Promoción no disponible. La página indica que podés explorar las promos activas.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": null,
+   "redes": [],
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": null,
+   "tipo": null,
+   "tipos_tarjeta": [],
+   "titulo": null,
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "daf49ac07cbdc93a"
+ },
+ "modo:2612-macro-odontodiezcampos-12csi": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Odonto Diez Campos",
+   "compra_minima": null,
+   "condiciones": "Pagando con tarjeta de crédito Macro (física o MODO QR, Apple Pay/Google Pay). 9 y 12 cuotas sin interés. Acumulable con otras promos de MODO si el pago es con MODO QR.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [
+    "macro"
+   ],
+   "porcentaje": null,
+   "redes": null,
+   "rubro": "salud_belleza",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Odonto Diez Campos con Macro",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-10",
+   "vigencia_hasta": "2027-02-10",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "0d3fa10679349508"
+ },
+ "modo:2612-macro-odontodiezcampos-6csi": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Odonto Diez Campos",
+   "compra_minima": null,
+   "condiciones": "2 a 6 cuotas sin interés con tarjeta de crédito, presencial, todos los días. Pago con tarjeta física o MODO QR (Apple Pay/Google Pay). Acumulable con otras promos MODO si se paga con MODO QR.",
+   "cuotas_sin_interes": 6,
+   "dias": [],
+   "emisores": [
+    "macro"
+   ],
+   "porcentaje": null,
+   "redes": null,
+   "rubro": "salud_belleza",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Odonto Diez Campos con Macro",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-10",
+   "vigencia_hasta": "2027-02-10",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "102af0e239b6852c"
+ },
+ "modo:2612-macro-offsidedeportes-20off-12csi": {
+  "campos": {
+   "acumulable": null,
+   "canales": [],
+   "comercio": null,
+   "compra_minima": null,
+   "condiciones": null,
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": null,
+   "redes": null,
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": null,
+   "tipo": null,
+   "tipos_tarjeta": [],
+   "titulo": null,
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "daf49ac07cbdc93a"
+ },
+ "modo:2612-macro-offsidedeportes-25off-12csi": {
+  "campos": {
+   "acumulable": null,
+   "canales": [],
+   "comercio": null,
+   "compra_minima": null,
+   "condiciones": null,
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": null,
+   "redes": null,
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": null,
+   "tipo": null,
+   "tipos_tarjeta": [],
+   "titulo": null,
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "daf49ac07cbdc93a"
+ },
+ "modo:2612-macro-offsidedeportes-30off-12csi": {
+  "campos": {
+   "acumulable": null,
+   "canales": [],
+   "comercio": null,
+   "compra_minima": null,
+   "condiciones": "Promoción no disponible.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": null,
+   "redes": [],
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": null,
+   "tipo": null,
+   "tipos_tarjeta": [],
+   "titulo": null,
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "daf49ac07cbdc93a"
+ },
+ "modo:2612-macro-online-cetrogar-12csi": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "CETROGAR",
+   "compra_minima": null,
+   "condiciones": "Pagando con tarjeta de crédito (física, MODO QR o NFC). Acumulable con otras promos de MODO solo si el pago es con QR y/o MODO NFC.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": null,
+   "redes": [],
+   "rubro": "electro",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Hasta 12 cuotas sin interés",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-04",
+   "vigencia_hasta": "2027-02-28",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "4ea1a6e83920473c"
+ },
+ "modo:2612-macro-online-presencial-aerolineasargentinas-9csi-51514d10": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Aerolíneas Argentinas",
+   "compra_minima": null,
+   "condiciones": "3, 6 y 9 cuotas sin interés. Pago con tarjeta de crédito (física, MODO QR o NFC). Acumulable con otras promos de MODO si el pago es con QR y/o NFC.",
+   "cuotas_sin_interes": 9,
+   "dias": [],
+   "emisores": [
+    "macro"
+   ],
+   "porcentaje": null,
+   "redes": null,
+   "rubro": "turismo",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Hasta 9 cuotas sin interés",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-07",
+   "vigencia_hasta": "2026-12-11",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "a84bb8f54f3a6300"
+ },
+ "modo:2612-macro-online-presencial-barugel-9csi": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "BARUGEL",
+   "compra_minima": null,
+   "condiciones": "Cuotas 2, 3, 4, 5, 6, 8 y 9 sin interés con tarjeta de crédito. Pago con tarjeta física, MODO QR o NFC. Acumulable con otras promos de MODO si el pago es con QR y/o MODO NFC.",
+   "cuotas_sin_interes": 9,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": null,
+   "redes": null,
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Hasta 9 cuotas sin int...",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-04",
+   "vigencia_hasta": "2027-02-28",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "2ec1e42760db476f"
+ },
+ "modo:2612-macro-online-presencial-bringerihogar-18csi-4108ff45": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "BRINGERI HOGAR",
+   "compra_minima": null,
+   "condiciones": "Promo de 15 y 18 cuotas sin interés con tarjeta de crédito, pagando con tarjeta física, MODO QR o MODO NFC. Acumulable con otras promos de MODO solo si el pago es con QR y/o NFC.",
+   "cuotas_sin_interes": 18,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": null,
+   "redes": null,
+   "rubro": "hogar",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "BRINGERI HOGAR - 15 y 18 cuotas sin interés",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-15",
+   "vigencia_hasta": "2026-12-23",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "1dd3c5f5f2f49586"
+ },
+ "modo:2612-macro-online-presencial-coppel-18csi": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "COPPEL",
+   "compra_minima": null,
+   "condiciones": "Pagar con tarjeta de crédito (física, MODO QR o MODO NFC). Acumulable con otras promos vigentes de MODO si el pago es con QR y/o NFC.",
+   "cuotas_sin_interes": 18,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": null,
+   "redes": null,
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Hasta 18 cuotas sin interés",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-15",
+   "vigencia_hasta": "2026-12-23",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "c298eb68cc7699a1"
+ },
+ "modo:2612-macro-online-presencial-coto-12csi": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "COTO",
+   "compra_minima": null,
+   "condiciones": "Cuotas sin interés (2, 3, 4, 5, 6, 8, 9, 10 y 12) con tarjeta de crédito, con tarjeta física, MODO QR o MODO NFC. Acumulable con promos MODO si el pago es con QR y/o NFC.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [
+    "macro"
+   ],
+   "porcentaje": null,
+   "redes": null,
+   "rubro": "supermercados",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Hasta 12 cuotas sin interés",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-09",
+   "vigencia_hasta": "2027-01-10",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "9c35d65ccb0bd1f9"
+ },
+ "modo:2612-macro-online-presencial-deckar-12csi-331d696f": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "DECKAR",
+   "compra_minima": null,
+   "condiciones": "Cuotas 2, 3, 4, 5, 6, 8, 9, 10 y 12 sin interés. Pago con tarjeta de crédito (física, MODO QR o NFC). Acumulable con otras promos MODO si el pago es con QR y/o MODO NFC.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": null,
+   "redes": [],
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Hasta 12 cuotas sin interés",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-10",
+   "vigencia_hasta": "2027-02-28",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "95a521a460d25670"
+ },
+ "modo:2612-macro-online-presencial-dma-12csi-18e2bbfb": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "DMA",
+   "compra_minima": null,
+   "condiciones": "Pago con tarjeta de crédito (física, MODO QR o MODO NFC). Acumulable con otras promos vigentes de MODO si el pago es con QR y/o MODO NFC.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": null,
+   "redes": null,
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "DMA - Hasta 12 cuotas sin interés",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-15",
+   "vigencia_hasta": "2027-02-28",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "0657419c7693541e"
+ },
+ "modo:2612-macro-online-presencial-ferbi-15csi": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "FERBI",
+   "compra_minima": null,
+   "condiciones": "Pagando con tarjeta de crédito con cualquier método (física, MODO QR o MODO NFC/Apple Pay/Google Pay). Acumulable con otras promos vigentes de MODO si el pago es con QR y/o NFC.",
+   "cuotas_sin_interes": 15,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": null,
+   "redes": [],
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "FERBI 15 cuotas sin interés",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-15",
+   "vigencia_hasta": "2026-12-23",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "1eb249c96afd95a0"
+ },
+ "modo:2612-macro-online-presencial-instore-nfc-physical-card-10off-12csi-5ae28b4a": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "WOOPY",
+   "compra_minima": null,
+   "condiciones": "Pagar con tarjeta de crédito (física, MODO QR o NFC: Apple Pay, Google Pay, MODO NFC). Reintegro reflejado en el resumen. Acumulable con otras promos de MODO si el pago es con QR y/o MODO NFC.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 10,
+   "redes": null,
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "10% y hasta 12 cuotas",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-18",
+   "vigencia_hasta": "2026-12-23",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "58783ed91dad9bbf"
+ },
+ "modo:2612-macro-online-presencial-instore-nfc-physical-card-10off-12csi-6834ceb5": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "FARMASHOP",
+   "compra_minima": null,
+   "condiciones": "Pagando con tarjeta de crédito (física, MODO QR o NFC). El reintegro se ve en el resumen de la tarjeta. Acumulable con otras promos MODO si el pago es con QR y/o NFC.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 10,
+   "redes": null,
+   "rubro": "farmacias",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "10% y hasta 12 cuotas",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-18",
+   "vigencia_hasta": "2026-12-23",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "d35ea4a481ba1ed5"
+ },
+ "modo:2612-macro-online-presencial-instore-nfc-physical-card-10off-12csi-6e47e742": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "SBS LIBRERIAS",
+   "compra_minima": null,
+   "condiciones": "10% de reintegro pagando con tarjeta de crédito (física, MODO QR o NFC). Sin tope. Cuotas sin interés: 1 a 6, 8, 9, 10 y 12. Reintegro en el resumen de la tarjeta. Acumulable con otras promos de MODO si el pago es con QR y/o NFC.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 10,
+   "redes": null,
+   "rubro": "jugueterias_librerias",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "10% y hasta 12 cuotas",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-18",
+   "vigencia_hasta": "2026-12-23",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "e561b15d10561456"
+ },
+ "modo:2612-patagonia-almundo-6csi": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Almundo",
+   "compra_minima": null,
+   "condiciones": "Hasta 6 cuotas sin interés (3 y 6 cuotas sin interés). Modalidad online. Solo tarjetas de crédito. Todos los días.",
+   "cuotas_sin_interes": 6,
+   "dias": [],
+   "emisores": [
+    "patagonia"
+   ],
+   "porcentaje": null,
+   "redes": [],
+   "rubro": "turismo",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Almundo Con Patagonia",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-14",
+   "vigencia_hasta": "2026-12-31",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "5f706fa23e06a24d"
  },
  "modo:2612-santander-dave-matthews-band-online-9csi": {
   "campos": {
@@ -42431,6 +45906,43 @@
   },
   "fecha": "2026-12-15",
   "hash": "20386bd52c1dcd68"
+ },
+ "modo:2612-supervielle-todoslospagos-navidad-12csi": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": "Pagando con tarjetas de crédito Visa/Mastercard de Supervielle a través de MODO. Cuotas sin interés en 2, 3, 4, 5, 6, 8, 9, 10 y 12 cuotas. Aplica todos los días.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [
+    "supervielle"
+   ],
+   "porcentaje": null,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Navidad con Supervielle",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-15",
+   "vigencia_hasta": "2026-12-25",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "69b2b9f534d1e8d5"
  },
  "modo:2701-macro-farmaciasdelplata-20off": {
   "campos": {
@@ -45596,6 +49108,42 @@
   "fecha": "2026-12-14",
   "hash": "2104cdfe19a89016"
  },
+ "modo:30-shoppings-navidad-bna-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": "Pagá con tarjetas de crédito Visa o Mastercard del Banco Nación a través de MODO en tiendas físicas adheridas. El reintegro se acredita en el resumen de la tarjeta. Tope de $35.000 por pago.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [
+    "nacion"
+   ],
+   "porcentaje": 30,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Navidad con BNA - 30% y 12 cuotas sin interés",
+   "tope_monto": 35000,
+   "tope_periodo": "compra",
+   "vigencia_desde": "2026-12-18",
+   "vigencia_hasta": "2026-12-24",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "58490abb3dbd486e"
+ },
  "modo:30-supercadenadar-credicoop-oct26": {
   "campos": {
    "acumulable": null,
@@ -48356,6 +51904,75 @@
   },
   "fecha": "2026-12-14",
   "hash": "19ce9087e7692e0d"
+ },
+ "modo:30off-6csi-bbva-navidad-equus-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": "30% con 1 a 6 cuotas sin interés. Tope de reintegro $75.000 por usuario por promo. Presencial y online. Vigencia 17/12/26 al 19/12/26.",
+   "cuotas_sin_interes": 6,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 30,
+   "redes": [],
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "30% y hasta 6 cuotas s...",
+   "tope_monto": 75000,
+   "tope_periodo": "vigencia",
+   "vigencia_desde": "2026-12-17",
+   "vigencia_hasta": "2026-12-19",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "5356b108c6da0715"
+ },
+ "modo:30off-6csi-bbva-navidad-levis-bimbaylola-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Levi's y Bimba & Lola",
+   "compra_minima": null,
+   "condiciones": "Pagando con tarjetas de crédito Visa y/o Mastercard del Banco BBVA a través de MODO, en tiendas presenciales y online adheridas. El reintegro se acredita en la cuenta BBVA. Tope de $75.000 por usuario por promo.",
+   "cuotas_sin_interes": 6,
+   "dias": [],
+   "emisores": [
+    "bbva"
+   ],
+   "porcentaje": 30,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": "indumentaria",
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Navidad en Levi's y Bimba & Lola",
+   "tope_monto": 75000,
+   "tope_periodo": "vigencia",
+   "vigencia_desde": "2026-12-17",
+   "vigencia_hasta": "2026-12-19",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "f8ebada64a39e80e"
  },
  "modo:30off-6csi-bbva-paruolo-dic26": {
   "campos": {
@@ -51309,6 +54926,43 @@
   "fecha": "2026-12-14",
   "hash": "cbb2db99278adc0f"
  },
+ "modo:40-icbcmall-nochemall2-navidad-icbc-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "ICBC Mall",
+   "compra_minima": null,
+   "condiciones": "Compras online en tiendas adheridas (mall.icbc.com.ar) pagando con MODO con tarjetas de crédito Visa/Mastercard o débito Visa del ICBC. Reintegro acreditado en cuenta ICBC dentro de 30 días.",
+   "cuotas_sin_interes": 3,
+   "dias": [],
+   "emisores": [
+    "icbc"
+   ],
+   "porcentaje": 40,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": "otros",
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "ICBC Mall con ICBC 40% y 3 cuotas sin int...",
+   "tope_monto": 40000,
+   "tope_periodo": "compra",
+   "vigencia_desde": "2026-12-15",
+   "vigencia_hasta": "2026-12-15",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "4af362b638e550d8"
+ },
  "modo:40-noche-mall-icbc-octubre-26": {
   "campos": {
    "acumulable": null,
@@ -52974,6 +56628,11 @@
   "fecha": "2026-12-05",
   "hash": "3beb92544936ed4c"
  },
+ "modo:6csi-al-mundo-galicia-dic26": {
+  "campos": {},
+  "fecha": "2026-12-16",
+  "hash": "c0eb1c5718a5d7ff"
+ },
  "modo:6csi-attaque-77-preventa1-bbva-dic26": {
   "campos": {
    "acumulable": null,
@@ -54147,6 +57806,42 @@
   "fecha": "2026-12-09",
   "hash": "389c32fefd043a3a"
  },
+ "modo:9-comerciosadheridos-credicoop-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": "Compra con tarjetas de crédito Visa y/o Cabal Credicoop a través de MODO en tiendas online adheridas. 1, 3, 6 y 9 cuotas sin interés.",
+   "cuotas_sin_interes": 9,
+   "dias": [],
+   "emisores": [
+    "credicoop"
+   ],
+   "porcentaje": null,
+   "redes": [
+    "visa",
+    "cabal"
+   ],
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Comercios adheridos con Credicoop",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-16",
+   "vigencia_hasta": "2026-12-18",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "76f464297ad1843a"
+ },
  "modo:9-disney-celebra-bna-oct26": {
   "campos": {
    "acumulable": null,
@@ -54767,6 +58462,41 @@
   },
   "fecha": "2026-12-06",
   "hash": "daf49ac07cbdc93a"
+ },
+ "modo:9csi-mishka-santander-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Mishka",
+   "compra_minima": null,
+   "condiciones": "Compras online en mishka.com.ar con tarjetas de crédito American Express del Banco Santander, a través de MODO. Cuotas sin interés: 1, 2, 3, 4, 5, 6, 8 y 9.",
+   "cuotas_sin_interes": 9,
+   "dias": [],
+   "emisores": [
+    "santander"
+   ],
+   "porcentaje": null,
+   "redes": [
+    "amex"
+   ],
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Mishka con Santander - 9 cuotas sin interés",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-16",
+   "vigencia_hasta": "2026-12-17",
+   "zonas": []
+  },
+  "fecha": "2026-12-16",
+  "hash": "2964cf4005ec393e"
  },
  "modo:9csi-multipoint-santander-cyber-nov26": {
   "campos": {
@@ -56046,7 +59776,7 @@
     "Santiago del Estero"
    ]
   },
-  "fecha": "2026-12-12",
+  "fecha": "2026-12-16",
   "hash": "f10290c6298b9920"
  },
  "modo:plataforma10-bna-nov26": {

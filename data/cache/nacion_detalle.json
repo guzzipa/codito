@@ -1,33 +1,66 @@
 {
- "nacion:shell-20pcdescuento-d-nacion": {
+ "nacion:rodo-p18ccuotas-d-nacion": {
   "campos": {
    "acumulable": null,
    "canales": [
-    "presencial"
+    "presencial",
+    "online"
    ],
-   "comercio": "Shell",
+   "comercio": "RODO",
    "compra_minima": null,
-   "condiciones": "Tope $10.000 por mes por cliente. Promo presencial. Ver bases y condiciones para más detalles.",
-   "cuotas_sin_interes": null,
-   "dias": [
-    4
-   ],
+   "condiciones": "Válido con tarjeta de crédito. Presencial y online. TNA, TEA y CFTEA 0,00%. Comercios adheridos; ver bases y condiciones.",
+   "cuotas_sin_interes": 18,
+   "dias": [],
    "emisores": [],
-   "porcentaje": 20,
-   "redes": null,
-   "rubro": "combustible",
+   "porcentaje": null,
+   "redes": [],
+   "rubro": null,
    "segmentos": [],
-   "sin_tope": false,
-   "tipo": "descuento",
-   "tipos_tarjeta": [],
-   "titulo": "Shell -20% en un pago",
-   "tope_monto": 10000,
-   "tope_periodo": "mes",
+   "sin_tope": null,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Hasta 18 cuotas sin interés",
+   "tope_monto": null,
+   "tope_periodo": null,
    "vigencia_desde": "2026-09-01",
-   "vigencia_hasta": "2027-01-31",
+   "vigencia_hasta": "2026-12-31",
    "zonas": []
   },
-  "fecha": "2026-12-16",
-  "hash": "89a3fcb02b60370d"
+  "fecha": "2026-12-17",
+  "hash": "d6866731c09c9687"
+ },
+ "nacion:zara-p3ccuotas-d-nacion": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "ZARA",
+   "compra_minima": null,
+   "condiciones": "3 cuotas sin interés con tarjeta de crédito en ZARA, presencial y online. Todos los días. TNA, TEA y CFTEA 0,00%.",
+   "cuotas_sin_interes": 3,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": null,
+   "redes": [],
+   "rubro": "indumentaria",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "3 cuotas sin interés",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-10-06",
+   "vigencia_hasta": "2026-12-31",
+   "zonas": []
+  },
+  "fecha": "2026-12-17",
+  "hash": "d49674c3d1de8a12"
  }
 }

@@ -4,7 +4,7 @@
   "fecha": "2026-12-16",
   "hash": "e6d62e7a46917376"
  },
- "cuentadni:marcas-destacadas-comercios-adheridos-de-cada-marc-30pcreintegro-d-cuentadni": {
+ "cuentadni:comercios-adheridos-30pcreintegro-d-cuentadni": {
   "campos": {
    "acumulable": false,
    "canales": [
@@ -13,7 +13,7 @@
    ],
    "comercio": "Comercios adheridos",
    "compra_minima": null,
-   "condiciones": "Pagando con Cuenta DNI (QR, link de pago, Clave DNI en POSNET/PayWay, débito en cuenta) en comercios adheridos. Tope de reintegro $15.000 por mes, por CUIT y persona. Solo consumo familiar. No acumulable.",
+   "condiciones": "Válido con Cuenta DNI (Pagar QR, link de pago, Clave DNI en POSNET/PayWay) en comercios adheridos. Tope unificado $15.000 por mes, por CUIT y persona. Solo consumo familiar. No acumulable.",
    "cuotas_sin_interes": null,
    "dias": [],
    "emisores": [
@@ -25,15 +25,15 @@
    "segmentos": [],
    "sin_tope": false,
    "tipo": "reintegro",
-   "tipos_tarjeta": null,
-   "titulo": "Especial de temporada: 30% de ahorro todos los días (diciembre 2026)",
+   "tipos_tarjeta": [],
+   "titulo": "30% de ahorro todos los días con Cuenta DNI (diciembre 2026)",
    "tope_monto": 15000,
    "tope_periodo": "mes",
    "vigencia_desde": "2026-12-01",
    "vigencia_hasta": "2026-12-31",
    "zonas": []
   },
-  "fecha": "2026-12-16",
+  "fecha": "2026-12-17",
   "hash": "14af5229e48c241b"
  }
 }

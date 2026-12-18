@@ -2530,6 +2530,247 @@
   "fecha": "2026-12-05",
   "hash": "6d5e974885ee6b1b"
  },
+ "modo:10off-12csi-balneario-alaciel-2-macroselecta-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "BALNEARIO ALACIEL",
+   "compra_minima": null,
+   "condiciones": "Pagando con tarjetas de crédito Visa Signature, Mastercard y/o American Express Black Macro a través de MODO. El reintegro se acredita en la cuenta del Banco Macro. Tope de $200.000 por usuario por mes.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [
+    "macro"
+   ],
+   "porcentaje": 10,
+   "redes": [
+    "visa",
+    "mastercard",
+    "amex"
+   ],
+   "rubro": "turismo",
+   "segmentos": [
+    "selecta",
+    "black"
+   ],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "BALNEARIO ALACIEL con Macro Selecta",
+   "tope_monto": 200000,
+   "tope_periodo": "mes",
+   "vigencia_desde": "2026-12-21",
+   "vigencia_hasta": "2027-03-31",
+   "zonas": []
+  },
+  "fecha": "2026-12-18",
+  "hash": "49c44a6e72c27476"
+ },
+ "modo:10off-12csi-balneario-alaciel-3-macroselecta-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "BALNEARIO ALACIEL",
+   "compra_minima": null,
+   "condiciones": "Pagar con tarjetas Visa débito, Visa Signature crédito, Mastercard o Amex Black Macro a través de MODO. Reintegro acreditado en cuenta Banco Macro. Cuotas sin interés de 2 a 12.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [
+    "macro"
+   ],
+   "porcentaje": 10,
+   "redes": [
+    "visa",
+    "mastercard",
+    "amex"
+   ],
+   "rubro": "turismo",
+   "segmentos": [
+    "selecta"
+   ],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "BALNEARIO ALACIEL con Macro Selecta",
+   "tope_monto": 400000,
+   "tope_periodo": "mes",
+   "vigencia_desde": "2026-12-21",
+   "vigencia_hasta": "2027-03-31",
+   "zonas": []
+  },
+  "fecha": "2026-12-18",
+  "hash": "1f00202c6d77dd3d"
+ },
+ "modo:10off-12csi-balneario-alaciel-4-macroselecta-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "BALNEARIO ALACIEL",
+   "compra_minima": null,
+   "condiciones": "Pagar con MODO usando Visa débito/crédito Signature, Mastercard o Amex Black Macro. Cuotas 2,3,4,5,6,8,9,10 y 12 sin interés. Reintegro acreditado en cuenta Banco Macro.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [
+    "macro"
+   ],
+   "porcentaje": 10,
+   "redes": [
+    "visa",
+    "mastercard",
+    "amex"
+   ],
+   "rubro": "turismo",
+   "segmentos": [
+    "selecta",
+    "black"
+   ],
+   "sin_tope": true,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "BALNEARIO ALACIEL con Macro Selecta",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-21",
+   "vigencia_hasta": "2027-03-31",
+   "zonas": []
+  },
+  "fecha": "2026-12-18",
+  "hash": "7aa2078341deb604"
+ },
+ "modo:10off-12csi-balneario-alaciel-macroprivatebankblack-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "BALNEARIO ALACIEL",
+   "compra_minima": null,
+   "condiciones": "Comprá con tarjetas de crédito Visa, Mastercard o American Express, o débito Visa Private Bank Black Macro, a través de MODO. El reintegro se acredita en tu cuenta del Banco Macro.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [
+    "macro"
+   ],
+   "porcentaje": 10,
+   "redes": [
+    "visa",
+    "mastercard",
+    "amex"
+   ],
+   "rubro": "turismo",
+   "segmentos": [
+    "black"
+   ],
+   "sin_tope": true,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "BALNEARIO ALACIEL con Macro",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-21",
+   "vigencia_hasta": "2027-03-31",
+   "zonas": []
+  },
+  "fecha": "2026-12-18",
+  "hash": "d09951346a202df7"
+ },
+ "modo:10off-12csi-balneario-alaciel-macroprivatebankinfinite-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "BALNEARIO ALACIEL",
+   "compra_minima": null,
+   "condiciones": "Compra con tarjetas de crédito Visa, Mastercard o American Express, o débito Visa Private Bank Infinite Macro, a través de MODO. Reintegro acreditado en cuenta del Banco Macro.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [
+    "macro"
+   ],
+   "porcentaje": 10,
+   "redes": [
+    "visa",
+    "mastercard",
+    "amex"
+   ],
+   "rubro": "turismo",
+   "segmentos": [
+    "private bank infinite"
+   ],
+   "sin_tope": true,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "BALNEARIO ALACIEL con Macro",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-21",
+   "vigencia_hasta": "2027-03-31",
+   "zonas": []
+  },
+  "fecha": "2026-12-18",
+  "hash": "1fef369caf8eeb15"
+ },
+ "modo:10off-12csi-balneario-alaciel-macroselecta-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "BALNEARIO ALACIEL",
+   "compra_minima": null,
+   "condiciones": "Compra con tarjetas de crédito Visa Signature, Mastercard y/o American Express Black Macro a través de MODO. Reintegro acreditado en cuenta Banco Macro. Tope por usuario por mes.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [
+    "macro"
+   ],
+   "porcentaje": 10,
+   "redes": [
+    "visa",
+    "mastercard",
+    "amex"
+   ],
+   "rubro": "turismo",
+   "segmentos": [
+    "selecta",
+    "black"
+   ],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "BALNEARIO ALACIEL con Macro Selecta",
+   "tope_monto": 100000,
+   "tope_periodo": "mes",
+   "vigencia_desde": "2026-12-21",
+   "vigencia_hasta": "2027-03-31",
+   "zonas": []
+  },
+  "fecha": "2026-12-18",
+  "hash": "4c7f2807485b73be"
+ },
  "modo:10off-12csi-el-campeon-didactico-macro-dic26": {
   "campos": {
    "acumulable": true,
@@ -3133,6 +3374,41 @@
   "fecha": "2026-12-05",
   "hash": "37d6255037e531c1"
  },
+ "modo:10off-bruder-macro-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "BRUDER",
+   "compra_minima": null,
+   "condiciones": "Pagar con tarjeta de crédito Visa Cartera General de Macro a través de MODO. El reintegro se acredita en la cuenta del Banco Macro. Tope de $10.000 por usuario por mes.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [
+    "macro"
+   ],
+   "porcentaje": 10,
+   "redes": [
+    "visa"
+   ],
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "BRUDER con Macro: 10% de reintegro",
+   "tope_monto": 10000,
+   "tope_periodo": "mes",
+   "vigencia_desde": "2026-12-18",
+   "vigencia_hasta": "2027-03-31",
+   "zonas": []
+  },
+  "fecha": "2026-12-18",
+  "hash": "a86019858c692252"
+ },
  "modo:10off-comerciosadh-adicional-credicoop-oct26-1": {
   "campos": {
    "acumulable": null,
@@ -3626,6 +3902,41 @@
   },
   "fecha": "2026-12-07",
   "hash": "13840fd9336f682e"
+ },
+ "modo:10off-resto-la-vieja-hosteria-macro-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Restó La Vieja Hostería",
+   "compra_minima": null,
+   "condiciones": "Pagando con tarjeta de crédito Visa Cartera General de Macro a través de MODO. El reintegro se acredita en la cuenta del Banco Macro. Tope de $10.000 por usuario por mes.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [
+    "macro"
+   ],
+   "porcentaje": 10,
+   "redes": [
+    "visa"
+   ],
+   "rubro": "gastronomia",
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Restó La Vieja Hostería con Macro",
+   "tope_monto": 10000,
+   "tope_periodo": "mes",
+   "vigencia_desde": "2026-12-18",
+   "vigencia_hasta": "2027-03-31",
+   "zonas": []
+  },
+  "fecha": "2026-12-18",
+  "hash": "6ced36f80a8c935d"
  },
  "modo:10off-somoslosjuguetes-redbc-credicoop-nov26": {
   "campos": {
@@ -8931,7 +9242,7 @@
    "vigencia_hasta": "2026-12-25",
    "zonas": []
   },
-  "fecha": "2026-12-14",
+  "fecha": "2026-12-18",
   "hash": "f5bfc4e11ea5db4e"
  },
  "modo:18-hoteles-bnaviajes-bna-nov26": {
@@ -11674,6 +11985,45 @@
   "fecha": "2026-12-05",
   "hash": "ad3fe82fbefe2641"
  },
+ "modo:20-naturallife-navidad-galicia-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Natural Life",
+   "compra_minima": null,
+   "condiciones": "Pagando a través de MODO con tarjetas de crédito Visa, Mastercard o Amex, o débito Visa, del Banco Galicia. Tope de reintegro $20.000 por usuario por promo. Reintegro acreditado en cuenta Galicia.",
+   "cuotas_sin_interes": 6,
+   "dias": [],
+   "emisores": [
+    "galicia"
+   ],
+   "porcentaje": 20,
+   "redes": [
+    "visa",
+    "mastercard",
+    "amex"
+   ],
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "Natural Life con Galicia",
+   "tope_monto": 20000,
+   "tope_periodo": "vigencia",
+   "vigencia_desde": "2026-12-19",
+   "vigencia_hasta": "2026-12-24",
+   "zonas": []
+  },
+  "fecha": "2026-12-18",
+  "hash": "a5f0c2a093df0c49"
+ },
  "modo:20-patitassuaves-comafi-oct26": {
   "campos": {
    "acumulable": null,
@@ -11741,6 +12091,45 @@
   },
   "fecha": "2026-12-16",
   "hash": "1fc21bdf0088a8fe"
+ },
+ "modo:20-puppis-navidad-galicia-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Puppis",
+   "compra_minima": null,
+   "condiciones": "Compra con tarjetas Visa, Mastercard o Amex crédito, o débito Visa Galicia, a través de MODO. Reintegro acreditado en cuenta Galicia. Tope $20.000 por usuario por promo.",
+   "cuotas_sin_interes": 6,
+   "dias": [],
+   "emisores": [
+    "galicia"
+   ],
+   "porcentaje": 20,
+   "redes": [
+    "visa",
+    "mastercard",
+    "amex"
+   ],
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "Puppis con Galicia",
+   "tope_monto": 20000,
+   "tope_periodo": "vigencia",
+   "vigencia_desde": "2026-12-19",
+   "vigencia_hasta": "2026-12-24",
+   "zonas": []
+  },
+  "fecha": "2026-12-18",
+  "hash": "6ac7c48732eb4c2c"
  },
  "modo:20-regimensimplificado-ciudad-buepp-oct26": {
   "campos": {
@@ -17520,6 +17909,44 @@
   "fecha": "2026-12-12",
   "hash": "57fd392942d9fb94"
  },
+ "modo:20off-antonio-luquin-macro-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Antonio Luquin",
+   "compra_minima": null,
+   "condiciones": "Pagar con tarjetas de crédito Visa, Mastercard o American Express del Banco Macro a través de MODO. El reintegro se acredita en el resumen de la tarjeta. Válido en tiendas físicas y online adheridas.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [
+    "macro"
+   ],
+   "porcentaje": 20,
+   "redes": [
+    "visa",
+    "mastercard",
+    "amex"
+   ],
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Antonio Luquin con Macro",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-18",
+   "vigencia_hasta": "2026-12-23",
+   "zonas": []
+  },
+  "fecha": "2026-12-18",
+  "hash": "371b8a6a5c1ef51b"
+ },
  "modo:20off-arizona-macro-presencial-dic26": {
   "campos": {
    "acumulable": true,
@@ -18566,6 +18993,41 @@
   },
   "fecha": "2026-12-07",
   "hash": "86db06050b6cec3e"
+ },
+ "modo:20off-resto-la-vieja-hosteria-macro-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Restó La Vieja Hostería",
+   "compra_minima": null,
+   "condiciones": "Tope de reintegro $20.000 por usuario por mes. Compra con tarjeta de crédito Visa Platinum Macro a través de MODO. Reintegro acreditado en cuenta Banco Macro. Modalidad presencial.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [
+    "macro"
+   ],
+   "porcentaje": 20,
+   "redes": [
+    "visa"
+   ],
+   "rubro": "gastronomia",
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Restó La Vieja Hostería con Macro",
+   "tope_monto": 20000,
+   "tope_periodo": "mes",
+   "vigencia_desde": "2026-12-18",
+   "vigencia_hasta": "2027-03-31",
+   "zonas": null
+  },
+  "fecha": "2026-12-18",
+  "hash": "ad118adfedd7f262"
  },
  "modo:20off-super-uaa-icbc-oct26": {
   "campos": {
@@ -20284,6 +20746,88 @@
   },
   "fecha": "2026-12-15",
   "hash": "89ddbc95c9e48faf"
+ },
+ "modo:25-naturallife-navidad-galicia-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Natural Life",
+   "compra_minima": null,
+   "condiciones": "Pagando con Visa, Mastercard o Amex crédito, o débito Visa del Banco Galicia, a través de MODO. Exclusivo clientes Eminent. Reintegro acreditado en cuenta Galicia. Tope $25.000 por usuario por promo. Cuotas 1, 2, 3 y 6 sin interés.",
+   "cuotas_sin_interes": 6,
+   "dias": [],
+   "emisores": [
+    "galicia"
+   ],
+   "porcentaje": 25,
+   "redes": [
+    "visa",
+    "mastercard",
+    "amex"
+   ],
+   "rubro": "otros",
+   "segmentos": [
+    "eminent"
+   ],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "Natural Life con Galicia",
+   "tope_monto": 25000,
+   "tope_periodo": "vigencia",
+   "vigencia_desde": "2026-12-19",
+   "vigencia_hasta": "2026-12-24",
+   "zonas": []
+  },
+  "fecha": "2026-12-18",
+  "hash": "42dfc38d8cfc4486"
+ },
+ "modo:25-puppis-navidad-galicia-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Puppis",
+   "compra_minima": null,
+   "condiciones": "Compras con tarjetas de crédito Visa, Mastercard o American Express y débito Visa de Galicia, a través de MODO. Exclusivo clientes Eminent. Tope $25.000 por usuario por promo.",
+   "cuotas_sin_interes": 6,
+   "dias": [],
+   "emisores": [
+    "galicia"
+   ],
+   "porcentaje": 20,
+   "redes": [
+    "visa",
+    "mastercard",
+    "amex"
+   ],
+   "rubro": null,
+   "segmentos": [
+    "eminent"
+   ],
+   "sin_tope": false,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "Puppis con Galicia",
+   "tope_monto": 25000,
+   "tope_periodo": "vigencia",
+   "vigencia_desde": "2026-12-19",
+   "vigencia_hasta": "2026-12-24",
+   "zonas": null
+  },
+  "fecha": "2026-12-18",
+  "hash": "52b4abee52e90e4e"
  },
  "modo:25-supermercadomarianomax-supervielle-nov26": {
   "campos": {
@@ -30766,6 +31310,96 @@
   "fecha": "2026-12-15",
   "hash": "5b371c51187f8e0e"
  },
+ "modo:2612-ciudadbuepp-casa-del-audio-24csi": {
+  "campos": {
+   "acumulable": null,
+   "canales": [],
+   "comercio": null,
+   "compra_minima": null,
+   "condiciones": "Promoción no disponible. El texto no incluye condiciones de la promo.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": null,
+   "redes": [],
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": null,
+   "tipo": null,
+   "tipos_tarjeta": [],
+   "titulo": null,
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-18",
+  "hash": "daf49ac07cbdc93a"
+ },
+ "modo:2612-ciudadbuepp-fravega-navidad-20csi": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Frávega",
+   "compra_minima": null,
+   "condiciones": "Compra con tarjetas de crédito Visa y/o Mastercard del Banco Ciudad, a través de MODO, en tienda online adherida.",
+   "cuotas_sin_interes": 20,
+   "dias": [],
+   "emisores": [
+    "ciudad"
+   ],
+   "porcentaje": null,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": "electro",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Frávega con Banco Ciudad 20 cuotas sin interés",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-19",
+   "vigencia_hasta": "2026-12-21",
+   "zonas": []
+  },
+  "fecha": "2026-12-18",
+  "hash": "f69f2523c2c77904"
+ },
+ "modo:2612-ciudadbuepp-fravega-navidad-24csi": {
+  "campos": {
+   "acumulable": null,
+   "canales": [],
+   "comercio": null,
+   "compra_minima": null,
+   "condiciones": null,
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": null,
+   "redes": [],
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": null,
+   "tipo": null,
+   "tipos_tarjeta": [],
+   "titulo": null,
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-18",
+  "hash": "daf49ac07cbdc93a"
+ },
  "modo:2612-ciudadbuepp-supermercados-100off": {
   "campos": {
    "acumulable": null,
@@ -32773,6 +33407,43 @@
   "fecha": "2026-12-14",
   "hash": "85e53e66853e5c2a"
  },
+ "modo:2612-comafi-pet-joaquina-20off": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Pet Joaquina",
+   "compra_minima": null,
+   "condiciones": "Compras con tarjetas de débito Visa y de crédito Visa o Mastercard del Banco Comafi a través de MODO. El reintegro se acredita en la cuenta del Banco Comafi.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [
+    "comafi"
+   ],
+   "porcentaje": 20,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": "mascotas",
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "Pet Joaquina con Comafi - 20% de reintegro",
+   "tope_monto": 20000,
+   "tope_periodo": "mes",
+   "vigencia_desde": "2026-12-18",
+   "vigencia_hasta": "2026-12-18",
+   "zonas": []
+  },
+  "fecha": "2026-12-18",
+  "hash": "4f0afb6756b60207"
+ },
  "modo:2612-comafi-puertaresto-20off": {
   "campos": {
    "acumulable": null,
@@ -34654,6 +35325,43 @@
   },
   "fecha": "2026-12-06",
   "hash": "ce2b83e1fbff5004"
+ },
+ "modo:2612-icbc-mall-50off-6csi": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "ICBC Mall",
+   "compra_minima": null,
+   "condiciones": "Pagando con MODO tarjetas de crédito Visa/Mastercard o débito Visa emitidas por ICBC. Cuotas sin interés de 2 a 6. Tope de reintegro $25.000 por pago. Reintegro acreditado en cuenta ICBC.",
+   "cuotas_sin_interes": 6,
+   "dias": [],
+   "emisores": [
+    "icbc"
+   ],
+   "porcentaje": 50,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": "otros",
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "ICBC Mall 50% y hasta 6 cuotas s...",
+   "tope_monto": 25000,
+   "tope_periodo": "compra",
+   "vigencia_desde": "2026-12-18",
+   "vigencia_hasta": "2026-12-18",
+   "zonas": []
+  },
+  "fecha": "2026-12-18",
+  "hash": "a737ca151aea7b76"
  },
  "modo:2612-icbc-mallgift-20off-3csi": {
   "campos": {
@@ -37336,6 +38044,195 @@
   "fecha": "2026-12-13",
   "hash": "c230ee736de04798"
  },
+ "modo:2612-macro-campo-nivel2-30off": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "De Mi Campo",
+   "compra_minima": null,
+   "condiciones": "Compra con tarjetas de crédito Visa Signature del Banco Macro Selecta, a través de MODO o NFC. El reintegro se acredita en la cuenta del Banco Macro.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [
+    "macro"
+   ],
+   "porcentaje": 30,
+   "redes": [
+    "visa"
+   ],
+   "rubro": "otros",
+   "segmentos": [
+    "selecta"
+   ],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "30% de reintegro Nivel...",
+   "tope_monto": 60000,
+   "tope_periodo": "mes",
+   "vigencia_desde": "2026-12-18",
+   "vigencia_hasta": "2027-03-31",
+   "zonas": []
+  },
+  "fecha": "2026-12-18",
+  "hash": "fe8f0e852869c451"
+ },
+ "modo:2612-macro-campo-nivel3-30off": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "De Mi Campo",
+   "compra_minima": null,
+   "condiciones": "Compras con tarjetas de débito Visa y crédito Visa Signature del Banco Macro Selecta, vía MODO o NFC. El reintegro se acredita en la cuenta del Banco Macro.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [
+    "macro"
+   ],
+   "porcentaje": 30,
+   "redes": [
+    "visa"
+   ],
+   "rubro": "otros",
+   "segmentos": [
+    "selecta"
+   ],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "debito",
+    "credito"
+   ],
+   "titulo": "De Mi Campo con Macro Selecta - 30% de reintegro",
+   "tope_monto": 120000,
+   "tope_periodo": "mes",
+   "vigencia_desde": "2026-12-18",
+   "vigencia_hasta": "2027-03-31",
+   "zonas": []
+  },
+  "fecha": "2026-12-18",
+  "hash": "056517bec3870678"
+ },
+ "modo:2612-macro-campo-nivel4-30off": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "De Mi Campo",
+   "compra_minima": null,
+   "condiciones": "Compras con tarjetas de débito Visa y crédito Visa Signature del Banco Macro Selecta, vía MODO o NFC. El reintegro se acredita en tu cuenta Macro.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [
+    "macro"
+   ],
+   "porcentaje": 30,
+   "redes": [
+    "visa"
+   ],
+   "rubro": "otros",
+   "segmentos": [
+    "selecta"
+   ],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "debito",
+    "credito"
+   ],
+   "titulo": "De Mi Campo con Macro Selecta",
+   "tope_monto": 180000,
+   "tope_periodo": "mes",
+   "vigencia_desde": "2026-12-18",
+   "vigencia_hasta": "2027-03-31",
+   "zonas": []
+  },
+  "fecha": "2026-12-18",
+  "hash": "433d93f441ed0e00"
+ },
+ "modo:2612-macro-campo-privatebankblack-30off": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "De Mi Campo",
+   "compra_minima": null,
+   "condiciones": "Compras con tarjetas de débito y crédito Visa Macro Private Bank Black, vía MODO o NFC. Reintegro acreditado en cuenta Macro. Tope de $180.000 por usuario por mes.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [
+    "macro"
+   ],
+   "porcentaje": 30,
+   "redes": [
+    "visa"
+   ],
+   "rubro": "otros",
+   "segmentos": [
+    "private bank black"
+   ],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "De Mi Campo Private Bank Black: 30% de reintegro Nivel...",
+   "tope_monto": 180000,
+   "tope_periodo": "mes",
+   "vigencia_desde": "2026-12-18",
+   "vigencia_hasta": "2027-03-31",
+   "zonas": []
+  },
+  "fecha": "2026-12-18",
+  "hash": "1d7537baf3984d28"
+ },
+ "modo:2612-macro-campo-privatebankinfinite-30off": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "De Mi Campo",
+   "compra_minima": null,
+   "condiciones": "Compras con tarjetas Visa de débito y crédito Banco Macro Private Bank Infinite vía MODO o NFC. Reintegro acreditado en cuenta Macro. Tope $240.000 por usuario por mes.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [
+    "macro"
+   ],
+   "porcentaje": 30,
+   "redes": [
+    "visa"
+   ],
+   "rubro": null,
+   "segmentos": [
+    "private bank infinite"
+   ],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "De Mi Campo Private Bank Infinite: 30% de reintegro Nivel...",
+   "tope_monto": 240000,
+   "tope_periodo": "mes",
+   "vigencia_desde": "2026-12-18",
+   "vigencia_hasta": "2027-03-31",
+   "zonas": []
+  },
+  "fecha": "2026-12-18",
+  "hash": "0679c0e4e8c68117"
+ },
  "modo:2612-macro-casadelaudio-24csi": {
   "campos": {
    "acumulable": null,
@@ -38869,6 +39766,78 @@
   },
   "fecha": "2026-12-13",
   "hash": "a574c8c397ee1eff"
+ },
+ "modo:2612-macro-demicampo-10off": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "De Mi Campo",
+   "compra_minima": null,
+   "condiciones": "Tope de reintegro $10.000 por usuario por mes. Aplica con tarjetas de crédito Visa del Banco Macro, pagando con MODO o NFC. El reintegro se acredita en la cuenta del Banco Macro.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [
+    "macro"
+   ],
+   "porcentaje": 10,
+   "redes": [
+    "visa"
+   ],
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "De Mi Campo con Macro",
+   "tope_monto": 10000,
+   "tope_periodo": "mes",
+   "vigencia_desde": "2026-12-18",
+   "vigencia_hasta": "2027-03-31",
+   "zonas": []
+  },
+  "fecha": "2026-12-18",
+  "hash": "7ff929829c2a2505"
+ },
+ "modo:2612-macro-demicampo-20off": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "De Mi Campo",
+   "compra_minima": null,
+   "condiciones": "Comprando con Visa Platinum de Banco Macro, por MODO o NFC. El reintegro se acredita en tu cuenta Macro. Tope de $20.000 por usuario por mes.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [
+    "macro"
+   ],
+   "porcentaje": 20,
+   "redes": [
+    "visa"
+   ],
+   "rubro": null,
+   "segmentos": [
+    "platinum"
+   ],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "De Mi Campo con Macro Platinum",
+   "tope_monto": 20000,
+   "tope_periodo": "mes",
+   "vigencia_desde": "2026-12-18",
+   "vigencia_hasta": "2027-03-31",
+   "zonas": null
+  },
+  "fecha": "2026-12-18",
+  "hash": "ca2ab5e6f80392dd"
  },
  "modo:2612-macro-derfjugueteria-20off-12csi": {
   "campos": {
@@ -42792,6 +43761,78 @@
   },
   "fecha": "2026-12-17",
   "hash": "2494955651aa4b10"
+ },
+ "modo:2612-macro-lasaigues-padel-10off": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Lasaigues Pádel",
+   "compra_minima": null,
+   "condiciones": "Reintegro del 10% con tarjetas de crédito Visa del Banco Macro, pagando con MODO o NFC. Tope de $10.000 por usuario por mes. Se acredita en cuenta del Banco Macro.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [
+    "macro"
+   ],
+   "porcentaje": 10,
+   "redes": [
+    "visa"
+   ],
+   "rubro": "deportes",
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Lasaigues Pádel con Macro",
+   "tope_monto": 10000,
+   "tope_periodo": "mes",
+   "vigencia_desde": "2026-12-18",
+   "vigencia_hasta": "2027-03-31",
+   "zonas": []
+  },
+  "fecha": "2026-12-18",
+  "hash": "f850fc4ef630fb8d"
+ },
+ "modo:2612-macro-lasaigues-padel-20off": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Lasaigues Pádel",
+   "compra_minima": null,
+   "condiciones": "Compras con tarjetas de crédito Visa Platinum del Banco Macro, a través de MODO o NFC. El reintegro se acredita en la cuenta del Banco Macro. Tope de $20.000 por usuario por mes.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [
+    "macro"
+   ],
+   "porcentaje": 20,
+   "redes": [
+    "visa"
+   ],
+   "rubro": "deportes",
+   "segmentos": [
+    "platinum"
+   ],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Lasaigues Pádel con Macro Platinum",
+   "tope_monto": 20000,
+   "tope_periodo": "mes",
+   "vigencia_desde": "2026-12-18",
+   "vigencia_hasta": "2027-03-31",
+   "zonas": []
+  },
+  "fecha": "2026-12-18",
+  "hash": "b618fd0835d5626e"
  },
  "modo:2612-macro-launion-12csi": {
   "campos": {
@@ -49587,6 +50628,1812 @@
   },
   "fecha": "2026-12-17",
   "hash": "6fa9573f64873ddf"
+ },
+ "modo:2612-macro-online-presencial-samsung-15csi": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "SAMSUNG",
+   "compra_minima": null,
+   "condiciones": "Pago con tarjeta de crédito (física, MODO QR o MODO NFC/Apple Pay/Google Pay). Acumulable con otras promos vigentes de MODO si el pago es con QR y/o MODO NFC.",
+   "cuotas_sin_interes": 15,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": null,
+   "redes": null,
+   "rubro": "electro",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "SAMSUNG 15 cuotas sin interés",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-15",
+   "vigencia_hasta": "2026-12-23",
+   "zonas": []
+  },
+  "fecha": "2026-12-18",
+  "hash": "4aa707ccfadd4551"
+ },
+ "modo:2612-macro-online-presencial-smartlife-18csi": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": "15 y 18 cuotas sin interés con tarjeta de crédito, con cualquier método de pago (tarjeta física, MODO QR o NFC). Acumulable con otras promos de MODO si el pago es con QR y/o MODO NFC.",
+   "cuotas_sin_interes": 18,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": null,
+   "redes": null,
+   "rubro": "otros",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "SMARTLIFE",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-15",
+   "vigencia_hasta": "2026-12-23",
+   "zonas": []
+  },
+  "fecha": "2026-12-18",
+  "hash": "61dafbe7887541bc"
+ },
+ "modo:2612-macro-online-presencial-smiles-20off-423fa447": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "SMILES",
+   "compra_minima": null,
+   "condiciones": "Pagando con tarjeta de crédito (física, MODO QR o MODO NFC/Apple Pay/Google Pay). El reintegro se ve en el resumen de la tarjeta. Acumulable con otras promos MODO si el pago es con QR y/o NFC.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 20,
+   "redes": [],
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "SMILES - 20% de reintegro",
+   "tope_monto": 20000,
+   "tope_periodo": "mes",
+   "vigencia_desde": "2026-12-09",
+   "vigencia_hasta": "2026-12-09",
+   "zonas": []
+  },
+  "fecha": "2026-12-18",
+  "hash": "e7fe36f212169a57"
+ },
+ "modo:2612-macro-online-presencial-thermomix-18csi": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "THERMOMIX",
+   "compra_minima": null,
+   "condiciones": "Pagos con tarjeta de crédito (física, MODO QR o MODO NFC/Apple Pay/Google Pay). 15 y 18 cuotas sin interés. Acumulable con otras promos de MODO si el pago es con QR y/o NFC.",
+   "cuotas_sin_interes": 18,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": null,
+   "redes": null,
+   "rubro": "electro",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "THERMOMIX - Hasta 18 cuotas sin interés",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-15",
+   "vigencia_hasta": "2026-12-23",
+   "zonas": []
+  },
+  "fecha": "2026-12-18",
+  "hash": "34567036911e6089"
+ },
+ "modo:2612-macro-online-presencial-tiendapersonal-18csi": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Tienda Personal",
+   "compra_minima": null,
+   "condiciones": "Pagando con tarjeta de crédito (física, MODO QR o MODO NFC). Acumulable con otras promos vigentes de MODO si el pago se realiza con QR y/o MODO NFC.",
+   "cuotas_sin_interes": 18,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": null,
+   "redes": [],
+   "rubro": "electro",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Hasta 18 cuotas sin interés",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-15",
+   "vigencia_hasta": "2026-12-23",
+   "zonas": []
+  },
+  "fecha": "2026-12-18",
+  "hash": "a7c56376601292a6"
+ },
+ "modo:2612-macro-online-presencial-tiendapersonal-24csi": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Tienda Personal",
+   "compra_minima": null,
+   "condiciones": "Pagando con tarjeta de crédito (física, MODO QR o MODO NFC/Apple Pay/Google Pay). Acumulable con otras promos de MODO si el pago es con QR y/o NFC.",
+   "cuotas_sin_interes": 24,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": null,
+   "redes": null,
+   "rubro": "otros",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "TIENDA PERSONAL 24 cuotas sin interés",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-14",
+   "vigencia_hasta": "2027-01-31",
+   "zonas": []
+  },
+  "fecha": "2026-12-18",
+  "hash": "55d4c58dacf57be7"
+ },
+ "modo:2612-macro-online-presencial-vstore-18csi": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "VSTORE",
+   "compra_minima": null,
+   "condiciones": "Pago con tarjeta de crédito con cualquier método (física, MODO QR o NFC). Acumulable con otras promos de MODO solo si el pago es con QR y/o MODO NFC.",
+   "cuotas_sin_interes": 18,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": null,
+   "redes": [],
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "VSTORE - Hasta 18 cuotas sin interés",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-15",
+   "vigencia_hasta": "2026-12-23",
+   "zonas": []
+  },
+  "fecha": "2026-12-18",
+  "hash": "4b6a9d1500833b94"
+ },
+ "modo:2612-macro-online-presencial-xiaomi-18csi": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "XIAOMI",
+   "compra_minima": null,
+   "condiciones": "Pago con tarjeta de crédito (física, MODO QR o NFC: Apple Pay, Google Pay, MODO NFC). Acumulable con otras promos vigentes de MODO si el pago es con QR y/o MODO NFC.",
+   "cuotas_sin_interes": 18,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": null,
+   "redes": null,
+   "rubro": "electro",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Hasta 18 cuotas sin interés",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-15",
+   "vigencia_hasta": "2026-12-23",
+   "zonas": []
+  },
+  "fecha": "2026-12-18",
+  "hash": "cc7b749d47c3295c"
+ },
+ "modo:2612-macro-optica-visionysaludar-20off-12csi": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "OPTICA VISION Y SALUD AR",
+   "compra_minima": null,
+   "condiciones": "Pago con tarjeta de crédito (física, MODO QR o NFC). Reintegro reflejado en el resumen de la tarjeta. Acumulable con otras promos MODO si el pago es con QR y/o NFC.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 20,
+   "redes": [],
+   "rubro": "salud_belleza",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "OPTICA VISION Y SALUD AR - 20% y hasta 12 cuotas",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-18",
+   "vigencia_hasta": "2026-12-23",
+   "zonas": []
+  },
+  "fecha": "2026-12-18",
+  "hash": "6d15590d5ed9e866"
+ },
+ "modo:2612-macro-optica-visionysaludar-25off-12csi": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "OPTICA VISION Y SALUD AR",
+   "compra_minima": null,
+   "condiciones": "Pagá con tarjeta de crédito (física, MODO QR o NFC). El reintegro se ve en el resumen de la tarjeta. Acumulable con otras promos MODO si el pago es con QR y/o NFC.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 25,
+   "redes": null,
+   "rubro": "salud_belleza",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "OPTICA VISION Y SALUD AR 25% y hasta 12 cuotas",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-18",
+   "vigencia_hasta": "2026-12-23",
+   "zonas": []
+  },
+  "fecha": "2026-12-18",
+  "hash": "1b9261d9c6daa1f9"
+ },
+ "modo:2612-macro-optica-visionysaludar-30off-12csi": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "OPTICA VISION Y SALUD AR",
+   "compra_minima": null,
+   "condiciones": "Pago con tarjeta de crédito (física, MODO QR o NFC). El reintegro se ve en el resumen de la tarjeta. Acumulable con otras promos MODO si el pago es con QR y/o NFC.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 30,
+   "redes": [],
+   "rubro": "salud_belleza",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "OPTICA VISION Y SALUD AR - 30% y hasta 12 cuotas",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-18",
+   "vigencia_hasta": "2026-12-23",
+   "zonas": []
+  },
+  "fecha": "2026-12-18",
+  "hash": "6a8ded63aab033a0"
+ },
+ "modo:2612-macro-opticavisionysaludar-20off-12csi": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Óptica Visión y Salud Ar",
+   "compra_minima": null,
+   "condiciones": "Pagos con tarjeta de crédito (física, MODO QR o MODO NFC/Apple Pay/Google Pay). El descuento se refleja en el resumen de la tarjeta. Acumulable con otras promos MODO si el pago es con QR y/o NFC.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [
+    "macro"
+   ],
+   "porcentaje": 20,
+   "redes": null,
+   "rubro": "salud_belleza",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Óptica Visión y Salud Ar con Macro: 20% y hasta 12 cuotas",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-18",
+   "vigencia_hasta": "2026-12-23",
+   "zonas": []
+  },
+  "fecha": "2026-12-18",
+  "hash": "0a5f5cfc1111767d"
+ },
+ "modo:2612-macro-opticavisionysaludar-25off-12csi": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Óptica Visión y Salud Ar",
+   "compra_minima": null,
+   "condiciones": "Pagando con tarjeta de crédito Macro (física, MODO QR o NFC). El reintegro se ve en el resumen de la tarjeta. Acumulable con otras promos de MODO si el pago es con QR y/o MODO NFC.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [
+    "macro"
+   ],
+   "porcentaje": 25,
+   "redes": null,
+   "rubro": "salud_belleza",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Óptica Visión y Salud Ar con Macro - 25% y hasta 12 cuotas",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-18",
+   "vigencia_hasta": "2026-12-23",
+   "zonas": []
+  },
+  "fecha": "2026-12-18",
+  "hash": "da980519a24d9ff6"
+ },
+ "modo:2612-macro-opticavisionysaludar-30off-12csi": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Óptica Visión y Salud Ar",
+   "compra_minima": null,
+   "condiciones": "Pagando con tarjeta de crédito Macro (física, MODO QR o NFC). El reintegro se ve en el resumen de la tarjeta. Acumulable con otras promos de MODO si el pago es con QR y/o NFC.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [
+    "macro"
+   ],
+   "porcentaje": 30,
+   "redes": null,
+   "rubro": "salud_belleza",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Óptica Visión y Salud Ar con Macro - 30% y hasta 12 cuotas",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-18",
+   "vigencia_hasta": "2026-12-23",
+   "zonas": []
+  },
+  "fecha": "2026-12-18",
+  "hash": "b7f7bb3ed56c25ca"
+ },
+ "modo:2612-macro-optometric-20off-12csi": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Optometric",
+   "compra_minima": null,
+   "condiciones": "Pago con tarjeta de crédito Macro con cualquier método (física, MODO QR o NFC). El descuento se refleja en el resumen de la tarjeta. Acumulable con otras promos MODO si el pago es con QR y/o NFC.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [
+    "macro"
+   ],
+   "porcentaje": 20,
+   "redes": null,
+   "rubro": "salud_belleza",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Optometric con Macro: 20% y hasta 12 cuotas",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-18",
+   "vigencia_hasta": "2026-12-23",
+   "zonas": []
+  },
+  "fecha": "2026-12-18",
+  "hash": "cab811b4bea18017"
+ },
+ "modo:2612-macro-optometric-25off-12csi": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Optometric",
+   "compra_minima": null,
+   "condiciones": "Pago con tarjeta de crédito (física, MODO QR o NFC). El descuento se refleja en el resumen de la tarjeta. Acumulable con otras promos de MODO si el pago es con QR y/o NFC.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [
+    "macro"
+   ],
+   "porcentaje": 25,
+   "redes": null,
+   "rubro": "salud_belleza",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Optometric con Macro",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-18",
+   "vigencia_hasta": "2026-12-23",
+   "zonas": []
+  },
+  "fecha": "2026-12-18",
+  "hash": "a0c2ab6e57e71359"
+ },
+ "modo:2612-macro-optometric-30off-12csi": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Optometric",
+   "compra_minima": null,
+   "condiciones": "30% de descuento pagando con tarjeta de crédito Macro (física, MODO QR o NFC). Reintegro en el resumen. Acumulable con promos MODO si el pago es con QR y/o NFC.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [
+    "macro"
+   ],
+   "porcentaje": 30,
+   "redes": null,
+   "rubro": "salud_belleza",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Optometric con Macro",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-18",
+   "vigencia_hasta": "2026-12-23",
+   "zonas": []
+  },
+  "fecha": "2026-12-18",
+  "hash": "fac09bf9a195ecaf"
+ },
+ "modo:2612-macro-origen-6csi": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": "Pagando con tarjeta de crédito Macro (física o MODO QR con Apple Pay/Google Pay), 2 a 6 cuotas sin interés. Todos los días. Acumulable con otras promos de MODO si pagás con MODO QR.",
+   "cuotas_sin_interes": 6,
+   "dias": [],
+   "emisores": [
+    "macro"
+   ],
+   "porcentaje": null,
+   "redes": [],
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Origen con Macro - Hasta 6 cuotas sin interés",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-01",
+   "vigencia_hasta": "2027-01-31",
+   "zonas": []
+  },
+  "fecha": "2026-12-18",
+  "hash": "01ea4de0ab1430c5"
+ },
+ "modo:2612-macro-paloma-nivel1-30off": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "La Paloma",
+   "compra_minima": null,
+   "condiciones": "Pagando con tarjeta de crédito Visa Signature del Banco Macro Selecta, vía MODO o NFC. Reintegro acreditado en cuenta Banco Macro. Tope $30.000 por usuario por mes.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [
+    "macro"
+   ],
+   "porcentaje": 30,
+   "redes": [
+    "visa"
+   ],
+   "rubro": null,
+   "segmentos": [
+    "selecta"
+   ],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "La Paloma con Macro Selecta",
+   "tope_monto": 30000,
+   "tope_periodo": "mes",
+   "vigencia_desde": "2026-12-18",
+   "vigencia_hasta": "2027-03-31",
+   "zonas": []
+  },
+  "fecha": "2026-12-18",
+  "hash": "981002d26acd7361"
+ },
+ "modo:2612-macro-paloma-nivel2-30off": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "La Paloma",
+   "compra_minima": null,
+   "condiciones": "Reintegro del 30% con tarjetas de crédito Visa Signature del Banco Macro Selecta, pagando con MODO o NFC. Tope de $60.000 por usuario por mes. Se acredita en cuenta Banco Macro.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [
+    "macro"
+   ],
+   "porcentaje": 30,
+   "redes": [
+    "visa"
+   ],
+   "rubro": null,
+   "segmentos": [
+    "selecta"
+   ],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "La Paloma con Macro Selecta",
+   "tope_monto": 60000,
+   "tope_periodo": "mes",
+   "vigencia_desde": "2026-12-18",
+   "vigencia_hasta": "2027-03-31",
+   "zonas": []
+  },
+  "fecha": "2026-12-18",
+  "hash": "af62400ddcea93fa"
+ },
+ "modo:2612-macro-paloma-nivel3-30off": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "La Paloma",
+   "compra_minima": null,
+   "condiciones": "Compras con tarjetas Visa débito y Visa Signature de Banco Macro Selecta, vía MODO o NFC. Reintegro acreditado en cuenta Macro. Tope $120.000 por usuario por mes.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [
+    "macro"
+   ],
+   "porcentaje": 30,
+   "redes": [
+    "visa"
+   ],
+   "rubro": null,
+   "segmentos": [
+    "selecta"
+   ],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "debito",
+    "credito"
+   ],
+   "titulo": "La Paloma con Macro Selecta",
+   "tope_monto": 120000,
+   "tope_periodo": "mes",
+   "vigencia_desde": "2026-12-18",
+   "vigencia_hasta": "2027-03-31",
+   "zonas": []
+  },
+  "fecha": "2026-12-18",
+  "hash": "fb30382f9e04b101"
+ },
+ "modo:2612-macro-paloma-nivel4-30off": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "La Paloma",
+   "compra_minima": null,
+   "condiciones": "Pagá con tarjeta de débito Visa o crédito Visa Signature del Banco Macro Selecta, con MODO o NFC. El reintegro se acredita en tu cuenta Macro. Tope de $180.000 por usuario por mes.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [
+    "macro"
+   ],
+   "porcentaje": 30,
+   "redes": [
+    "visa"
+   ],
+   "rubro": null,
+   "segmentos": [
+    "selecta"
+   ],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "debito",
+    "credito"
+   ],
+   "titulo": "La Paloma con Macro Selecta - 30% de reintegro",
+   "tope_monto": 180000,
+   "tope_periodo": "mes",
+   "vigencia_desde": "2026-12-18",
+   "vigencia_hasta": "2027-03-31",
+   "zonas": null
+  },
+  "fecha": "2026-12-18",
+  "hash": "4a5da29aaed6b4b0"
+ },
+ "modo:2612-macro-paloma-privatebankblack-30off": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "La Paloma",
+   "compra_minima": null,
+   "condiciones": "Pagando con tarjetas Visa débito y Visa Signature crédito del Banco Macro Selecta, vía MODO o NFC. Reintegro acreditado en cuenta Macro. Tope $180.000 por usuario por mes.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [
+    "macro"
+   ],
+   "porcentaje": 30,
+   "redes": [
+    "visa"
+   ],
+   "rubro": null,
+   "segmentos": [
+    "black",
+    "selecta"
+   ],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "debito",
+    "credito"
+   ],
+   "titulo": "La Paloma Private Bank Black 30% de reintegro Nivel...",
+   "tope_monto": 180000,
+   "tope_periodo": "mes",
+   "vigencia_desde": "2026-12-18",
+   "vigencia_hasta": "2027-03-31",
+   "zonas": null
+  },
+  "fecha": "2026-12-18",
+  "hash": "373b6cc632ef4118"
+ },
+ "modo:2612-macro-paloma-privatebankinfinite-30off": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "La Paloma",
+   "compra_minima": null,
+   "condiciones": "Compras con tarjetas Visa débito y Visa Signature del Banco Macro Selecta, vía MODO o NFC. El reintegro se acredita en la cuenta del Banco Macro.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [
+    "macro"
+   ],
+   "porcentaje": 30,
+   "redes": [
+    "visa"
+   ],
+   "rubro": null,
+   "segmentos": [
+    "selecta"
+   ],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "La Paloma Private Bank Infinite: 30% de reintegro Nivel...",
+   "tope_monto": 240000,
+   "tope_periodo": "mes",
+   "vigencia_desde": "2026-12-18",
+   "vigencia_hasta": "2027-03-31",
+   "zonas": []
+  },
+  "fecha": "2026-12-18",
+  "hash": "f2c1fbb3fd42062e"
+ },
+ "modo:2612-macro-palomacarbonell-20off-12csi": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Paloma Carbonell",
+   "compra_minima": null,
+   "condiciones": "Pago con tarjeta de crédito (física, MODO QR o NFC). Reintegro reflejado en el resumen de la tarjeta. Acumulable con promos MODO si el pago es con QR y/o NFC.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 20,
+   "redes": [],
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "20% y hasta 12 cuotas - Paloma Carbonell",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-18",
+   "vigencia_hasta": "2026-12-23",
+   "zonas": []
+  },
+  "fecha": "2026-12-18",
+  "hash": "632e07365643e531"
+ },
+ "modo:2612-macro-palomacarbonell-25off-12csi": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Paloma Carbonell",
+   "compra_minima": null,
+   "condiciones": "Pagar con tarjeta de crédito (física, MODO QR o NFC). El reintegro se ve en el resumen de la tarjeta. Acumulable con otras promos de MODO si el pago es con QR y/o NFC.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 25,
+   "redes": null,
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "PALOMA CARBONELL - 25% y hasta 12 cuotas",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-18",
+   "vigencia_hasta": "2026-12-23",
+   "zonas": []
+  },
+  "fecha": "2026-12-18",
+  "hash": "829d65ef082b7187"
+ },
+ "modo:2612-macro-palomacarbonell-30off-12csi": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Paloma Carbonell",
+   "compra_minima": null,
+   "condiciones": "Pago con tarjeta de crédito (física, MODO QR o NFC). El reintegro se ve en el resumen de la tarjeta. Acumulable con otras promos de MODO si el pago es con QR y/o NFC.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 30,
+   "redes": [],
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Paloma Carbonell: 30% y hasta 12 cuotas",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-18",
+   "vigencia_hasta": "2026-12-23",
+   "zonas": []
+  },
+  "fecha": "2026-12-18",
+  "hash": "132d50b90baff5d0"
+ },
+ "modo:2612-macro-pamperosanfco-9csi": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "PAMPERO SAN FCO",
+   "compra_minima": null,
+   "condiciones": "Cuotas sin interés en 2, 3, 4, 5, 6, 8 y 9 cuotas. Todos los días. Pago con tarjeta de crédito (física, MODO QR o NFC). Acumulable con otras promos MODO si se paga con QR y/o NFC.",
+   "cuotas_sin_interes": 9,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": null,
+   "redes": null,
+   "rubro": "otros",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Hasta 9 cuotas sin interés",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-01",
+   "vigencia_hasta": "2027-01-31",
+   "zonas": []
+  },
+  "fecha": "2026-12-18",
+  "hash": "1436ba5383b0ac71"
+ },
+ "modo:2612-macro-parfumerie-10off-12csi": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Parfumerie",
+   "compra_minima": null,
+   "condiciones": "Pagá con tarjeta de crédito (física, MODO QR o NFC). El reintegro se ve en el resumen de la tarjeta. Acumulable con otras promos vigentes de MODO si el pago es con QR y/o NFC.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 10,
+   "redes": null,
+   "rubro": "salud_belleza",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "PARFUMERIE 10% y hasta 12 cuotas",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-18",
+   "vigencia_hasta": "2026-12-23",
+   "zonas": []
+  },
+  "fecha": "2026-12-18",
+  "hash": "1b6273e4c97d9536"
+ },
+ "modo:2612-macro-parpar-20off-12csi": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Parpar",
+   "compra_minima": null,
+   "condiciones": "Pagando con tarjeta de crédito (física o MODO QR, Apple Pay/Google Pay). Reintegro en el resumen de la tarjeta. Acumulable con otras promos de MODO si el pago es con MODO QR.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [
+    "macro"
+   ],
+   "porcentaje": 20,
+   "redes": null,
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Parpar con Macro",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-18",
+   "vigencia_hasta": "2026-12-23",
+   "zonas": []
+  },
+  "fecha": "2026-12-18",
+  "hash": "7e12180498bc92cc"
+ },
+ "modo:2612-macro-parpar-25off-12csi": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Parpar",
+   "compra_minima": null,
+   "condiciones": "Pagando con tarjeta de crédito (física, MODO QR o Apple Pay/Google Pay). El reintegro se ve en el resumen de la tarjeta. Acumulable con promos de MODO si se paga con MODO QR.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [
+    "macro"
+   ],
+   "porcentaje": 25,
+   "redes": null,
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Parpar con Macro",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-18",
+   "vigencia_hasta": "2026-12-23",
+   "zonas": []
+  },
+  "fecha": "2026-12-18",
+  "hash": "b378f331eb259363"
+ },
+ "modo:2612-macro-parpar-30off-12csi": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "PARPAR",
+   "compra_minima": null,
+   "condiciones": "Pago con tarjeta de crédito (física, MODO QR o NFC). El reintegro se ve en el resumen de la tarjeta. Acumulable con promos vigentes de MODO si el pago es con QR y/o NFC.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 30,
+   "redes": null,
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "PARPAR 30% y hasta 12 cuotas",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-18",
+   "vigencia_hasta": "2026-12-23",
+   "zonas": []
+  },
+  "fecha": "2026-12-18",
+  "hash": "565bb78b07b28e6a"
+ },
+ "modo:2612-macro-paseoalcortashopping-20off-12csi": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Paseo Alcorta Shopping",
+   "compra_minima": null,
+   "condiciones": "Cuotas sin interés: 1,2,3,4,5,6,8,9,10 y 12 (no incluye 7 y 11). Pago con tarjeta de crédito (física, MODO QR o NFC). Reintegro en el resumen de la tarjeta. Acumulable con otras promos de MODO si el pago es con QR y/o NFC.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 20,
+   "redes": [],
+   "rubro": "otros",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "PASEO ALCORTA SHOPPING 20% y hasta 12 cuotas",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-04",
+   "vigencia_hasta": "2026-12-31",
+   "zonas": []
+  },
+  "fecha": "2026-12-18",
+  "hash": "803bd90889b5192a"
+ },
+ "modo:2612-macro-paseoparaiso-20off-12csi": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "PASEO PARAISO",
+   "compra_minima": null,
+   "condiciones": "Pago con tarjeta de crédito (física, MODO QR o NFC). El reintegro se refleja en el resumen de la tarjeta. Acumulable con otras promos vigentes de MODO si el pago es con QR y/o NFC.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 20,
+   "redes": null,
+   "rubro": "otros",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "PASEO PARAISO 20% y hasta 12 cuotas",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-18",
+   "vigencia_hasta": "2026-12-23",
+   "zonas": null
+  },
+  "fecha": "2026-12-18",
+  "hash": "1e4c4a379d0c6bd4"
+ },
+ "modo:2612-macro-paseoparaiso-25off-12csi": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "PASEO PARAISO",
+   "compra_minima": null,
+   "condiciones": "Pagá con tarjeta de crédito (física, MODO QR o NFC). El reintegro se ve en el resumen de la tarjeta. Acumulable con otras promos MODO si pagás con QR y/o NFC.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 25,
+   "redes": [],
+   "rubro": "otros",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "PASEO PARAISO 25% y hasta 12 cuotas",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-18",
+   "vigencia_hasta": "2026-12-23",
+   "zonas": []
+  },
+  "fecha": "2026-12-18",
+  "hash": "4ec7b5870c154268"
+ },
+ "modo:2612-macro-paseoparaiso-30off-12csi": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "PASEO PARAISO",
+   "compra_minima": null,
+   "condiciones": "Pago con tarjeta de crédito (física, MODO QR o NFC). El reintegro se ve en el resumen de la tarjeta. Acumulable con otras promos MODO si el pago es con QR y/o MODO NFC.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 30,
+   "redes": [],
+   "rubro": "otros",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "PASEO PARAISO 30% y hasta 12 cuotas",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-18",
+   "vigencia_hasta": "2026-12-23",
+   "zonas": []
+  },
+  "fecha": "2026-12-18",
+  "hash": "c5a0937cbe405342"
+ },
+ "modo:2612-macro-paseoslibertadfiestas-25off-12csi": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Paseos Libertad Fiestas",
+   "compra_minima": null,
+   "condiciones": "Pagando con tarjeta de crédito (física, MODO QR o NFC). El reintegro se ve en el resumen de la tarjeta. Acumulable con otras promos MODO si el pago es con QR y/o NFC.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [
+    "macro"
+   ],
+   "porcentaje": 25,
+   "redes": null,
+   "rubro": "otros",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Paseos Libertad Fiestas con Macro",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-18",
+   "vigencia_hasta": "2026-12-23",
+   "zonas": null
+  },
+  "fecha": "2026-12-18",
+  "hash": "2d03bec6177b91bc"
+ },
+ "modo:2612-macro-paseoslibertadfiestas-30off-12csi": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Paseos Libertad Fiestas",
+   "compra_minima": null,
+   "condiciones": "Pagá con tarjeta de crédito (física, MODO QR o NFC). El reintegro se ve en el resumen de la tarjeta. Acumulable con promos de MODO si el pago es con QR y/o NFC.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [
+    "macro"
+   ],
+   "porcentaje": 30,
+   "redes": null,
+   "rubro": "otros",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Paseos Libertad Fiestas con Macro",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-18",
+   "vigencia_hasta": "2026-12-23",
+   "zonas": []
+  },
+  "fecha": "2026-12-18",
+  "hash": "2f118303c6b53517"
+ },
+ "modo:2612-macro-patioalvear-20off-12csi": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Patio Alvear",
+   "compra_minima": null,
+   "condiciones": "Pagá con tarjeta de crédito usando tarjeta física, MODO QR o NFC. El reintegro se refleja en el resumen de la tarjeta. Acumulable con otras promos MODO si pagás con QR y/o NFC.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [
+    "macro"
+   ],
+   "porcentaje": 20,
+   "redes": null,
+   "rubro": "otros",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Patio Alvear con Macro 20% y hasta 12 cuotas",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-18",
+   "vigencia_hasta": "2026-12-23",
+   "zonas": []
+  },
+  "fecha": "2026-12-18",
+  "hash": "cef43b704867ece0"
+ },
+ "modo:2612-macro-patioalvear-25off-12csi": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Patio Alvear",
+   "compra_minima": null,
+   "condiciones": "25% de descuento y hasta 12 cuotas sin interés pagando con tarjeta de crédito Macro (tarjeta física, MODO QR o NFC). Sin tope. Acumulable con promos MODO si el pago es con QR y/o NFC.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [
+    "macro"
+   ],
+   "porcentaje": 25,
+   "redes": null,
+   "rubro": "otros",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Patio Alvear con Macro",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-18",
+   "vigencia_hasta": "2026-12-23",
+   "zonas": []
+  },
+  "fecha": "2026-12-18",
+  "hash": "f2b64f169713ddd1"
+ },
+ "modo:2612-macro-patioalvear-30off-12csi": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Patio Alvear",
+   "compra_minima": null,
+   "condiciones": "Pagar con tarjeta de crédito (física, MODO QR o NFC). El reintegro se ve en el resumen de la tarjeta. Acumulable con otras promos de MODO si el pago es con QR y/o MODO NFC.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [
+    "macro"
+   ],
+   "porcentaje": 30,
+   "redes": null,
+   "rubro": "otros",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Patio Alvear con Macro 30% y hasta 12 cuotas",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-18",
+   "vigencia_hasta": "2026-12-23",
+   "zonas": []
+  },
+  "fecha": "2026-12-18",
+  "hash": "8b0e9f427a1edd85"
+ },
+ "modo:2612-macro-patioolmosfiestas-20off-12csi": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": "Pagá con tarjeta de crédito (física, MODO QR o MODO NFC/Apple Pay/Google Pay). El reintegro se ve en el resumen de la tarjeta. Acumulable con promos de MODO si el pago es con QR y/o NFC.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 20,
+   "redes": [],
+   "rubro": "otros",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Patio Olmos Fiestas",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-18",
+   "vigencia_hasta": "2026-12-23",
+   "zonas": []
+  },
+  "fecha": "2026-12-18",
+  "hash": "003b2928ab8f2055"
+ },
+ "modo:2612-macro-payasin-20off-12csi": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Payasin",
+   "compra_minima": null,
+   "condiciones": "Pagá con tarjeta de crédito usando tarjeta física, MODO QR o MODO NFC (Apple Pay, Google Pay). El reintegro se ve en el resumen de la tarjeta. Acumulable con otras promos MODO si pagás con QR y/o NFC.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [
+    "macro"
+   ],
+   "porcentaje": 20,
+   "redes": null,
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Payasin con Macro 20% y hasta 12 cuotas",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-18",
+   "vigencia_hasta": "2026-12-23",
+   "zonas": []
+  },
+  "fecha": "2026-12-18",
+  "hash": "ac6bb90e0ecb78d4"
+ },
+ "modo:2612-macro-payasin-25off-12csi": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Payasin",
+   "compra_minima": null,
+   "condiciones": "Pagando con tarjeta de crédito Macro (física, MODO QR o NFC). El descuento se ve reflejado en el resumen. Acumulable con promos de MODO si el pago es con QR y/o NFC.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [
+    "macro"
+   ],
+   "porcentaje": 25,
+   "redes": [],
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Payasin con Macro",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-18",
+   "vigencia_hasta": "2026-12-23",
+   "zonas": []
+  },
+  "fecha": "2026-12-18",
+  "hash": "510262b4b25c9bd9"
+ },
+ "modo:2612-macro-payasin-30off-12csi": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Payasin",
+   "compra_minima": null,
+   "condiciones": "Pagar con tarjeta de crédito Macro (física, MODO QR o NFC). El reintegro se ve en el resumen de la tarjeta. Acumulable con otras promos MODO solo si el pago es con QR y/o MODO NFC.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [
+    "macro"
+   ],
+   "porcentaje": 30,
+   "redes": null,
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Payasin con Macro",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-18",
+   "vigencia_hasta": "2026-12-23",
+   "zonas": []
+  },
+  "fecha": "2026-12-18",
+  "hash": "8bf24eaec98704d2"
+ },
+ "modo:2612-macro-penguin-20off-12csi": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "PENGUIN",
+   "compra_minima": null,
+   "condiciones": "Pago con tarjeta de crédito (física, MODO QR o NFC). Cuotas sin interés: 1, 2, 3, 4, 5, 6, 8, 9, 10 y 12. Reintegro reflejado en el resumen de la tarjeta. Acumulable con promos MODO si el pago es con QR y/o NFC.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 20,
+   "redes": null,
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "PENGUIN 20% y hasta 12 cuotas",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-18",
+   "vigencia_hasta": "2026-12-23",
+   "zonas": []
+  },
+  "fecha": "2026-12-18",
+  "hash": "6dd580c7a28d9e6d"
+ },
+ "modo:2612-macro-penguin-25off-12csi": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Penguin",
+   "compra_minima": null,
+   "condiciones": "Pagos con tarjeta de crédito con cualquier método (física, MODO QR o NFC). El reintegro se ve en el resumen de la tarjeta. Acumulable con otras promos MODO si el pago es con QR y/o NFC.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 25,
+   "redes": null,
+   "rubro": "indumentaria",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "PENGUIN 25% y hasta 12 cuotas",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-18",
+   "vigencia_hasta": "2026-12-23",
+   "zonas": []
+  },
+  "fecha": "2026-12-18",
+  "hash": "e07126dbcb971147"
+ },
+ "modo:2612-macro-penguin-30off-12csi": {
+  "campos": {},
+  "fecha": "2026-12-18",
+  "hash": "74e4b22a44dccd00"
+ },
+ "modo:2612-macro-perfumeriaensuenos-9csi": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Perfumería Ensueños",
+   "compra_minima": null,
+   "condiciones": "Cuotas sin interés en 2, 3, 4, 5, 6, 8 y 9 cuotas con tarjeta de crédito, física o MODO QR (Apple Pay y Google Pay). Acumulable con otras promos MODO si se paga con MODO QR.",
+   "cuotas_sin_interes": 9,
+   "dias": [],
+   "emisores": [
+    "macro"
+   ],
+   "porcentaje": null,
+   "redes": null,
+   "rubro": "salud_belleza",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Perfumería Ensueños con Macro",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-01",
+   "vigencia_hasta": "2027-01-31",
+   "zonas": []
+  },
+  "fecha": "2026-12-18",
+  "hash": "acbe6bbe1c95b921"
+ },
+ "modo:2612-macro-pigmento-10off-12csi": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Pigmento",
+   "compra_minima": null,
+   "condiciones": "Pagá con tarjeta de crédito (física, MODO QR o NFC). El reintegro se ve en el resumen de la tarjeta. Acumulable con promos MODO si el pago es con QR y/o NFC.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 10,
+   "redes": [],
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "PIGMENTO 10% y hasta 12 cuotas",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-18",
+   "vigencia_hasta": "2026-12-23",
+   "zonas": []
+  },
+  "fecha": "2026-12-18",
+  "hash": "79fe190f3eae2491"
+ },
+ "modo:2612-macro-pintureriasariel-6csi": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Pinturería Ariel",
+   "compra_minima": null,
+   "condiciones": "2 a 6 cuotas sin interés con tarjeta de crédito (física o MODO QR con Apple Pay/Google Pay). Acumulable con otras promos MODO si el pago es con MODO QR.",
+   "cuotas_sin_interes": 6,
+   "dias": [],
+   "emisores": [
+    "macro"
+   ],
+   "porcentaje": null,
+   "redes": [],
+   "rubro": "hogar",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Pinturería Ariel con Macro",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-01",
+   "vigencia_hasta": "2027-01-31",
+   "zonas": []
+  },
+  "fecha": "2026-12-18",
+  "hash": "5d8f2c7657e78994"
+ },
+ "modo:2612-macro-planetabebe-20off-12csi": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Planeta Bebe",
+   "compra_minima": null,
+   "condiciones": "20% de descuento pagando con tarjeta de crédito, con tarjeta física, MODO QR o NFC. Reintegro en el resumen de la tarjeta. Acumulable con otras promos MODO si el pago es con QR y/o NFC.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [
+    "macro"
+   ],
+   "porcentaje": 20,
+   "redes": null,
+   "rubro": "otros",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Planeta Bebe con Macro",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-18",
+   "vigencia_hasta": "2026-12-23",
+   "zonas": []
+  },
+  "fecha": "2026-12-18",
+  "hash": "42372d127590d3cc"
+ },
+ "modo:2612-macro-planetabebe-25off-12csi": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Planeta Bebe",
+   "compra_minima": null,
+   "condiciones": "Pagos con tarjeta de crédito Macro (tarjeta física, MODO QR o NFC). El reintegro se ve en el resumen de la tarjeta. Acumulable con otras promos MODO si el pago es con QR y/o NFC.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [
+    "macro"
+   ],
+   "porcentaje": 25,
+   "redes": null,
+   "rubro": "otros",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Planeta Bebe con Macro: 25% y hasta 12 cuotas",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-18",
+   "vigencia_hasta": "2026-12-23",
+   "zonas": []
+  },
+  "fecha": "2026-12-18",
+  "hash": "0977a4ced5f86860"
+ },
+ "modo:2612-macro-planetabebe-30off-12csi": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Planeta Bebe",
+   "compra_minima": null,
+   "condiciones": "Pago con tarjeta de crédito Macro (física, MODO QR o NFC). El reintegro se ve en el resumen de la tarjeta. Acumulable con otras promos MODO si el pago es con QR y/o NFC.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [
+    "macro"
+   ],
+   "porcentaje": 30,
+   "redes": null,
+   "rubro": "otros",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Planeta Bebe con Macro - 30% y hasta 12 cuotas",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-18",
+   "vigencia_hasta": "2026-12-23",
+   "zonas": []
+  },
+  "fecha": "2026-12-18",
+  "hash": "4efdaa69ee0f93a6"
+ },
+ "modo:2612-macro-posadasmagica12c-12csi": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": "Hasta 12 cuotas sin interés (6 y 12 cuotas) con tarjeta de crédito, con cualquier método de pago (tarjeta física, MODO QR o NFC). Acumulable con otras promos de MODO si paga con QR y/o NFC.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": null,
+   "redes": null,
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "POSADAS MAGICA 12 C",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-03",
+   "vigencia_hasta": "2026-12-06",
+   "zonas": []
+  },
+  "fecha": "2026-12-18",
+  "hash": "9591b5598ed16ebe"
+ },
+ "modo:2612-macro-posadasmagica15c-15csi": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": "Hasta 15 cuotas sin interés (6, 12 y 15 cuotas). Pago con tarjeta de crédito (física, MODO QR o NFC). Acumulable con otras promos MODO si se paga con QR y/o NFC.",
+   "cuotas_sin_interes": 15,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": null,
+   "redes": null,
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "POSADAS MAGICA 15 C",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-03",
+   "vigencia_hasta": "2026-12-06",
+   "zonas": []
+  },
+  "fecha": "2026-12-18",
+  "hash": "f280420477f9c464"
  },
  "modo:2612-patagonia-almundo-6csi": {
   "campos": {
@@ -59882,6 +62729,43 @@
   "fecha": "2026-12-06",
   "hash": "8e64985cd9906e43"
  },
+ "modo:30off-icbc-presencial-online-96689378-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Milagros del cielo",
+   "compra_minima": null,
+   "condiciones": "Compras con tarjetas de débito Visa, crédito Visa y/o Mastercard del ICBC, a través de MODO, en tiendas físicas adheridas. El reintegro se acredita en la cuenta del ICBC.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [
+    "icbc"
+   ],
+   "porcentaje": 30,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "debito",
+    "credito"
+   ],
+   "titulo": "Milagros del cielo con ICBC",
+   "tope_monto": 8000,
+   "tope_periodo": "semana",
+   "vigencia_desde": "2026-12-19",
+   "vigencia_hasta": "2027-02-28",
+   "zonas": []
+  },
+  "fecha": "2026-12-18",
+  "hash": "edaf28181a8a789a"
+ },
  "modo:30off-tiendanova-comafi-nov26": {
   "campos": {
    "acumulable": null,
@@ -59959,6 +62843,44 @@
   "fecha": "2026-12-17",
   "hash": "c92d0f954ec55b38"
  },
+ "modo:35-farmacity-santander-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Farmacity",
+   "compra_minima": null,
+   "condiciones": "35% de reintegro para suscriptos al programa Sorpresa Santander con tarjetas de crédito American Express del Banco Santander, pagando a través de MODO. 3 cuotas sin interés para todos los clientes Santander.",
+   "cuotas_sin_interes": 3,
+   "dias": [],
+   "emisores": [
+    "santander"
+   ],
+   "porcentaje": 35,
+   "redes": [
+    "amex"
+   ],
+   "rubro": "farmacias",
+   "segmentos": [
+    "sorpresa santander"
+   ],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Farmacity con Santander Sorpresa",
+   "tope_monto": 25000,
+   "tope_periodo": "vigencia",
+   "vigencia_desde": "2026-12-18",
+   "vigencia_hasta": "2026-12-18",
+   "zonas": []
+  },
+  "fecha": "2026-12-18",
+  "hash": "4ab7cbd90e2c8fa5"
+ },
  "modo:35-farmacity-santander-nov26": {
   "campos": {
    "acumulable": null,
@@ -60034,6 +62956,44 @@
   },
   "fecha": "2026-12-06",
   "hash": "eee6f0d8d4bc1efd"
+ },
+ "modo:35-getthelook-santander-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Get The Look",
+   "compra_minima": null,
+   "condiciones": "Compra con tarjetas de crédito American Express del Banco Santander a través de MODO en getthelook.com.ar. 35% de reintegro para suscriptos a Sorpresa Santander; 3 cuotas sin interés para todos los clientes Santander.",
+   "cuotas_sin_interes": 3,
+   "dias": [],
+   "emisores": [
+    "santander"
+   ],
+   "porcentaje": 35,
+   "redes": [
+    "amex"
+   ],
+   "rubro": "indumentaria",
+   "segmentos": [
+    "Sorpresa Santander"
+   ],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Get The Look con Santander Sorpresa",
+   "tope_monto": 25000,
+   "tope_periodo": "vigencia",
+   "vigencia_desde": "2026-12-18",
+   "vigencia_hasta": "2026-12-18",
+   "zonas": []
+  },
+  "fecha": "2026-12-18",
+  "hash": "adcbed36813bdc7d"
  },
  "modo:35-getthelook-santander-nov26": {
   "campos": {
@@ -60111,6 +63071,43 @@
   "fecha": "2026-12-06",
   "hash": "f415b590f8f0622f"
  },
+ "modo:35-simplicity-santander-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Simplicity",
+   "compra_minima": null,
+   "condiciones": "Compra con tarjetas de crédito American Express del Banco Santander vía MODO. 35% de reintegro para suscriptos a Sorpresa Santander; 3 cuotas sin interés para todos los clientes Santander.",
+   "cuotas_sin_interes": 3,
+   "dias": [],
+   "emisores": [
+    "santander"
+   ],
+   "porcentaje": 35,
+   "redes": [
+    "amex"
+   ],
+   "rubro": null,
+   "segmentos": [
+    "suscriptos al programa Sorpresa Santander"
+   ],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Simplicity con Santander Sorpresa",
+   "tope_monto": 25000,
+   "tope_periodo": "vigencia",
+   "vigencia_desde": "2026-12-18",
+   "vigencia_hasta": "2026-12-18",
+   "zonas": []
+  },
+  "fecha": "2026-12-18",
+  "hash": "380878d4c5608065"
+ },
  "modo:35-simplicity-santander-nov26": {
   "campos": {
    "acumulable": null,
@@ -60185,6 +63182,44 @@
   },
   "fecha": "2026-12-06",
   "hash": "f4bf7d0066d3e605"
+ },
+ "modo:35-thefoodmarket-santander-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "The Food Market",
+   "compra_minima": null,
+   "condiciones": "35% de reintegro para suscriptos al programa Sorpresa Santander con tarjetas Amex, pagando por MODO en thefoodmarket.com.ar. 3 cuotas sin interés para todos los clientes Santander.",
+   "cuotas_sin_interes": 3,
+   "dias": [],
+   "emisores": [
+    "santander"
+   ],
+   "porcentaje": 35,
+   "redes": [
+    "amex"
+   ],
+   "rubro": "supermercados",
+   "segmentos": [
+    "sorpresa santander"
+   ],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "The Food Market con Santander Sorpresa",
+   "tope_monto": 25000,
+   "tope_periodo": "vigencia",
+   "vigencia_desde": "2026-12-18",
+   "vigencia_hasta": "2026-12-18",
+   "zonas": []
+  },
+  "fecha": "2026-12-18",
+  "hash": "183a9638b2867de9"
  },
  "modo:35-thefoodmarket-santander-nov26": {
   "campos": {
@@ -60530,6 +63565,39 @@
   },
   "fecha": "2026-12-05",
   "hash": "daf49ac07cbdc93a"
+ },
+ "modo:3csi-grupofarmacity-santander-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Farmacity, Get The Look, The Food Market",
+   "compra_minima": null,
+   "condiciones": "1, 2 y 3 cuotas sin interés. Modalidad online. Pago con tarjetas de crédito (no aplica dinero en cuenta). Ver términos y condiciones.",
+   "cuotas_sin_interes": 3,
+   "dias": [],
+   "emisores": [
+    "santander"
+   ],
+   "porcentaje": null,
+   "redes": null,
+   "rubro": "farmacias",
+   "segmentos": [],
+   "sin_tope": null,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Grupo Farmacity con Santander - Hasta 3 cuotas sin interés",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-18",
+   "vigencia_hasta": "2026-12-18",
+   "zonas": []
+  },
+  "fecha": "2026-12-18",
+  "hash": "4884151acccb2f59"
  },
  "modo:3csi-grupofarmacity-santander-nov26": {
   "campos": {
@@ -60945,7 +64013,7 @@
    "vigencia_hasta": "2026-12-31",
    "zonas": []
   },
-  "fecha": "2026-12-14",
+  "fecha": "2026-12-18",
   "hash": "def126c83215f1c7"
  },
  "modo:40-icbcmall-ddm-icbc-oct26": {
@@ -62855,6 +65923,41 @@
   "fecha": "2026-12-05",
   "hash": "23cee2b45a535d61"
  },
+ "modo:6csi-cerini-santander-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Cerini",
+   "compra_minima": null,
+   "condiciones": "Compras con tarjetas de crédito American Express del Banco Santander a través de MODO, en tiendas físicas adheridas. 3 y 6 cuotas sin interés.",
+   "cuotas_sin_interes": 6,
+   "dias": [],
+   "emisores": [
+    "santander"
+   ],
+   "porcentaje": null,
+   "redes": [
+    "amex"
+   ],
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Cerini con Santander",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-01",
+   "vigencia_hasta": "2027-06-30",
+   "zonas": []
+  },
+  "fecha": "2026-12-18",
+  "hash": "397d7da60c4440af"
+ },
  "modo:6csi-compra-gamer-comafi-nov26": {
   "campos": {
    "acumulable": null,
@@ -62953,6 +66056,41 @@
   },
   "fecha": "2026-12-06",
   "hash": "daf49ac07cbdc93a"
+ },
+ "modo:6csi-equus-santander-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Equus",
+   "compra_minima": null,
+   "condiciones": "Cuotas sin interés de 1 a 6 con tarjetas de crédito Visa del Banco Santander, pagando a través de MODO en la tienda online equus.com.ar.",
+   "cuotas_sin_interes": 6,
+   "dias": [],
+   "emisores": [
+    "santander"
+   ],
+   "porcentaje": null,
+   "redes": [
+    "visa"
+   ],
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Equus con Santander",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-17",
+   "vigencia_hasta": "2026-12-17",
+   "zonas": []
+  },
+  "fecha": "2026-12-18",
+  "hash": "69b81404dde6ca47"
  },
  "modo:6csi-equus-santander-oct26": {
   "campos": {
@@ -63682,6 +66820,37 @@
   },
   "fecha": "2026-12-06",
   "hash": "9fe10dceb144d74e"
+ },
+ "modo:6csi-seru-giran-galicia-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Serú Girán",
+   "compra_minima": null,
+   "condiciones": "Modalidad online. Cuotas 6 sin interés. Días: todos los días. Vigencia del 17/12/26 al 11/03/27. Ver términos y condiciones.",
+   "cuotas_sin_interes": 6,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": null,
+   "redes": null,
+   "rubro": "entretenimiento",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "6 cuotas sin interés",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-17",
+   "vigencia_hasta": "2027-03-11",
+   "zonas": []
+  },
+  "fecha": "2026-12-18",
+  "hash": "e16b9a9d5eeee3b2"
  },
  "modo:6csi-shopgallery-comafi-dic26": {
   "campos": {
@@ -64509,6 +67678,11 @@
   },
   "fecha": "2026-12-06",
   "hash": "daf49ac07cbdc93a"
+ },
+ "modo:9csi-especialclientes-perfumerias-indumentaria-santander-dic26": {
+  "campos": {},
+  "fecha": "2026-12-18",
+  "hash": "d7d84922a1901fc2"
  },
  "modo:9csi-especialclientes-perfumerias-indumentaria-santander-nov26": {
   "campos": {
@@ -65341,6 +68515,39 @@
   "fecha": "2026-12-09",
   "hash": "e47253999941b0be"
  },
+ "modo:bedtime-dic26": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "online"
+   ],
+   "comercio": "BedTime",
+   "compra_minima": null,
+   "condiciones": "Reintegro del 20% comprando online en BedTime con tarjetas de crédito, débito y prepagas vía MODO. Tope de $200.000 por usuario por promo. Acumulable.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 20,
+   "redes": [],
+   "rubro": "hogar",
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito",
+    "prepaga"
+   ],
+   "titulo": "20% en BedTime",
+   "tope_monto": 200000,
+   "tope_periodo": "vigencia",
+   "vigencia_desde": "2026-12-18",
+   "vigencia_hasta": "2027-01-04",
+   "zonas": []
+  },
+  "fecha": "2026-12-18",
+  "hash": "98a06232abdb00fa"
+ },
  "modo:champion-dic26": {
   "campos": {
    "acumulable": true,
@@ -65433,6 +68640,75 @@
   },
   "fecha": "2026-12-17",
   "hash": "ff6cba517744005d"
+ },
+ "modo:compra-gamer-comafi-9csi-nov26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": "Pagando con tarjetas de crédito Visa o Mastercard del Banco Comafi Único a través de MODO, en tiendas online adheridas. El beneficio se acredita en la cuenta del Banco Comafi.",
+   "cuotas_sin_interes": 9,
+   "dias": [],
+   "emisores": [
+    "comafi"
+   ],
+   "porcentaje": null,
+   "redes": [
+    "visa",
+    "mastercard"
+   ],
+   "rubro": "electro",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Compra Gamer con Banco Comafi",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-11-01",
+   "vigencia_hasta": "2027-01-31",
+   "zonas": []
+  },
+  "fecha": "2026-12-18",
+  "hash": "1da00f93948ad852"
+ },
+ "modo:cooperativa-obrera-villamaria-dic26": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Cooperativa Obrera Villa Maria",
+   "compra_minima": null,
+   "condiciones": "Pagando con tarjetas de crédito, débito o prepagas vía MODO. No aplica a carnes rojas, pollos, pescado, artículos del Hogar, Tienda, Regalería ni Bazar. Reintegro en la cuenta del banco elegido.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 25,
+   "redes": [],
+   "rubro": "supermercados",
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito",
+    "debito",
+    "prepaga"
+   ],
+   "titulo": "25% en Cooperativa Obrera Villa Maria",
+   "tope_monto": 30000,
+   "tope_periodo": "vigencia",
+   "vigencia_desde": "2026-12-18",
+   "vigencia_hasta": "2026-12-20",
+   "zonas": []
+  },
+  "fecha": "2026-12-18",
+  "hash": "f32d0a73ec1d2b4a"
  },
  "modo:cooperativaobrera-tresarroyos-dic26-2": {
   "campos": {
@@ -65694,6 +68970,11 @@
   "fecha": "2026-12-10",
   "hash": "800809d213432887"
  },
+ "modo:especialviernes-santander-dic26": {
+  "campos": {},
+  "fecha": "2026-12-18",
+  "hash": "2489b39051392415"
+ },
  "modo:especialviernes-santander-nov26": {
   "campos": {
    "acumulable": null,
@@ -65845,7 +69126,7 @@
    "vigencia_hasta": "2026-12-31",
    "zonas": []
   },
-  "fecha": "2026-12-14",
+  "fecha": "2026-12-18",
   "hash": "cd20b0f3b22d5dca"
  },
  "modo:josimar-noviembre-2611": {
@@ -66768,7 +70049,7 @@
    ],
    "comercio": "Showsport",
    "compra_minima": 80000,
-   "condiciones": "20% de reintegro en Showsport pagando con MODO. Mínimo $80.000, tope $20.000 por banco por mes.",
+   "condiciones": "Monto mínimo $80.000. Tope de reintegro $20.000 por banco por mes. Pagando con MODO con tarjetas de crédito, débito o prepagas. Reintegro acreditado en la cuenta del banco elegido.",
    "cuotas_sin_interes": null,
    "dias": [],
    "emisores": [],
@@ -66783,15 +70064,15 @@
     "debito",
     "prepaga"
    ],
-   "titulo": "20% de reintegro",
+   "titulo": "20% en Showsport",
    "tope_monto": 20000,
    "tope_periodo": "mes",
    "vigencia_desde": "2026-11-06",
    "vigencia_hasta": "2027-01-29",
    "zonas": []
   },
-  "fecha": "2026-12-14",
-  "hash": "2b4d003476df800e"
+  "fecha": "2026-12-18",
+  "hash": "669991b05f7b7a30"
  },
  "modo:simpleplan-santander-oct26": {
   "campos": {

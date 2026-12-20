@@ -7,19 +7,19 @@
    ],
    "comercio": "Arredo",
    "compra_minima": 100000,
-   "condiciones": "Sobre precio de lista en tiendas físicas. No acumulable con otras promociones ni aplica a productos en promoción. No válido para gift card, muebles, cortinas rollers, sillones ni segunda.",
+   "condiciones": "Sobre precio de lista en tiendas físicas. Compra mínima $100.000. No acumulable. No aplica a productos en promoción, gift card, muebles, cortinas rollers, sillones ni segunda. Billeteras: Mercado Pago y Modo.",
    "cuotas_sin_interes": 3,
    "dias": [],
    "emisores": [],
    "porcentaje": 20,
-   "redes": null,
+   "redes": [],
    "rubro": "hogar",
    "segmentos": [],
    "sin_tope": true,
    "tipo": "descuento",
    "tipos_tarjeta": [
-    "debito",
-    "credito"
+    "credito",
+    "debito"
    ],
    "titulo": "20% de descuento en sucursales",
    "tope_monto": null,
@@ -28,25 +28,27 @@
    "vigencia_hasta": "2027-09-30",
    "zonas": []
   },
-  "fecha": "2026-12-15",
-  "hash": "33f66c945067ced3"
+  "fecha": "2026-12-20",
+  "hash": "e859fbf4cf835214"
  },
- "osde:bookin-libros-10pcdescuento-d": {
+ "osde:bigbox-10pcdescuento-d": {
   "campos": {
-   "acumulable": true,
+   "acumulable": false,
    "canales": [
     "online"
    ],
-   "comercio": "Bookin Libros",
+   "comercio": "Bigbox",
    "compra_minima": null,
-   "condiciones": "10% sobre precio de lista en todos los productos de la tienda online. Requiere cargar el e-cupón de la app MÁS OSDE antes de finalizar la compra. Pago: contado, débito o crédito 3 cuotas.",
+   "condiciones": "No acumulable con otras promociones. No aplica a productos en promoción ni en puntos de venta. Requiere cargar el e-cupón de la app MÁS OSDE antes de finalizar la compra en bigbox.com.ar.",
    "cuotas_sin_interes": null,
    "dias": [],
    "emisores": [],
    "porcentaje": 10,
    "redes": [],
-   "rubro": "jugueterias_librerias",
-   "segmentos": [],
+   "rubro": "otros",
+   "segmentos": [
+    "usuarios app MÁS OSDE"
+   ],
    "sin_tope": true,
    "tipo": "descuento",
    "tipos_tarjeta": [
@@ -56,12 +58,12 @@
    "titulo": "10% de descuento",
    "tope_monto": null,
    "tope_periodo": null,
-   "vigencia_desde": "2024-04-24",
-   "vigencia_hasta": "2027-04-01",
+   "vigencia_desde": "2025-06-02",
+   "vigencia_hasta": "2026-12-31",
    "zonas": []
   },
-  "fecha": "2026-12-15",
-  "hash": "952edaf6dc66c64e"
+  "fecha": "2026-12-20",
+  "hash": "d777038500ec06e8"
  },
  "osde:cetaphil-30pcdescuento-d": {
   "campos": {
@@ -71,7 +73,7 @@
    ],
    "comercio": "Comercios adheridos",
    "compra_minima": null,
-   "condiciones": "Aplica al precio de lista de productos de la línea Cetaphil. No acumulable con otras promociones ni válido para productos en promoción. Solo en sucursal, no online. Presentar el e-cupón de la app OSDE (MÁS OSDE).",
+   "condiciones": "Sobre precio de lista en productos de la línea Cetaphil. No aplica a productos en promoción. No válido para compras online. Presentar en la farmacia el e-cupón de la app OSDE (sección MÁS OSDE).",
    "cuotas_sin_interes": null,
    "dias": [],
    "emisores": [],
@@ -81,7 +83,7 @@
    "segmentos": [],
    "sin_tope": true,
    "tipo": "descuento",
-   "tipos_tarjeta": null,
+   "tipos_tarjeta": [],
    "titulo": "30% de descuento en farmacias adheridas",
    "tope_monto": null,
    "tope_periodo": null,
@@ -89,13 +91,45 @@
    "vigencia_hasta": "2027-09-09",
    "zonas": []
   },
-  "fecha": "2026-12-15",
-  "hash": "6082f74e609cc175"
+  "fecha": "2026-12-20",
+  "hash": "ec93fb688f3d5656"
  },
  "osde:cinemacenter-buenos-aires-pc2x1-d": {
-  "campos": {},
-  "fecha": "2026-12-15",
-  "hash": "ba3fcc648837ae4b"
+  "campos": {
+   "acumulable": false,
+   "canales": [
+    "online",
+    "presencial"
+   ],
+   "comercio": "Cinemacenter",
+   "compra_minima": null,
+   "condiciones": "Solo complejos Cinemacenter de Bahía Blanca, Tandil y Mar del Plata. Aplica a entrada general. No combinable con otras promos. No válido para avant premieres ni eventos. Requiere e-cupón de app MÁS OSDE.",
+   "cuotas_sin_interes": 1,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": null,
+   "redes": null,
+   "rubro": "entretenimiento",
+   "segmentos": [
+    "afiliados MÁS OSDE"
+   ],
+   "sin_tope": true,
+   "tipo": "2x1",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "2 x 1 en entradas de cine",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2024-04-18",
+   "vigencia_hasta": "2027-04-30",
+   "zonas": [
+    "Buenos Aires"
+   ]
+  },
+  "fecha": "2026-12-20",
+  "hash": "3791a7ffe8f7aea4"
  },
  "osde:coderhouse-20pcdescuento-d": {
   "campos": {
@@ -105,7 +139,7 @@
    ],
    "comercio": "Coderhouse",
    "compra_minima": null,
-   "condiciones": "Bonificación del 20% sobre el precio de cursos, carreras y diplomaturas, excepto Servicios de Desarrollo Profesional. Código usable ilimitadamente, una vez por carrera, curso o diplomatura. Válido en Argentina.",
+   "condiciones": "Bonificación del 20% sobre el precio de cursos, carreras y diplomaturas. Un uso por carrera, curso o diplomatura. Excluye Servicios de Desarrollo Profesional. Acumulable con otras promociones del sitio web.",
    "cuotas_sin_interes": null,
    "dias": [],
    "emisores": [],
@@ -123,8 +157,8 @@
    "vigencia_hasta": "2027-12-31",
    "zonas": []
   },
-  "fecha": "2026-12-15",
-  "hash": "f3068ab17c196029"
+  "fecha": "2026-12-20",
+  "hash": "375a6379022ac8f8"
  },
  "osde:eucerin-30pcdescuento-d": {
   "campos": {
@@ -134,7 +168,7 @@
    ],
    "comercio": "Eucerin",
    "compra_minima": null,
-   "condiciones": "30% en precio de lista en compra en farmacias de productos de cuidado personal. No acumulable con otras promociones ni aplica a productos en promoción. Cupón válido por 7 días.",
+   "condiciones": "30% sobre precio de lista en productos de cuidado personal. No acumulable con otras promociones ni aplica a productos en promoción. Requiere e-cupón, válido por 7 días.",
    "cuotas_sin_interes": null,
    "dias": [],
    "emisores": [],
@@ -144,7 +178,7 @@
    "segmentos": [],
    "sin_tope": true,
    "tipo": "descuento",
-   "tipos_tarjeta": [],
+   "tipos_tarjeta": null,
    "titulo": "30% de descuento",
    "tope_monto": null,
    "tope_periodo": null,
@@ -152,69 +186,8 @@
    "vigencia_hasta": "2027-12-31",
    "zonas": []
   },
-  "fecha": "2026-12-15",
-  "hash": "8a21160ff4c13ed9"
- },
- "osde:figurella-10pcdescuento-d": {
-  "campos": {
-   "acumulable": false,
-   "canales": [
-    "presencial"
-   ],
-   "comercio": "Figurella",
-   "compra_minima": null,
-   "condiciones": "No acumulable con otras promociones. No aplica a productos en promoción ni a planes de financiación para tratamientos, ni a tratamientos invasivos. Forma de pago: efectivo o transferencia.",
-   "cuotas_sin_interes": null,
-   "dias": [],
-   "emisores": [],
-   "porcentaje": 10,
-   "redes": null,
-   "rubro": "salud_belleza",
-   "segmentos": [],
-   "sin_tope": true,
-   "tipo": "descuento",
-   "tipos_tarjeta": null,
-   "titulo": "10% de descuento + 1 sesión de prueba",
-   "tope_monto": null,
-   "tope_periodo": null,
-   "vigencia_desde": "2024-07-05",
-   "vigencia_hasta": "2027-07-05",
-   "zonas": []
-  },
-  "fecha": "2026-12-15",
-  "hash": "984e56d9284c504b"
- },
- "osde:forleden-15pcdescuento-d": {
-  "campos": {
-   "acumulable": false,
-   "canales": [
-    "online"
-   ],
-   "comercio": "Forleden",
-   "compra_minima": null,
-   "condiciones": "Requiere e-cupón de la app OSDE (sección Más OSDE) antes de finalizar la compra. No aplica a productos en promoción ni de oferta, ni a AFA, River ni Boca. No acumulable con otras promociones.",
-   "cuotas_sin_interes": 3,
-   "dias": [],
-   "emisores": [],
-   "porcentaje": 15,
-   "redes": null,
-   "rubro": "indumentaria",
-   "segmentos": [],
-   "sin_tope": false,
-   "tipo": "descuento",
-   "tipos_tarjeta": [
-    "credito",
-    "debito"
-   ],
-   "titulo": "15% de descuento online",
-   "tope_monto": 15000,
-   "tope_periodo": null,
-   "vigencia_desde": "2025-12-16",
-   "vigencia_hasta": "2027-06-30",
-   "zonas": []
-  },
-  "fecha": "2026-12-15",
-  "hash": "956e99288ef34c34"
+  "fecha": "2026-12-20",
+  "hash": "b91dcce993efbbd8"
  },
  "osde:habi-cosmeceuticals-30pcdescuento-d": {
   "campos": {
@@ -242,42 +215,49 @@
    "vigencia_hasta": "2027-11-30",
    "zonas": []
   },
-  "fecha": "2026-12-15",
+  "fecha": "2026-12-20",
   "hash": "a144c44197ebe3cc"
  },
- "osde:isatina-10pcdescuento-d": {
+ "osde:infinit-20pcdescuento-d": {
   "campos": {
    "acumulable": false,
    "canales": [
-    "online"
+    "presencial"
    ],
-   "comercio": "Isatina",
+   "comercio": "Infinit",
    "compra_minima": null,
-   "condiciones": "10% sobre precio de lista en todos los productos de la tienda digital. No acumulable, no aplica a productos en promoción ni a Cyber Monday/Black Friday. Requiere e-cupón de la app OSDE. Pago: contado, débito o crédito 1 cuota.",
-   "cuotas_sin_interes": 1,
+   "condiciones": "20% sobre precio de lista en compra de anteojos de sol. No acumulable con otras promociones; no aplica a productos en promoción ni a fechas y eventos especiales de descuentos. Forma de pago: contado, débito o crédito 1 pago.",
+   "cuotas_sin_interes": null,
    "dias": [],
    "emisores": [],
-   "porcentaje": 10,
+   "porcentaje": 20,
    "redes": [],
-   "rubro": "otros",
-   "segmentos": [
-    "PMI"
-   ],
+   "rubro": "salud_belleza",
+   "segmentos": [],
    "sin_tope": true,
    "tipo": "descuento",
    "tipos_tarjeta": [
     "credito",
     "debito"
    ],
-   "titulo": "10% de descuento",
+   "titulo": "20% de descuento",
    "tope_monto": null,
    "tope_periodo": null,
-   "vigencia_desde": "2025-12-02",
-   "vigencia_hasta": "2027-12-01",
-   "zonas": []
+   "vigencia_desde": "2025-04-29",
+   "vigencia_hasta": "2027-04-07",
+   "zonas": [
+    "Villa Urquiza",
+    "Palermo",
+    "Villa Crespo",
+    "Quilmes",
+    "Lomas de Zamora",
+    "Mar del Plata",
+    "La Plata",
+    "Bahía Blanca"
+   ]
   },
-  "fecha": "2026-12-15",
-  "hash": "70251316ba4396d4"
+  "fecha": "2026-12-20",
+  "hash": "f8e3449777548446"
  },
  "osde:jansport-15pcdescuento-d": {
   "campos": {
@@ -308,28 +288,23 @@
    "vigencia_hasta": "2027-12-31",
    "zonas": []
   },
-  "fecha": "2026-12-15",
+  "fecha": "2026-12-20",
   "hash": "4bac1f783ac542de"
  },
  "osde:kiehl-s-10pcdescuento-d": {
-  "campos": {},
-  "fecha": "2026-12-15",
-  "hash": "9402a014c2a92c6f"
- },
- "osde:lancome-10pcdescuento-d": {
   "campos": {
-   "acumulable": true,
+   "acumulable": null,
    "canales": [
     "online"
    ],
-   "comercio": "Lancôme",
+   "comercio": "Kiehl´s",
    "compra_minima": null,
-   "condiciones": "10% sobre precio de lista en todos los productos de la tienda online. Requiere código del e-cupón de la app OSDE (sección MÁS OSDE), cargado antes de finalizar la compra. No válido para lanzamientos del mes. Pago con tarjeta de crédito.",
+   "condiciones": "Compra online en kiehls.com.ar. Antes de finalizar, cargar el código del e-cupón de la app OSDE (sección MÁS OSDE). Acumulable con descuentos del sitio; no con otras promos de cupón ni en cofres.",
    "cuotas_sin_interes": null,
    "dias": [],
    "emisores": [],
    "porcentaje": 10,
-   "redes": null,
+   "redes": [],
    "rubro": "salud_belleza",
    "segmentos": [
     "afiliados OSDE"
@@ -337,17 +312,23 @@
    "sin_tope": true,
    "tipo": "descuento",
    "tipos_tarjeta": [
+    "debito",
     "credito"
    ],
    "titulo": "10% de descuento",
    "tope_monto": null,
    "tope_periodo": null,
-   "vigencia_desde": "2024-10-04",
-   "vigencia_hasta": "2027-09-30",
-   "zonas": null
+   "vigencia_desde": "2025-05-09",
+   "vigencia_hasta": "2027-05-09",
+   "zonas": []
   },
-  "fecha": "2026-12-15",
-  "hash": "69ba2299af57d488"
+  "fecha": "2026-12-20",
+  "hash": "5a878b7cbbb2d16b"
+ },
+ "osde:lancome-10pcdescuento-d": {
+  "campos": {},
+  "fecha": "2026-12-20",
+  "hash": "718b0d76be3d8e6c"
  },
  "osde:natura-cosmeticos-15pcdescuento-d": {
   "campos": {
@@ -357,7 +338,7 @@
    ],
    "comercio": "Natura Cosméticos",
    "compra_minima": null,
-   "condiciones": "No acumulable con promociones ni productos con descuento. Excluye Creer para Ver, Click Sale, Biome, Eau de Parfum, Bothanica. Un uso por cliente por mes. Solo online, con e-cupón de la app OSDE.",
+   "condiciones": "No acumulable con promociones ni aplica a productos con descuento. Un uso por cliente por mes. Solo compras online desde la landing OSDE, con e-cupón de la app OSDE. Pago: contado, débito y crédito.",
    "cuotas_sin_interes": null,
    "dias": [],
    "emisores": [],
@@ -365,7 +346,7 @@
    "redes": [],
    "rubro": "salud_belleza",
    "segmentos": [
-    "OSDE"
+    "afiliados OSDE"
    ],
    "sin_tope": false,
    "tipo": "descuento",
@@ -382,8 +363,8 @@
     "Toda la República Argentina excepto Tierra del Fuego"
    ]
   },
-  "fecha": "2026-12-15",
-  "hash": "20e7a8d8a07dcc87"
+  "fecha": "2026-12-20",
+  "hash": "b9d2f0b38f0ff510"
  },
  "osde:puma-20pcdescuento-d": {
   "campos": {
@@ -411,7 +392,7 @@
    "vigencia_hasta": "2027-10-01",
    "zonas": []
   },
-  "fecha": "2026-12-15",
+  "fecha": "2026-12-20",
   "hash": "00edf7ba1839b95f"
  },
  "osde:rappi-pro-90pcdescuento-d": {
@@ -442,10 +423,10 @@
    "vigencia_hasta": "2027-12-31",
    "zonas": []
   },
-  "fecha": "2026-12-15",
+  "fecha": "2026-12-20",
   "hash": "ca087bb2e787c058"
  },
- "osde:sportclub-plan-total-mensual-20pcdescuento-d": {
+ "osde:sportclub-20pcdescuento-d": {
   "campos": {
    "acumulable": false,
    "canales": [
@@ -453,7 +434,7 @@
    ],
    "comercio": "SportClub",
    "compra_minima": null,
-   "condiciones": "20% en la cuota mensual del Plan Total Mensual, solo por contratación online (sin ingresar el código de la app). No acumulable con otras promociones ni aplica a productos en promoción. Pago con tarjeta de crédito por débito automático.",
+   "condiciones": "Solo contratación online, sin ingresar código de la app. No acumulable con otras promociones ni aplica a productos en promoción. Pago con tarjeta de crédito por débito automático.",
    "cuotas_sin_interes": null,
    "dias": [],
    "emisores": [],
@@ -466,49 +447,15 @@
    "tipos_tarjeta": [
     "credito"
    ],
-   "titulo": "SportClub - Plan Total Mensual",
+   "titulo": "20% de descuento - Plan Total Mensual",
    "tope_monto": null,
    "tope_periodo": null,
    "vigencia_desde": "2025-06-25",
    "vigencia_hasta": "2027-12-31",
    "zonas": []
   },
-  "fecha": "2026-12-15",
-  "hash": "0619d32d93cf12b4"
- },
- "osde:topper-15pcdescuento-d": {
-  "campos": {
-   "acumulable": false,
-   "canales": [
-    "online"
-   ],
-   "comercio": "Topper",
-   "compra_minima": 80000,
-   "condiciones": "No acumulable; no aplica a productos en promoción. Mínimo $80.000. Tope $10.000. Un uso por socio por mes. Generar e-cupón en app OSDE (MÁS OSDE) e ingresar el código antes de pagar.",
-   "cuotas_sin_interes": null,
-   "dias": [],
-   "emisores": [],
-   "porcentaje": 15,
-   "redes": [],
-   "rubro": "indumentaria",
-   "segmentos": [
-    "socios OSDE"
-   ],
-   "sin_tope": false,
-   "tipo": "descuento",
-   "tipos_tarjeta": [
-    "credito",
-    "debito"
-   ],
-   "titulo": "15% de descuento online",
-   "tope_monto": 10000,
-   "tope_periodo": null,
-   "vigencia_desde": "2026-04-15",
-   "vigencia_hasta": "2027-04-15",
-   "zonas": []
-  },
-  "fecha": "2026-12-15",
-  "hash": "adc8c9243f5a781a"
+  "fecha": "2026-12-20",
+  "hash": "66eebcdb233e1138"
  },
  "osde:wanama-kids-10pcdescuento-d": {
   "campos": {
@@ -539,7 +486,7 @@
    "vigencia_hasta": "2027-09-11",
    "zonas": []
   },
-  "fecha": "2026-12-15",
+  "fecha": "2026-12-20",
   "hash": "51981a8190c6a254"
  }
 }

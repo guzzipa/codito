@@ -1,10 +1,10 @@
 {
  "cuentadni:comercios-adheridos-15pcdescuento-d0123-cuentadni": {
   "campos": {},
-  "fecha": "2026-12-16",
+  "fecha": "2026-12-20",
   "hash": "e6d62e7a46917376"
  },
- "cuentadni:comercios-adheridos-30pcdescuento-d-cuentadni": {
+ "cuentadni:comercios-adheridos-30pcreintegro-d-cuentadni-provincia": {
   "campos": {
    "acumulable": false,
    "canales": [
@@ -13,29 +13,27 @@
    ],
    "comercio": "Comercios adheridos",
    "compra_minima": null,
-   "condiciones": "Tope unificado $15.000 por mes, por CUIT y por persona. Solo consumo familiar. Pago con QR, Clave DNI o link de pago con dinero en cuenta. No acumulable. No aplica a QR de billeteras ni a Visa/Mastercard. Reintegro en 10 días hábiles.",
+   "condiciones": "Pagando con Cuenta DNI (QR, Clave DNI o link de pago, débito en cuenta). Tope unificado de $15.000 por mes, por CUIT y por persona. No acumulable. Solo consumo familiar.",
    "cuotas_sin_interes": null,
    "dias": [],
    "emisores": [
     "provincia"
    ],
    "porcentaje": 30,
-   "redes": null,
+   "redes": [],
    "rubro": "otros",
    "segmentos": [],
    "sin_tope": false,
-   "tipo": "descuento",
-   "tipos_tarjeta": [
-    "debito"
-   ],
-   "titulo": "Descuento 30% Cuenta DNI - Todos los días",
+   "tipo": "reintegro",
+   "tipos_tarjeta": [],
+   "titulo": "Marcas destacadas",
    "tope_monto": 15000,
    "tope_periodo": "mes",
    "vigencia_desde": "2026-12-01",
    "vigencia_hasta": "2026-12-31",
-   "zonas": null
+   "zonas": []
   },
-  "fecha": "2026-12-19",
+  "fecha": "2026-12-20",
   "hash": "9d92ac3b5e3d1cd9"
  }
 }

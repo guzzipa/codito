@@ -1,1 +1,95 @@
-{}
+{
+ "aca:comercios-adheridos-10pcdescuento-d": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": "Sólo presentando carnet de socio. Todos los días del año. Con cualquier modalidad de pago. Beneficio con renovación mensual. Disponible en estaciones adheridas del país.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 10,
+   "redes": null,
+   "rubro": "combustible",
+   "segmentos": [
+    "socios"
+   ],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": null,
+   "titulo": "10% de Descuento en Lubricantes",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": null
+  },
+  "fecha": "2026-12-20",
+  "hash": "95b3c9133ba1cece"
+ },
+ "aca:el-tronador-50pcdescuento-d": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "OTHELO",
+   "compra_minima": null,
+   "condiciones": "Socios ACA: 50% OFF en entradas para OTHELO, válido para el socio y un acompañante. Presentar credencial de socio en boletería o desde la APP Móvil ACA. Sujeto a disponibilidad.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 50,
+   "redes": null,
+   "rubro": "entretenimiento",
+   "segmentos": [
+    "socios ACA"
+   ],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [],
+   "titulo": "El Tronador 50% OFF",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-20",
+  "hash": "e62ff254a04b8fbd"
+ },
+ "aca:pardo-producciones-25pcdescuento-d": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Pardo Producciones",
+   "compra_minima": null,
+   "condiciones": "Válido para el socio y un acompañante. Presentar credencial de socio en boletería o desde la APP Móvil ACA. Sujeto a disponibilidad.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 25,
+   "redes": null,
+   "rubro": "entretenimiento",
+   "segmentos": [
+    "socios ACA"
+   ],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [],
+   "titulo": "Pardo Producciones 25% OFF",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-20",
+  "hash": "9195b8830cabc646"
+ }
+}

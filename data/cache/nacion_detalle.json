@@ -30,6 +30,40 @@
   "fecha": "2026-12-20",
   "hash": "c8af39749c05c47d"
  },
+ "nacion:comercios-adheridos-20p6cdescuento-d-nacion": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": "Pedí tu tarjeta K Series 2026 y pagá con BNA. Sin tope de reintegro. TNA y TEA fijas 0,00%. Vigente todos los días.",
+   "cuotas_sin_interes": 6,
+   "dias": [],
+   "emisores": [
+    "nacion"
+   ],
+   "porcentaje": 20,
+   "redes": null,
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "K SERIES 2026 -20% y hasta 6 CSI",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-21",
+   "vigencia_hasta": "2027-11-30",
+   "zonas": []
+  },
+  "fecha": "2026-12-20",
+  "hash": "53345e914df662fa"
+ },
  "nacion:comercios-adheridos-30p12cdescuento-d-nacion": {
   "campos": {
    "acumulable": null,
@@ -152,6 +186,80 @@
   },
   "fecha": "2026-12-20",
   "hash": "0669aee943beb86c"
+ },
+ "nacion:comercios-adheridos-p6ccuotas-d-nacion": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "IEB+ Argentina Open",
+   "compra_minima": null,
+   "condiciones": "Hasta 6 cuotas sin interés pagando con tarjeta de crédito. Compra de entradas online. Vigencia del 20/10/26 al 14/02/27.",
+   "cuotas_sin_interes": 6,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": null,
+   "redes": null,
+   "rubro": "entretenimiento",
+   "segmentos": [],
+   "sin_tope": null,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "IEB+ Argentina Open ATP y WTA hasta 6 CSI",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-10-20",
+   "vigencia_hasta": "2027-02-14",
+   "zonas": []
+  },
+  "fecha": "2026-12-20",
+  "hash": "cfd653a784e624f7"
+ },
+ "nacion:disney-p6ccuotas-d-nacion": {
+  "campos": {},
+  "fecha": "2026-12-20",
+  "hash": "24d41715285f5fd6"
+ },
+ "nacion:las-lenas-p12ccuotas-d-nacion": {
+  "campos": {},
+  "fecha": "2026-12-20",
+  "hash": "dc07edef7fcfb76a"
+ },
+ "nacion:laura-pausini-p6ccuotas-d-nacion": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": "Venta general de entradas con hasta 6 cuotas sin interés con tarjeta de crédito BNA. TNA y TEA fijas 0,00%. Fecha del show: 17/2/27.",
+   "cuotas_sin_interes": 6,
+   "dias": [],
+   "emisores": [
+    "nacion"
+   ],
+   "porcentaje": null,
+   "redes": null,
+   "rubro": "entretenimiento",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Laura Pausini - Venta general",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-10-21",
+   "vigencia_hasta": "2027-02-17",
+   "zonas": []
+  },
+  "fecha": "2026-12-20",
+  "hash": "fd1e0d2ddc6838bd"
  },
  "nacion:rodo-p18ccuotas-d-nacion": {
   "campos": {

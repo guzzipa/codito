@@ -23,14 +23,15 @@
    "vigencia_hasta": null,
    "zonas": null
   },
-  "fecha": "2026-12-15",
+  "fecha": "2026-12-20",
   "hash": "4ee9ad348017d9f0"
  },
- "sportclub:che-bonche-20pcotro-d": {
+ "sportclub:che-bonche-20pcreintegro-d": {
   "campos": {
    "acumulable": null,
    "canales": [
-    "presencial"
+    "presencial",
+    "online"
    ],
    "comercio": "Che Bonche",
    "compra_minima": null,
@@ -39,22 +40,20 @@
    "dias": [],
    "emisores": [],
    "porcentaje": 20,
-   "redes": [],
+   "redes": null,
    "rubro": "gastronomia",
    "segmentos": [],
    "sin_tope": true,
    "tipo": "reintegro",
-   "tipos_tarjeta": [
-    "prepaga"
-   ],
-   "titulo": "20% en creditos CHE BONCHE",
+   "tipos_tarjeta": null,
+   "titulo": "20% Reintegro en Créditos Sportclub",
    "tope_monto": null,
    "tope_periodo": null,
    "vigencia_desde": null,
    "vigencia_hasta": null,
    "zonas": []
   },
-  "fecha": "2026-12-15",
+  "fecha": "2026-12-20",
   "hash": "98d8f63127d0d70f"
  },
  "sportclub:cinepolis-50pcdescuento-d": {
@@ -84,7 +83,7 @@
    "vigencia_hasta": null,
    "zonas": []
   },
-  "fecha": "2026-12-15",
+  "fecha": "2026-12-20",
   "hash": "779e2547a94a29df"
  },
  "sportclub:comercios-adheridos-50pcdescuento-d": {
@@ -93,26 +92,26 @@
    "canales": [],
    "comercio": "Comercios adheridos",
    "compra_minima": null,
-   "condiciones": "Listado de beneficios de SportClub con descuentos por comercio (10% a 50% OFF, algunos en créditos). No especifica bancos, tarjetas, días, topes ni vigencia.",
+   "condiciones": "Página de listado sin detalle de una promo. Muestra ofertas como Cinepolis 50% OFF, Grido 20% OFF, Sushiclub 50% OFF, Havanna 15% OFF, entre otras. Sin condiciones.",
    "cuotas_sin_interes": null,
    "dias": [],
    "emisores": [],
    "porcentaje": null,
-   "redes": [],
+   "redes": null,
    "rubro": null,
    "segmentos": [],
-   "sin_tope": true,
-   "tipo": "descuento",
+   "sin_tope": null,
+   "tipo": null,
    "tipos_tarjeta": [],
-   "titulo": "Beneficios SportClub: hasta 50% de descuento en comercios adheridos",
+   "titulo": null,
    "tope_monto": null,
    "tope_periodo": null,
    "vigencia_desde": null,
    "vigencia_hasta": null,
    "zonas": []
   },
-  "fecha": "2026-12-15",
-  "hash": "6455d66bd6329bc3"
+  "fecha": "2026-12-20",
+  "hash": "f087cd967bf427c7"
  },
  "sportclub:fabric-sushi-10pcdescuento-d": {
   "campos": {
@@ -140,7 +139,7 @@
    "vigencia_hasta": null,
    "zonas": []
   },
-  "fecha": "2026-12-15",
+  "fecha": "2026-12-20",
   "hash": "9b407b9e885f3399"
  },
  "sportclub:garmin-35pcdescuento-d": {
@@ -172,7 +171,7 @@
    "vigencia_hasta": null,
    "zonas": []
   },
-  "fecha": "2026-12-15",
+  "fecha": "2026-12-20",
   "hash": "498d55c9802ce69b"
  },
  "sportclub:grido-20pcdescuento-d": {
@@ -183,53 +182,26 @@
    ],
    "comercio": "Grido",
    "compra_minima": null,
-   "condiciones": "20% de descuento de martes a domingo y 25% los lunes en helados de 1 kg, 1/2 kg, 1/4 kg, bombones crocantes, bombón vainilla, yogurt sin TACC y otros productos. Modo de canje: App SportClub.",
+   "condiciones": "20% de descuento de martes a domingo y 25% los lunes en helados (1 kg, 1/2 kg, 1/4 kg, bombones, yogurt, displays, etc.). Modo de canje: App SportClub.",
    "cuotas_sin_interes": null,
    "dias": [],
    "emisores": [],
    "porcentaje": 20,
-   "redes": null,
+   "redes": [],
    "rubro": "gastronomia",
    "segmentos": [],
-   "sin_tope": true,
-   "tipo": "descuento",
-   "tipos_tarjeta": null,
-   "titulo": "Grido",
-   "tope_monto": null,
-   "tope_periodo": null,
-   "vigencia_desde": null,
-   "vigencia_hasta": null,
-   "zonas": []
-  },
-  "fecha": "2026-12-15",
-  "hash": "a76cf6d3c3f4666b"
- },
- "sportclub:grido-50pcdescuento-d": {
-  "campos": {
-   "acumulable": null,
-   "canales": [],
-   "comercio": "Comercios adheridos",
-   "compra_minima": null,
-   "condiciones": "Listado de varias promos del programa (Cinépolis, Grido, Sushiclub, Havanna, Sedes Sportclub, etc.), no el detalle de una promo única.",
-   "cuotas_sin_interes": null,
-   "dias": [],
-   "emisores": [],
-   "porcentaje": null,
-   "redes": null,
-   "rubro": null,
-   "segmentos": [],
    "sin_tope": null,
-   "tipo": null,
+   "tipo": "descuento",
    "tipos_tarjeta": [],
-   "titulo": null,
+   "titulo": "20% OFF GRIDO",
    "tope_monto": null,
    "tope_periodo": null,
    "vigencia_desde": null,
    "vigencia_hasta": null,
    "zonas": []
   },
-  "fecha": "2026-12-15",
-  "hash": "f452ead3968e8620"
+  "fecha": "2026-12-20",
+  "hash": "56626bdb95e406d2"
  },
  "sportclub:havanna-15pcdescuento-d": {
   "campos": {
@@ -260,10 +232,10 @@
    "vigencia_hasta": null,
    "zonas": []
   },
-  "fecha": "2026-12-15",
+  "fecha": "2026-12-20",
   "hash": "44c7aa2246a3f5b5"
  },
- "sportclub:kansas-10pcotro-d": {
+ "sportclub:kansas-10pcreintegro-d": {
   "campos": {
    "acumulable": false,
    "canales": [
@@ -271,27 +243,30 @@
    ],
    "comercio": "Kansas",
    "compra_minima": null,
-   "condiciones": "Abonando con dinero en cuenta en QR SportClub. Las Lomitas todos los días. Leloir lun-jue 12 a 16hs. No acumulable. 4 comensales por socio presente.",
+   "condiciones": "Reintegro 10% en Crédito SportClub pagando con dinero en cuenta en QR SportClub. Las Lomitas: todos los días en cualquier horario. Leloir: lunes a jueves de 12 a 16hs. No acumulable con otras promociones.",
    "cuotas_sin_interes": null,
    "dias": [],
    "emisores": [],
    "porcentaje": 10,
    "redes": [],
    "rubro": "gastronomia",
-   "segmentos": [],
-   "sin_tope": false,
-   "tipo": "reintegro",
-   "tipos_tarjeta": [
-    "prepaga"
+   "segmentos": [
+    "socios SportClub"
    ],
-   "titulo": "10% en creditos KANSAS",
+   "sin_tope": true,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [],
+   "titulo": "10% Reintegro en Créditos Sportclub",
    "tope_monto": null,
    "tope_periodo": null,
    "vigencia_desde": null,
    "vigencia_hasta": null,
-   "zonas": []
+   "zonas": [
+    "Las Lomitas",
+    "Leloir"
+   ]
   },
-  "fecha": "2026-12-15",
+  "fecha": "2026-12-20",
   "hash": "651a38edc79ec30e"
  },
  "sportclub:macchiato-15pcdescuento-d": {
@@ -327,38 +302,37 @@
    "vigencia_hasta": null,
    "zonas": []
   },
-  "fecha": "2026-12-15",
+  "fecha": "2026-12-20",
   "hash": "a534778d7ef384ed"
  },
  "sportclub:mc-donald-s-20pcdescuento-d": {
   "campos": {
    "acumulable": false,
    "canales": [
-    "presencial",
     "online"
    ],
    "comercio": "Mc Donald´s",
    "compra_minima": 10000,
-   "condiciones": "20% de descuento en el total de la compra haciendo el pedido por la App de Mc Donald´s con el código MCSPORT20. Compra mínima $10.000 por transacción. No aplica sobre promociones vigentes ni es acumulable.",
+   "condiciones": "Pedido por App de MC Donald's aplicando el código MCSPORT20. Compra mínima $10.000 por transacción. No aplica sobre promociones vigentes ni es acumulable con otros descuentos y/o beneficios.",
    "cuotas_sin_interes": null,
    "dias": [],
    "emisores": [],
    "porcentaje": 20,
-   "redes": null,
+   "redes": [],
    "rubro": "gastronomia",
    "segmentos": [],
    "sin_tope": true,
    "tipo": "descuento",
    "tipos_tarjeta": [],
-   "titulo": "20% OFF",
+   "titulo": "20% OFF MC DONALD´S",
    "tope_monto": null,
    "tope_periodo": null,
    "vigencia_desde": null,
    "vigencia_hasta": null,
    "zonas": []
   },
-  "fecha": "2026-12-15",
-  "hash": "8acbad43779e44b9"
+  "fecha": "2026-12-20",
+  "hash": "0dddbdf4da32b8cd"
  },
  "sportclub:menu-box-20pcdescuento-d": {
   "campos": {
@@ -393,7 +367,7 @@
    "vigencia_hasta": null,
    "zonas": []
   },
-  "fecha": "2026-12-15",
+  "fecha": "2026-12-20",
   "hash": "0b6a5bf95a9991b6"
  },
  "sportclub:reebok-20pcdescuento-d": {
@@ -404,30 +378,30 @@
    ],
    "comercio": "Reebok",
    "compra_minima": null,
-   "condiciones": "Exclusivo para Socios Activos de SportClub. Válido para dos artículos por mes y solo un uso por Socio por mes. No acumulable con otras promociones.",
+   "condiciones": "Solo Ecommerce Reebok (reebok.com.ar). No acumulable con otras promos. Socios Activos SportClub. Hasta dos artículos por mes y un uso por socio por mes. Requiere registro y código en pantalla.",
    "cuotas_sin_interes": null,
    "dias": [],
    "emisores": [],
    "porcentaje": 20,
    "redes": [],
-   "rubro": "deportes",
+   "rubro": "indumentaria",
    "segmentos": [
-    "socios activos de sportclub"
+    "socios activos sportclub"
    ],
-   "sin_tope": true,
+   "sin_tope": false,
    "tipo": "descuento",
    "tipos_tarjeta": [],
-   "titulo": "20% Off en total de la compra en Reebok",
+   "titulo": "20% OFF REEBOK",
    "tope_monto": null,
    "tope_periodo": null,
    "vigencia_desde": null,
    "vigencia_hasta": null,
    "zonas": []
   },
-  "fecha": "2026-12-15",
-  "hash": "808d606e4f058913"
+  "fecha": "2026-12-20",
+  "hash": "97f07474512d0048"
  },
- "sportclub:selvia-15pcotro-d": {
+ "sportclub:selvia-15pcreintegro-d": {
   "campos": {
    "acumulable": false,
    "canales": [
@@ -435,7 +409,7 @@
    ],
    "comercio": "Selvia",
    "compra_minima": null,
-   "condiciones": "15% de reintegro en tratamientos no invasivos. Un (1) tratamiento por visita. No acumulable.",
+   "condiciones": "15% de reintegro en tratamientos no invasivos. Aplica a un (1) tratamiento por visita. No acumulable entre tratamientos ni con otras promociones o descuentos.",
    "cuotas_sin_interes": null,
    "dias": [],
    "emisores": [],
@@ -443,17 +417,17 @@
    "redes": [],
    "rubro": "salud_belleza",
    "segmentos": [],
-   "sin_tope": true,
+   "sin_tope": false,
    "tipo": "reintegro",
    "tipos_tarjeta": [],
-   "titulo": "15% en creditos SELVIA",
+   "titulo": "15% Reintegro en Créditos Sportclub",
    "tope_monto": null,
    "tope_periodo": null,
    "vigencia_desde": null,
    "vigencia_hasta": null,
    "zonas": []
   },
-  "fecha": "2026-12-15",
+  "fecha": "2026-12-20",
   "hash": "e9530d946577d6cd"
  },
  "sportclub:star-nutrition-ecommerce-15pcdescuento-d": {
@@ -482,7 +456,7 @@
    "vigencia_hasta": null,
    "zonas": []
   },
-  "fecha": "2026-12-15",
+  "fecha": "2026-12-20",
   "hash": "38007f89d6fe268f"
  },
  "sportclub:sushiclub-50pcdescuento-d": {
@@ -521,7 +495,7 @@
    "vigencia_hasta": "2026-12-31",
    "zonas": []
   },
-  "fecha": "2026-12-15",
+  "fecha": "2026-12-20",
   "hash": "82a7ad37077dc63c"
  },
  "sportclub:tostado-20pcdescuento-d": {
@@ -552,7 +526,7 @@
    "vigencia_hasta": null,
    "zonas": []
   },
-  "fecha": "2026-12-15",
+  "fecha": "2026-12-20",
   "hash": "9f6251a34c8d351d"
  },
  "sportclub:universal-assistance-40pcdescuento-d": {
@@ -584,7 +558,7 @@
    "vigencia_hasta": null,
    "zonas": []
   },
-  "fecha": "2026-12-15",
+  "fecha": "2026-12-20",
   "hash": "0dc74a3944f018ea"
  }
 }

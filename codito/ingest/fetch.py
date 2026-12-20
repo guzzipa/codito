@@ -7,6 +7,8 @@ poder re-extraer sin volver a pegarle al sitio y para auditar cambios.
 """
 from __future__ import annotations
 
+import re
+
 import hashlib
 from datetime import date
 from pathlib import Path
@@ -127,7 +129,17 @@ def fetch_render(fuente: str, url: str, esperar_selector: str | None = None,
         for _ in range(scroll):  # listados con scroll infinito
             page.mouse.wheel(0, 4000)
             page.wait_for_timeout(600)
+        for _ in range(12):  # listados con botón "Cargar más / Ver más promociones"
+            try:
+                b = page.get_by_role("button", name=re.compile(r"(cargar|ver|mostrar) m[aá]s", re.I)).first
+                if not b.is_visible(timeout=1500):
+                    break
+                b.click(timeout=3000)
+                page.wait_for_timeout(1200)
+            except Exception:
+                break
         html, texto = page.content(), page.inner_text("body")
+        texto += _bloque_links(page, url)  # para que cada promo se quede con la URL de su detalle
         browser.close()
     _snapshot_path(fuente, url, "html").write_text(html, encoding="utf-8")
     _snapshot_path(fuente, url, "txt").write_text(texto, encoding="utf-8")

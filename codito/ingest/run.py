@@ -88,6 +88,7 @@ def _correr_fuente_crudo(f: dict, offline: bool = False) -> list[Promo]:
     else:  # todavía no sabemos la URL exacta: seguir links de promos desde la home
         texto = fetch_descubrir(f["id"], f["url"], max_paginas=f.get("max_paginas", 4))
     promos, errores = extraer(texto, fuente=f["id"], url=f["url"], defaults=f.get("defaults"))
+    promos = asignar_urls(promos, texto, f["url"])
     for e in errores[:10]:
         print(f"  ! {e}", file=sys.stderr)
     if (patron := f.get("excluir_url")):  # p.ej. la tienda propia de una telco no es un beneficio del club
@@ -101,6 +102,34 @@ def _correr_fuente_crudo(f: dict, offline: bool = False) -> list[Promo]:
     if f.get("detalle", True) and promos:  # por defecto todas: solo abre promos con URL propia
         promos = _detalle_generico(f, promos)
     return promos
+
+
+def asignar_urls(promos: list[Promo], texto: str, listado: str) -> list[Promo]:
+    """Si el extractor dejó la URL del listado, busca en el bloque LINKS (texto | url) el link de esa promo:
+    el que comparte el beneficio ("10% de reintegro en combustible") o el nombre del comercio."""
+    import re
+    from .normalize import norm
+    if "\nLINKS:\n" not in texto:
+        return promos
+    links = []
+    for fila in texto.split("\nLINKS:\n", 1)[1].splitlines():
+        if " | " in fila:
+            t, u = fila.rsplit(" | ", 1)
+            if u.rstrip("/") != listado.rstrip("/"):
+                links.append((norm(t), u.strip()))
+    usados, out = set(), []
+    for p in promos:
+        if p.url and p.url.rstrip("/") != listado.rstrip("/"):
+            out.append(p)
+            continue
+        tit, com = norm(p.titulo), norm(p.comercio)
+        cand = [u for t, u in links if u not in usados and ((len(tit) > 12 and tit in t)
+                or (com and com != "comercios adheridos" and (com in t or re.sub(r"\W", "", com) in u.lower())))]
+        if len(cand) == 1 or (cand and len(set(cand)) == 1):
+            usados.add(cand[0])
+            p = p.model_copy(update={"url": cand[0]})
+        out.append(p)
+    return out
 
 
 def _detalle_generico(f: dict, promos: list[Promo]) -> list[Promo]:

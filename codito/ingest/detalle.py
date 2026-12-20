@@ -89,6 +89,9 @@ def mezclar(base: Promo, extra: dict, completar_base: bool = False) -> Promo:
                                             ("porcentaje", "cuotas_sin_interes", "comercio", "condiciones", "tipo"))
     upd = {}
     campos = CAMPOS + (CAMPOS_BASE if completar_base else [])
+    if not completar_base and (base.comercio or "").lower() in ("comercios adheridos", "") and extra.get("comercio") \
+            and str(extra["comercio"]).lower() != "comercios adheridos":
+        campos = campos + ["comercio"]  # el listado decía "Comercios adheridos" y el detalle dice cuál (p. ej. YPF)
     for k in campos:
         v = extra.get(k)
         if v in (None, [], ""):

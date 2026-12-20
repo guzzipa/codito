@@ -934,3 +934,30 @@ def test_caida_sostenida_se_acepta_despues_de_3_corridas(tmp_path):
     assert not caida_sostenida("nacion", 8, h)            # páginas caídas (0) no cuentan
     h.write_text(json.dumps([corrida("conservada", 40), corrida("conservada", 8), corrida("conservada", 9)]))
     assert not caida_sostenida("nacion", 8, h)            # números que saltan: no es estable
+
+
+def test_asignar_urls_toma_el_link_de_cada_promo_del_listado():
+    from codito.ingest.run import asignar_urls
+    from codito.schema import Promo
+    txt = ("...\n\nLINKS:\nlogo YPF+MC 10% de reintegro en combustible | https://www.uala.com.ar/promociones/ypf\n"
+           "Grimoldi + MC 25% de reintegro en tus compras | https://www.uala.com.ar/promociones/grimoldi\n"
+           "Promociones | https://www.uala.com.ar/promociones")
+    lst = "https://www.uala.com.ar/promociones"
+    ps = [Promo(id="u:1", fuente="uala", comercio="Comercios adheridos", titulo="10% de reintegro en combustible",
+                tipo="reintegro", porcentaje=10, url=lst),
+          Promo(id="u:2", fuente="uala", comercio="Grimoldi", titulo="25% en Grimoldi", tipo="reintegro", porcentaje=25, url=lst)]
+    assert [p.url for p in asignar_urls(ps, txt, lst)] == [lst + "/ypf", lst + "/grimoldi"]
+
+
+def test_chat_repite_la_pregunta_si_actualizo_la_billetera_y_habla_en_criollo():
+    from datetime import date
+    from codito.chat import _pregunta_a_repetir, perfil_legible
+    from codito.schema import Perfil
+    msgs = [{"role": "user", "content": "Cuando y con que me conviene cargar en ypf"},
+            {"role": "assistant", "content": "..."},
+            {"role": "user", "content": "Actualicé mi billetera. Devuelta"}]
+    assert _pregunta_a_repetir(msgs, [], date(2026, 12, 20)) == "Cuando y con que me conviene cargar en ypf"
+    assert _pregunta_a_repetir(msgs[:1], [], date(2026, 12, 20)) is None
+    txt = perfil_legible(Perfil(instrumentos=[{"emisor": "uala", "red": "mastercard", "tipo": "credito"}],
+                                billeteras=["personalpay", "mercadopago"], membresias=["clublanacion"]))
+    assert "Personal Pay" in txt and "Mercado Pago" in txt and "personalpay" not in txt and "Ualá Mastercard crédito" in txt

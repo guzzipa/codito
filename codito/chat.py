@@ -42,6 +42,12 @@ Reglas:
 - Si "opciones" viene vacío pero hay "otras", NO digas solo "no encontré": decí que con sus medios de pago no hay,
   y contá qué promo existe y qué necesita para usarla (campo "requisito"), p. ej. "25% en Norimoto, solo Galicia Éminent".
 - Si no está claro de qué club, banco o comercio habla, hacé UNA pregunta corta para confirmar antes de responder.
+- Usá SOLO los datos de cada promo. Si "dias" dice "días a confirmar", no digas "todos los días"; si no hay tope, decí
+  "tope no informado" (no expliques cómo se aplica). Si hay "compra_minima" o "condiciones" relevantes (app, NFC, online),
+  decilas en una línea.
+- "visto" es cuándo CONFIRMAMOS la promo, no desde cuándo vale: no lo presentes como vigencia. Fechas en formato 20/12.
+- Si preguntan "cuándo", empezá por el día que conviene ("Los lunes, con Ualá Mastercard: 10%...").
+- Nunca muestres ids internos (personalpay, clublanacion): usá el nombre (Personal Pay, Club La Nación).
 Perfil del usuario: {perfil}
 """
 
@@ -99,6 +105,8 @@ def promo_a_dict(p: Promo) -> dict:
             "vigencia_hasta": str(p.vigencia_hasta) if p.vigencia_hasta else None,
             "rinde_hasta": round(engine.rinde_hasta(p)) if engine.rinde_hasta(p) else None,
             **_alcance(p),
+            "compra_minima": p.compra_minima,
+            "condiciones": (p.condiciones or "")[:220] or None,
             "fuente": p.fuente, "slug": _slug(p.comercio), "visto": str(p.visto) if p.visto else None,
             "url": p.url, "verificada": p.verificada, "demo": p.demo}
 
@@ -165,6 +173,44 @@ _CACHE: dict[str, tuple[float, dict]] = {}
 CACHE_SEG = 600
 
 
+NOMBRE_BILLETERA = {"modo": "MODO", "mercadopago": "Mercado Pago", "cuentadni": "Cuenta DNI", "personalpay": "Personal Pay",
+                    "naranjax": "Naranja X", "uala": "Ualá", "yoy": "YOY"}
+
+
+def _nombre(x: str) -> str:
+    return NOMBRE_BILLETERA.get(x) or engine.NOMBRES.get(x) or x.replace("_", " ").title()
+
+
+def perfil_legible(perfil: Perfil) -> str:
+    """La billetera del usuario en criollo ("Galicia Visa crédito; Mercado Pago; Club: SportClub"), sin ids internos."""
+    tarjetas = [" ".join(x for x in (_nombre(i.emisor), (i.red or "").title(),
+                                     {"credito": "crédito", "debito": "débito"}.get(i.tipo or "", i.tipo or "")) if x)
+                for i in perfil.instrumentos]
+    partes = [("Tarjetas: " + "; ".join(tarjetas)) if tarjetas else "",
+              ("Billeteras: " + ", ".join(_nombre(b) for b in perfil.billeteras)) if perfil.billeteras else "",
+              ("Clubes y membresías: " + ", ".join(_nombre(m) for m in perfil.membresias)) if perfil.membresias else "",
+              ("Segmentos: " + ", ".join(perfil.segmentos)) if getattr(perfil, "segmentos", None) else ""]
+    return ". ".join(x for x in partes if x) or "sin cargar (no sabemos qué tarjetas tiene)"
+
+
+# "ya actualicé la billetera, corré de nuevo": repetir la última pregunta con la billetera nueva
+_REPETIR = re.compile(r"\b(de nuevo|devuelta|de vuelta|otra vez|nuevamente|volv[eé] a (preguntar|correr|buscar)|"
+                      r"corr[eéi]\w* (de nuevo|devuelta|de vuelta|otra vez|la consulta)|repet[ií]\w*|actualic[eé])\b", re.I)
+
+
+def _pregunta_a_repetir(mensajes: list[dict], promos, hoy) -> Optional[str]:
+    ultimo = mensajes[-1]["content"]
+    if len(mensajes) < 2 or not _REPETIR.search(norm(ultimo) + " " + ultimo.lower()):
+        return None
+    q = interpretar(ultimo, promos, hoy)
+    if q["comercio"] or q["rubro"]:
+        return None  # trae una pregunta nueva
+    for m in reversed(mensajes[:-1]):
+        if m.get("role") == "user" and not _REPETIR.search(m["content"].lower()):
+            return m["content"]
+    return None
+
+
 def responder(mensajes: list[dict], promos: list[Promo], perfil: Perfil, hoy: Optional[date] = None) -> dict:
     """mensajes: historial [{role, content}]. Devuelve {respuesta, herramientas, modo, datos}.
 
@@ -175,6 +221,8 @@ def responder(mensajes: list[dict], promos: list[Promo], perfil: Perfil, hoy: Op
     import hashlib
     import time
     hoy = hoy or date.today()
+    if (previa := _pregunta_a_repetir(mensajes, promos, hoy)):
+        mensajes = [{"role": "user", "content": previa}]  # misma pregunta, billetera actualizada
     ultimo = mensajes[-1]["content"]
     clave = None
     if len(mensajes) == 1:
@@ -205,7 +253,7 @@ def responder(mensajes: list[dict], promos: list[Promo], perfil: Perfil, hoy: Op
 def _con_llm(mensajes, promos, perfil, hoy, offline: Optional[dict]) -> dict:
     from .llm import completion
     sistema = {"role": "system", "content": SYSTEM.format(hoy=hoy.isoformat(), dia=DIAS[hoy.weekday()],
-                                                          perfil=perfil.model_dump_json())}
+                                                          perfil=perfil_legible(perfil))}
     if offline and offline.get("datos") is not None and len(mensajes) <= 2:
         # camino rápido: los datos ya los calculó el motor; la IA solo redacta (1 llamada, sin herramientas)
         foco = offline["herramientas"][0]["args"]

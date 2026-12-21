@@ -1,70 +1,70 @@
 {
- "nacion:comercios-adheridos-15pcdescuento-d-nacion": {
+ "nacion:compra-en-grande-p20ccuotas-d-nacion": {
+  "campos": {},
+  "fecha": "2026-12-21",
+  "hash": "6f6281570bdcc8e6"
+ },
+ "nacion:farmacias-25pcdescuento-d-nacion": {
   "campos": {
    "acumulable": null,
-   "canales": null,
+   "canales": [],
    "comercio": "Comercios adheridos",
    "compra_minima": null,
-   "condiciones": "Jubilados con BNA: 15% de descuento en farmacias adheridas, todos los días. Pagá con MODO desde la app BNA+.",
+   "condiciones": "Listado BNA para jubilados con varias promos (farmacias débito/crédito/especial, supermercados, cines). La promo 'Farmacias Jubilados -25%' no figura en el texto. Pagar con MODO desde BNA+.",
    "cuotas_sin_interes": null,
    "dias": [],
    "emisores": [
     "nacion"
    ],
-   "porcentaje": 15,
-   "redes": null,
+   "porcentaje": null,
+   "redes": [],
    "rubro": "farmacias",
    "segmentos": [
     "jubilados"
    ],
-   "sin_tope": true,
+   "sin_tope": null,
    "tipo": "descuento",
-   "tipos_tarjeta": null,
-   "titulo": "Farmacias Especial -15%",
+   "tipos_tarjeta": [],
+   "titulo": null,
    "tope_monto": null,
    "tope_periodo": null,
    "vigencia_desde": null,
    "vigencia_hasta": null,
-   "zonas": null
-  },
-  "fecha": "2026-12-20",
-  "hash": "c8af39749c05c47d"
- },
- "nacion:comercios-adheridos-20p6cdescuento-d-nacion": {
-  "campos": {
-   "acumulable": null,
-   "canales": [
-    "presencial",
-    "online"
-   ],
-   "comercio": "Comercios adheridos",
-   "compra_minima": null,
-   "condiciones": "Pedí tu tarjeta K Series 2026 y pagá con BNA. Sin tope de reintegro. TNA y TEA fijas 0,00%. Vigente todos los días.",
-   "cuotas_sin_interes": 6,
-   "dias": [],
-   "emisores": [
-    "nacion"
-   ],
-   "porcentaje": 20,
-   "redes": null,
-   "rubro": null,
-   "segmentos": [],
-   "sin_tope": true,
-   "tipo": "descuento",
-   "tipos_tarjeta": [
-    "credito"
-   ],
-   "titulo": "K SERIES 2026 -20% y hasta 6 CSI",
-   "tope_monto": null,
-   "tope_periodo": null,
-   "vigencia_desde": "2026-12-21",
-   "vigencia_hasta": "2027-11-30",
    "zonas": []
   },
-  "fecha": "2026-12-20",
-  "hash": "53345e914df662fa"
+  "fecha": "2026-12-21",
+  "hash": "c8af39749c05c47d"
  },
- "nacion:comercios-adheridos-30p12cdescuento-d-nacion": {
+ "nacion:farmacias-p3ccuotas-d-nacion": {
+  "campos": {
+   "acumulable": null,
+   "canales": null,
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": "Válido los lunes en comercios adheridos (cadenas como Farmacity, ABC, Scienza, Soy Tu Farmacia, entre otras). Hasta 3 cuotas sin interés. Condiciones completas no informadas en el texto.",
+   "cuotas_sin_interes": 3,
+   "dias": [
+    0
+   ],
+   "emisores": [],
+   "porcentaje": null,
+   "redes": null,
+   "rubro": "farmacias",
+   "segmentos": [],
+   "sin_tope": null,
+   "tipo": "cuotas",
+   "tipos_tarjeta": null,
+   "titulo": "Farmacias cuotas hasta 3 CSI",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-21",
+  "hash": "10ca34a858836868"
+ },
+ "nacion:felices-fiestas-30p12cdescuento-d-nacion": {
   "campos": {
    "acumulable": null,
    "canales": [
@@ -72,7 +72,7 @@
    ],
    "comercio": "Comercios adheridos",
    "compra_minima": null,
-   "condiciones": "Válido todos los días en comercios adheridos de indumentaria, librerías, perfumerías y jugueterías. -30% y hasta 12 cuotas sin interés. Sin tope informado.",
+   "condiciones": "Una navidad con más beneficios. Descubrí qué regalar y disfrutá tus compras ahorrando. Rubros: indumentaria, librerías, perfumerías y jugueterías. Todos los días.",
    "cuotas_sin_interes": 12,
    "dias": [],
    "emisores": [],
@@ -82,18 +82,23 @@
    "segmentos": [],
    "sin_tope": true,
    "tipo": "descuento",
-   "tipos_tarjeta": null,
-   "titulo": "Felices Fiestas",
+   "tipos_tarjeta": [],
+   "titulo": "Felices Fiestas -30% y hasta 12 CSI",
    "tope_monto": null,
    "tope_periodo": null,
    "vigencia_desde": null,
    "vigencia_hasta": null,
-   "zonas": null
+   "zonas": []
   },
-  "fecha": "2026-12-18",
-  "hash": "095fac2e91c0d606"
+  "fecha": "2026-12-21",
+  "hash": "5a1fb3e6327b6a66"
  },
- "nacion:comercios-adheridos-60pcdescuento-d-nacion": {
+ "nacion:las-lenas-p12ccuotas-d-nacion": {
+  "campos": {},
+  "fecha": "2026-12-20",
+  "hash": "dc07edef7fcfb76a"
+ },
+ "nacion:movilidad-60pcdescuento-d-nacion": {
   "campos": {
    "acumulable": null,
    "canales": [
@@ -101,165 +106,32 @@
    ],
    "comercio": "Comercios adheridos",
    "compra_minima": null,
-   "condiciones": "Tope $40.000 por mes por tarjeta. Válido con tarjeta de crédito Mastercard BNA. Promoción presencial.",
+   "condiciones": "Descuento en viajes en subte y colectivo con tarjeta de crédito Mastercard BNA. Tope $40.000 por mes por tarjeta. Vigente todos los días.",
    "cuotas_sin_interes": null,
    "dias": [],
    "emisores": [
     "nacion"
    ],
    "porcentaje": 60,
-   "redes": "mastercard",
+   "redes": [
+    "mastercard"
+   ],
    "rubro": "transporte",
    "segmentos": [],
    "sin_tope": false,
    "tipo": "descuento",
-   "tipos_tarjeta": "credito",
-   "titulo": "-60% en tus viajes en subte y colectivo con tu tarjeta de crédito Mastercard BNA",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Movilidad -60%",
    "tope_monto": 40000,
    "tope_periodo": "mes",
    "vigencia_desde": "2026-12-01",
    "vigencia_hasta": "2026-12-31",
    "zonas": []
   },
-  "fecha": "2026-12-20",
+  "fecha": "2026-12-21",
   "hash": "f29858b9fd76d500"
- },
- "nacion:comercios-adheridos-p12ccuotas-d-nacion": {
-  "campos": {
-   "acumulable": null,
-   "canales": null,
-   "comercio": "Comercios adheridos",
-   "compra_minima": null,
-   "condiciones": "Cuotas sin interés de 3, 6, 9 o 12 según comercio adherido (turismo: aerolíneas, hoteles, balnearios, agencias, alquiler de autos, etc.). Todos los días. Sin tope informado. Tasa 0% (TNA/TEA/CFTEA 0,00%).",
-   "cuotas_sin_interes": 12,
-   "dias": [],
-   "emisores": [
-    "nacion"
-   ],
-   "porcentaje": null,
-   "redes": null,
-   "rubro": "turismo",
-   "segmentos": [],
-   "sin_tope": true,
-   "tipo": "cuotas",
-   "tipos_tarjeta": [
-    "credito"
-   ],
-   "titulo": "+ Verano Turismo 3, 6, 9 o 12 CSI",
-   "tope_monto": null,
-   "tope_periodo": null,
-   "vigencia_desde": null,
-   "vigencia_hasta": null,
-   "zonas": null
-  },
-  "fecha": "2026-12-18",
-  "hash": "c18803249fa8860c"
- },
- "nacion:comercios-adheridos-p20ccuotas-d-nacion": {
-  "campos": {
-   "acumulable": null,
-   "canales": [
-    "presencial",
-    "online"
-   ],
-   "comercio": "Comercios adheridos",
-   "compra_minima": null,
-   "condiciones": "Hasta 20 cuotas sin interés en comercios adheridos (Construcción y Hogar, Rodados, Tecnología). Algunos comercios: 12, 18 o 20 CSI. TNA 0%, CFTEA 0%.",
-   "cuotas_sin_interes": 20,
-   "dias": [],
-   "emisores": [],
-   "porcentaje": null,
-   "redes": [],
-   "rubro": "hogar",
-   "segmentos": [],
-   "sin_tope": true,
-   "tipo": "cuotas",
-   "tipos_tarjeta": [
-    "credito"
-   ],
-   "titulo": "Comprá en GRANDE",
-   "tope_monto": null,
-   "tope_periodo": null,
-   "vigencia_desde": "2026-03-27",
-   "vigencia_hasta": "2027-01-31",
-   "zonas": []
-  },
-  "fecha": "2026-12-20",
-  "hash": "0669aee943beb86c"
- },
- "nacion:comercios-adheridos-p6ccuotas-d-nacion": {
-  "campos": {
-   "acumulable": null,
-   "canales": [
-    "online"
-   ],
-   "comercio": "IEB+ Argentina Open",
-   "compra_minima": null,
-   "condiciones": "Hasta 6 cuotas sin interés pagando con tarjeta de crédito. Compra de entradas online. Vigencia del 20/10/26 al 14/02/27.",
-   "cuotas_sin_interes": 6,
-   "dias": [],
-   "emisores": [],
-   "porcentaje": null,
-   "redes": null,
-   "rubro": "entretenimiento",
-   "segmentos": [],
-   "sin_tope": null,
-   "tipo": "cuotas",
-   "tipos_tarjeta": [
-    "credito"
-   ],
-   "titulo": "IEB+ Argentina Open ATP y WTA hasta 6 CSI",
-   "tope_monto": null,
-   "tope_periodo": null,
-   "vigencia_desde": "2026-10-20",
-   "vigencia_hasta": "2027-02-14",
-   "zonas": []
-  },
-  "fecha": "2026-12-20",
-  "hash": "cfd653a784e624f7"
- },
- "nacion:disney-p6ccuotas-d-nacion": {
-  "campos": {},
-  "fecha": "2026-12-20",
-  "hash": "24d41715285f5fd6"
- },
- "nacion:las-lenas-p12ccuotas-d-nacion": {
-  "campos": {},
-  "fecha": "2026-12-20",
-  "hash": "dc07edef7fcfb76a"
- },
- "nacion:laura-pausini-p6ccuotas-d-nacion": {
-  "campos": {
-   "acumulable": null,
-   "canales": [
-    "online"
-   ],
-   "comercio": "Comercios adheridos",
-   "compra_minima": null,
-   "condiciones": "Venta general de entradas con hasta 6 cuotas sin interés con tarjeta de crédito BNA. TNA y TEA fijas 0,00%. Fecha del show: 17/2/27.",
-   "cuotas_sin_interes": 6,
-   "dias": [],
-   "emisores": [
-    "nacion"
-   ],
-   "porcentaje": null,
-   "redes": null,
-   "rubro": "entretenimiento",
-   "segmentos": [],
-   "sin_tope": true,
-   "tipo": "cuotas",
-   "tipos_tarjeta": [
-    "credito"
-   ],
-   "titulo": "Laura Pausini - Venta general",
-   "tope_monto": null,
-   "tope_periodo": null,
-   "vigencia_desde": "2026-10-21",
-   "vigencia_hasta": "2027-02-17",
-   "zonas": []
-  },
-  "fecha": "2026-12-20",
-  "hash": "fd1e0d2ddc6838bd"
  },
  "nacion:rodo-p18ccuotas-d-nacion": {
   "campos": {
@@ -270,7 +142,7 @@
    ],
    "comercio": "RODO",
    "compra_minima": null,
-   "condiciones": "Válido con tarjeta de crédito. Presencial y online. TNA, TEA y CFTEA 0,00%. Comercios adheridos; ver bases y condiciones.",
+   "condiciones": "Tarjeta de crédito. TNA 0,00%, TEA 0,00%, CFTEA 0,00%. Comercios adheridos: 6 en el mapa (CABA y Buenos Aires).",
    "cuotas_sin_interes": 18,
    "dias": [],
    "emisores": [],
@@ -278,19 +150,48 @@
    "redes": [],
    "rubro": null,
    "segmentos": [],
-   "sin_tope": null,
+   "sin_tope": true,
    "tipo": "cuotas",
    "tipos_tarjeta": [
     "credito"
    ],
-   "titulo": "Hasta 18 cuotas sin interés",
+   "titulo": "Hasta 18 cuotas sin interés en RODO",
    "tope_monto": null,
    "tope_periodo": null,
    "vigencia_desde": "2026-09-01",
-   "vigencia_hasta": "2026-12-31",
+   "vigencia_hasta": "2027-01-31",
    "zonas": []
   },
-  "fecha": "2026-12-17",
-  "hash": "d6866731c09c9687"
+  "fecha": "2026-12-21",
+  "hash": "32e6999929d7d499"
+ },
+ "nacion:verano-p12ccuotas-d-nacion": {
+  "campos": {
+   "acumulable": null,
+   "canales": [],
+   "comercio": null,
+   "compra_minima": null,
+   "condiciones": "El texto es un listado de promos de Turismo, no el detalle de '+Verano hasta 12 CSI', que no aparece. Incluye cuotas sin interés de 3 a 18 CSI según comercio.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [
+    "nacion"
+   ],
+   "porcentaje": null,
+   "redes": null,
+   "rubro": "turismo",
+   "segmentos": [],
+   "sin_tope": null,
+   "tipo": null,
+   "tipos_tarjeta": [],
+   "titulo": null,
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-21",
+  "hash": "de09f03c137ed263"
  }
 }

@@ -35,56 +35,15 @@
   "fecha": "2026-12-20",
   "hash": "db003b6f6a1ee3fa"
  },
- "brubank:arredo-p12ccuotas-d-brubank": {
-  "campos": {
-   "acumulable": false,
-   "canales": [
-    "presencial",
-    "online"
-   ],
-   "comercio": "Arredo",
-   "compra_minima": null,
-   "condiciones": "Válida solo con Visa Crédito Brubank. No acumulable. No aplica con débito, billeteras virtuales, mPos ni plataformas de pago online. Solo clientes al día con sus productos.",
-   "cuotas_sin_interes": 12,
-   "dias": [],
-   "emisores": [
-    "brubank"
-   ],
-   "porcentaje": null,
-   "redes": [
-    "visa"
-   ],
-   "rubro": "hogar",
-   "segmentos": [],
-   "sin_tope": true,
-   "tipo": "cuotas",
-   "tipos_tarjeta": [
-    "credito"
-   ],
-   "titulo": "De 3 a 12 cuotas sin interés en Arredo con tu tarjeta de crédito Brubank",
-   "tope_monto": null,
-   "tope_periodo": null,
-   "vigencia_desde": "2026-09-15",
-   "vigencia_hasta": "2026-12-31",
-   "zonas": []
-  },
-  "fecha": "2026-12-20",
-  "hash": "0e664529e963cf59"
- },
  "brubank:axion-energy-20pcdescuento-d-brubank": {
   "campos": {},
   "fecha": "2026-12-20",
   "hash": "ac8a04ed8f60c14f"
  },
- "brubank:axion-energy-30pcreintegro-d-brubank": {
+ "brubank:burger-king-30pcdescuento-d-brubank": {
   "campos": {},
-  "fecha": "2026-12-20",
-  "hash": "26f9d7faeedcfffb"
- },
- "brubank:burger-king-30pcreintegro-d-brubank": {
-  "campos": {},
-  "fecha": "2026-12-20",
-  "hash": "6a77d94ebe58313b"
+  "fecha": "2026-12-21",
+  "hash": "05301c25bd03f2cc"
  },
  "brubank:cabify-30pcdescuento-d-brubank": {
   "campos": {
@@ -125,42 +84,6 @@
   },
   "fecha": "2026-12-20",
   "hash": "3f023edac0225fd8"
- },
- "brubank:cabify-40pcreintegro-d-brubank": {
-  "campos": {
-   "acumulable": null,
-   "canales": [],
-   "comercio": "Cabify",
-   "compra_minima": 200,
-   "condiciones": "Clientes con Plan Ultra activo. 40% de reintegro en compras con tarjeta Brubank en Cabify, desde $200. Tope $30.000 por mes. No aplica a transferencias 3.0, pagos QR con saldo ni consumos con extracash.",
-   "cuotas_sin_interes": null,
-   "dias": [],
-   "emisores": [
-    "brubank"
-   ],
-   "porcentaje": 40,
-   "redes": [
-    "visa"
-   ],
-   "rubro": "transporte",
-   "segmentos": [
-    "Plan Ultra"
-   ],
-   "sin_tope": false,
-   "tipo": "reintegro",
-   "tipos_tarjeta": [
-    "credito",
-    "debito"
-   ],
-   "titulo": "40% de reintegro en Cabify",
-   "tope_monto": 30000,
-   "tope_periodo": "mes",
-   "vigencia_desde": "2026-12-01",
-   "vigencia_hasta": "2026-12-31",
-   "zonas": []
-  },
-  "fecha": "2026-12-20",
-  "hash": "fdf2bfb16e2b029e"
  },
  "brubank:cerini-50pcdescuento-d-brubank": {
   "campos": {
@@ -235,39 +158,6 @@
   "fecha": "2026-12-20",
   "hash": "ecdaad8cb19b0067"
  },
- "brubank:decathlon-p6ccuotas-d-brubank": {
-  "campos": {
-   "acumulable": false,
-   "canales": null,
-   "comercio": "Decathlon",
-   "compra_minima": null,
-   "condiciones": "Válida con Tarjeta Visa Crédito Brubank en comercio adherido Decathlon. No aplica a débito, billeteras virtuales, mPos ni plataformas de pago online. No acumulable con otras promociones. TNA 0%.",
-   "cuotas_sin_interes": 6,
-   "dias": [],
-   "emisores": [
-    "brubank"
-   ],
-   "porcentaje": null,
-   "redes": [
-    "visa"
-   ],
-   "rubro": "deportes",
-   "segmentos": [],
-   "sin_tope": true,
-   "tipo": "cuotas",
-   "tipos_tarjeta": [
-    "credito"
-   ],
-   "titulo": "Hasta 6 cuotas sin interés en Decathlon",
-   "tope_monto": null,
-   "tope_periodo": null,
-   "vigencia_desde": "2026-08-11",
-   "vigencia_hasta": "2026-12-31",
-   "zonas": []
-  },
-  "fecha": "2026-12-20",
-  "hash": "5b215905afade67e"
- },
  "brubank:despegar-p12ccuotas-d-brubank": {
   "campos": {
    "acumulable": false,
@@ -300,47 +190,6 @@
   },
   "fecha": "2026-12-20",
   "hash": "428f8449b0a9fff8"
- },
- "brubank:dexter-moov-y-stock-center-p6ccuotas-d-brubank": {
-  "campos": {},
-  "fecha": "2026-12-20",
-  "hash": "7f9c3c1c9f44a0ba"
- },
- "brubank:farmacity-simplicity-y-get-the-look-p6ccuotas-d-brubank": {
-  "campos": {
-   "acumulable": null,
-   "canales": [
-    "presencial",
-    "online"
-   ],
-   "comercio": "Comercios adheridos",
-   "compra_minima": null,
-   "condiciones": "Promo de 3 y 6 cuotas sin interés con Tarjeta Visa Crédito Brubank. No aplica a débito, billeteras virtuales, mPos ni pagos online. Solo clientes al día. TNA 0%.",
-   "cuotas_sin_interes": 6,
-   "dias": [],
-   "emisores": [
-    "brubank"
-   ],
-   "porcentaje": null,
-   "redes": [
-    "visa"
-   ],
-   "rubro": "otros",
-   "segmentos": [],
-   "sin_tope": true,
-   "tipo": "cuotas",
-   "tipos_tarjeta": [
-    "credito"
-   ],
-   "titulo": "Farmacity, Simplicity y Get the Look con 3 y 6 cuotas sin interés con tu tarjeta de crédito Brubank",
-   "tope_monto": null,
-   "tope_periodo": null,
-   "vigencia_desde": "2026-09-07",
-   "vigencia_hasta": "2026-12-31",
-   "zonas": []
-  },
-  "fecha": "2026-12-20",
-  "hash": "5fe964992077aad0"
  },
  "brubank:freddo-30pcdescuento-d456-brubank": {
   "campos": {
@@ -384,37 +233,6 @@
   "fecha": "2026-12-20",
   "hash": "31b53b638e5e71a1"
  },
- "brubank:jetsmart-p12ccuotas-d-brubank": {
-  "campos": {
-   "acumulable": false,
-   "canales": [],
-   "comercio": "JetSmart",
-   "compra_minima": null,
-   "condiciones": "Solo pasajes aéreos nacionales. Aplica con tarjeta de crédito Brubank, no débito. No acumulable. No aplica a billeteras virtuales, mPos ni pagos online. TNA 0%.",
-   "cuotas_sin_interes": 12,
-   "dias": [],
-   "emisores": [
-    "brubank"
-   ],
-   "porcentaje": null,
-   "redes": [],
-   "rubro": "turismo",
-   "segmentos": [],
-   "sin_tope": true,
-   "tipo": "cuotas",
-   "tipos_tarjeta": [
-    "credito"
-   ],
-   "titulo": "Hasta 12 cuotas sin interés en JetSmart",
-   "tope_monto": null,
-   "tope_periodo": null,
-   "vigencia_desde": "2026-10-05",
-   "vigencia_hasta": "2026-12-31",
-   "zonas": []
-  },
-  "fecha": "2026-12-20",
-  "hash": "ba5a66cd1ae9bf7c"
- },
  "brubank:nike-p6ccuotas-d-brubank": {
   "campos": {
    "acumulable": false,
@@ -452,80 +270,6 @@
   "fecha": "2026-12-20",
   "hash": "832bff257a3419b7"
  },
- "brubank:on-city-p12ccuotas-d-brubank": {
-  "campos": {
-   "acumulable": false,
-   "canales": [
-    "presencial",
-    "online"
-   ],
-   "comercio": "On City",
-   "compra_minima": null,
-   "condiciones": "Válida solo para compras con Tarjeta Visa Crédito Brubank en On City. No acumulable. No aplica con débito, billeteras virtuales, mPos ni pagos online. Clientes al día. TNA 0%.",
-   "cuotas_sin_interes": 12,
-   "dias": [],
-   "emisores": [
-    "brubank"
-   ],
-   "porcentaje": null,
-   "redes": [
-    "visa"
-   ],
-   "rubro": null,
-   "segmentos": [],
-   "sin_tope": true,
-   "tipo": "cuotas",
-   "tipos_tarjeta": [
-    "credito"
-   ],
-   "titulo": "De 3 a 12 cuotas sin interés en On City con tu tarjeta de crédito Brubank.",
-   "tope_monto": null,
-   "tope_periodo": null,
-   "vigencia_desde": "2026-09-07",
-   "vigencia_hasta": "2026-12-31",
-   "zonas": []
-  },
-  "fecha": "2026-12-20",
-  "hash": "a89c6654a312dcac"
- },
- "brubank:samsung-jbl-samshop-diggit-ferbi-9z-y-quint-p12ccuotas-d-brubank": {
-  "campos": {
-   "acumulable": false,
-   "canales": [
-    "presencial",
-    "online"
-   ],
-   "comercio": "Comercios adheridos",
-   "compra_minima": null,
-   "condiciones": "Solo clientes Brubank suscriptos a Plan Ultra, con Tarjeta Visa Crédito Brubank, en comercios adheridos y productos seleccionados. No aplica a débito, billeteras virtuales, mPos ni pagos online de plataformas. No acumulable.",
-   "cuotas_sin_interes": 12,
-   "dias": [],
-   "emisores": [
-    "brubank"
-   ],
-   "porcentaje": null,
-   "redes": [
-    "visa"
-   ],
-   "rubro": "electro",
-   "segmentos": [
-    "Plan Ultra"
-   ],
-   "sin_tope": true,
-   "tipo": "cuotas",
-   "tipos_tarjeta": [
-    "credito"
-   ],
-   "titulo": "Hasta 12 cuotas sin interés en SAMSUNG SAMSHOP, DIGGIT, FERBI, JBL, 9Z y QUINT con tu tarjeta de crédito Brubank",
-   "tope_monto": null,
-   "tope_periodo": null,
-   "vigencia_desde": "2026-10-05",
-   "vigencia_hasta": "2026-12-31",
-   "zonas": []
-  },
-  "fecha": "2026-12-20",
-  "hash": "5b722234ed528166"
- },
  "brubank:tucson-30pcdescuento-d-brubank": {
   "campos": {
    "acumulable": null,
@@ -561,38 +305,5 @@
   },
   "fecha": "2026-12-20",
   "hash": "648f21f091e59269"
- },
- "brubank:ver-p9ccuotas-d-brubank": {
-  "campos": {
-   "acumulable": false,
-   "canales": [],
-   "comercio": "Ver",
-   "compra_minima": null,
-   "condiciones": "No acumulable con otras promociones. No aplica a débito, billeteras virtuales, mPos ni plataformas de pago online. Solo clientes al día con sus productos.",
-   "cuotas_sin_interes": 9,
-   "dias": [],
-   "emisores": [
-    "brubank"
-   ],
-   "porcentaje": null,
-   "redes": [
-    "visa"
-   ],
-   "rubro": null,
-   "segmentos": [],
-   "sin_tope": true,
-   "tipo": "cuotas",
-   "tipos_tarjeta": [
-    "credito"
-   ],
-   "titulo": "De 3 a 9 cuotas sin interés en Ver con tu tarjeta de crédito Brubank",
-   "tope_monto": null,
-   "tope_periodo": null,
-   "vigencia_desde": "2026-08-06",
-   "vigencia_hasta": "2026-12-31",
-   "zonas": []
-  },
-  "fecha": "2026-12-20",
-  "hash": "cf1e44d02498b2de"
  }
 }

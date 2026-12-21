@@ -457,6 +457,38 @@
   "fecha": "2026-12-20",
   "hash": "66eebcdb233e1138"
  },
+ "osde:topper-15pcdescuento-d": {
+  "campos": {
+   "acumulable": false,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Topper",
+   "compra_minima": 80000,
+   "condiciones": "No acumulable con otras promociones ni aplica a productos en promoción. Un solo uso por socio por mes. Requiere e-cupón de la app OSDE (sección MÁS OSDE) ingresado antes de finalizar la compra.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 15,
+   "redes": [],
+   "rubro": "indumentaria",
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito",
+    "debito"
+   ],
+   "titulo": "15% de descuento online",
+   "tope_monto": 10000,
+   "tope_periodo": "mes",
+   "vigencia_desde": "2026-04-15",
+   "vigencia_hasta": "2027-04-15",
+   "zonas": []
+  },
+  "fecha": "2026-12-21",
+  "hash": "b1a677671bcda4c7"
+ },
  "osde:wanama-kids-10pcdescuento-d": {
   "campos": {
    "acumulable": true,

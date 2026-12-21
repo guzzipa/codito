@@ -4,36 +4,9 @@
   "fecha": "2026-12-20",
   "hash": "e6d62e7a46917376"
  },
- "cuentadni:comercios-adheridos-30pcreintegro-d-cuentadni-provincia": {
-  "campos": {
-   "acumulable": false,
-   "canales": [
-    "presencial",
-    "online"
-   ],
-   "comercio": "Comercios adheridos",
-   "compra_minima": null,
-   "condiciones": "Pagando con Cuenta DNI (QR, Clave DNI o link de pago, débito en cuenta). Tope unificado de $15.000 por mes, por CUIT y por persona. No acumulable. Solo consumo familiar.",
-   "cuotas_sin_interes": null,
-   "dias": [],
-   "emisores": [
-    "provincia"
-   ],
-   "porcentaje": 30,
-   "redes": [],
-   "rubro": "otros",
-   "segmentos": [],
-   "sin_tope": false,
-   "tipo": "reintegro",
-   "tipos_tarjeta": [],
-   "titulo": "Marcas destacadas",
-   "tope_monto": 15000,
-   "tope_periodo": "mes",
-   "vigencia_desde": "2026-12-01",
-   "vigencia_hasta": "2026-12-31",
-   "zonas": []
-  },
-  "fecha": "2026-12-20",
-  "hash": "9d92ac3b5e3d1cd9"
+ "cuentadni:comercios-adheridos-30pcreintegro-d-cuentadni": {
+  "campos": {},
+  "fecha": "2026-12-21",
+  "hash": "ba737e70429f507b"
  }
 }

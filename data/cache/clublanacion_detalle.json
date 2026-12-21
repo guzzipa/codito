@@ -279,6 +279,72 @@
   "fecha": "2026-12-20",
   "hash": "a4a042ca5e9699f0"
  },
+ "clublanacion:assist-365-20pcdescuento-d": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Assist 365",
+   "compra_minima": null,
+   "condiciones": "Cupón promocional para socios Club LA NACION, canjeable en la web de Assist 365 al comprar planes de asistencia al viajero. Vale todos los días.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 20,
+   "redes": null,
+   "rubro": "turismo",
+   "segmentos": [
+    "black",
+    "premium",
+    "classic"
+   ],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [],
+   "titulo": "20% OFF en Assist 365",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2025-09-09",
+   "vigencia_hasta": "2027-09-09",
+   "zonas": []
+  },
+  "fecha": "2026-12-21",
+  "hash": "a6489d68ee6079e7"
+ },
+ "clublanacion:assist-card-internacional-15pcdescuento-d": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Assist Card Internacional",
+   "compra_minima": null,
+   "condiciones": "Cupón de descuento para socios Club LA NACION en www.assistcard.com/ar/b2c/clublanacion. Sobre el total de la factura. Acumulable con promociones y financiación disponible.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 15,
+   "redes": [],
+   "rubro": "turismo",
+   "segmentos": [
+    "black",
+    "premium",
+    "classic"
+   ],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [],
+   "titulo": "15% OFF en Assist Card Internacional",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-08-31",
+   "vigencia_hasta": "2027-09-01",
+   "zonas": []
+  },
+  "fecha": "2026-12-21",
+  "hash": "1991cf18154bc9fe"
+ },
  "clublanacion:beauty-web-20pcdescuento-d": {
   "campos": {
    "acumulable": null,
@@ -312,34 +378,32 @@
   "fecha": "2026-12-20",
   "hash": "6eb6af3c3eaa48da"
  },
- "clublanacion:bigbox-10pcdescuento-d": {
+ "clublanacion:big-box-10pcdescuento-d": {
   "campos": {
    "acumulable": null,
-   "canales": [
-    "online"
-   ],
+   "canales": [],
    "comercio": "Bigbox",
    "compra_minima": null,
-   "condiciones": "10% OFF sobre el total de la factura en Tienda online con código de descuento. Válido todos los días. Beneficio de Club LA NACION.",
+   "condiciones": "El texto no trae las condiciones de la promo 10% OFF en Big Box. Solo describe la empresa y listados generales de Club LA NACION.",
    "cuotas_sin_interes": null,
    "dias": [],
    "emisores": [],
-   "porcentaje": 10,
+   "porcentaje": null,
    "redes": null,
-   "rubro": "otros",
+   "rubro": null,
    "segmentos": [],
-   "sin_tope": true,
-   "tipo": "descuento",
-   "tipos_tarjeta": null,
-   "titulo": "10% OFF en Bigbox online",
+   "sin_tope": null,
+   "tipo": null,
+   "tipos_tarjeta": [],
+   "titulo": null,
    "tope_monto": null,
    "tope_periodo": null,
    "vigencia_desde": null,
    "vigencia_hasta": null,
    "zonas": []
   },
-  "fecha": "2026-12-20",
-  "hash": "05f9c2a300b0affa"
+  "fecha": "2026-12-21",
+  "hash": "56fa2d9d50e57d0a"
  },
  "clublanacion:carrefour-15pcdescuento-d": {
   "campos": {
@@ -627,68 +691,37 @@
   "fecha": "2026-12-20",
   "hash": "81a7ccee6609f9f6"
  },
- "clublanacion:marchand-daromes-20pcdescuento-d": {
+ "clublanacion:marchand-d-aromes-20pcdescuento-d": {
   "campos": {
    "acumulable": null,
    "canales": [
     "presencial",
     "online"
    ],
-   "comercio": "Marchand d'Arômes",
+   "comercio": "Marchand D’ Arômes",
    "compra_minima": null,
-   "condiciones": "20% de descuento sobre el total de la factura y 20% de descuento en la compra online, todos los días. Beneficio de Club LA NACION.",
+   "condiciones": "20% de descuento sobre el total de la factura (presencial) y en la compra online. Vigente todos los días. No se informan otras condiciones.",
    "cuotas_sin_interes": null,
    "dias": [],
    "emisores": [],
    "porcentaje": 20,
-   "redes": null,
+   "redes": [],
    "rubro": "hogar",
    "segmentos": [],
    "sin_tope": true,
    "tipo": "descuento",
-   "tipos_tarjeta": null,
-   "titulo": "20% en Marchand d'Arômes",
+   "tipos_tarjeta": [],
+   "titulo": "20% en Marchand D’ Arômes",
    "tope_monto": null,
    "tope_periodo": null,
    "vigencia_desde": null,
    "vigencia_hasta": null,
    "zonas": []
   },
-  "fecha": "2026-12-20",
-  "hash": "12d70555f7707345"
+  "fecha": "2026-12-21",
+  "hash": "8a7a302e5ed7ffbe"
  },
- "clublanacion:marcin-hotel-carillo-10pcdescuento-d": {
-  "campos": {
-   "acumulable": null,
-   "canales": [
-    "online"
-   ],
-   "comercio": "Marcin Hotel Carilló",
-   "compra_minima": null,
-   "condiciones": "Validar Credencial Virtual Club LA NACION con DNI al pagar la reserva, solo en línea (WhatsApp +54 9 226 767-6299 o reservas@hotelmarcin.com). Aplica a la tarifa de alojamiento.",
-   "cuotas_sin_interes": null,
-   "dias": [],
-   "emisores": [],
-   "porcentaje": 10,
-   "redes": [],
-   "rubro": "turismo",
-   "segmentos": [
-    "black"
-   ],
-   "sin_tope": true,
-   "tipo": "descuento",
-   "tipos_tarjeta": [],
-   "titulo": "10% en Marcin Hotel Carilló",
-   "tope_monto": null,
-   "tope_periodo": null,
-   "vigencia_desde": "2026-12-18",
-   "vigencia_hasta": "2027-02-14",
-   "zonas": []
-  },
-  "fecha": "2026-12-20",
-  "hash": "7031cdfee0275e0a"
- },
- "clublanacion:mcdonalds-20pcdescuento-d": {
+ "clublanacion:mcdonalds-argentina-20pcdescuento-d": {
   "campos": {
    "acumulable": null,
    "canales": [
@@ -696,12 +729,12 @@
    ],
    "comercio": "McDonald's",
    "compra_minima": null,
-   "condiciones": "Ingresá el código Club LA NACION en la App de McDonald's y obtené el beneficio. Máximo 2 códigos por mes. Sujeto a términos de App McDonald's.",
+   "condiciones": "Ingresá el código Club LA NACION en la App de McDonald's y obtené el beneficio. Máximo 2 códigos por mes. Sujeto a términos y condiciones de App McDonald's.",
    "cuotas_sin_interes": null,
    "dias": [],
    "emisores": [],
    "porcentaje": 20,
-   "redes": null,
+   "redes": [],
    "rubro": "gastronomia",
    "segmentos": [
     "black",
@@ -710,16 +743,16 @@
    ],
    "sin_tope": false,
    "tipo": "descuento",
-   "tipos_tarjeta": null,
+   "tipos_tarjeta": [],
    "titulo": "20% OFF en McDonald's",
    "tope_monto": null,
-   "tope_periodo": "mes",
+   "tope_periodo": null,
    "vigencia_desde": "2026-07-01",
    "vigencia_hasta": "2027-06-30",
    "zonas": []
   },
-  "fecha": "2026-12-20",
-  "hash": "4bd5191f2e367b9a"
+  "fecha": "2026-12-21",
+  "hash": "cf31e26a6b6d07af"
  },
  "clublanacion:mercado-libre-10pcdescuento-d": {
   "campos": {
@@ -950,33 +983,6 @@
   "fecha": "2026-12-20",
   "hash": "f1553fee1d044d72"
  },
- "clublanacion:sheraton-mar-del-plata-pc2x1-d": {
-  "campos": {
-   "acumulable": null,
-   "canales": [],
-   "comercio": "Sheraton Mar del Plata",
-   "compra_minima": null,
-   "condiciones": "Vale todos los días. Otros beneficios de la misma página: 20% OFF en restaurantes La Pampa, Las Barcas y Lobby Bar; 15% OFF en la tarifa de alojamiento.",
-   "cuotas_sin_interes": null,
-   "dias": [],
-   "emisores": [],
-   "porcentaje": null,
-   "redes": [],
-   "rubro": "turismo",
-   "segmentos": [],
-   "sin_tope": true,
-   "tipo": "2x1",
-   "tipos_tarjeta": [],
-   "titulo": "2x1 en todos los programas de día spa",
-   "tope_monto": null,
-   "tope_periodo": null,
-   "vigencia_desde": null,
-   "vigencia_hasta": null,
-   "zonas": []
-  },
-  "fecha": "2026-12-20",
-  "hash": "11af8dca2663e7c1"
- },
  "clublanacion:temaiken-pc2x1-d": {
   "campos": {
    "acumulable": null,
@@ -1102,6 +1108,45 @@
   },
   "fecha": "2026-12-20",
   "hash": "2f1c98cb20a17dae"
+ },
+ "clublanacion:wow-city-20pcdescuento-d": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "WOW CITY",
+   "compra_minima": null,
+   "condiciones": "Descuento del 20% en la compra de entradas para WOW CITY de lunes a viernes para socios de Club LA NACION. Validar Credencial Virtual con DNI en la sucursal.",
+   "cuotas_sin_interes": null,
+   "dias": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "emisores": [],
+   "porcentaje": 20,
+   "redes": [],
+   "rubro": "entretenimiento",
+   "segmentos": [
+    "black",
+    "premium",
+    "classic"
+   ],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [],
+   "titulo": "20% en Wow City",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-17",
+   "vigencia_hasta": "2027-06-17",
+   "zonas": []
+  },
+  "fecha": "2026-12-21",
+  "hash": "3be719b03ddbb544"
  },
  "clublanacion:you-urbano-35pcdescuento-d": {
   "campos": {

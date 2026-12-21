@@ -1,34 +1,4 @@
 {
- "clarin365:abuela-goye-15pcdescuento-d": {
-  "campos": {
-   "acumulable": null,
-   "canales": null,
-   "comercio": "Abuela Goye",
-   "compra_minima": null,
-   "condiciones": "15% de descuento en Heladería para socios 365 y 365 Plus. Beneficio válido todos los días. Hay una promo 2x1 aparte (21 y 22/12/2026).",
-   "cuotas_sin_interes": null,
-   "dias": [],
-   "emisores": [],
-   "porcentaje": 15,
-   "redes": null,
-   "rubro": "gastronomia",
-   "segmentos": [
-    "365",
-    "365 Plus"
-   ],
-   "sin_tope": true,
-   "tipo": "descuento",
-   "tipos_tarjeta": null,
-   "titulo": "Abuela Goye 15%",
-   "tope_monto": null,
-   "tope_periodo": null,
-   "vigencia_desde": null,
-   "vigencia_hasta": "2027-12-01",
-   "zonas": []
-  },
-  "fecha": "2026-12-20",
-  "hash": "32f07eec88a312f1"
- },
  "clarin365:chocorisimo-heladeria-15pcdescuento-d": {
   "campos": {},
   "fecha": "2026-12-20",
@@ -77,82 +47,10 @@
   "fecha": "2026-12-20",
   "hash": "f4a4fe5f67c88e88"
  },
- "clarin365:holista-15pcdescuento-d": {
-  "campos": {
-   "acumulable": true,
-   "canales": [
-    "online"
-   ],
-   "comercio": "Holista",
-   "compra_minima": null,
-   "condiciones": "15% de descuento en el total de la compra para usuarios 365 Plus. Acumulable con otras promociones. Todos los días, ir a Tienda Online.",
-   "cuotas_sin_interes": null,
-   "dias": [],
-   "emisores": [],
-   "porcentaje": 15,
-   "redes": null,
-   "rubro": null,
-   "segmentos": [
-    "365 Plus"
-   ],
-   "sin_tope": true,
-   "tipo": "descuento",
-   "tipos_tarjeta": null,
-   "titulo": "Holista 15%",
-   "tope_monto": null,
-   "tope_periodo": null,
-   "vigencia_desde": null,
-   "vigencia_hasta": "2027-11-16",
-   "zonas": []
-  },
-  "fecha": "2026-12-20",
-  "hash": "92d5aeb86d9d02aa"
- },
- "clarin365:lenteo-20pcdescuento-d": {
-  "campos": {
-   "acumulable": false,
-   "canales": [
-    "presencial"
-   ],
-   "comercio": "Lenteo",
-   "compra_minima": null,
-   "condiciones": "Aplica en efectivo, débito y crédito en 1 cuota. No válido para lentes de contacto descartables ni líquidos. No se superpone con otras promociones.",
-   "cuotas_sin_interes": null,
-   "dias": [],
-   "emisores": [],
-   "porcentaje": 20,
-   "redes": [],
-   "rubro": "salud_belleza",
-   "segmentos": [
-    "365 Plus"
-   ],
-   "sin_tope": true,
-   "tipo": "descuento",
-   "tipos_tarjeta": [
-    "credito",
-    "debito"
-   ],
-   "titulo": "Lenteo 20%",
-   "tope_monto": null,
-   "tope_periodo": null,
-   "vigencia_desde": null,
-   "vigencia_hasta": "2027-11-12",
-   "zonas": [
-    "Capital Federal"
-   ]
-  },
-  "fecha": "2026-12-20",
-  "hash": "d25891839e216ffe"
- },
  "clarin365:mostaza-40pcdescuento-d": {
   "campos": {},
   "fecha": "2026-12-20",
   "hash": "e7e838f2e86c04cd"
- },
- "clarin365:munchi-s-25pcdescuento-d": {
-  "campos": {},
-  "fecha": "2026-12-20",
-  "hash": "a4440856c3149ca0"
  },
  "clarin365:mundo-gea-pc2x1-d": {
   "campos": {
@@ -184,37 +82,6 @@
   },
   "fecha": "2026-12-20",
   "hash": "ba877a950d1e3ae8"
- },
- "clarin365:nido-del-condor-hotel-spa-20pcdescuento-d": {
-  "campos": {
-   "acumulable": null,
-   "canales": null,
-   "comercio": "Nido del Condor Hotel & Spa",
-   "compra_minima": null,
-   "condiciones": "Descuento en combos de Acqua Spa. Comunicate por WhatsApp para obtener el beneficio.",
-   "cuotas_sin_interes": null,
-   "dias": [],
-   "emisores": [],
-   "porcentaje": 20,
-   "redes": null,
-   "rubro": "turismo",
-   "segmentos": [
-    "365 Plus"
-   ],
-   "sin_tope": true,
-   "tipo": "descuento",
-   "tipos_tarjeta": null,
-   "titulo": "20% de descuento en los combos de Acqua Spa",
-   "tope_monto": null,
-   "tope_periodo": null,
-   "vigencia_desde": null,
-   "vigencia_hasta": "2027-09-22",
-   "zonas": [
-    "Río Negro"
-   ]
-  },
-  "fecha": "2026-12-20",
-  "hash": "79d7012356097a79"
  },
  "clarin365:on-city-15pcdescuento-d": {
   "campos": {
@@ -276,36 +143,5 @@
   },
   "fecha": "2026-12-20",
   "hash": "7e6bbff0762d126e"
- },
- "clarin365:persicco-15pcdescuento-d": {
-  "campos": {
-   "acumulable": null,
-   "canales": [
-    "presencial"
-   ],
-   "comercio": "Persicco",
-   "compra_minima": null,
-   "condiciones": "Válido todos los días para socios 365 en sucursales adheridas. Especial 2x1 en 1 kilo de helado los días 21 y 22 de diciembre.",
-   "cuotas_sin_interes": null,
-   "dias": [],
-   "emisores": [],
-   "porcentaje": 15,
-   "redes": [],
-   "rubro": "gastronomia",
-   "segmentos": [
-    "socios 365"
-   ],
-   "sin_tope": true,
-   "tipo": "descuento",
-   "tipos_tarjeta": [],
-   "titulo": "Persicco 15% de descuento",
-   "tope_monto": null,
-   "tope_periodo": null,
-   "vigencia_desde": null,
-   "vigencia_hasta": "2027-12-01",
-   "zonas": null
-  },
-  "fecha": "2026-12-20",
-  "hash": "b24df074dbdaf6a7"
  }
 }

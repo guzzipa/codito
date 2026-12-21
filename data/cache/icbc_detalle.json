@@ -1,4 +1,31 @@
 {
+ "icbc:icbc-mall-50pcdescuento-d-icbc": {
+  "campos": {
+   "acumulable": null,
+   "canales": [],
+   "comercio": null,
+   "compra_minima": null,
+   "condiciones": null,
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": null,
+   "redes": [],
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": null,
+   "tipo": null,
+   "tipos_tarjeta": [],
+   "titulo": null,
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-21",
+  "hash": "a5aa8cf6d0304d0f"
+ },
  "icbc:malba-20pcdescuento-d-icbc": {
   "campos": {
    "acumulable": null,

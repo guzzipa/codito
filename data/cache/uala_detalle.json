@@ -186,7 +186,7 @@
   "fecha": "2026-12-20",
   "hash": "be9b643ce7ea739e"
  },
- "uala:rappi-90pcdescuento-d-uala": {
+ "uala:rappipro-90pcdescuento-d-uala": {
   "campos": {
    "acumulable": false,
    "canales": [
@@ -194,7 +194,7 @@
    ],
    "comercio": "Rappi",
    "compra_minima": null,
-   "condiciones": "Cupón RappiProUala para suscripción de 3 meses a Rappi Pro vía web o app de Rappi. Solo usuarios nuevos o que no fueron Rappi Pro en los últimos 3 meses. Un uso por usuario. No acumulable.",
+   "condiciones": "Cupón RappiProUala. Solo usuarios nuevos o que no fueron Rappi Pro en los últimos 3 meses. Compra online en web/app de Rappi. Único por usuario. No acumulable con otras promos.",
    "cuotas_sin_interes": null,
    "dias": [],
    "emisores": [
@@ -205,9 +205,7 @@
     "mastercard"
    ],
    "rubro": "otros",
-   "segmentos": [
-    "usuarios nuevos de Rappi Pro"
-   ],
+   "segmentos": [],
    "sin_tope": true,
    "tipo": "descuento",
    "tipos_tarjeta": [
@@ -221,7 +219,7 @@
    "vigencia_hasta": "2026-12-31",
    "zonas": []
   },
-  "fecha": "2026-12-20",
+  "fecha": "2026-12-21",
   "hash": "72c479261a718535"
  },
  "uala:sportclub-20pcdescuento-d-uala": {

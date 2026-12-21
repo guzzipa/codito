@@ -26,12 +26,11 @@
   "fecha": "2026-12-20",
   "hash": "4ee9ad348017d9f0"
  },
- "sportclub:che-bonche-20pcreintegro-d": {
+ "sportclub:che-bonche-20pcdescuento-d": {
   "campos": {
    "acumulable": null,
    "canales": [
-    "presencial",
-    "online"
+    "presencial"
    ],
    "comercio": "Che Bonche",
    "compra_minima": null,
@@ -40,20 +39,20 @@
    "dias": [],
    "emisores": [],
    "porcentaje": 20,
-   "redes": null,
+   "redes": [],
    "rubro": "gastronomia",
    "segmentos": [],
    "sin_tope": true,
    "tipo": "reintegro",
-   "tipos_tarjeta": null,
-   "titulo": "20% Reintegro en Créditos Sportclub",
+   "tipos_tarjeta": [],
+   "titulo": "Reintegro en Créditos Sportclub",
    "tope_monto": null,
    "tope_periodo": null,
    "vigencia_desde": null,
    "vigencia_hasta": null,
    "zonas": []
   },
-  "fecha": "2026-12-20",
+  "fecha": "2026-12-21",
   "hash": "98d8f63127d0d70f"
  },
  "sportclub:cinepolis-50pcdescuento-d": {
@@ -203,6 +202,33 @@
   "fecha": "2026-12-20",
   "hash": "56626bdb95e406d2"
  },
+ "sportclub:grido-50pcdescuento-d": {
+  "campos": {
+   "acumulable": null,
+   "canales": [],
+   "comercio": "GRIDO",
+   "compra_minima": null,
+   "condiciones": "El texto es un listado general de beneficios. En el listado, '50% OFF' aparece junto a CINEPOLIS y '20% OFF' junto a GRIDO, por lo que el porcentaje para GRIDO no se puede confirmar. No figuran condiciones, bancos ni vigencia.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": null,
+   "redes": [],
+   "rubro": "gastronomia",
+   "segmentos": [],
+   "sin_tope": null,
+   "tipo": "descuento",
+   "tipos_tarjeta": [],
+   "titulo": "GRIDO",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-21",
+  "hash": "f087cd967bf427c7"
+ },
  "sportclub:havanna-15pcdescuento-d": {
   "campos": {
    "acumulable": true,
@@ -235,7 +261,7 @@
   "fecha": "2026-12-20",
   "hash": "44c7aa2246a3f5b5"
  },
- "sportclub:kansas-10pcreintegro-d": {
+ "sportclub:kansas-10pcdescuento-d": {
   "campos": {
    "acumulable": false,
    "canales": [
@@ -243,30 +269,27 @@
    ],
    "comercio": "Kansas",
    "compra_minima": null,
-   "condiciones": "Reintegro 10% en Crédito SportClub pagando con dinero en cuenta en QR SportClub. Las Lomitas: todos los días en cualquier horario. Leloir: lunes a jueves de 12 a 16hs. No acumulable con otras promociones.",
+   "condiciones": "10% de reintegro abonando con dinero en cuenta por QR SportClub. Las Lomitas: todos los días. Leloir: lunes a jueves de 12 a 16hs. No acumulable. Se aplica cada 4 comensales con un socio presente en la mesa.",
    "cuotas_sin_interes": null,
    "dias": [],
    "emisores": [],
    "porcentaje": 10,
-   "redes": [],
+   "redes": null,
    "rubro": "gastronomia",
    "segmentos": [
-    "socios SportClub"
+    "socio SportClub"
    ],
-   "sin_tope": true,
+   "sin_tope": null,
    "tipo": "reintegro",
    "tipos_tarjeta": [],
-   "titulo": "10% Reintegro en Créditos Sportclub",
+   "titulo": "10% en créditos KANSAS",
    "tope_monto": null,
    "tope_periodo": null,
    "vigencia_desde": null,
    "vigencia_hasta": null,
-   "zonas": [
-    "Las Lomitas",
-    "Leloir"
-   ]
+   "zonas": null
   },
-  "fecha": "2026-12-20",
+  "fecha": "2026-12-21",
   "hash": "651a38edc79ec30e"
  },
  "sportclub:macchiato-15pcdescuento-d": {
@@ -401,7 +424,7 @@
   "fecha": "2026-12-20",
   "hash": "97f07474512d0048"
  },
- "sportclub:selvia-15pcreintegro-d": {
+ "sportclub:selvia-15pcdescuento-d": {
   "campos": {
    "acumulable": false,
    "canales": [
@@ -409,7 +432,7 @@
    ],
    "comercio": "Selvia",
    "compra_minima": null,
-   "condiciones": "15% de reintegro en tratamientos no invasivos. Aplica a un (1) tratamiento por visita. No acumulable entre tratamientos ni con otras promociones o descuentos.",
+   "condiciones": "15% de reintegro en tratamientos no invasivos. Aplica a un (1) tratamiento por visita, sin importar la cantidad de servicios del día. No acumulable con otras promociones o descuentos.",
    "cuotas_sin_interes": null,
    "dias": [],
    "emisores": [],
@@ -427,7 +450,7 @@
    "vigencia_hasta": null,
    "zonas": []
   },
-  "fecha": "2026-12-20",
+  "fecha": "2026-12-21",
   "hash": "e9530d946577d6cd"
  },
  "sportclub:star-nutrition-ecommerce-15pcdescuento-d": {

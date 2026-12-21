@@ -5074,5 +5074,174 @@
 "detalle": "cayó de 23 a 7 promos (>50%)"
 }
 }
+},
+{
+"fecha": "2026-12-21T19:23:08+00:00",
+"origen": "github",
+"total": 10739,
+"publicadas": {
+"aca": 23,
+"bbva": 1272,
+"brubank": 47,
+"ciudad": 73,
+"clarin365": 52,
+"clublanacion": 43,
+"cuentadni": 18,
+"galicia": 2807,
+"icbc": 3,
+"macro": 3425,
+"mercadopago": 3,
+"modo": 1361,
+"nacion": 73,
+"naranjax": 89,
+"osde": 17,
+"personalpay": 10,
+"santander": 1314,
+"sportclub": 22,
+"supervielle": 77,
+"uala": 10
+},
+"fuentes": {
+"modo": {
+"estado": "ok",
+"antes": 1271,
+"despues": 1361,
+"encontradas": 1287,
+"detalle": "+90 ~3 -0 (74 en gracia)"
+},
+"mercadopago": {
+"estado": "conservada",
+"antes": 3,
+"despues": 3,
+"encontradas": 1,
+"detalle": "cayó de 3 a 1 promos (>50%)"
+},
+"cuentadni": {
+"estado": "ok",
+"antes": 19,
+"despues": 18,
+"encontradas": 15,
+"detalle": "+1 ~14 -2 (3 en gracia)"
+},
+"naranjax": {
+"estado": "ok",
+"antes": 80,
+"despues": 89,
+"encontradas": 9,
+"detalle": "acepto la baja de 80 a 9: se repite hace 3 corridas · +9 ~0 -0 (80 en gracia)"
+},
+"uala": {
+"estado": "ok",
+"antes": 9,
+"despues": 10,
+"encontradas": 9,
+"detalle": "+1 ~1 -0 (1 en gracia)"
+},
+"personalpay": {
+"estado": "ok",
+"antes": 10,
+"despues": 10,
+"encontradas": 9,
+"detalle": "+1 ~8 -1 (1 en gracia)"
+},
+"galicia": {
+"estado": "ok",
+"antes": 2772,
+"despues": 2807,
+"encontradas": 2787,
+"detalle": "+35 ~10 -0 (20 en gracia)"
+},
+"santander": {
+"estado": "conservada",
+"antes": 1314,
+"despues": 1314,
+"encontradas": null,
+"detalle": "The read operation timed out"
+},
+"bbva": {
+"estado": "ok",
+"antes": 1205,
+"despues": 1272,
+"encontradas": 1266,
+"detalle": "+67 ~0 -0 (6 en gracia)"
+},
+"macro": {
+"estado": "ok",
+"antes": 3231,
+"despues": 3425,
+"encontradas": 3241,
+"detalle": "+194 ~2 -0 (184 en gracia)"
+},
+"nacion": {
+"estado": "ok",
+"antes": 84,
+"despues": 73,
+"encontradas": 12,
+"detalle": "acepto la baja de 84 a 12: se repite hace 3 corridas · +8 ~4 -19 (61 en gracia)"
+},
+"icbc": {
+"estado": "ok",
+"antes": 2,
+"despues": 3,
+"encontradas": 3,
+"detalle": "+1 ~2 -0"
+},
+"supervielle": {
+"estado": "ok",
+"antes": 52,
+"despues": 77,
+"encontradas": 49,
+"detalle": "+25 ~24 -0 (28 en gracia)"
+},
+"ciudad": {
+"estado": "ok",
+"antes": 42,
+"despues": 73,
+"encontradas": 33,
+"detalle": "+33 ~0 -2 (40 en gracia)"
+},
+"brubank": {
+"estado": "conservada",
+"antes": 47,
+"despues": 47,
+"encontradas": 10,
+"detalle": "cayó de 47 a 10 promos (>50%)"
+},
+"clarin365": {
+"estado": "conservada",
+"antes": 52,
+"despues": 52,
+"encontradas": 8,
+"detalle": "cayó de 52 a 8 promos (>50%)"
+},
+"clublanacion": {
+"estado": "ok",
+"antes": 48,
+"despues": 43,
+"encontradas": 38,
+"detalle": "+3 ~27 -8 (5 en gracia)"
+},
+"sportclub": {
+"estado": "ok",
+"antes": 22,
+"despues": 22,
+"encontradas": 19,
+"detalle": "+3 ~16 -3 (3 en gracia)"
+},
+"osde": {
+"estado": "ok",
+"antes": 22,
+"despues": 17,
+"encontradas": 17,
+"detalle": "+0 ~4 -5"
+},
+"aca": {
+"estado": "conservada",
+"antes": 23,
+"despues": 23,
+"encontradas": 8,
+"detalle": "cayó de 23 a 8 promos (>50%)"
+}
+}
 }
 ]

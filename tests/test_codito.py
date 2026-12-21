@@ -961,3 +961,12 @@ def test_chat_repite_la_pregunta_si_actualizo_la_billetera_y_habla_en_criollo():
     txt = perfil_legible(Perfil(instrumentos=[{"emisor": "uala", "red": "mastercard", "tipo": "credito"}],
                                 billeteras=["personalpay", "mercadopago"], membresias=["clublanacion"]))
     assert "Personal Pay" in txt and "Mercado Pago" in txt and "personalpay" not in txt and "Ualá Mastercard crédito" in txt
+
+
+def test_tope_de_antiguedad_acepta_lo_nuevo_tras_una_semana(tmp_path):
+    import json
+    from codito.ingest.run import caida_sostenida
+    h = tmp_path / "h.json"
+    h.write_text(json.dumps([{"fuentes": {"naranjax": {"estado": "conservada", "encontradas": n}}} for n in (0, 11, 38, 5, 11, 20, 11)]))
+    assert caida_sostenida("naranjax", 11, h)        # 7 corridas conservando: vale lo que trae hoy
+    assert not caida_sostenida("naranjax", 0, h)     # pero nunca una página vacía

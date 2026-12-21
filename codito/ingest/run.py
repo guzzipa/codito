@@ -224,6 +224,7 @@ def exportar(con, path: Path) -> int:
 
 HISTORIAL = Path(__file__).resolve().parents[2] / "data" / "historial_crawl.json"
 CAIDAS_PARA_ACEPTAR = int(os.environ.get("CODITO_CAIDAS_PARA_ACEPTAR", "3"))
+CONSERVAR_MAX = int(os.environ.get("CODITO_CONSERVAR_MAX", "7"))  # corridas seguidas conservando datos viejos
 
 
 def caida_sostenida(fid: str, n: int, path: Path = HISTORIAL) -> bool:
@@ -233,7 +234,12 @@ def caida_sostenida(fid: str, n: int, path: Path = HISTORIAL) -> bool:
         hist = json.loads(path.read_text(encoding="utf-8"))
     except (OSError, ValueError):
         return False
-    previas = [h["fuentes"][fid] for h in hist if fid in h.get("fuentes", {})][-CAIDAS_PARA_ACEPTAR:]
+    todas = [h["fuentes"][fid] for h in hist if fid in h.get("fuentes", {})]
+    # tope de antigüedad: después de una semana conservando datos viejos, si la página trae algo (>0), vale lo nuevo
+    ult = todas[-CONSERVAR_MAX:]
+    if n > 0 and len(ult) >= CONSERVAR_MAX and all(c.get("estado") == "conservada" for c in ult):
+        return True
+    previas = todas[-CAIDAS_PARA_ACEPTAR:]
     if len(previas) < CAIDAS_PARA_ACEPTAR:
         return False
     return all(c.get("estado") == "conservada" and (c.get("encontradas") or 0) > 0

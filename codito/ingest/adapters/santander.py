@@ -100,11 +100,32 @@ CAMPOS = ["marca", "nombre", "id", "customerDiscount", "topAmount", "frecuencia"
           "desde", "hasta", "cats", "pago", "titulo", "extra"]
 
 
+def _fecha_semilla(path: Path) -> float:
+    """Cuándo se tomó el export. En GitHub el checkout pone la hora actual al archivo, así que se usa la fecha del
+    último commit que lo tocó (y la del archivo solo si no hay git)."""
+    import subprocess
+    lado = path.with_suffix(".fecha")  # fecha del export escrita al lado (vale también en checkouts superficiales)
+    if lado.exists():
+        try:
+            return datetime.fromisoformat(lado.read_text().strip()).timestamp()
+        except ValueError:
+            pass
+    try:
+        r = subprocess.run(["git", "log", "-1", "--format=%ct", "--", str(path)], capture_output=True, text=True,
+                           cwd=path.parent, timeout=10)
+        if r.stdout.strip():
+            return float(r.stdout.strip())
+    except Exception:
+        pass
+    return path.stat().st_mtime
+
+
 def desde_semilla(path: Path = SEMILLA, hoy: Optional[date] = None) -> list[Promo]:
     """Respaldo: export tomado desde un navegador en el portal público (cuando el servidor del banco corta
     conexiones que no son de navegador). Filas compactas en el orden de CAMPOS."""
     hoy = hoy or date.today()
-    if not path.exists() or (time.time() - path.stat().st_mtime) > SEMILLA_DIAS * 86400:
+    if not path.exists() or (time.time() - _fecha_semilla(path)) > SEMILLA_DIAS * 86400:
+        print(f"  ! santander: el export del portal no existe o tiene más de {SEMILLA_DIAS} días: hay que renovarlo")
         return []
     promos, ids = [], set()
     for fila in json.loads(path.read_text(encoding="utf-8")):

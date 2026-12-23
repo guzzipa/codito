@@ -1,70 +1,39 @@
 {
- "nacion:compra-en-grande-p20ccuotas-d-nacion": {
-  "campos": {},
-  "fecha": "2026-12-21",
-  "hash": "6f6281570bdcc8e6"
- },
- "nacion:farmacias-25pcdescuento-d-nacion": {
+ "nacion:juleriaque-p6ccuotas-d-nacion": {
   "campos": {
    "acumulable": null,
-   "canales": [],
-   "comercio": "Comercios adheridos",
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Juleriaque",
    "compra_minima": null,
-   "condiciones": "Listado BNA para jubilados con varias promos (farmacias débito/crédito/especial, supermercados, cines). La promo 'Farmacias Jubilados -25%' no figura en el texto. Pagar con MODO desde BNA+.",
-   "cuotas_sin_interes": null,
+   "condiciones": "Promo con tarjeta de crédito BNA en comercios Juleriaque (presencial y online). 6 cuotas sin interés. Ver bases y condiciones.",
+   "cuotas_sin_interes": 6,
    "dias": [],
    "emisores": [
     "nacion"
    ],
    "porcentaje": null,
-   "redes": [],
-   "rubro": "farmacias",
-   "segmentos": [
-    "jubilados"
-   ],
-   "sin_tope": null,
-   "tipo": "descuento",
-   "tipos_tarjeta": [],
-   "titulo": null,
-   "tope_monto": null,
-   "tope_periodo": null,
-   "vigencia_desde": null,
-   "vigencia_hasta": null,
-   "zonas": []
-  },
-  "fecha": "2026-12-21",
-  "hash": "c8af39749c05c47d"
- },
- "nacion:farmacias-p3ccuotas-d-nacion": {
-  "campos": {
-   "acumulable": null,
-   "canales": null,
-   "comercio": "Comercios adheridos",
-   "compra_minima": null,
-   "condiciones": "Válido los lunes en comercios adheridos (cadenas como Farmacity, ABC, Scienza, Soy Tu Farmacia, entre otras). Hasta 3 cuotas sin interés. Condiciones completas no informadas en el texto.",
-   "cuotas_sin_interes": 3,
-   "dias": [
-    0
-   ],
-   "emisores": [],
-   "porcentaje": null,
    "redes": null,
-   "rubro": "farmacias",
+   "rubro": null,
    "segmentos": [],
-   "sin_tope": null,
+   "sin_tope": true,
    "tipo": "cuotas",
-   "tipos_tarjeta": null,
-   "titulo": "Farmacias cuotas hasta 3 CSI",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "JULERIAQUE 6 cuotas sin interés",
    "tope_monto": null,
    "tope_periodo": null,
-   "vigencia_desde": null,
-   "vigencia_hasta": null,
-   "zonas": []
+   "vigencia_desde": "2026-09-01",
+   "vigencia_hasta": "2027-01-31",
+   "zonas": null
   },
-  "fecha": "2026-12-21",
-  "hash": "10ca34a858836868"
+  "fecha": "2026-12-23",
+  "hash": "229633f20ebe5073"
  },
- "nacion:felices-fiestas-30p12cdescuento-d-nacion": {
+ "nacion:shoppings-adheridos-felices-fiestas-30p12cdescuento-d-nacion": {
   "campos": {
    "acumulable": null,
    "canales": [
@@ -72,13 +41,13 @@
    ],
    "comercio": "Comercios adheridos",
    "compra_minima": null,
-   "condiciones": "Una navidad con más beneficios. Descubrí qué regalar y disfrutá tus compras ahorrando. Rubros: indumentaria, librerías, perfumerías y jugueterías. Todos los días.",
+   "condiciones": "Comercios adheridos de indumentaria, librerías, perfumerías y jugueterías. -30% y hasta 12 cuotas sin interés, todos los días. El texto no informa bancos, redes ni topes.",
    "cuotas_sin_interes": 12,
    "dias": [],
    "emisores": [],
    "porcentaje": 30,
-   "redes": null,
-   "rubro": "otros",
+   "redes": [],
+   "rubro": null,
    "segmentos": [],
    "sin_tope": true,
    "tipo": "descuento",
@@ -90,96 +59,22 @@
    "vigencia_hasta": null,
    "zonas": []
   },
-  "fecha": "2026-12-21",
-  "hash": "5a1fb3e6327b6a66"
+  "fecha": "2026-12-23",
+  "hash": "795d4153dd61f82d"
  },
- "nacion:las-lenas-p12ccuotas-d-nacion": {
-  "campos": {},
-  "fecha": "2026-12-20",
-  "hash": "dc07edef7fcfb76a"
- },
- "nacion:movilidad-60pcdescuento-d-nacion": {
-  "campos": {
-   "acumulable": null,
-   "canales": [
-    "presencial"
-   ],
-   "comercio": "Comercios adheridos",
-   "compra_minima": null,
-   "condiciones": "Descuento en viajes en subte y colectivo con tarjeta de crédito Mastercard BNA. Tope $40.000 por mes por tarjeta. Vigente todos los días.",
-   "cuotas_sin_interes": null,
-   "dias": [],
-   "emisores": [
-    "nacion"
-   ],
-   "porcentaje": 60,
-   "redes": [
-    "mastercard"
-   ],
-   "rubro": "transporte",
-   "segmentos": [],
-   "sin_tope": false,
-   "tipo": "descuento",
-   "tipos_tarjeta": [
-    "credito"
-   ],
-   "titulo": "Movilidad -60%",
-   "tope_monto": 40000,
-   "tope_periodo": "mes",
-   "vigencia_desde": "2026-12-01",
-   "vigencia_hasta": "2026-12-31",
-   "zonas": []
-  },
-  "fecha": "2026-12-21",
-  "hash": "f29858b9fd76d500"
- },
- "nacion:rodo-p18ccuotas-d-nacion": {
-  "campos": {
-   "acumulable": null,
-   "canales": [
-    "presencial",
-    "online"
-   ],
-   "comercio": "RODO",
-   "compra_minima": null,
-   "condiciones": "Tarjeta de crédito. TNA 0,00%, TEA 0,00%, CFTEA 0,00%. Comercios adheridos: 6 en el mapa (CABA y Buenos Aires).",
-   "cuotas_sin_interes": 18,
-   "dias": [],
-   "emisores": [],
-   "porcentaje": null,
-   "redes": [],
-   "rubro": null,
-   "segmentos": [],
-   "sin_tope": true,
-   "tipo": "cuotas",
-   "tipos_tarjeta": [
-    "credito"
-   ],
-   "titulo": "Hasta 18 cuotas sin interés en RODO",
-   "tope_monto": null,
-   "tope_periodo": null,
-   "vigencia_desde": "2026-09-01",
-   "vigencia_hasta": "2027-01-31",
-   "zonas": []
-  },
-  "fecha": "2026-12-21",
-  "hash": "32e6999929d7d499"
- },
- "nacion:verano-p12ccuotas-d-nacion": {
+ "nacion:turismo-verano-p18ccuotas-d-nacion": {
   "campos": {
    "acumulable": null,
    "canales": [],
    "comercio": null,
    "compra_minima": null,
-   "condiciones": "El texto es un listado de promos de Turismo, no el detalle de '+Verano hasta 12 CSI', que no aparece. Incluye cuotas sin interés de 3 a 18 CSI según comercio.",
+   "condiciones": "El texto es un listado general de promociones BNA. No figura la promo '+Verano hasta 18 CSI'; no se extrajeron datos de ella.",
    "cuotas_sin_interes": null,
    "dias": [],
-   "emisores": [
-    "nacion"
-   ],
+   "emisores": [],
    "porcentaje": null,
    "redes": null,
-   "rubro": "turismo",
+   "rubro": null,
    "segmentos": [],
    "sin_tope": null,
    "tipo": null,
@@ -191,7 +86,7 @@
    "vigencia_hasta": null,
    "zonas": []
   },
-  "fecha": "2026-12-21",
-  "hash": "de09f03c137ed263"
+  "fecha": "2026-12-23",
+  "hash": "fd17d3ad593d120d"
  }
 }

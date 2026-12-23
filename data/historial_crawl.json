@@ -5243,5 +5243,125 @@
 "detalle": "cayó de 23 a 8 promos (>50%)"
 }
 }
+},
+{
+"fecha": "2026-12-23T17:04:28+00:00",
+"origen": "github",
+"total": 10759,
+"publicadas": {
+"aca": 23,
+"bbva": 1287,
+"brubank": 47,
+"ciudad": 73,
+"clarin365": 52,
+"clublanacion": 43,
+"cuentadni": 16,
+"galicia": 2817,
+"icbc": 3,
+"macro": 3425,
+"mercadopago": 3,
+"modo": 1364,
+"nacion": 73,
+"naranjax": 89,
+"osde": 17,
+"personalpay": 11,
+"santander": 1314,
+"sportclub": 22,
+"supervielle": 71,
+"uala": 9
+},
+"fuentes": {
+"modo": {
+"estado": "ok",
+"antes": 1287,
+"despues": 1364,
+"encontradas": 1352,
+"detalle": "+77 ~6 -0 (12 en gracia)"
+},
+"mercadopago": {
+"estado": "conservada",
+"antes": 3,
+"despues": 3,
+"encontradas": 1,
+"detalle": "cayó de 3 a 1 promos (>50%)"
+},
+"cuentadni": {
+"estado": "ok",
+"antes": 18,
+"despues": 16,
+"encontradas": 15,
+"detalle": "+1 ~14 -3 (1 en gracia)"
+},
+"naranjax": {
+"estado": "conservada",
+"antes": 89,
+"despues": 89,
+"encontradas": 9,
+"detalle": "cayó de 89 a 9 promos (>50%)"
+},
+"uala": {
+"estado": "ok",
+"antes": 10,
+"despues": 9,
+"encontradas": 9,
+"detalle": "+0 ~3 -1"
+},
+"personalpay": {
+"estado": "ok",
+"antes": 10,
+"despues": 11,
+"encontradas": 9,
+"detalle": "+2 ~7 -1 (2 en gracia)"
+},
+"galicia": {
+"estado": "ok",
+"antes": 2787,
+"despues": 2817,
+"encontradas": 2815,
+"detalle": "+30 ~0 -0 (2 en gracia)"
+},
+"santander": {
+"estado": "conservada",
+"antes": 1314,
+"despues": 1314,
+"encontradas": null,
+"detalle": "The read operation timed out"
+},
+"bbva": {
+"estado": "ok",
+"antes": 1266,
+"despues": 1287,
+"encontradas": 1287,
+"detalle": "+21 ~0 -0"
+},
+"macro": {
+"estado": "conservada",
+"antes": 3425,
+"despues": 3425,
+"encontradas": null,
+"detalle": "Client error '404 Not Found' for url 'https://rewards-handler.playdigital.com.ar/slots/?slots=web-banco-hub-promos_corriendo&source=web_bank&origin=web_bank&slo"
+},
+"nacion": {
+"estado": "conservada",
+"antes": 73,
+"despues": 73,
+"encontradas": 14,
+"detalle": "cayó de 73 a 14 promos (>50%)"
+},
+"icbc": {
+"estado": "ok",
+"antes": 3,
+"despues": 3,
+"encontradas": 2,
+"detalle": "+0 ~2 -0 (1 en gracia)"
+},
+"supervielle": {
+"estado": "ok",
+"antes": 77,
+"despues": 71,
+"encontradas": 53,
+"detalle": "+11 ~35 -17 (18 en gracia)"
+}
+}
 }
 ]

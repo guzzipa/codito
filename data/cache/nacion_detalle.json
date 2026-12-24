@@ -1,4 +1,225 @@
 {
+ "nacion:comercios-adheridos-10p3cdescuento-d-nacion": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": "Exclusivo BNA+ MODO. Válido los jueves. Sin tope de reintegro. Vigencia del 01/09/2025 al 31/01/2027. Aplica en ópticas adheridas.",
+   "cuotas_sin_interes": 3,
+   "dias": [
+    3
+   ],
+   "emisores": [
+    "nacion"
+   ],
+   "porcentaje": 10,
+   "redes": null,
+   "rubro": "salud_belleza",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "-10% y hasta 3 cuotas sin interés",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2025-09-01",
+   "vigencia_hasta": "2027-01-31",
+   "zonas": null
+  },
+  "fecha": "2026-12-24",
+  "hash": "b31ade5583c99578"
+ },
+ "nacion:comercios-adheridos-15p3cdescuento-d-nacion": {
+  "campos": {
+   "acumulable": null,
+   "canales": null,
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": "Promo vigente todos los días con tarjeta de crédito BNA. El texto no indica topes ni condiciones adicionales.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [
+    "nacion"
+   ],
+   "porcentaje": 15,
+   "redes": null,
+   "rubro": "farmacias",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Farmacias Especial Crédito",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": null
+  },
+  "fecha": "2026-12-24",
+  "hash": "cdfe8312bfc68c0d"
+ },
+ "nacion:comercios-adheridos-30p12cdescuento-d-nacion": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": "Promo para comercios de indumentaria, librerías, perfumerías y jugueterías. Todos los días: -30% y hasta 12 cuotas sin interés (CSI).",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 30,
+   "redes": null,
+   "rubro": "otros",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [],
+   "titulo": "Felices Fiestas",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-24",
+  "hash": "795d4153dd61f82d"
+ },
+ "nacion:comercios-adheridos-35pcdescuento-d-nacion": {
+  "campos": {
+   "acumulable": null,
+   "canales": null,
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": "Descuento del 35% todos los días en marcas adheridas de Gastronomía. El texto no detalla topes ni condiciones adicionales. Banner: pedí tu tarjeta y pagá con BNA.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [
+    "nacion"
+   ],
+   "porcentaje": 35,
+   "redes": null,
+   "rubro": "gastronomia",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [],
+   "titulo": "Gastronomía",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-24",
+  "hash": "976b068322024be3"
+ },
+ "nacion:comercios-adheridos-60pcdescuento-d-nacion": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": "Pago con QR y tarjeta física. Tope $40.000 por mes por tarjeta.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [
+    "nacion"
+   ],
+   "porcentaje": 60,
+   "redes": [
+    "mastercard"
+   ],
+   "rubro": "transporte",
+   "segmentos": [],
+   "sin_tope": false,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "-60% en tus viajes en subte y colectivo con tu tarjeta de crédito Mastercard BNA",
+   "tope_monto": 40000,
+   "tope_periodo": "mes",
+   "vigencia_desde": "2026-12-01",
+   "vigencia_hasta": "2026-12-31",
+   "zonas": []
+  },
+  "fecha": "2026-12-24",
+  "hash": "570086faa3a18987"
+ },
+ "nacion:comercios-adheridos-p12ccuotas-d-nacion": {
+  "campos": {
+   "acumulable": null,
+   "canales": null,
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": "Listado de múltiples promos de turismo (CSI y descuentos variables), no una promo individual. Ver bases y condiciones de cada una.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [
+    "nacion"
+   ],
+   "porcentaje": null,
+   "redes": null,
+   "rubro": "turismo",
+   "segmentos": [],
+   "sin_tope": null,
+   "tipo": "otro",
+   "tipos_tarjeta": null,
+   "titulo": "Planeá tus vacaciones con BNA",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-24",
+  "hash": "66c4d6a2cdba07ee"
+ },
+ "nacion:comercios-adheridos-p20ccuotas-d-nacion": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": "Hasta 20 cuotas sin interés en comercios adheridos de Construcción y Hogar, Rodados y Tecnología. Varía por comercio (algunos hasta 12 o 18 cuotas). Vigencia por comercio; ver bases y condiciones.",
+   "cuotas_sin_interes": 20,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": null,
+   "redes": null,
+   "rubro": "hogar",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Comprá en GRANDE",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-03-27",
+   "vigencia_hasta": "2027-03-31",
+   "zonas": []
+  },
+  "fecha": "2026-12-24",
+  "hash": "08d8171c91eeb711"
+ },
  "nacion:juleriaque-p6ccuotas-d-nacion": {
   "campos": {
    "acumulable": null,
@@ -33,7 +254,34 @@
   "fecha": "2026-12-23",
   "hash": "229633f20ebe5073"
  },
- "nacion:shoppings-adheridos-felices-fiestas-30p12cdescuento-d-nacion": {
+ "nacion:las-lenas-p12ccuotas-d-nacion": {
+  "campos": {
+   "acumulable": null,
+   "canales": [],
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": "Beneficios todos los días: Preventa Hospedaje hasta 12 CSI; Excursiones y más 3 CSI; Gastronomía -20%; Hospedaje hasta 6 CSI. Tasa 0%.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 20,
+   "redes": null,
+   "rubro": "turismo",
+   "segmentos": [],
+   "sin_tope": null,
+   "tipo": "otro",
+   "tipos_tarjeta": [],
+   "titulo": "Las Leñas Verano",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": null
+  },
+  "fecha": "2026-12-24",
+  "hash": "dc07edef7fcfb76a"
+ },
+ "nacion:shoppings-adheridos-20p9cdescuento-d-nacion": {
   "campos": {
    "acumulable": null,
    "canales": [
@@ -41,52 +289,63 @@
    ],
    "comercio": "Comercios adheridos",
    "compra_minima": null,
-   "condiciones": "Comercios adheridos de indumentaria, librerías, perfumerías y jugueterías. -30% y hasta 12 cuotas sin interés, todos los días. El texto no informa bancos, redes ni topes.",
-   "cuotas_sin_interes": 12,
-   "dias": [],
-   "emisores": [],
-   "porcentaje": 30,
-   "redes": [],
-   "rubro": null,
+   "condiciones": "-20% y hasta 9 cuotas sin interés. Tope $30.000 por compra. Válido los jueves, presencial. Pedí tu tarjeta con BNA. TNA/TEA fijas 0% (CFTEA 0%).",
+   "cuotas_sin_interes": 9,
+   "dias": [
+    3
+   ],
+   "emisores": [
+    "nacion"
+   ],
+   "porcentaje": 20,
+   "redes": null,
+   "rubro": "indumentaria",
    "segmentos": [],
-   "sin_tope": true,
+   "sin_tope": false,
    "tipo": "descuento",
-   "tipos_tarjeta": [],
-   "titulo": "Felices Fiestas -30% y hasta 12 CSI",
-   "tope_monto": null,
-   "tope_periodo": null,
-   "vigencia_desde": null,
-   "vigencia_hasta": null,
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Shoppings Indumentaria",
+   "tope_monto": 30000,
+   "tope_periodo": "compra",
+   "vigencia_desde": "2026-08-01",
+   "vigencia_hasta": "2027-03-31",
    "zonas": []
   },
-  "fecha": "2026-12-23",
-  "hash": "795d4153dd61f82d"
+  "fecha": "2026-12-24",
+  "hash": "6f13cbc4c6a9bb41"
  },
- "nacion:turismo-verano-p18ccuotas-d-nacion": {
+ "nacion:zara-p3ccuotas-d-nacion": {
   "campos": {
    "acumulable": null,
-   "canales": [],
-   "comercio": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "ZARA",
    "compra_minima": null,
-   "condiciones": "El texto es un listado general de promociones BNA. No figura la promo '+Verano hasta 18 CSI'; no se extrajeron datos de ella.",
-   "cuotas_sin_interes": null,
+   "condiciones": "Válido con tarjeta de crédito. TNA, TEA y CFTEA 0,00%. Ver bases y condiciones completas.",
+   "cuotas_sin_interes": 3,
    "dias": [],
    "emisores": [],
    "porcentaje": null,
-   "redes": null,
-   "rubro": null,
+   "redes": [],
+   "rubro": "indumentaria",
    "segmentos": [],
-   "sin_tope": null,
-   "tipo": null,
-   "tipos_tarjeta": [],
-   "titulo": null,
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "3 cuotas sin interés en Zara",
    "tope_monto": null,
    "tope_periodo": null,
-   "vigencia_desde": null,
-   "vigencia_hasta": null,
+   "vigencia_desde": "2026-10-06",
+   "vigencia_hasta": "2027-03-31",
    "zonas": []
   },
-  "fecha": "2026-12-23",
-  "hash": "fd17d3ad593d120d"
+  "fecha": "2026-12-24",
+  "hash": "5e9448904a76e271"
  }
 }

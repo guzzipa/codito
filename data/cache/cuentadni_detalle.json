@@ -4,7 +4,7 @@
   "fecha": "2026-12-20",
   "hash": "e6d62e7a46917376"
  },
- "cuentadni:comercios-adheridos-de-marcas-destacadas-30pcreintegro-d-cuentadni": {
+ "cuentadni:comercios-adheridos-30pcreintegro-d-cuentadni": {
   "campos": {
    "acumulable": false,
    "canales": [
@@ -13,27 +13,29 @@
    ],
    "comercio": "Comercios adheridos",
    "compra_minima": null,
-   "condiciones": "Pagos con Cuenta DNI (QR débito en cuenta, link de pago, Clave DNI en Posnet/Payway) en comercios adheridos. Solo consumo familiar. Tope unificado $15.000 por mes, CUIT y persona. No acumulable.",
+   "condiciones": "Tope unificado de $15.000 por mes, por CUIT y por persona, en todos los comercios adheridos. Solo consumo familiar. No aplica a QR de Mercado Pago ni a compras con Visa/Mastercard.",
    "cuotas_sin_interes": null,
    "dias": [],
    "emisores": [
     "provincia"
    ],
    "porcentaje": 30,
-   "redes": null,
+   "redes": [],
    "rubro": null,
    "segmentos": [],
    "sin_tope": false,
-   "tipo": "reintegro",
-   "tipos_tarjeta": null,
-   "titulo": "Especial de temporada 30% de ahorro",
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "debito"
+   ],
+   "titulo": "Especial de temporada: 30% de ahorro con Cuenta DNI",
    "tope_monto": 15000,
    "tope_periodo": "mes",
    "vigencia_desde": "2026-12-01",
    "vigencia_hasta": "2026-12-31",
-   "zonas": null
+   "zonas": []
   },
-  "fecha": "2026-12-23",
-  "hash": "ba737e70429f507b"
+  "fecha": "2026-12-24",
+  "hash": "9d92ac3b5e3d1cd9"
  }
 }

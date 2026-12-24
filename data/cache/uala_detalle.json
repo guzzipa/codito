@@ -32,7 +32,7 @@
    "vigencia_hasta": "2026-12-31",
    "zonas": []
   },
-  "fecha": "2026-12-20",
+  "fecha": "2026-12-24",
   "hash": "8614ed411964b7b8"
  },
  "uala:civitatis-10pcdescuento-d-uala": {
@@ -66,7 +66,7 @@
    "vigencia_hasta": "2027-12-31",
    "zonas": []
   },
-  "fecha": "2026-12-20",
+  "fecha": "2026-12-24",
   "hash": "e235603c85bdf008"
  },
  "uala:coderhouse-20pcdescuento-d-uala": {
@@ -103,12 +103,12 @@
    "vigencia_hasta": "2027-06-30",
    "zonas": []
   },
-  "fecha": "2026-12-20",
+  "fecha": "2026-12-24",
   "hash": "c5592b2bdbfd9ae5"
  },
  "uala:giannis-35pcreintegro-d-uala": {
   "campos": {},
-  "fecha": "2026-12-20",
+  "fecha": "2026-12-24",
   "hash": "b4f003e984e8a96a"
  },
  "uala:gravl-20pcdescuento-d-uala": {
@@ -144,7 +144,7 @@
    "vigencia_hasta": "2027-07-30",
    "zonas": []
   },
-  "fecha": "2026-12-20",
+  "fecha": "2026-12-24",
   "hash": "875f1e8a2bfef1e2"
  },
  "uala:grimoldi-25pcreintegro-d-uala": {
@@ -183,7 +183,7 @@
    "vigencia_hasta": "2026-12-31",
    "zonas": []
   },
-  "fecha": "2026-12-20",
+  "fecha": "2026-12-24",
   "hash": "be9b643ce7ea739e"
  },
  "uala:rappipro-90pcdescuento-d-uala": {
@@ -255,7 +255,7 @@
    "vigencia_hasta": "2027-07-31",
    "zonas": []
   },
-  "fecha": "2026-12-20",
+  "fecha": "2026-12-24",
   "hash": "3fd81f0b90b78756"
  },
  "uala:ypf-10pcreintegro-d-uala": {
@@ -293,7 +293,7 @@
    "vigencia_hasta": "2026-12-31",
    "zonas": []
   },
-  "fecha": "2026-12-20",
+  "fecha": "2026-12-24",
   "hash": "5b0f4a5c8cb28db0"
  }
 }

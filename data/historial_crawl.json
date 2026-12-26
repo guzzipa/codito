@@ -5603,5 +5603,125 @@
 "detalle": "+5 ~43 -23 (10 en gracia)"
 }
 }
+},
+{
+"fecha": "2026-12-26T16:07:25+00:00",
+"origen": "github",
+"total": 8386,
+"publicadas": {
+"aca": 23,
+"bbva": 1291,
+"brubank": 47,
+"ciudad": 73,
+"clarin365": 51,
+"clublanacion": 43,
+"cuentadni": 16,
+"galicia": 2010,
+"icbc": 2,
+"macro": 2386,
+"mercadopago": 1,
+"modo": 903,
+"nacion": 20,
+"naranjax": 89,
+"osde": 17,
+"personalpay": 10,
+"santander": 1314,
+"sportclub": 22,
+"supervielle": 59,
+"uala": 9
+},
+"fuentes": {
+"modo": {
+"estado": "ok",
+"antes": 887,
+"despues": 903,
+"encontradas": 892,
+"detalle": "+18 ~1 -2 (11 en gracia)"
+},
+"mercadopago": {
+"estado": "ok",
+"antes": 1,
+"despues": 1,
+"encontradas": 1,
+"detalle": "+0 ~0 -0"
+},
+"cuentadni": {
+"estado": "ok",
+"antes": 16,
+"despues": 16,
+"encontradas": 15,
+"detalle": "+1 ~14 -1 (1 en gracia)"
+},
+"naranjax": {
+"estado": "conservada",
+"antes": 89,
+"despues": 89,
+"encontradas": 17,
+"detalle": "cayó de 89 a 17 promos (>50%)"
+},
+"uala": {
+"estado": "ok",
+"antes": 9,
+"despues": 9,
+"encontradas": 9,
+"detalle": "+0 ~9 -0"
+},
+"personalpay": {
+"estado": "ok",
+"antes": 9,
+"despues": 10,
+"encontradas": 9,
+"detalle": "+1 ~8 -0 (1 en gracia)"
+},
+"galicia": {
+"estado": "ok",
+"antes": 2010,
+"despues": 2010,
+"encontradas": 1939,
+"detalle": "+0 ~0 -0 (71 en gracia)"
+},
+"santander": {
+"estado": "conservada",
+"antes": 1314,
+"despues": 1314,
+"encontradas": null,
+"detalle": "The read operation timed out"
+},
+"bbva": {
+"estado": "ok",
+"antes": 1291,
+"despues": 1291,
+"encontradas": 1288,
+"detalle": "+0 ~0 -0 (3 en gracia)"
+},
+"macro": {
+"estado": "conservada",
+"antes": 2386,
+"despues": 2386,
+"encontradas": null,
+"detalle": "Client error '404 Not Found' for url 'https://rewards-handler.playdigital.com.ar/slots/?slots=web-banco-hub-promos_corriendo&source=web_bank&origin=web_bank&slo"
+},
+"nacion": {
+"estado": "ok",
+"antes": 71,
+"despues": 20,
+"encontradas": 11,
+"detalle": "acepto la baja de 71 a 11: se repite hace 3 corridas · +4 ~7 -55 (9 en gracia)"
+},
+"icbc": {
+"estado": "ok",
+"antes": 2,
+"despues": 2,
+"encontradas": 1,
+"detalle": "+0 ~1 -0 (1 en gracia)"
+},
+"supervielle": {
+"estado": "ok",
+"antes": 58,
+"despues": 59,
+"encontradas": 46,
+"detalle": "+5 ~41 -4 (13 en gracia)"
+}
+}
 }
 ]

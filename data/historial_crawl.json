@@ -5723,5 +5723,125 @@
 "detalle": "+5 ~41 -4 (13 en gracia)"
 }
 }
+},
+{
+"fecha": "2026-12-27T16:35:26+00:00",
+"origen": "github",
+"total": 8345,
+"publicadas": {
+"aca": 23,
+"bbva": 1288,
+"brubank": 47,
+"ciudad": 73,
+"clarin365": 51,
+"clublanacion": 43,
+"cuentadni": 19,
+"galicia": 1939,
+"icbc": 2,
+"macro": 2370,
+"mercadopago": 1,
+"modo": 945,
+"nacion": 27,
+"naranjax": 89,
+"osde": 17,
+"personalpay": 10,
+"santander": 1308,
+"sportclub": 22,
+"supervielle": 62,
+"uala": 9
+},
+"fuentes": {
+"modo": {
+"estado": "ok",
+"antes": 892,
+"despues": 945,
+"encontradas": 938,
+"detalle": "+53 ~3 -0 (7 en gracia)"
+},
+"mercadopago": {
+"estado": "ok",
+"antes": 1,
+"despues": 1,
+"encontradas": 1,
+"detalle": "+0 ~0 -0"
+},
+"cuentadni": {
+"estado": "ok",
+"antes": 16,
+"despues": 19,
+"encontradas": 16,
+"detalle": "+4 ~12 -1 (3 en gracia)"
+},
+"naranjax": {
+"estado": "conservada",
+"antes": 89,
+"despues": 89,
+"encontradas": 13,
+"detalle": "cayó de 89 a 13 promos (>50%)"
+},
+"uala": {
+"estado": "ok",
+"antes": 9,
+"despues": 9,
+"encontradas": 9,
+"detalle": "+0 ~3 -0"
+},
+"personalpay": {
+"estado": "ok",
+"antes": 10,
+"despues": 10,
+"encontradas": 9,
+"detalle": "+0 ~9 -0 (1 en gracia)"
+},
+"galicia": {
+"estado": "ok",
+"antes": 1939,
+"despues": 1939,
+"encontradas": 1938,
+"detalle": "+0 ~0 -0 (1 en gracia)"
+},
+"santander": {
+"estado": "conservada",
+"antes": 1308,
+"despues": 1308,
+"encontradas": null,
+"detalle": "The read operation timed out"
+},
+"bbva": {
+"estado": "ok",
+"antes": 1288,
+"despues": 1288,
+"encontradas": 1288,
+"detalle": "+0 ~0 -0"
+},
+"macro": {
+"estado": "conservada",
+"antes": 2370,
+"despues": 2370,
+"encontradas": null,
+"detalle": "Client error '404 Not Found' for url 'https://rewards-handler.playdigital.com.ar/slots/?slots=web-banco-hub-promos_corriendo&source=web_bank&origin=web_bank&slo"
+},
+"nacion": {
+"estado": "ok",
+"antes": 20,
+"despues": 27,
+"encontradas": 18,
+"detalle": "+13 ~5 -6 (9 en gracia)"
+},
+"icbc": {
+"estado": "ok",
+"antes": 2,
+"despues": 2,
+"encontradas": 2,
+"detalle": "+0 ~2 -0"
+},
+"supervielle": {
+"estado": "ok",
+"antes": 59,
+"despues": 62,
+"encontradas": 57,
+"detalle": "+12 ~45 -9 (5 en gracia)"
+}
+}
 }
 ]

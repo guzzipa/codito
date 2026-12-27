@@ -4,7 +4,7 @@
   "fecha": "2026-12-25",
   "hash": "e6d62e7a46917376"
  },
- "cuentadni:marcas-destacadas-30pcreintegro-d-cuentadni": {
+ "cuentadni:comercios-adheridos-30pcdescuento-d-cuentadni": {
   "campos": {
    "acumulable": false,
    "canales": [
@@ -13,7 +13,7 @@
    ],
    "comercio": "Comercios adheridos",
    "compra_minima": null,
-   "condiciones": "Pagando con Cuenta DNI (QR débito en cuenta, link de pago, Clave DNI en Posnet/Payway). Tope unificado $15.000 por mes, por CUIT y por persona. No acumulable. No aplica a tarjetas ni billeteras digitales.",
+   "condiciones": "Tope unificado $15.000 por mes, CUIT y persona. Pago con Cuenta DNI (QR, Clave DNI, link de pago) con dinero en cuenta. No acumulable. No aplica a QR de Mercado Pago ni a tarjetas.",
    "cuotas_sin_interes": null,
    "dias": [],
    "emisores": [
@@ -25,15 +25,15 @@
    "segmentos": [],
    "sin_tope": false,
    "tipo": "reintegro",
-   "tipos_tarjeta": [],
-   "titulo": "30% de ahorro en marcas destacadas con Cuenta DNI",
+   "tipos_tarjeta": null,
+   "titulo": "Todos los días 30% de ahorro con Cuenta DNI",
    "tope_monto": 15000,
    "tope_periodo": "mes",
    "vigencia_desde": "2026-12-01",
    "vigencia_hasta": "2026-12-31",
-   "zonas": []
+   "zonas": null
   },
-  "fecha": "2026-12-26",
-  "hash": "ba737e70429f507b"
+  "fecha": "2026-12-27",
+  "hash": "9d92ac3b5e3d1cd9"
  }
 }

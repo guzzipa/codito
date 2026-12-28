@@ -7,7 +7,7 @@
    ],
    "comercio": "Aeropuertos Argentina",
    "compra_minima": null,
-   "condiciones": "Descuento sobre el total de la factura en compra online de Parking en tienda.aeropuertosargentina.com con código de Club LA NACION. Requiere iniciar sesión.",
+   "condiciones": "Descuento sobre el total de la factura en la compra online de Parking con código de Club LA NACION en tienda.aeropuertosargentina.com. Requiere iniciar sesión.",
    "cuotas_sin_interes": null,
    "dias": [],
    "emisores": [],
@@ -21,16 +21,16 @@
    ],
    "sin_tope": true,
    "tipo": "descuento",
-   "tipos_tarjeta": [],
-   "titulo": "10% OFF en Aeropuertos Argentina (parking online)",
+   "tipos_tarjeta": null,
+   "titulo": "10% OFF en parking de Aeropuertos Argentina",
    "tope_monto": null,
    "tope_periodo": null,
    "vigencia_desde": "2026-11-23",
    "vigencia_hasta": "2027-05-23",
    "zonas": []
   },
-  "fecha": "2026-12-20",
-  "hash": "689d44784d060f2b"
+  "fecha": "2026-12-28",
+  "hash": "1b36dd0f93c18b5b"
  },
  "clublanacion:aldos-20pcdescuento-d": {
   "campos": {
@@ -55,15 +55,15 @@
    "sin_tope": true,
    "tipo": "descuento",
    "tipos_tarjeta": [],
-   "titulo": "20% OFF en Aldo's online",
+   "titulo": "20% OFF en compra online de Aldo's",
    "tope_monto": null,
    "tope_periodo": null,
    "vigencia_desde": "2026-03-31",
    "vigencia_hasta": "2027-03-31",
    "zonas": []
   },
-  "fecha": "2026-12-20",
-  "hash": "9ead5e16c6b453ac"
+  "fecha": "2026-12-28",
+  "hash": "d6ac0863dc0b9016"
  },
  "clublanacion:always-rent-a-car-10pcdescuento-d": {
   "campos": {
@@ -73,12 +73,12 @@
    ],
    "comercio": "Always Rent a Car",
    "compra_minima": null,
-   "condiciones": "Cupón del 10% de descuento adicional en alquiler online de autos para socios de Club LA NACION, canjeable en la web de Always Rent a Car.",
+   "condiciones": "Cupón de socio Club LA NACION para alquiler online de autos, canjeable en la web de Always Rent a Car. Requiere iniciar sesión.",
    "cuotas_sin_interes": null,
    "dias": [],
    "emisores": [],
    "porcentaje": 10,
-   "redes": null,
+   "redes": [],
    "rubro": "turismo",
    "segmentos": [
     "black",
@@ -87,16 +87,49 @@
    ],
    "sin_tope": true,
    "tipo": "descuento",
-   "tipos_tarjeta": null,
-   "titulo": "10% OFF adicional en Always Rent a Car online",
+   "tipos_tarjeta": [],
+   "titulo": "10% adicional en alquiler online de autos Always Rent a Car",
    "tope_monto": null,
    "tope_periodo": null,
    "vigencia_desde": "2026-01-21",
    "vigencia_hasta": "2027-01-31",
    "zonas": []
   },
-  "fecha": "2026-12-20",
-  "hash": "474197054d5e8080"
+  "fecha": "2026-12-28",
+  "hash": "f6ac19b674a90c57"
+ },
+ "clublanacion:amalia-restaurante-20pcdescuento-d": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Amalia Restaurante",
+   "compra_minima": null,
+   "condiciones": "20% de descuento sobre el total de la factura, todos los días, validando la Credencial Virtual de Club LA NACION con DNI en el local. Modalidad presencial, 1 sucursal.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 20,
+   "redes": [],
+   "rubro": "gastronomia",
+   "segmentos": [
+    "black",
+    "premium",
+    "classic"
+   ],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [],
+   "titulo": "20% en Amalia Restaurante",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-10-30",
+   "vigencia_hasta": "2027-07-31",
+   "zonas": []
+  },
+  "fecha": "2026-12-28",
+  "hash": "e2556e2f684c82d0"
  },
  "clublanacion:andreani-30pcdescuento-d": {
   "campos": {
@@ -106,12 +139,12 @@
    ],
    "comercio": "Andreani",
    "compra_minima": null,
-   "condiciones": "Cupón de 30% de descuento para socios de Club LA NACION en servicios postales de Andreani, canjeable en www.andreani.com. No acumulable con otras promociones.",
+   "condiciones": "Cupón por ser socio de Club LA NACION, canjeable en www.andreani.com para 30% de descuento en servicios postales. Solo en la plataforma. No acumulable con otras promociones.",
    "cuotas_sin_interes": null,
    "dias": [],
    "emisores": [],
    "porcentaje": 30,
-   "redes": [],
+   "redes": null,
    "rubro": "transporte",
    "segmentos": [
     "black",
@@ -121,15 +154,15 @@
    "sin_tope": true,
    "tipo": "descuento",
    "tipos_tarjeta": [],
-   "titulo": "30% OFF en Andreani",
+   "titulo": "30% OFF en servicios postales Andreani",
    "tope_monto": null,
    "tope_periodo": null,
    "vigencia_desde": "2026-07-01",
    "vigencia_hasta": "2027-12-31",
    "zonas": []
   },
-  "fecha": "2026-12-20",
-  "hash": "8ebd3baf8f5dad9f"
+  "fecha": "2026-12-28",
+  "hash": "04a09b58a30c4c0a"
  },
  "clublanacion:arcor-en-casa-15pcdescuento-d": {
   "campos": {
@@ -139,26 +172,26 @@
    ],
    "comercio": "Arcor en Casa",
    "compra_minima": null,
-   "condiciones": "Código de descuento para la compra online en Arcor en Casa. Válido todos los días. Beneficio del Club LA NACION.",
+   "condiciones": "Código de descuento para compra online en Arcor en Casa. Vale todos los días. Beneficio exclusivo de Club LA NACION.",
    "cuotas_sin_interes": null,
    "dias": [],
    "emisores": [],
    "porcentaje": 15,
-   "redes": [],
+   "redes": null,
    "rubro": "supermercados",
    "segmentos": [],
    "sin_tope": true,
    "tipo": "descuento",
    "tipos_tarjeta": [],
-   "titulo": "15% OFF en Arcor en Casa online",
+   "titulo": "15% OFF en compra online de Arcor en Casa",
    "tope_monto": null,
    "tope_periodo": null,
    "vigencia_desde": null,
    "vigencia_hasta": null,
    "zonas": []
   },
-  "fecha": "2026-12-20",
-  "hash": "21541b49e6c731c4"
+  "fecha": "2026-12-28",
+  "hash": "b005f16eb81079cf"
  },
  "clublanacion:arcor-en-casa-20pcdescuento-d": {
   "campos": {
@@ -168,7 +201,7 @@
    ],
    "comercio": "Arcor en Casa",
    "compra_minima": null,
-   "condiciones": "Código de descuento para la compra online en Arcor en Casa. Válido todos los días. Beneficio de Club LA NACION.",
+   "condiciones": "Código de descuento para la compra online en Arcor en Casa, beneficio de Club LA NACION. Vale todos los días.",
    "cuotas_sin_interes": null,
    "dias": [],
    "emisores": [],
@@ -179,45 +212,15 @@
    "sin_tope": true,
    "tipo": "descuento",
    "tipos_tarjeta": [],
-   "titulo": "20% OFF en Arcor en Casa online",
+   "titulo": "20% OFF en compra online de Arcor en Casa",
    "tope_monto": null,
    "tope_periodo": null,
    "vigencia_desde": null,
    "vigencia_hasta": null,
    "zonas": []
   },
-  "fecha": "2026-12-20",
-  "hash": "21541b49e6c731c4"
- },
- "clublanacion:army-30pcdescuento-d": {
-  "campos": {
-   "acumulable": null,
-   "canales": [
-    "presencial",
-    "online"
-   ],
-   "comercio": "Army Restaurant Delivery",
-   "compra_minima": null,
-   "condiciones": "Club LA NACION: 30% OFF sobre el total de la factura; 20% OFF sobre el total de la factura; 15% OFF en take away todos los días. Local y delivery.",
-   "cuotas_sin_interes": null,
-   "dias": [],
-   "emisores": [],
-   "porcentaje": 30,
-   "redes": null,
-   "rubro": "gastronomia",
-   "segmentos": [],
-   "sin_tope": true,
-   "tipo": "descuento",
-   "tipos_tarjeta": [],
-   "titulo": "Hasta 30% en Army",
-   "tope_monto": null,
-   "tope_periodo": null,
-   "vigencia_desde": null,
-   "vigencia_hasta": null,
-   "zonas": null
-  },
-  "fecha": "2026-12-20",
-  "hash": "0df7efd2d8a7fa92"
+  "fecha": "2026-12-28",
+  "hash": "b005f16eb81079cf"
  },
  "clublanacion:arredo-20pcdescuento-d": {
   "campos": {
@@ -227,7 +230,7 @@
    ],
    "comercio": "Arredo",
    "compra_minima": null,
-   "condiciones": "Sobre el total de la factura en tienda online. Requiere código de descuento.",
+   "condiciones": "Descuento sobre el total de la factura en tienda online Arredo con código de descuento de Club LA NACION.",
    "cuotas_sin_interes": null,
    "dias": [],
    "emisores": [],
@@ -238,15 +241,15 @@
    "sin_tope": true,
    "tipo": "descuento",
    "tipos_tarjeta": [],
-   "titulo": "20% OFF en Arredo online",
+   "titulo": "20% OFF sobre el total de la factura en tienda online Arredo",
    "tope_monto": null,
    "tope_periodo": null,
    "vigencia_desde": null,
    "vigencia_hasta": null,
    "zonas": []
   },
-  "fecha": "2026-12-20",
-  "hash": "a4a042ca5e9699f0"
+  "fecha": "2026-12-28",
+  "hash": "2b8db170e1836c48"
  },
  "clublanacion:arredo-25pcdescuento-d": {
   "campos": {
@@ -256,7 +259,7 @@
    ],
    "comercio": "Arredo",
    "compra_minima": null,
-   "condiciones": "25% OFF sobre el total de la factura en tienda online con código de descuento. El texto no detalla bancos, días, topes ni vigencia.",
+   "condiciones": "Requiere código de descuento. Aplica sobre el total de la factura en tienda online. El texto no indica días, topes ni compra mínima.",
    "cuotas_sin_interes": null,
    "dias": [],
    "emisores": [],
@@ -269,15 +272,15 @@
    "sin_tope": true,
    "tipo": "descuento",
    "tipos_tarjeta": [],
-   "titulo": "25% OFF en Arredo online (Exclusivo Black)",
+   "titulo": "25% OFF sobre el total de la factura en tienda online Arredo (Black)",
    "tope_monto": null,
    "tope_periodo": null,
    "vigencia_desde": null,
    "vigencia_hasta": null,
    "zonas": []
   },
-  "fecha": "2026-12-20",
-  "hash": "a4a042ca5e9699f0"
+  "fecha": "2026-12-28",
+  "hash": "2b8db170e1836c48"
  },
  "clublanacion:assist-365-20pcdescuento-d": {
   "campos": {
@@ -287,7 +290,7 @@
    ],
    "comercio": "Assist 365",
    "compra_minima": null,
-   "condiciones": "Cupón promocional para socios Club LA NACION, canjeable en la web de Assist 365 al comprar planes de asistencia al viajero. Vale todos los días.",
+   "condiciones": "Descuento para socios Club LA NACION con cupón promocional ingresado en la web de Assist 365. Válido todos los días. Requiere iniciar sesión.",
    "cuotas_sin_interes": null,
    "dias": [],
    "emisores": [],
@@ -302,48 +305,15 @@
    "sin_tope": true,
    "tipo": "descuento",
    "tipos_tarjeta": [],
-   "titulo": "20% OFF en Assist 365",
+   "titulo": "20% OFF en planes de asistencia al viajero Assist 365",
    "tope_monto": null,
    "tope_periodo": null,
    "vigencia_desde": "2025-09-09",
    "vigencia_hasta": "2027-09-09",
    "zonas": []
   },
-  "fecha": "2026-12-21",
-  "hash": "a6489d68ee6079e7"
- },
- "clublanacion:assist-card-internacional-15pcdescuento-d": {
-  "campos": {
-   "acumulable": true,
-   "canales": [
-    "online"
-   ],
-   "comercio": "Assist Card Internacional",
-   "compra_minima": null,
-   "condiciones": "Cupón de descuento para socios Club LA NACION en www.assistcard.com/ar/b2c/clublanacion. Sobre el total de la factura. Acumulable con promociones y financiación disponible.",
-   "cuotas_sin_interes": null,
-   "dias": [],
-   "emisores": [],
-   "porcentaje": 15,
-   "redes": [],
-   "rubro": "turismo",
-   "segmentos": [
-    "black",
-    "premium",
-    "classic"
-   ],
-   "sin_tope": true,
-   "tipo": "descuento",
-   "tipos_tarjeta": [],
-   "titulo": "15% OFF en Assist Card Internacional",
-   "tope_monto": null,
-   "tope_periodo": null,
-   "vigencia_desde": "2026-08-31",
-   "vigencia_hasta": "2027-09-01",
-   "zonas": []
-  },
-  "fecha": "2026-12-21",
-  "hash": "1991cf18154bc9fe"
+  "fecha": "2026-12-28",
+  "hash": "8aa032fc9ec26867"
  },
  "clublanacion:beauty-web-20pcdescuento-d": {
   "campos": {
@@ -353,7 +323,7 @@
    ],
    "comercio": "Beauty Web",
    "compra_minima": null,
-   "condiciones": "Descuento del 20% para socios de Club LA NACION en toda la web de Beauty Web ingresando tu DNI. Requiere credencial y DNI. Compra online.",
+   "condiciones": "Socios de Club LA NACION acceden al 20% de descuento en toda la web de Beauty Web ingresando su DNI. Requiere credencial y DNI.",
    "cuotas_sin_interes": null,
    "dias": [],
    "emisores": [],
@@ -367,7 +337,7 @@
    ],
    "sin_tope": true,
    "tipo": "descuento",
-   "tipos_tarjeta": null,
+   "tipos_tarjeta": [],
    "titulo": "20% en Beauty Web",
    "tope_monto": null,
    "tope_periodo": null,
@@ -375,56 +345,56 @@
    "vigencia_hasta": "2027-07-31",
    "zonas": []
   },
-  "fecha": "2026-12-20",
-  "hash": "6eb6af3c3eaa48da"
+  "fecha": "2026-12-28",
+  "hash": "0293c3bb687107c8"
  },
- "clublanacion:big-box-10pcdescuento-d": {
+ "clublanacion:bigbox-10pcdescuento-d": {
   "campos": {
    "acumulable": null,
-   "canales": [],
-   "comercio": "Bigbox",
+   "canales": null,
+   "comercio": "BigBox",
    "compra_minima": null,
-   "condiciones": "El texto no trae las condiciones de la promo 10% OFF en Big Box. Solo describe la empresa y listados generales de Club LA NACION.",
+   "condiciones": "Descuento 10% sobre el total de la factura, TODOS LOS DÍAS. El texto no vincula explícitamente este bloque con BigBox ni detalla condiciones de canal.",
    "cuotas_sin_interes": null,
    "dias": [],
    "emisores": [],
-   "porcentaje": null,
-   "redes": null,
-   "rubro": null,
+   "porcentaje": 10,
+   "redes": [],
+   "rubro": "entretenimiento",
    "segmentos": [],
-   "sin_tope": null,
-   "tipo": null,
+   "sin_tope": true,
+   "tipo": "descuento",
    "tipos_tarjeta": [],
-   "titulo": null,
+   "titulo": "10% OFF en BigBox",
    "tope_monto": null,
    "tope_periodo": null,
    "vigencia_desde": null,
    "vigencia_hasta": null,
    "zonas": []
   },
-  "fecha": "2026-12-21",
-  "hash": "56fa2d9d50e57d0a"
+  "fecha": "2026-12-28",
+  "hash": "b7b459e5de2ff96b"
  },
  "clublanacion:carrefour-15pcdescuento-d": {
   "campos": {
    "acumulable": null,
    "canales": [
-    "presencial",
-    "online"
+    "online",
+    "presencial"
    ],
    "comercio": "Carrefour",
    "compra_minima": null,
-   "condiciones": "15% OFF sobre el total de la factura en compra online con código exclusivo y en tiendas físicas Hiper, Market y Express. Otra promo: 10% OFF con código en entrega inmediata online.",
+   "condiciones": "15% OFF sobre el total de la factura en compra online (código exclusivo) y en tiendas físicas Carrefour Hiper, Market y Express. Otro 10% OFF con código para entrega inmediata online.",
    "cuotas_sin_interes": null,
    "dias": [],
    "emisores": [],
    "porcentaje": 15,
-   "redes": null,
+   "redes": [],
    "rubro": "supermercados",
    "segmentos": [],
    "sin_tope": true,
    "tipo": "descuento",
-   "tipos_tarjeta": null,
+   "tipos_tarjeta": [],
    "titulo": "15% OFF en Carrefour",
    "tope_monto": null,
    "tope_periodo": null,
@@ -432,8 +402,45 @@
    "vigencia_hasta": null,
    "zonas": []
   },
-  "fecha": "2026-12-20",
-  "hash": "68a3b7db3bff528a"
+  "fecha": "2026-12-28",
+  "hash": "8f01677e7139e8ee"
+ },
+ "clublanacion:ceci-en-casa-15pcdescuento-d": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Ceci en Casa",
+   "compra_minima": null,
+   "condiciones": "15% de descuento en el total de la factura los lunes, miércoles y viernes. Validar credencial virtual con DNI en el local. Presencial.",
+   "cuotas_sin_interes": null,
+   "dias": [
+    0,
+    2,
+    4
+   ],
+   "emisores": [],
+   "porcentaje": 15,
+   "redes": [],
+   "rubro": "gastronomia",
+   "segmentos": [
+    "black",
+    "premium",
+    "classic"
+   ],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [],
+   "titulo": "15% en Ceci en Casa",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-22",
+   "vigencia_hasta": "2027-12-31",
+   "zonas": []
+  },
+  "fecha": "2026-12-28",
+  "hash": "ccc8ec58909d2fbc"
  },
  "clublanacion:cinemark-pc2x1-d": {
   "campos": {
@@ -441,7 +448,7 @@
    "canales": [],
    "comercio": "Cinemark",
    "compra_minima": null,
-   "condiciones": "Club LA NACION. 2x1 en entradas para salas 2D XD y 3D XD*, Premium Class, 2D, 3D, Comfort y Comfort 3D*, y 2D*. Los asteriscos no tienen detalle en el texto.",
+   "condiciones": "2x1 en entradas para salas 2D XD y 3D XD; Premium Class; 2D, 3D, Comfort y Comfort 3D (todos los días); y 2D (según el día indicado). Aplican condiciones con asterisco.",
    "cuotas_sin_interes": null,
    "dias": [],
    "emisores": [],
@@ -459,8 +466,8 @@
    "vigencia_hasta": null,
    "zonas": []
   },
-  "fecha": "2026-12-20",
-  "hash": "51276c5fb55e5271"
+  "fecha": "2026-12-28",
+  "hash": "fc3fc91b80e978d4"
  },
  "clublanacion:colonia-express-20pcdescuento-d": {
   "campos": {
@@ -471,26 +478,64 @@
    ],
    "comercio": "Colonia Express",
    "compra_minima": null,
-   "condiciones": "Beneficio de Club LA NACION: 20% OFF en compra de pasajes en locales o vía call center, y 20% de descuento en la compra online de pasajes. Todos los días.",
+   "condiciones": "Beneficio de Club LA NACION. 20% OFF en compra de pasajes en locales o vía call center, y 20% de descuento en compra online de pasajes. Todos los días.",
    "cuotas_sin_interes": null,
    "dias": [],
    "emisores": [],
    "porcentaje": 20,
-   "redes": [],
-   "rubro": "transporte",
+   "redes": null,
+   "rubro": "turismo",
    "segmentos": [],
    "sin_tope": true,
    "tipo": "descuento",
-   "tipos_tarjeta": [],
+   "tipos_tarjeta": null,
    "titulo": "20% OFF en Colonia Express",
    "tope_monto": null,
    "tope_periodo": null,
    "vigencia_desde": null,
    "vigencia_hasta": null,
-   "zonas": null
+   "zonas": []
   },
-  "fecha": "2026-12-20",
-  "hash": "ca2a7440ae67e2fb"
+  "fecha": "2026-12-28",
+  "hash": "f9b5cbe175cd74e3"
+ },
+ "clublanacion:de-vera-grill-20pcdescuento-d": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "De Vera Grill",
+   "compra_minima": null,
+   "condiciones": "Descuento sobre el total de la factura validando Credencial Virtual y DNI al pedir la cuenta. Lunes a jueves. 1 sucursal adherida.",
+   "cuotas_sin_interes": null,
+   "dias": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "emisores": [],
+   "porcentaje": 20,
+   "redes": [],
+   "rubro": "gastronomia",
+   "segmentos": [
+    "black",
+    "premium",
+    "classic"
+   ],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [],
+   "titulo": "20% en De Vera Grill",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2024-10-24",
+   "vigencia_hasta": "2027-12-31",
+   "zonas": []
+  },
+  "fecha": "2026-12-28",
+  "hash": "fd316619d483c374"
  },
  "clublanacion:easy-15pcdescuento-d": {
   "campos": {
@@ -501,7 +546,7 @@
    ],
    "comercio": "Easy",
    "compra_minima": null,
-   "condiciones": "Todos los miércoles sobre el total de la factura, en tienda física y en Tienda Online. Beneficio para socios de Club LA NACION.",
+   "condiciones": "Todos los miércoles, 15% OFF sobre el total de la factura en Easy. También aplica en Tienda Online.",
    "cuotas_sin_interes": null,
    "dias": [
     2
@@ -513,16 +558,16 @@
    "segmentos": [],
    "sin_tope": true,
    "tipo": "descuento",
-   "tipos_tarjeta": [],
+   "tipos_tarjeta": null,
    "titulo": "15% OFF en Easy",
    "tope_monto": null,
    "tope_periodo": null,
    "vigencia_desde": null,
    "vigencia_hasta": null,
-   "zonas": []
+   "zonas": null
   },
-  "fecha": "2026-12-20",
-  "hash": "cdf806d21ce9c947"
+  "fecha": "2026-12-28",
+  "hash": "96bfe8e56c654b47"
  },
  "clublanacion:el-gato-negro-20pcdescuento-d": {
   "campos": {
@@ -532,12 +577,12 @@
    ],
    "comercio": "El Gato Negro",
    "compra_minima": null,
-   "condiciones": "Sobre el total de la factura. Todos los días. Presentar credencial de Club LA NACION y DNI. Modalidad presencial, 1 sucursal adherida.",
+   "condiciones": "Presentando credencial de Club LA NACION y DNI. Aplica sobre el total de la factura. Presencial. Válido en 1 sucursal adherida.",
    "cuotas_sin_interes": null,
    "dias": [],
    "emisores": [],
    "porcentaje": 20,
-   "redes": [],
+   "redes": null,
    "rubro": "gastronomia",
    "segmentos": [
     "black",
@@ -554,8 +599,8 @@
    "vigencia_hasta": "2027-06-30",
    "zonas": []
   },
-  "fecha": "2026-12-20",
-  "hash": "cc9e07a2fc08bce6"
+  "fecha": "2026-12-28",
+  "hash": "df3d64f4f0d16cdd"
  },
  "clublanacion:el-mundo-del-juguete-20pcdescuento-d": {
   "campos": {
@@ -565,12 +610,12 @@
    ],
    "comercio": "El Mundo del Juguete",
    "compra_minima": null,
-   "condiciones": "20% de descuento sobre el total de la factura validando la Credencial Virtual de Club LA NACION con DNI en el local. Todos los días.",
+   "condiciones": "Descuento sobre el total de la factura validando la Credencial Virtual de Club LA NACION con DNI en el local. Vale todos los días en 25 sucursales adheridas.",
    "cuotas_sin_interes": null,
    "dias": [],
    "emisores": [],
    "porcentaje": 20,
-   "redes": [],
+   "redes": null,
    "rubro": "jugueterias_librerias",
    "segmentos": [
     "black",
@@ -579,29 +624,29 @@
    ],
    "sin_tope": true,
    "tipo": "descuento",
-   "tipos_tarjeta": [],
+   "tipos_tarjeta": null,
    "titulo": "20% en El Mundo del Juguete",
    "tope_monto": null,
    "tope_periodo": null,
    "vigencia_desde": "2026-07-23",
    "vigencia_hasta": "2027-07-23",
-   "zonas": []
+   "zonas": null
   },
-  "fecha": "2026-12-20",
-  "hash": "be8f5d53ddff0c21"
+  "fecha": "2026-12-28",
+  "hash": "3ac9437e7a7c600b"
  },
- "clublanacion:freddo-35pcdescuento-d": {
+ "clublanacion:freddo-20pcdescuento-d": {
   "campos": {
    "acumulable": null,
    "canales": [],
    "comercio": null,
    "compra_minima": null,
-   "condiciones": "El texto es un listado de Club LA NACION (Gastronomía), no la página de la promo 35% OFF en Freddo, que no aparece en el texto.",
+   "condiciones": "El texto es un listado de beneficios de Gastronomía de Club LA NACION. No incluye el detalle de '20% OFF en Freddo'.",
    "cuotas_sin_interes": null,
    "dias": [],
    "emisores": [],
    "porcentaje": null,
-   "redes": [],
+   "redes": null,
    "rubro": null,
    "segmentos": [],
    "sin_tope": null,
@@ -614,8 +659,104 @@
    "vigencia_hasta": null,
    "zonas": []
   },
-  "fecha": "2026-12-20",
-  "hash": "b19e30c60f7c8122"
+  "fecha": "2026-12-28",
+  "hash": "f9a1983ae24e0e20"
+ },
+ "clublanacion:hendy-10pcdescuento-d": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Hendy",
+   "compra_minima": null,
+   "condiciones": "10% adicional en compra online, todos los días, para socios de Club LA NACION. Ingresar DNI en la web de Hendy. Requiere credencial y DNI.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 10,
+   "redes": null,
+   "rubro": "indumentaria",
+   "segmentos": [
+    "black",
+    "premium",
+    "classic"
+   ],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": null,
+   "titulo": "10% en Hendy",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-28",
+   "vigencia_hasta": "2027-12-31",
+   "zonas": []
+  },
+  "fecha": "2026-12-28",
+  "hash": "20487d4dd42ee2a1"
+ },
+ "clublanacion:hoteles-de-gatos-mishmosos-15pcdescuento-d": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Hoteles de Gatos - Mishmosos",
+   "compra_minima": null,
+   "condiciones": "15% de descuento en estadías en el hotel de gatos, paquetes de estadías y membresías, y en la compra online. Vigente todos los días. Beneficio exclusivo para socios de Club LA NACION.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 15,
+   "redes": null,
+   "rubro": "mascotas",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": null,
+   "titulo": "15% en Hoteles de Gatos - Mishmosos",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-28",
+  "hash": "71b7a0110833aa66"
+ },
+ "clublanacion:iceland-20pcdescuento-d": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Iceland",
+   "compra_minima": null,
+   "condiciones": "Presentando credencial de Club LA NACION y DNI en los locales adheridos. Descuento sobre el total de la factura. Vale todos los días.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 20,
+   "redes": [],
+   "rubro": "gastronomia",
+   "segmentos": [
+    "black",
+    "premium",
+    "classic"
+   ],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [],
+   "titulo": "20% en Iceland",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2024-01-09",
+   "vigencia_hasta": "2027-06-30",
+   "zonas": []
+  },
+  "fecha": "2026-12-28",
+  "hash": "2f373f044b7e4994"
  },
  "clublanacion:lavedog-15pcdescuento-d": {
   "campos": {
@@ -625,7 +766,7 @@
    ],
    "comercio": "Lavedog",
    "compra_minima": null,
-   "condiciones": "Validar Credencial Virtual y DNI al pagar. De lunes a viernes. Baño autoservicio para perros en 1 sucursal (barrio de Flores, CABA).",
+   "condiciones": "15% de descuento en baño autoservicio para perros de lunes a viernes. Validar Credencial Virtual de Club La Nación y DNI al pagar en el comercio. Aplica en 1 sucursal.",
    "cuotas_sin_interes": null,
    "dias": [
     0,
@@ -651,12 +792,43 @@
    "tope_periodo": null,
    "vigencia_desde": "2026-03-26",
    "vigencia_hasta": "2027-03-31",
-   "zonas": [
-    "CABA"
-   ]
+   "zonas": []
   },
-  "fecha": "2026-12-20",
-  "hash": "f428dbb63cd0d682"
+  "fecha": "2026-12-28",
+  "hash": "0871bde995a7fd10"
+ },
+ "clublanacion:legado-mercado-20pcdescuento-d": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Legado Mercado",
+   "compra_minima": null,
+   "condiciones": "20% de descuento sobre el total de la factura, todos los días, validando la Credencial Virtual de Club LA NACION con DNI en el local. Sucursal adherida: 1.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 20,
+   "redes": null,
+   "rubro": "supermercados",
+   "segmentos": [
+    "black",
+    "premium",
+    "classic"
+   ],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [],
+   "titulo": "20% en Legado Mercado",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-28",
+   "vigencia_hasta": "2027-12-31",
+   "zonas": []
+  },
+  "fecha": "2026-12-28",
+  "hash": "ec234c31a5ef4458"
  },
  "clublanacion:librerias-levalle-15pcdescuento-d": {
   "campos": {
@@ -666,12 +838,12 @@
    ],
    "comercio": "Librerías Levalle",
    "compra_minima": null,
-   "condiciones": "Presentando credencial de Club LA NACION y DNI en locales adheridos. Descuento sobre el total de la factura.",
+   "condiciones": "Sobre el total de la factura, todos los días. Presentando credencial de Club LA NACION y DNI en locales adheridos (9 sucursales).",
    "cuotas_sin_interes": null,
    "dias": [],
    "emisores": [],
    "porcentaje": 15,
-   "redes": [],
+   "redes": null,
    "rubro": "jugueterias_librerias",
    "segmentos": [
     "black",
@@ -680,16 +852,54 @@
    ],
    "sin_tope": true,
    "tipo": "descuento",
-   "tipos_tarjeta": [],
+   "tipos_tarjeta": null,
    "titulo": "15% en Librerías Levalle",
    "tope_monto": null,
    "tope_periodo": null,
    "vigencia_desde": "2025-12-24",
-   "vigencia_hasta": "2026-12-31",
+   "vigencia_hasta": "2027-12-31",
    "zonas": null
   },
-  "fecha": "2026-12-20",
-  "hash": "81a7ccee6609f9f6"
+  "fecha": "2026-12-28",
+  "hash": "5030ffcae66eb35d"
+ },
+ "clublanacion:lo-mucho-que-te-ame-pc2x1-d": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "online"
+   ],
+   "comercio": "Teatro Premier",
+   "compra_minima": null,
+   "condiciones": "Ingresando tu número de credencial Club LA NACION en la web de Plateanet. Funciones de jueves a domingos, del 4 al 14 de marzo, en Teatro Premier. Requiere credencial y DNI.",
+   "cuotas_sin_interes": null,
+   "dias": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "emisores": [],
+   "porcentaje": null,
+   "redes": [],
+   "rubro": "entretenimiento",
+   "segmentos": [
+    "black",
+    "premium",
+    "classic"
+   ],
+   "sin_tope": true,
+   "tipo": "2x1",
+   "tipos_tarjeta": [],
+   "titulo": "2x1 en Lo Mucho que te Amé",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-28",
+   "vigencia_hasta": "2027-03-14",
+   "zonas": null
+  },
+  "fecha": "2026-12-28",
+  "hash": "fe65099dbc699f9a"
  },
  "clublanacion:marchand-d-aromes-20pcdescuento-d": {
   "campos": {
@@ -698,28 +908,28 @@
     "presencial",
     "online"
    ],
-   "comercio": "Marchand D’ Arômes",
+   "comercio": "Marchand D'Arômes",
    "compra_minima": null,
-   "condiciones": "20% de descuento sobre el total de la factura (presencial) y en la compra online. Vigente todos los días. No se informan otras condiciones.",
+   "condiciones": "20% de descuento sobre el total de la factura y en compra online. Vigente todos los días. Sin condiciones adicionales publicadas.",
    "cuotas_sin_interes": null,
    "dias": [],
    "emisores": [],
    "porcentaje": 20,
-   "redes": [],
+   "redes": null,
    "rubro": "hogar",
    "segmentos": [],
    "sin_tope": true,
    "tipo": "descuento",
-   "tipos_tarjeta": [],
-   "titulo": "20% en Marchand D’ Arômes",
+   "tipos_tarjeta": null,
+   "titulo": "20% en Marchand D'Arômes",
    "tope_monto": null,
    "tope_periodo": null,
    "vigencia_desde": null,
    "vigencia_hasta": null,
    "zonas": []
   },
-  "fecha": "2026-12-21",
-  "hash": "8a7a302e5ed7ffbe"
+  "fecha": "2026-12-28",
+  "hash": "dff49cb66f69e5a4"
  },
  "clublanacion:mcdonalds-argentina-20pcdescuento-d": {
   "campos": {
@@ -729,7 +939,7 @@
    ],
    "comercio": "McDonald's",
    "compra_minima": null,
-   "condiciones": "Ingresá el código Club LA NACION en la App de McDonald's y obtené el beneficio. Máximo 2 códigos por mes. Sujeto a términos y condiciones de App McDonald's.",
+   "condiciones": "Ingresar el código Club LA NACION en la App de McDonald's para obtener el beneficio. Máximo 2 códigos por mes. Sujeto a términos y condiciones de App McDonald's.",
    "cuotas_sin_interes": null,
    "dias": [],
    "emisores": [],
@@ -751,8 +961,8 @@
    "vigencia_hasta": "2027-06-30",
    "zonas": []
   },
-  "fecha": "2026-12-21",
-  "hash": "cf31e26a6b6d07af"
+  "fecha": "2026-12-28",
+  "hash": "a81dc28d95dad3bd"
  },
  "clublanacion:mercado-libre-10pcdescuento-d": {
   "campos": {
@@ -762,12 +972,12 @@
    ],
    "comercio": "Mercado Libre",
    "compra_minima": 40000,
-   "condiciones": "10% de descuento adicional en productos seleccionados con código al finalizar la compra. Compra mínima $40.000. Acumulable con promociones y medios de pago. Tope $15.000. Requiere iniciar sesión.",
+   "condiciones": "Ingresá a meli.la/2LpFoLq, elegí productos seleccionados y aplicá el código al finalizar la compra. Compra mínima $40.000. Acumulable con promociones y medios de pago. Tope $15.000.",
    "cuotas_sin_interes": null,
    "dias": [],
    "emisores": [],
    "porcentaje": 10,
-   "redes": null,
+   "redes": [],
    "rubro": "otros",
    "segmentos": [
     "black",
@@ -777,15 +987,42 @@
    "sin_tope": false,
    "tipo": "descuento",
    "tipos_tarjeta": [],
-   "titulo": "10% en Mercado Libre",
+   "titulo": "10% de descuento adicional en productos seleccionados de Mercado Libre",
    "tope_monto": 15000,
    "tope_periodo": null,
    "vigencia_desde": "2026-12-04",
    "vigencia_hasta": "2026-12-31",
    "zonas": []
   },
-  "fecha": "2026-12-20",
-  "hash": "36c1e92a4e1e9ce2"
+  "fecha": "2026-12-28",
+  "hash": "414f019a56a69039"
+ },
+ "clublanacion:munchi-s-pc2x1-d": {
+  "campos": {
+   "acumulable": null,
+   "canales": null,
+   "comercio": "Munchi's",
+   "compra_minima": null,
+   "condiciones": "2x1 en kilo de helado (vence en 3d 00h 35m). Además: 25% y 20% OFF en cucuruchos, 1 kg, 1/2 kg y 1/4 kg, todos los días; 15% OFF en vasos de cookie, todos los días.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": null,
+   "redes": [],
+   "rubro": "gastronomia",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "2x1",
+   "tipos_tarjeta": [],
+   "titulo": "Hasta 2x1 en Munchi's",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-28",
+  "hash": "ffe87817b382213a"
  },
  "clublanacion:on-fit-25pcdescuento-d": {
   "campos": {
@@ -794,9 +1031,9 @@
     "online",
     "presencial"
    ],
-   "comercio": "On Fit",
+   "comercio": "ON FIT",
    "compra_minima": null,
-   "condiciones": "25% de descuento en la cuota mensual con débito automático, validando la Credencial Virtual de Club LA NACION con DNI al inscribirse. Gestión online por WhatsApp.",
+   "condiciones": "25% de descuento en la cuota mensual con débito automático, validando la Credencial Virtual de Club LA NACION con DNI al inscribirse. Gestión 100% online por WhatsApp al +54 9 11 5850 0830.",
    "cuotas_sin_interes": null,
    "dias": [],
    "emisores": [],
@@ -811,7 +1048,7 @@
    "sin_tope": true,
    "tipo": "descuento",
    "tipos_tarjeta": [],
-   "titulo": "25% en On Fit",
+   "titulo": "25% en ON FIT",
    "tope_monto": null,
    "tope_periodo": null,
    "vigencia_desde": "2026-06-01",
@@ -820,81 +1057,24 @@
     "AMBA"
    ]
   },
-  "fecha": "2026-12-20",
-  "hash": "196179c4ea6c2d65"
+  "fecha": "2026-12-28",
+  "hash": "b43c28afec667d24"
  },
- "clublanacion:paradise-beach-club-30pcdescuento-d": {
+ "clublanacion:paradise-beach-club-10pcdescuento-d": {
   "campos": {
    "acumulable": null,
-   "canales": null,
+   "canales": [
+    "presencial"
+   ],
    "comercio": "Paradise Beach Club",
    "compra_minima": null,
-   "condiciones": "Descuento en alquiler de carpas y sombrillas: 30% OFF y 10% OFF, todos los días. Beneficio para socios de Club LA NACION.",
+   "condiciones": "10% de descuento en alquiler de carpas y sombrillas, todos los días de enero. Validar Credencial Virtual de Club LA NACION con DNI en el local. Presencial, 1 sucursal.",
    "cuotas_sin_interes": null,
    "dias": [],
    "emisores": [],
-   "porcentaje": 30,
-   "redes": null,
+   "porcentaje": 10,
+   "redes": [],
    "rubro": "turismo",
-   "segmentos": [],
-   "sin_tope": true,
-   "tipo": "descuento",
-   "tipos_tarjeta": null,
-   "titulo": "Hasta 30% en Paradise Beach Club",
-   "tope_monto": null,
-   "tope_periodo": null,
-   "vigencia_desde": null,
-   "vigencia_hasta": null,
-   "zonas": []
-  },
-  "fecha": "2026-12-20",
-  "hash": "0dced281becc4e7c"
- },
- "clublanacion:patagonia-argentina-15pcdescuento-d": {
-  "campos": {
-   "acumulable": null,
-   "canales": [
-    "presencial",
-    "online"
-   ],
-   "comercio": "Patagonia",
-   "compra_minima": null,
-   "condiciones": "15% OFF sobre el total de la factura. Online con código de descuento; en locales, todos los días.",
-   "cuotas_sin_interes": null,
-   "dias": [],
-   "emisores": [],
-   "porcentaje": 15,
-   "redes": null,
-   "rubro": "indumentaria",
-   "segmentos": [],
-   "sin_tope": true,
-   "tipo": "descuento",
-   "tipos_tarjeta": null,
-   "titulo": "15% en Patagonia Argentina",
-   "tope_monto": null,
-   "tope_periodo": null,
-   "vigencia_desde": null,
-   "vigencia_hasta": null,
-   "zonas": []
-  },
-  "fecha": "2026-12-20",
-  "hash": "9f0c862f9592bff4"
- },
- "clublanacion:prototype-20pcdescuento-d": {
-  "campos": {
-   "acumulable": null,
-   "canales": [
-    "presencial"
-   ],
-   "comercio": "Prototype",
-   "compra_minima": null,
-   "condiciones": "20% de descuento sobre el total de la factura, todos los días. Validar Credencial Virtual de Club LA NACION con DNI al pagar en el comercio.",
-   "cuotas_sin_interes": null,
-   "dias": [],
-   "emisores": [],
-   "porcentaje": 20,
-   "redes": [],
-   "rubro": "indumentaria",
    "segmentos": [
     "black",
     "premium",
@@ -903,52 +1083,15 @@
    "sin_tope": true,
    "tipo": "descuento",
    "tipos_tarjeta": [],
-   "titulo": "20% en Prototype",
+   "titulo": "10% en Paradise Beach Club",
    "tope_monto": null,
    "tope_periodo": null,
-   "vigencia_desde": "2026-04-13",
-   "vigencia_hasta": "2027-04-30",
-   "zonas": []
+   "vigencia_desde": "2027-01-01",
+   "vigencia_hasta": "2027-01-31",
+   "zonas": null
   },
-  "fecha": "2026-12-20",
-  "hash": "67c490e244dafeac"
- },
- "clublanacion:puerta-resto-20pcdescuento-d": {
-  "campos": {
-   "acumulable": null,
-   "canales": [
-    "presencial"
-   ],
-   "comercio": "Puerta Resto",
-   "compra_minima": null,
-   "condiciones": "20% sobre el total de la factura de lunes a miércoles. Presentar Credencial Virtual de Club LA NACION y DNI en locales adheridos.",
-   "cuotas_sin_interes": null,
-   "dias": [
-    0,
-    1,
-    2
-   ],
-   "emisores": [],
-   "porcentaje": 20,
-   "redes": [],
-   "rubro": "gastronomia",
-   "segmentos": [
-    "black",
-    "premium",
-    "classic"
-   ],
-   "sin_tope": true,
-   "tipo": "descuento",
-   "tipos_tarjeta": [],
-   "titulo": "20% en Puerta Resto",
-   "tope_monto": null,
-   "tope_periodo": null,
-   "vigencia_desde": "2026-12-16",
-   "vigencia_hasta": "2027-12-30",
-   "zonas": []
-  },
-  "fecha": "2026-12-20",
-  "hash": "351f0ac53c8ac6ff"
+  "fecha": "2026-12-28",
+  "hash": "487368c9c52d23d0"
  },
  "clublanacion:puma-20pcdescuento-d": {
   "campos": {
@@ -956,14 +1099,14 @@
    "canales": [
     "online"
    ],
-   "comercio": "Puma",
+   "comercio": "PUMA",
    "compra_minima": null,
-   "condiciones": "Código de descuento de Club LA NACION en ar.puma.com, sobre el total de la factura. Todos los días. Aplican condiciones de financiación y envío del sitio. No acumulable con otras promociones.",
+   "condiciones": "Descuento sobre el total de la factura con código promocional de Club LA NACION en ar.puma.com. Todos los días. No acumulable con otras promociones. Aplican condiciones de financiación y envío del sitio.",
    "cuotas_sin_interes": null,
    "dias": [],
    "emisores": [],
    "porcentaje": 20,
-   "redes": null,
+   "redes": [],
    "rubro": "indumentaria",
    "segmentos": [
     "black",
@@ -972,16 +1115,49 @@
    ],
    "sin_tope": true,
    "tipo": "descuento",
-   "tipos_tarjeta": null,
-   "titulo": "20% en Puma",
+   "tipos_tarjeta": [],
+   "titulo": "20% OFF en Puma",
    "tope_monto": null,
    "tope_periodo": null,
    "vigencia_desde": "2026-02-05",
    "vigencia_hasta": "2027-02-05",
    "zonas": []
   },
-  "fecha": "2026-12-20",
-  "hash": "f1553fee1d044d72"
+  "fecha": "2026-12-28",
+  "hash": "a663bdd51bf6ca02"
+ },
+ "clublanacion:silvina-c-5pcdescuento-d": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Silvina C.",
+   "compra_minima": null,
+   "condiciones": "Presentando credencial de Club LA NACION y DNI en local adherido. Descuento sobre el total de la factura.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 5,
+   "redes": [],
+   "rubro": "hogar",
+   "segmentos": [
+    "black",
+    "premium",
+    "classic"
+   ],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [],
+   "titulo": "5% en Silvina C.",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2025-04-16",
+   "vigencia_hasta": "2027-04-30",
+   "zonas": null
+  },
+  "fecha": "2026-12-28",
+  "hash": "387326e5add65fc1"
  },
  "clublanacion:temaiken-pc2x1-d": {
   "campos": {
@@ -989,14 +1165,14 @@
    "canales": [
     "online"
    ],
-   "comercio": "Temaikèn",
+   "comercio": "Temaikén",
    "compra_minima": null,
-   "condiciones": "Comprar entradas anticipadas en la web de Temaikén cargando tu número de credencial de Club LA NACION y eligiendo la fecha de visita. Requiere credencial y DNI.",
+   "condiciones": "Ingresá a la web de Temaikén, cargá tu número de credencial de Club LA NACION y elegí la fecha de tu visita. Requiere credencial y DNI.",
    "cuotas_sin_interes": null,
    "dias": [],
    "emisores": [],
    "porcentaje": null,
-   "redes": [],
+   "redes": null,
    "rubro": "entretenimiento",
    "segmentos": [
     "black",
@@ -1013,71 +1189,8 @@
    "vigencia_hasta": "2027-07-31",
    "zonas": []
   },
-  "fecha": "2026-12-20",
-  "hash": "2a14b7d60c7e36d6"
- },
- "clublanacion:tienda-rasti-20pcdescuento-d": {
-  "campos": {
-   "acumulable": null,
-   "canales": [
-    "online"
-   ],
-   "comercio": "Tienda Rasti",
-   "compra_minima": null,
-   "condiciones": "Socios de Club LA NACION: 20% de descuento en compra online ingresando su DNI en la web de Tienda Rasti. Todos los días. Requiere credencial y DNI.",
-   "cuotas_sin_interes": null,
-   "dias": [],
-   "emisores": [],
-   "porcentaje": 20,
-   "redes": null,
-   "rubro": "jugueterias_librerias",
-   "segmentos": [
-    "black",
-    "premium",
-    "classic"
-   ],
-   "sin_tope": true,
-   "tipo": "descuento",
-   "tipos_tarjeta": null,
-   "titulo": "20% en Tienda Rasti",
-   "tope_monto": null,
-   "tope_periodo": null,
-   "vigencia_desde": "2026-08-03",
-   "vigencia_hasta": "2027-08-31",
-   "zonas": []
-  },
-  "fecha": "2026-12-20",
-  "hash": "78f843ac508d88d7"
- },
- "clublanacion:uniformes-saber-15pcdescuento-d": {
-  "campos": {
-   "acumulable": null,
-   "canales": [
-    "online",
-    "presencial"
-   ],
-   "comercio": "Uniformes Saber",
-   "compra_minima": null,
-   "condiciones": "15% OFF en compra online y 15% OFF sobre el total de la factura. Todos los días. Aplica a guardapolvos, ponchos, ropa médica y para gastronomía.",
-   "cuotas_sin_interes": null,
-   "dias": [],
-   "emisores": [],
-   "porcentaje": 15,
-   "redes": [],
-   "rubro": "indumentaria",
-   "segmentos": [],
-   "sin_tope": true,
-   "tipo": "descuento",
-   "tipos_tarjeta": [],
-   "titulo": "15% en Uniformes Saber",
-   "tope_monto": null,
-   "tope_periodo": null,
-   "vigencia_desde": null,
-   "vigencia_hasta": null,
-   "zonas": []
-  },
-  "fecha": "2026-12-20",
-  "hash": "54449c48a9f23b29"
+  "fecha": "2026-12-28",
+  "hash": "fa5af6f42c4fce20"
  },
  "clublanacion:wanama-kids-20pcdescuento-d": {
   "campos": {
@@ -1088,7 +1201,7 @@
    ],
    "comercio": "Wanama Kids",
    "compra_minima": null,
-   "condiciones": "Club LA NACION: 20% OFF sobre el total de la factura en locales, todos los días. Tienda Online: 10% OFF, acumulable con promociones. Locales: 10% OFF acumulable con promociones.",
+   "condiciones": "Club LA NACION: 20% OFF sobre el total de la factura en locales; 10% OFF en Tienda Online (acumulable con promociones); 10% OFF en locales (acumulable con promociones). Todos los días.",
    "cuotas_sin_interes": null,
    "dias": [],
    "emisores": [],
@@ -1106,47 +1219,8 @@
    "vigencia_hasta": null,
    "zonas": []
   },
-  "fecha": "2026-12-20",
-  "hash": "2f1c98cb20a17dae"
- },
- "clublanacion:wow-city-20pcdescuento-d": {
-  "campos": {
-   "acumulable": null,
-   "canales": [
-    "presencial"
-   ],
-   "comercio": "WOW CITY",
-   "compra_minima": null,
-   "condiciones": "Descuento del 20% en la compra de entradas para WOW CITY de lunes a viernes para socios de Club LA NACION. Validar Credencial Virtual con DNI en la sucursal.",
-   "cuotas_sin_interes": null,
-   "dias": [
-    0,
-    1,
-    2,
-    3,
-    4
-   ],
-   "emisores": [],
-   "porcentaje": 20,
-   "redes": [],
-   "rubro": "entretenimiento",
-   "segmentos": [
-    "black",
-    "premium",
-    "classic"
-   ],
-   "sin_tope": true,
-   "tipo": "descuento",
-   "tipos_tarjeta": [],
-   "titulo": "20% en Wow City",
-   "tope_monto": null,
-   "tope_periodo": null,
-   "vigencia_desde": "2026-12-17",
-   "vigencia_hasta": "2027-06-17",
-   "zonas": []
-  },
-  "fecha": "2026-12-21",
-  "hash": "3be719b03ddbb544"
+  "fecha": "2026-12-28",
+  "hash": "8bd32616f7fc98c2"
  },
  "clublanacion:you-urbano-35pcdescuento-d": {
   "campos": {
@@ -1155,9 +1229,9 @@
     "presencial",
     "online"
    ],
-   "comercio": "YOU. Urbano",
+   "comercio": "You. Urbano",
    "compra_minima": null,
-   "condiciones": "Validar Credencial Virtual de Club LA NACION con DNI al pagar. La reserva se realiza exclusivamente en línea (WhatsApp o email). Aplica en todos los productos y servicios. 1 sucursal adherida.",
+   "condiciones": "Válido en todos los productos y servicios presentando la Credencial Virtual de Club LA NACION y DNI al pagar. Las reservas se realizan en línea por WhatsApp o email.",
    "cuotas_sin_interes": null,
    "dias": [],
    "emisores": [],
@@ -1171,35 +1245,34 @@
    ],
    "sin_tope": true,
    "tipo": "descuento",
-   "tipos_tarjeta": [],
+   "tipos_tarjeta": null,
    "titulo": "35% en You. Urbano",
    "tope_monto": null,
    "tope_periodo": null,
    "vigencia_desde": "2025-10-03",
    "vigencia_hasta": "2027-09-30",
-   "zonas": null
+   "zonas": []
   },
-  "fecha": "2026-12-20",
-  "hash": "28d0d9749dbe9613"
+  "fecha": "2026-12-28",
+  "hash": "64c761d4edd9c07e"
  },
  "clublanacion:ypf-30pcdescuento-d": {
   "campos": {
    "acumulable": null,
    "canales": [
-    "presencial"
+    "presencial",
+    "online"
    ],
    "comercio": "YPF",
    "compra_minima": null,
-   "condiciones": "30% OFF sobre lubricante sintético en BOXES, a través de APP YPF. Todos los días. Beneficio para socios Club LA NACION.",
+   "condiciones": "30% OFF sobre lubricante sintético en BOXES, a través de APP YPF. Todos los días.",
    "cuotas_sin_interes": null,
    "dias": [],
    "emisores": [],
    "porcentaje": 30,
-   "redes": [],
+   "redes": null,
    "rubro": "combustible",
-   "segmentos": [
-    "socios Club LA NACION"
-   ],
+   "segmentos": [],
    "sin_tope": true,
    "tipo": "descuento",
    "tipos_tarjeta": [],
@@ -1210,7 +1283,7 @@
    "vigencia_hasta": null,
    "zonas": []
   },
-  "fecha": "2026-12-20",
-  "hash": "58cf400793e82376"
+  "fecha": "2026-12-28",
+  "hash": "1cbf32db408ed0a0"
  }
 }

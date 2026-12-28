@@ -58,7 +58,7 @@
    "vigencia_hasta": null,
    "zonas": []
   },
-  "fecha": "2026-12-20",
+  "fecha": "2026-12-28",
   "hash": "e62ff254a04b8fbd"
  },
  "aca:pardo-producciones-25pcdescuento-d": {
@@ -89,7 +89,36 @@
    "vigencia_hasta": null,
    "zonas": []
   },
-  "fecha": "2026-12-20",
+  "fecha": "2026-12-28",
   "hash": "9195b8830cabc646"
+ },
+ "aca:tiendas-adheridas-al-programa-10pcdescuento-d": {
+  "campos": {
+   "acumulable": null,
+   "canales": [],
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": "Sólo presentando carnet de socio. Descuento sobre los productos. Todos los días del año. Con cualquier modalidad de pago. Sin tope mensual. Tiendas adheridas del país.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": 10,
+   "redes": [],
+   "rubro": "otros",
+   "segmentos": [
+    "socios"
+   ],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [],
+   "titulo": "10% de Descuento en Tiendas",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-28",
+  "hash": "005dcc3beea556d5"
  }
 }

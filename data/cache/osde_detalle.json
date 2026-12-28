@@ -28,42 +28,8 @@
    "vigencia_hasta": "2027-09-30",
    "zonas": []
   },
-  "fecha": "2026-12-20",
+  "fecha": "2026-12-28",
   "hash": "e859fbf4cf835214"
- },
- "osde:bigbox-10pcdescuento-d": {
-  "campos": {
-   "acumulable": false,
-   "canales": [
-    "online"
-   ],
-   "comercio": "Bigbox",
-   "compra_minima": null,
-   "condiciones": "No acumulable con otras promociones. No aplica a productos en promoción ni en puntos de venta. Requiere cargar el e-cupón de la app MÁS OSDE antes de finalizar la compra en bigbox.com.ar.",
-   "cuotas_sin_interes": null,
-   "dias": [],
-   "emisores": [],
-   "porcentaje": 10,
-   "redes": [],
-   "rubro": "otros",
-   "segmentos": [
-    "usuarios app MÁS OSDE"
-   ],
-   "sin_tope": true,
-   "tipo": "descuento",
-   "tipos_tarjeta": [
-    "debito",
-    "credito"
-   ],
-   "titulo": "10% de descuento",
-   "tope_monto": null,
-   "tope_periodo": null,
-   "vigencia_desde": "2025-06-02",
-   "vigencia_hasta": "2026-12-31",
-   "zonas": []
-  },
-  "fecha": "2026-12-20",
-  "hash": "d777038500ec06e8"
  },
  "osde:cetaphil-30pcdescuento-d": {
   "campos": {
@@ -91,7 +57,7 @@
    "vigencia_hasta": "2027-09-09",
    "zonas": []
   },
-  "fecha": "2026-12-20",
+  "fecha": "2026-12-28",
   "hash": "ec93fb688f3d5656"
  },
  "osde:cinemacenter-buenos-aires-pc2x1-d": {
@@ -128,7 +94,7 @@
     "Buenos Aires"
    ]
   },
-  "fecha": "2026-12-20",
+  "fecha": "2026-12-28",
   "hash": "3791a7ffe8f7aea4"
  },
  "osde:coderhouse-20pcdescuento-d": {
@@ -157,7 +123,7 @@
    "vigencia_hasta": "2027-12-31",
    "zonas": []
   },
-  "fecha": "2026-12-20",
+  "fecha": "2026-12-28",
   "hash": "375a6379022ac8f8"
  },
  "osde:eucerin-30pcdescuento-d": {
@@ -186,37 +152,8 @@
    "vigencia_hasta": "2027-12-31",
    "zonas": []
   },
-  "fecha": "2026-12-20",
+  "fecha": "2026-12-28",
   "hash": "b91dcce993efbbd8"
- },
- "osde:habi-cosmeceuticals-30pcdescuento-d": {
-  "campos": {
-   "acumulable": false,
-   "canales": [
-    "online"
-   ],
-   "comercio": "Habi Cosmeceuticals",
-   "compra_minima": null,
-   "condiciones": "No acumulable con otras promociones ni aplicable a productos con otros descuentos. Requiere e-cupón de la app OSDE (sección MÁS OSDE), cuyo código se ingresa antes de finalizar la compra.",
-   "cuotas_sin_interes": null,
-   "dias": [],
-   "emisores": [],
-   "porcentaje": 30,
-   "redes": [],
-   "rubro": "salud_belleza",
-   "segmentos": [],
-   "sin_tope": true,
-   "tipo": "descuento",
-   "tipos_tarjeta": [],
-   "titulo": "30% de descuento",
-   "tope_monto": null,
-   "tope_periodo": null,
-   "vigencia_desde": "2025-12-04",
-   "vigencia_hasta": "2027-11-30",
-   "zonas": []
-  },
-  "fecha": "2026-12-20",
-  "hash": "a144c44197ebe3cc"
  },
  "osde:infinit-20pcdescuento-d": {
   "campos": {
@@ -256,40 +193,8 @@
     "Bahía Blanca"
    ]
   },
-  "fecha": "2026-12-20",
+  "fecha": "2026-12-28",
   "hash": "f8e3449777548446"
- },
- "osde:jansport-15pcdescuento-d": {
-  "campos": {
-   "acumulable": true,
-   "canales": [
-    "online"
-   ],
-   "comercio": "JanSport",
-   "compra_minima": null,
-   "condiciones": "15% sobre precio de lista en mochilas y accesorios de la tienda online. No aplica a productos en promoción ni categoría SALE. Requiere e-cupón ('Quiero este beneficio') ingresado al finalizar la compra. Pago: contado, débito o crédito 6 cuotas.",
-   "cuotas_sin_interes": null,
-   "dias": [],
-   "emisores": [],
-   "porcentaje": 15,
-   "redes": [],
-   "rubro": "indumentaria",
-   "segmentos": [],
-   "sin_tope": true,
-   "tipo": "descuento",
-   "tipos_tarjeta": [
-    "debito",
-    "credito"
-   ],
-   "titulo": "15% de descuento",
-   "tope_monto": null,
-   "tope_periodo": null,
-   "vigencia_desde": "2025-06-24",
-   "vigencia_hasta": "2027-12-31",
-   "zonas": []
-  },
-  "fecha": "2026-12-20",
-  "hash": "4bac1f783ac542de"
  },
  "osde:kiehl-s-10pcdescuento-d": {
   "campos": {
@@ -322,12 +227,12 @@
    "vigencia_hasta": "2027-05-09",
    "zonas": []
   },
-  "fecha": "2026-12-20",
+  "fecha": "2026-12-28",
   "hash": "5a878b7cbbb2d16b"
  },
  "osde:lancome-10pcdescuento-d": {
   "campos": {},
-  "fecha": "2026-12-20",
+  "fecha": "2026-12-28",
   "hash": "718b0d76be3d8e6c"
  },
  "osde:natura-cosmeticos-15pcdescuento-d": {
@@ -363,68 +268,8 @@
     "Toda la República Argentina excepto Tierra del Fuego"
    ]
   },
-  "fecha": "2026-12-20",
+  "fecha": "2026-12-28",
   "hash": "b9d2f0b38f0ff510"
- },
- "osde:puma-20pcdescuento-d": {
-  "campos": {
-   "acumulable": false,
-   "canales": [
-    "online"
-   ],
-   "comercio": "PUMA",
-   "compra_minima": null,
-   "condiciones": "Válido en tienda online con e-cupón generado en la app OSDE (sección MÁS OSDE). No acumulable. Hasta agotar stock. Excluye outlet/SALE, productos con precio reducido y productos excluidos de promociones.",
-   "cuotas_sin_interes": null,
-   "dias": [],
-   "emisores": [],
-   "porcentaje": 20,
-   "redes": [],
-   "rubro": "deportes",
-   "segmentos": [],
-   "sin_tope": true,
-   "tipo": "descuento",
-   "tipos_tarjeta": [],
-   "titulo": "20% de descuento",
-   "tope_monto": null,
-   "tope_periodo": null,
-   "vigencia_desde": "2025-10-07",
-   "vigencia_hasta": "2027-10-01",
-   "zonas": []
-  },
-  "fecha": "2026-12-20",
-  "hash": "00edf7ba1839b95f"
- },
- "osde:rappi-pro-90pcdescuento-d": {
-  "campos": {
-   "acumulable": null,
-   "canales": [
-    "online"
-   ],
-   "comercio": "Rappi Pro",
-   "compra_minima": null,
-   "condiciones": "90% sobre el valor de la suscripción mensual durante 3 meses en Rappi Pro. Válido para usuarios nuevos o que no hayan sido usuarios Rappi Pro en los últimos 3 meses. Canje solo desde celular con e-cupón.",
-   "cuotas_sin_interes": null,
-   "dias": [],
-   "emisores": [],
-   "porcentaje": 90,
-   "redes": [],
-   "rubro": "gastronomia",
-   "segmentos": [
-    "usuarios nuevos"
-   ],
-   "sin_tope": true,
-   "tipo": "descuento",
-   "tipos_tarjeta": [],
-   "titulo": "90% de descuento",
-   "tope_monto": null,
-   "tope_periodo": null,
-   "vigencia_desde": "2025-05-27",
-   "vigencia_hasta": "2027-12-31",
-   "zonas": []
-  },
-  "fecha": "2026-12-20",
-  "hash": "ca087bb2e787c058"
  },
  "osde:sportclub-20pcdescuento-d": {
   "campos": {
@@ -434,12 +279,12 @@
    ],
    "comercio": "SportClub",
    "compra_minima": null,
-   "condiciones": "Solo contratación online, sin ingresar código de la app. No acumulable con otras promociones ni aplica a productos en promoción. Pago con tarjeta de crédito por débito automático.",
+   "condiciones": "Descuento exclusivo para contratación online, sin ingresar el código de la app. No acumulable con otras promociones; no aplica a productos en promoción. Pago con tarjeta de crédito por débito automático.",
    "cuotas_sin_interes": null,
    "dias": [],
    "emisores": [],
    "porcentaje": 20,
-   "redes": [],
+   "redes": null,
    "rubro": "deportes",
    "segmentos": [],
    "sin_tope": true,
@@ -447,78 +292,14 @@
    "tipos_tarjeta": [
     "credito"
    ],
-   "titulo": "20% de descuento - Plan Total Mensual",
+   "titulo": "20% de descuento en la cuota mensual del Plan Total Mensual",
    "tope_monto": null,
    "tope_periodo": null,
    "vigencia_desde": "2025-06-25",
    "vigencia_hasta": "2027-12-31",
    "zonas": []
   },
-  "fecha": "2026-12-20",
-  "hash": "66eebcdb233e1138"
- },
- "osde:topper-15pcdescuento-d": {
-  "campos": {
-   "acumulable": false,
-   "canales": [
-    "online"
-   ],
-   "comercio": "Topper",
-   "compra_minima": 80000,
-   "condiciones": "No acumulable con otras promociones ni aplica a productos en promoción. Un solo uso por socio por mes. Requiere e-cupón de la app OSDE (sección MÁS OSDE) ingresado antes de finalizar la compra.",
-   "cuotas_sin_interes": null,
-   "dias": [],
-   "emisores": [],
-   "porcentaje": 15,
-   "redes": [],
-   "rubro": "indumentaria",
-   "segmentos": [],
-   "sin_tope": false,
-   "tipo": "descuento",
-   "tipos_tarjeta": [
-    "credito",
-    "debito"
-   ],
-   "titulo": "15% de descuento online",
-   "tope_monto": 10000,
-   "tope_periodo": "mes",
-   "vigencia_desde": "2026-04-15",
-   "vigencia_hasta": "2027-04-15",
-   "zonas": []
-  },
-  "fecha": "2026-12-21",
-  "hash": "b1a677671bcda4c7"
- },
- "osde:wanama-kids-10pcdescuento-d": {
-  "campos": {
-   "acumulable": true,
-   "canales": [
-    "online"
-   ],
-   "comercio": "Wanama Kids",
-   "compra_minima": null,
-   "condiciones": "Cupón válido hasta 3 usos mensuales por usuario. Se genera e-cupón en la app OSDE (MÁS OSDE). Sobre precio de lista. No válido en tienda física.",
-   "cuotas_sin_interes": null,
-   "dias": [],
-   "emisores": [],
-   "porcentaje": 10,
-   "redes": null,
-   "rubro": "indumentaria",
-   "segmentos": [],
-   "sin_tope": false,
-   "tipo": "descuento",
-   "tipos_tarjeta": [
-    "credito",
-    "debito"
-   ],
-   "titulo": "10% de descuento online",
-   "tope_monto": null,
-   "tope_periodo": null,
-   "vigencia_desde": "2025-10-17",
-   "vigencia_hasta": "2027-09-11",
-   "zonas": []
-  },
-  "fecha": "2026-12-20",
-  "hash": "51981a8190c6a254"
+  "fecha": "2026-12-28",
+  "hash": "0619d32d93cf12b4"
  }
 }

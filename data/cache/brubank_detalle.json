@@ -8,7 +8,7 @@
    ],
    "comercio": "Aerolíneas Argentinas",
    "compra_minima": null,
-   "condiciones": "Solo pasajes aéreos de cabotaje en vuelos Aerolíneas Argentinas con Visa crédito Brubank. No aplica a débito, billeteras virtuales ni mPos. No acumulable con otras promociones.",
+   "condiciones": "Solo pasajes aéreos de cabotaje en vuelos Aerolíneas Argentinas con tarjeta Visa crédito Brubank. No aplica a débito ni billeteras virtuales. No acumulable. TNA 0%.",
    "cuotas_sin_interes": 12,
    "dias": [],
    "emisores": [
@@ -32,17 +32,17 @@
    "vigencia_hasta": "2026-12-31",
    "zonas": []
   },
-  "fecha": "2026-12-20",
-  "hash": "db003b6f6a1ee3fa"
+  "fecha": "2026-12-28",
+  "hash": "8a729eb2916e9f00"
  },
  "brubank:axion-energy-20pcdescuento-d-brubank": {
   "campos": {},
-  "fecha": "2026-12-20",
+  "fecha": "2026-12-28",
   "hash": "ac8a04ed8f60c14f"
  },
  "brubank:burger-king-30pcdescuento-d-brubank": {
   "campos": {},
-  "fecha": "2026-12-21",
+  "fecha": "2026-12-28",
   "hash": "05301c25bd03f2cc"
  },
  "brubank:cabify-30pcdescuento-d-brubank": {
@@ -82,7 +82,7 @@
    "vigencia_hasta": "2026-12-31",
    "zonas": []
   },
-  "fecha": "2026-12-20",
+  "fecha": "2026-12-28",
   "hash": "3f023edac0225fd8"
  },
  "brubank:cerini-50pcdescuento-d-brubank": {
@@ -119,8 +119,52 @@
    "vigencia_hasta": "2026-12-31",
    "zonas": null
   },
-  "fecha": "2026-12-20",
+  "fecha": "2026-12-28",
   "hash": "983f03ece3057fcd"
+ },
+ "brubank:coto-30pcdescuento-d3-brubank": {
+  "campos": {
+   "acumulable": false,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Coto",
+   "compra_minima": null,
+   "condiciones": "Pagando sin contacto con Apple Pay o Google Pay con Visa Débito Brubank en sucursales físicas de Coto. No aplica con QR ni online. No incluye electrodomésticos, neumáticos, rodados ni varios productos excluidos.",
+   "cuotas_sin_interes": null,
+   "dias": [
+    3
+   ],
+   "emisores": [
+    "brubank"
+   ],
+   "porcentaje": 30,
+   "redes": [
+    "visa"
+   ],
+   "rubro": "supermercados",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "descuento",
+   "tipos_tarjeta": [
+    "debito"
+   ],
+   "titulo": "30% de descuento los jueves en Supermercados COTO",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-02-25",
+   "vigencia_hasta": "2026-11-30",
+   "zonas": [
+    "CABA",
+    "Gran Buenos Aires",
+    "Neuquén",
+    "Mendoza",
+    "Entre Ríos",
+    "Santa Fe"
+   ]
+  },
+  "fecha": "2026-12-28",
+  "hash": "9738b0ae8030dcc6"
  },
  "brubank:cucina-donore-30pcdescuento-d-brubank": {
   "campos": {
@@ -155,7 +199,7 @@
    "vigencia_hasta": "2026-12-31",
    "zonas": []
   },
-  "fecha": "2026-12-20",
+  "fecha": "2026-12-28",
   "hash": "ecdaad8cb19b0067"
  },
  "brubank:despegar-p12ccuotas-d-brubank": {
@@ -166,7 +210,7 @@
    ],
    "comercio": "Despegar",
    "compra_minima": null,
-   "condiciones": "Promoción de 2 a 12 cuotas sin interés en precio de contado. Solo pasajes aéreos nacionales. No aplica con débito, billeteras virtuales, mPos ni pagos online. No acumulable. Solo clientes al día.",
+   "condiciones": "Promoción de 2 a 12 cuotas sin interés en precio de contado. Solo pasajes aéreos nacionales. No aplica con débito, billeteras virtuales, mPos ni plataformas de pago online. No acumulable. Clientes al día.",
    "cuotas_sin_interes": 12,
    "dias": [],
    "emisores": [
@@ -181,15 +225,20 @@
    "tipos_tarjeta": [
     "credito"
    ],
-   "titulo": "Hasta 12 cuotas sin interés en Despegar en vuelos nacionales con tu tarjeta de crédito Brubank.",
+   "titulo": "Hasta 12 cuotas sin interés en Despegar en vuelos nacionales con tu tarjeta de crédito Brubank",
    "tope_monto": null,
    "tope_periodo": null,
    "vigencia_desde": "2026-08-04",
    "vigencia_hasta": "2026-12-31",
    "zonas": []
   },
-  "fecha": "2026-12-20",
-  "hash": "428f8449b0a9fff8"
+  "fecha": "2026-12-28",
+  "hash": "b19f7bf4f635a4fd"
+ },
+ "brubank:farmacity-30pcdescuento-d-brubank": {
+  "campos": {},
+  "fecha": "2026-12-28",
+  "hash": "71c72d02e3cdaabf"
  },
  "brubank:freddo-30pcdescuento-d456-brubank": {
   "campos": {
@@ -230,8 +279,18 @@
    "vigencia_hasta": "2026-12-31",
    "zonas": null
   },
-  "fecha": "2026-12-20",
+  "fecha": "2026-12-28",
   "hash": "31b53b638e5e71a1"
+ },
+ "brubank:le-pain-quotidien-30pcdescuento-d-brubank": {
+  "campos": {},
+  "fecha": "2026-12-28",
+  "hash": "a14b2b5ed93e3031"
+ },
+ "brubank:luccianos-30pcdescuento-d-brubank": {
+  "campos": {},
+  "fecha": "2026-12-28",
+  "hash": "c372e686cafb6509"
  },
  "brubank:nike-p6ccuotas-d-brubank": {
   "campos": {
@@ -267,8 +326,51 @@
    "vigencia_hasta": "2026-12-31",
    "zonas": null
   },
-  "fecha": "2026-12-20",
+  "fecha": "2026-12-28",
   "hash": "832bff257a3419b7"
+ },
+ "brubank:rapanui-30pcdescuento-d456-brubank": {
+  "campos": {},
+  "fecha": "2026-12-28",
+  "hash": "d612f8a51d15d16c"
+ },
+ "brubank:samsung-p12ccuotas-d-brubank": {
+  "campos": {
+   "acumulable": false,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": "Clientes Brubank suscriptos a Plan Ultra. Válida con Tarjeta Visa Crédito Brubank en productos seleccionados de comercios adheridos. No acumulable. No aplica a débito ni a billeteras virtuales, mPos o plataformas de pago online.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [
+    "brubank"
+   ],
+   "porcentaje": null,
+   "redes": [
+    "visa"
+   ],
+   "rubro": "electro",
+   "segmentos": [
+    "plan ultra"
+   ],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Hasta 12 cuotas sin interés en Samsung",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-10-05",
+   "vigencia_hasta": "2026-12-31",
+   "zonas": []
+  },
+  "fecha": "2026-12-28",
+  "hash": "5b722234ed528166"
  },
  "brubank:tucson-30pcdescuento-d-brubank": {
   "campos": {
@@ -303,7 +405,47 @@
    "vigencia_hasta": "2026-12-31",
    "zonas": []
   },
-  "fecha": "2026-12-20",
+  "fecha": "2026-12-28",
   "hash": "648f21f091e59269"
+ },
+ "brubank:ypf-10pcdescuento-d0-brubank": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "YPF",
+   "compra_minima": 200,
+   "condiciones": "Clientes Plan Plus. Lunes, combustibles en comercios App YPF. Reintegro 10% con tope $5.000 por compra; 1 transacción por semana y hasta 4 compras en vigencia. Tope total $12.000.000.",
+   "cuotas_sin_interes": null,
+   "dias": [
+    0
+   ],
+   "emisores": [
+    "brubank"
+   ],
+   "porcentaje": 10,
+   "redes": [
+    "visa"
+   ],
+   "rubro": "combustible",
+   "segmentos": [
+    "plan plus"
+   ],
+   "sin_tope": false,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "debito",
+    "credito"
+   ],
+   "titulo": "Los lunes 10% OFF a través de la App YPF",
+   "tope_monto": 5000,
+   "tope_periodo": "compra",
+   "vigencia_desde": "2026-12-01",
+   "vigencia_hasta": "2026-12-31",
+   "zonas": []
+  },
+  "fecha": "2026-12-28",
+  "hash": "218a7c553615aa8c"
  }
 }

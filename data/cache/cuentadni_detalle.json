@@ -1,4 +1,31 @@
 {
+ "cuentadni:comercios-adheridos-10pcreintegro-d-cuentadni": {
+  "campos": {
+   "acumulable": null,
+   "canales": [],
+   "comercio": null,
+   "compra_minima": null,
+   "condiciones": null,
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": null,
+   "redes": null,
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": null,
+   "tipo": null,
+   "tipos_tarjeta": [],
+   "titulo": null,
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-29",
+  "hash": "8f6f000b0b24a0ad"
+ },
  "cuentadni:comercios-adheridos-15pcdescuento-d0123-cuentadni": {
   "campos": {},
   "fecha": "2026-12-25",
@@ -35,5 +62,10 @@
   },
   "fecha": "2026-12-27",
   "hash": "9d92ac3b5e3d1cd9"
+ },
+ "cuentadni:marcas-destacadas-30pcreintegro-d-cuentadni": {
+  "campos": {},
+  "fecha": "2026-12-29",
+  "hash": "94be138bb3a6e233"
  }
 }

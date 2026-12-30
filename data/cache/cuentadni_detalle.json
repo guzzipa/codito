@@ -28,7 +28,7 @@
  },
  "cuentadni:comercios-adheridos-15pcdescuento-d0123-cuentadni": {
   "campos": {},
-  "fecha": "2026-12-25",
+  "fecha": "2026-12-30",
   "hash": "e6d62e7a46917376"
  },
  "cuentadni:comercios-adheridos-30pcdescuento-d-cuentadni": {
@@ -62,10 +62,5 @@
   },
   "fecha": "2026-12-27",
   "hash": "9d92ac3b5e3d1cd9"
- },
- "cuentadni:marcas-destacadas-30pcreintegro-d-cuentadni": {
-  "campos": {},
-  "fecha": "2026-12-29",
-  "hash": "94be138bb3a6e233"
  }
 }

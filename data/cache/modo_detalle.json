@@ -57918,6 +57918,38 @@
   "fecha": "2026-12-17",
   "hash": "daf49ac07cbdc93a"
  },
+ "modo:2612-macro-online-presencial-physical-card-6csi-3fa5168b": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial",
+    "online"
+   ],
+   "comercio": "Comercios adheridos",
+   "compra_minima": null,
+   "condiciones": "2, 3, 4, 5 y 6 cuotas sin interés. Todos los días. Pago con tarjeta de crédito (física, MODO QR o NFC). Acumulable con otras promos de MODO si el pago es con QR y/o MODO NFC.",
+   "cuotas_sin_interes": 6,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": null,
+   "redes": null,
+   "rubro": "entretenimiento",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Show Calamaro",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-23",
+   "vigencia_hasta": "2027-05-01",
+   "zonas": []
+  },
+  "fecha": "2026-12-30",
+  "hash": "d9829dd48405d188"
+ },
  "modo:2612-macro-online-presencial-physical-card-6csi-68be0820": {
   "campos": {
    "acumulable": false,
@@ -70378,6 +70410,37 @@
   "fecha": "2026-12-21",
   "hash": "daf49ac07cbdc93a"
  },
+ "modo:2612-macro-presencial-physical-card-12csi-1e55e553": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Tucci",
+   "compra_minima": null,
+   "condiciones": "Pagar con tarjeta de crédito (física, MODO QR o NFC). Acumulable con otras promos de MODO solo si el pago es con QR y/o MODO NFC.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": null,
+   "redes": null,
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Tucci - Hasta 12 cuotas sin interés",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-30",
+   "vigencia_hasta": "2027-03-02",
+   "zonas": []
+  },
+  "fecha": "2026-12-30",
+  "hash": "6bcf774d8070fc3c"
+ },
  "modo:2612-macro-presencial-physical-card-12csi-1eb61de0": {
   "campos": {
    "acumulable": true,
@@ -72394,6 +72457,37 @@
   "fecha": "2026-12-24",
   "hash": "d35673e382db25c8"
  },
+ "modo:2612-macro-presencial-physical-card-12csi-e58707ad": {
+  "campos": {
+   "acumulable": true,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "osol srl",
+   "compra_minima": null,
+   "condiciones": "Pagando con tarjeta de crédito (física, MODO QR o MODO NFC/Apple Pay/Google Pay). Acumulable con otras promos de MODO si el pago es con QR y/o NFC.",
+   "cuotas_sin_interes": 12,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": null,
+   "redes": [],
+   "rubro": "otros",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "cuotas",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Hasta 12 cuotas sin interés",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-29",
+   "vigencia_hasta": "2027-02-28",
+   "zonas": []
+  },
+  "fecha": "2026-12-30",
+  "hash": "22419f36b66872f6"
+ },
  "modo:2612-macro-presencial-physical-card-12csi-ec69b881": {
   "campos": {
    "acumulable": false,
@@ -72784,6 +72878,33 @@
    "zonas": []
   },
   "fecha": "2026-12-24",
+  "hash": "daf49ac07cbdc93a"
+ },
+ "modo:2612-macro-presencial-physical-card-3csi-5f05714b": {
+  "campos": {
+   "acumulable": null,
+   "canales": [],
+   "comercio": null,
+   "compra_minima": null,
+   "condiciones": null,
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [],
+   "porcentaje": null,
+   "redes": null,
+   "rubro": null,
+   "segmentos": [],
+   "sin_tope": null,
+   "tipo": null,
+   "tipos_tarjeta": [],
+   "titulo": null,
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "zonas": []
+  },
+  "fecha": "2026-12-30",
   "hash": "daf49ac07cbdc93a"
  },
  "modo:2612-macro-presencial-physical-card-3csi-99a33b3d": {
@@ -93761,6 +93882,41 @@
   "fecha": "2026-12-08",
   "hash": "10144ccfb4f7aa62"
  },
+ "modo:30off-coto-comafi-dic26": {
+  "campos": {
+   "acumulable": null,
+   "canales": [
+    "presencial"
+   ],
+   "comercio": "Coto",
+   "compra_minima": null,
+   "condiciones": "Solo en productos seleccionados (listado en términos y condiciones). Pagar con tarjeta Mastercard de crédito del Banco Comafi a través de MODO. El reintegro se acredita en la cuenta Comafi.",
+   "cuotas_sin_interes": null,
+   "dias": [],
+   "emisores": [
+    "comafi"
+   ],
+   "porcentaje": 30,
+   "redes": [
+    "mastercard"
+   ],
+   "rubro": "supermercados",
+   "segmentos": [],
+   "sin_tope": true,
+   "tipo": "reintegro",
+   "tipos_tarjeta": [
+    "credito"
+   ],
+   "titulo": "Coto con Comafi",
+   "tope_monto": null,
+   "tope_periodo": null,
+   "vigencia_desde": "2026-12-30",
+   "vigencia_hasta": "2026-12-31",
+   "zonas": []
+  },
+  "fecha": "2026-12-30",
+  "hash": "ca4274f1cb4d82d2"
+ },
  "modo:30off-credicoop-delpuentefarmacias-dic26": {
   "campos": {
    "acumulable": null,
@@ -104168,7 +104324,7 @@
    "vigencia_hasta": "2027-03-31",
    "zonas": []
   },
-  "fecha": "2026-12-26",
+  "fecha": "2026-12-30",
   "hash": "cbcd7ed95c9fbf31"
  },
  "modo:9csi-vuelos-bna-viajes-jul26": {

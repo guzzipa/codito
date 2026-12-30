@@ -6132,5 +6132,125 @@
 "detalle": "+1 ~41 -9 (13 en gracia)"
 }
 }
+},
+{
+"fecha": "2026-12-30T17:13:30+00:00",
+"origen": "github",
+"total": 8420,
+"publicadas": {
+"aca": 23,
+"bbva": 1327,
+"brubank": 47,
+"ciudad": 73,
+"clarin365": 51,
+"clublanacion": 51,
+"cuentadni": 18,
+"galicia": 1940,
+"icbc": 2,
+"macro": 2339,
+"mercadopago": 1,
+"modo": 1073,
+"nacion": 34,
+"naranjax": 14,
+"osde": 17,
+"personalpay": 10,
+"santander": 1308,
+"sportclub": 23,
+"supervielle": 60,
+"uala": 9
+},
+"fuentes": {
+"modo": {
+"estado": "ok",
+"antes": 1069,
+"despues": 1073,
+"encontradas": 1066,
+"detalle": "+4 ~1 -0 (7 en gracia)"
+},
+"mercadopago": {
+"estado": "conservada",
+"antes": 1,
+"despues": 1,
+"encontradas": 0,
+"detalle": "devolvió 0 promos"
+},
+"cuentadni": {
+"estado": "ok",
+"antes": 19,
+"despues": 18,
+"encontradas": 14,
+"detalle": "+2 ~12 -3 (4 en gracia)"
+},
+"naranjax": {
+"estado": "ok",
+"antes": 89,
+"despues": 14,
+"encontradas": 6,
+"detalle": "acepto la baja de 89 a 6: se repite hace 3 corridas · +5 ~1 -80 (8 en gracia)"
+},
+"uala": {
+"estado": "ok",
+"antes": 9,
+"despues": 9,
+"encontradas": 9,
+"detalle": "+0 ~4 -0"
+},
+"personalpay": {
+"estado": "ok",
+"antes": 10,
+"despues": 10,
+"encontradas": 9,
+"detalle": "+1 ~8 -1 (1 en gracia)"
+},
+"galicia": {
+"estado": "ok",
+"antes": 1933,
+"despues": 1940,
+"encontradas": 1940,
+"detalle": "+7 ~10 -0"
+},
+"santander": {
+"estado": "conservada",
+"antes": 1308,
+"despues": 1308,
+"encontradas": null,
+"detalle": "The read operation timed out"
+},
+"bbva": {
+"estado": "ok",
+"antes": 1327,
+"despues": 1327,
+"encontradas": 1279,
+"detalle": "+0 ~0 -0 (48 en gracia)"
+},
+"macro": {
+"estado": "conservada",
+"antes": 2339,
+"despues": 2339,
+"encontradas": null,
+"detalle": "Client error '404 Not Found' for url 'https://rewards-handler.playdigital.com.ar/slots/?slots=web-banco-hub-promos_corriendo&source=web_bank&origin=web_bank&slo"
+},
+"nacion": {
+"estado": "conservada",
+"antes": 34,
+"despues": 34,
+"encontradas": 13,
+"detalle": "cayó de 34 a 13 promos (>50%)"
+},
+"icbc": {
+"estado": "ok",
+"antes": 2,
+"despues": 2,
+"encontradas": 2,
+"detalle": "+0 ~2 -0"
+},
+"supervielle": {
+"estado": "ok",
+"antes": 55,
+"despues": 60,
+"encontradas": 58,
+"detalle": "+8 ~49 -3 (2 en gracia)"
+}
+}
 }
 ]
